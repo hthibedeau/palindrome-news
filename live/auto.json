@@ -1,6 +1,6 @@
 {
- "checked": "2026-11-28T15:19:18.242898+00:00",
- "checkedLabel": "Sat 10:19 a.m.",
+ "checked": "2026-11-28T15:29:17.579542+00:00",
+ "checkedLabel": "Sat 10:29 a.m.",
  "stories": [
   {
    "key": "top",
@@ -50,12 +50,12 @@
  ],
  "wire": [
   [
-   "Sat 10:16 a.m.",
+   "Sat 10:28 a.m.",
    "Latest",
    "Macy's Thanksgiving Day Parade kicks off after being postponed",
    "CBS News",
    "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/",
-   "2026-11-28T15:16:15+00:00",
+   "2026-11-28T15:28:49+00:00",
    5
   ],
   [
@@ -310,8 +310,8 @@
    "outlets": 15,
    "why": [
     "National Newswatch #1",
-    "National Newswatch #7",
-    "National Newswatch #17"
+    "National Newswatch #8",
+    "National Newswatch #18"
    ],
    "theme": ""
   },
@@ -321,7 +321,7 @@
    "url": "https://www.ctvnews.ca/winnipeg/article/kinew-calls-bill-21-legislative-racism-after-supreme-court-upholds-quebec-law/",
    "outlets": 13,
    "why": [
-    "National Newswatch #15"
+    "National Newswatch #16"
    ],
    "theme": ""
   },
@@ -343,14 +343,6 @@
   },
   {
    "score": 13,
-   "title": "Employer denies nurse’s claims that she would lose her job for taking a photo with Poilievre",
-   "url": "https://www.ctvnews.ca/politics/article/employer-denies-allegation-nurse-contract-not-being-renewed-over-poilievre-photo/",
-   "outlets": 13,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 13,
    "title": "Government releases shortlist of teams left in bid to rebuild 24 Sussex",
    "url": "https://ottawacitizen.com/news/shortlist-bid-24-sussex",
    "outlets": 13,
@@ -358,14 +350,11 @@
    "theme": ""
   },
   {
-   "score": 11,
-   "title": "Canada is spending billions on defence. But is it getting ready for war?",
-   "url": "https://www.cbc.ca/news/politics/defence-canada-nato-europe-war-russia-9.7439845",
-   "outlets": 1,
-   "why": [
-    "National Newswatch #2",
-    "CBC News front #3"
-   ],
+   "score": 12,
+   "title": "Employer denies nurse’s claims that she would lose her job for taking a photo with Poilievre",
+   "url": "https://www.ctvnews.ca/politics/article/employer-denies-allegation-nurse-contract-not-being-renewed-over-poilievre-photo/",
+   "outlets": 12,
+   "why": [],
    "theme": ""
   },
   {
@@ -383,7 +372,7 @@
    "outlets": 5,
    "why": [
     "National Newswatch #5",
-    "National Newswatch #19"
+    "National Newswatch #20"
    ],
    "theme": ""
   },
@@ -394,6 +383,17 @@
    "outlets": 5,
    "why": [
     "CBC News front #5"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 9,
+   "title": "Canada is spending billions on defence. But is it getting ready for war?",
+   "url": "https://www.cbc.ca/news/politics/defence-canada-nato-europe-war-russia-9.7439845",
+   "outlets": 1,
+   "why": [
+    "National Newswatch #7",
+    "CBC News front #3"
    ],
    "theme": ""
   }
@@ -807,8 +807,8 @@
     "words": [
      "rogers",
      "telus",
-     "crtc",
-     "bell"
+     "bell",
+     "crtc"
     ],
     "score": 10,
     "outlets": 3,
@@ -953,7 +953,7 @@
        {
         "outlet": "Global News",
         "src": "Corus",
-        "byline": "\"Sammy Hudes\" Name Jan Brady Hulio Trudeau Ben Sam Alexander Bell James E! Jennifer Anonymous The End of Liberal "
+        "byline": "\"Sammy Hudes\" Name Dee Jan Brady Hulio Trudeau Ben Sam Alexander Bell James E! Jennifer Anonymous "
        }
       ],
       "copies": [
@@ -1127,7 +1127,7 @@
     "url": "https://www.ctvnews.ca/calgary/article/westbound-highway-1-disrupted-by-jackknifed-semi/",
     "rank": 6,
     "live": "",
-    "weight": 50.0,
+    "weight": 47.0,
     "score": 28,
     "independent": 5,
     "most_read": 0,
@@ -1136,7 +1136,7 @@
     "top": false,
     "fronts": 0,
     "fronts_who": [],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "rule": "From abroad, tied to Canada",
     "carriers": 6,
     "judgment": "national",
     "why_judged": "National: affects many people; carried across the country (3 cities)."
@@ -1172,12 +1172,12 @@
    },
    {
     "title": "Employer denies nurse’s claims that she would lose her job for taking a photo with Poilievre",
-    "score": 13,
+    "score": 12,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Canada is spending billions on defence. But is it getting ready for war?",
-    "score": 11,
+    "score": 9,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
@@ -1240,11 +1240,10 @@
      "alt": "The official residence of the prime minister of Canada at 24 Sussex Drive is seen in Ottawa last summer. The residence's interior has been stripped and is in ne",
      "outlet": "CBC News",
      "url": "https://www.cbc.ca/news/politics/contractor-shortlist-24-sussex-renovation-9.7439108?cmp=rss",
-     "since": "2026-11-28T15:21:51.748471+00:00"
+     "since": "2026-11-28T15:31:19.573472+00:00"
     },
     "photo_seen": [
-     "https://i.cbc.ca/ais/9e507151-5853-4649-a50a-12ceb7e0d86c,1795804436036/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5765%2C3242%29%3BResize%3D620",
-     "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/11/9d76a2509321a3214da9c805632e327d70685424db88d21ccfd6e99c4299dd2a.jpg"
+     "https://i.cbc.ca/ais/9e507151-5853-4649-a50a-12ceb7e0d86c,1795804436036/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5765%2C3242%29%3BResize%3D620"
     ],
     "photos": [
      {
@@ -1549,7 +1548,7 @@
     "score": 28,
     "outlets": 5,
     "carriers": 6,
-    "tag": "Breaking",
+    "tag": "Developing",
     "title": "Westbound Highway 1 disrupted by jackknifed semi",
     "url": "https://www.ctvnews.ca/calgary/article/westbound-highway-1-disrupted-by-jackknifed-semi/",
     "outlet": "CTV News",
@@ -1571,7 +1570,7 @@
      "alt": "A jackknifed semi on westbound Highway 1 disrupted traffic Saturday morning near Lac Ces Arcs",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/calgary/article/westbound-highway-1-disrupted-by-jackknifed-semi/",
-     "since": "2026-11-28T15:21:44.956675+00:00"
+     "since": "2026-11-28T15:31:13.612152+00:00"
     },
     "photo_seen": [
      "https://www.ctvnews.ca/resizer/v2/3ATLOS3RIVDIXMLEIQNQHIEISI.png?smart=true&auth=cd329e189aa22ffacfd75797022e391b57779b16ac8bb3c9f288c9ef852004b2&width=1200&height=630"
@@ -1763,20 +1762,12 @@
     "fronts_who": [],
     "judgment": "national",
     "judgment_why": "National: affects many people; carried across the country (3 cities).",
-    "weight": 50.0,
+    "weight": 47.0,
     "videos": [
-     {
-      "net": "CBC News",
-      "url": "https://www.youtube.com/watch?v=nurmw5VIpHo",
-      "title": "Ottawa designates Mackenzie Valley Highway a project of national interest",
-      "img": "https://i.ytimg.com/vi/nurmw5VIpHo/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
      {
       "net": "Global News",
       "url": "https://www.youtube.com/watch?v=1qUqMHnCllA",
-      "title": "Carney announces Mackenzie Valley Highway designated as project of national interest",
+      "title": "Mackenzie Valley Highway becomes project of national interest",
       "img": "https://i.ytimg.com/vi/1qUqMHnCllA/hqdefault.jpg",
       "rec": false,
       "up": ""
@@ -1813,7 +1804,7 @@
      "alt": "Conservative activist charged with cyberstalking says charge targets free speech",
      "outlet": "Fox News",
      "url": "https://www.foxnews.com/politics/russian-born-conservative-activist-faces-criminal-charge-embarrassing-political-foe-online-warrant",
-     "since": "2026-11-28T15:21:52.207024+00:00"
+     "since": "2026-11-28T15:31:22.078159+00:00"
     },
     "photo_seen": [
      "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/russian-american-activist-split.jpg"
@@ -2039,20 +2030,6 @@
    "geo": "unknown"
   },
   {
-   "id": "spc-LIYAGlc",
-   "r": "ca",
-   "o": "Global News",
-   "t": "“Performative” and “humiliating”: Alberta’s UCP proposes resolution to end land acknowledgements",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=spc-LIYAGlc",
-   "img": "https://i.ytimg.com/vi/spc-LIYAGlc/hqdefault.jpg",
-   "up": "2026-11-27",
-   "added": "2026-11-28T09:09:10.227507+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "18RSaBtBd5Y",
    "r": "ca",
    "o": "APTN News",
@@ -2133,6 +2110,20 @@
    "img": "https://i.ytimg.com/vi/d31EGfrbyOY/hqdefault.jpg",
    "up": "2026-11-28",
    "added": "2026-11-28T15:03:56.140435+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "zioFBLV6-OE",
+   "r": "ca",
+   "o": "Global News",
+   "t": "“Discrimination”: Calgarian with Tourette syndrome says he was embarrassed during budget hearing",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=zioFBLV6-OE",
+   "img": "https://i.ytimg.com/vi/zioFBLV6-OE/hqdefault.jpg",
+   "up": "2026-11-28",
+   "added": "2026-11-28T15:29:17.579542+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2238,7 +2229,7 @@
    "id": "_mnkhZRrNMc",
    "r": "us",
    "o": "CBS News",
-   "t": "Democratic, Republican strategists react to Trump's stance on Nvidia and Jensen Huang",
+   "t": "Can Trump's support for Nvidia's Jensen Huang come back to bite him?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=_mnkhZRrNMc",
@@ -2319,24 +2310,10 @@
    "geo": "unknown"
   },
   {
-   "id": "vZ-lxHI5hg0",
-   "r": "us",
-   "o": "Fox News",
-   "t": "American Airlines planes CLIP WINGS before takeoff",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=vZ-lxHI5hg0",
-   "img": "https://i.ytimg.com/vi/vZ-lxHI5hg0/hqdefault.jpg",
-   "up": "2026-11-28",
-   "added": "2026-11-28T13:35:22.744957+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "lu08JJfYo-A",
    "r": "us",
    "o": "CNN",
-   "t": "Trump’s crypto falls, Dartmouth AI scandal & more | Anderson Cooper 360 this week",
+   "t": "Trump’s meme coin below $1, AI ‘hostage economy’ & more | Anderson Cooper 360 this week",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=lu08JJfYo-A",
@@ -2375,20 +2352,6 @@
    "geo": "unknown"
   },
   {
-   "id": "Hh6daqNBL_o",
-   "r": "us",
-   "o": "ABC News",
-   "t": "Holiday storm cleanup",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=Hh6daqNBL_o",
-   "img": "https://i.ytimg.com/vi/Hh6daqNBL_o/hqdefault.jpg",
-   "up": "2026-11-28",
-   "added": "2026-11-28T15:03:56.140435+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "zau6kA-W9sw",
    "r": "us",
    "o": "Associated Press",
@@ -2413,6 +2376,34 @@
    "img": "https://i.ytimg.com/vi/loF3o-efk_E/hqdefault.jpg",
    "up": "2026-11-28",
    "added": "2026-11-28T15:19:18.242898+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "xVKwNUMLfyk",
+   "r": "us",
+   "o": "ABC News",
+   "t": "Rescheduled Macy’s Thanksgiving parade causes groups to pull out",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=xVKwNUMLfyk",
+   "img": "https://i.ytimg.com/vi/xVKwNUMLfyk/hqdefault.jpg",
+   "up": "2026-11-28",
+   "added": "2026-11-28T15:29:17.579542+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "nFssLAB4fYg",
+   "r": "us",
+   "o": "Fox News",
+   "t": "'TOTALLY INSANE': Joy Reid claims 'there is no liberal media'",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=nFssLAB4fYg",
+   "img": "https://i.ytimg.com/vi/nFssLAB4fYg/hqdefault.jpg",
+   "up": "2026-11-28",
+   "added": "2026-11-28T15:29:17.579542+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2462,7 +2453,7 @@
    "id": "DEbZYyDzykY",
    "r": "world",
    "o": "Sky News",
-   "t": "Channel 4 defends Huw Edwards documentary amid growing backlash",
+   "t": "Huw Edwards documentary: Channel 4 responds to criticism over its decision to broadcast",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=DEbZYyDzykY",
@@ -2504,7 +2495,7 @@
    "id": "hHpJN_gpzdc",
    "r": "world",
    "o": "BBC News",
-   "t": "Hong Kong’s high-rise fire killed 168. Their families want justice | BBC News",
+   "t": "Families of Hong Kong’s deadly fire victims search for justice | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=hHpJN_gpzdc",
@@ -2515,24 +2506,10 @@
    "geo": "unknown"
   },
   {
-   "id": "YkMLnjoLsHg",
-   "r": "world",
-   "o": "Reuters",
-   "t": "Bargain hunters beat the sunrise to Black Friday deals",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=YkMLnjoLsHg",
-   "img": "https://i.ytimg.com/vi/YkMLnjoLsHg/hqdefault.jpg",
-   "up": "2026-11-27",
-   "added": "2026-11-28T14:33:55.749181+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "GL30VbCRCtA",
    "r": "world",
    "o": "Sky News",
-   "t": "Argentina fails to stop UK-backed oil drilling project off the Falkland Islands",
+   "t": "Argentina's bid to block Falklands oil drilling rejected by international tribunal",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=GL30VbCRCtA",
@@ -2543,16 +2520,30 @@
    "geo": "unknown"
   },
   {
-   "id": "cpZXkV5cQzc",
+   "id": "Xx1EPVsFY80",
    "r": "world",
    "o": "Reuters",
-   "t": "What cheap puffer jackets say about China's battered consumers",
+   "t": "Iran's flogging of singer was warning from anxious hardliners, insiders say",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=cpZXkV5cQzc",
-   "img": "https://i.ytimg.com/vi/cpZXkV5cQzc/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=Xx1EPVsFY80",
+   "img": "https://i.ytimg.com/vi/Xx1EPVsFY80/hqdefault.jpg",
    "up": "2026-11-28",
-   "added": "2026-11-28T15:09:17.552564+00:00",
+   "added": "2026-11-28T15:29:17.579542+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "qzh_tpB5jgY",
+   "r": "world",
+   "o": "Reuters",
+   "t": "Alaska seized a seaplane over some beers, now the Supreme Court is involved | Reuters World News",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=qzh_tpB5jgY",
+   "img": "https://i.ytimg.com/vi/qzh_tpB5jgY/hqdefault.jpg",
+   "up": "2026-11-28",
+   "added": "2026-11-28T15:29:17.579542+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -2592,11 +2583,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Texas A&M police live-tweet bizarre fan arrests during Texas game, massive Vegas keno win & woke Bianca",
-   "u": "https://www.foxnews.com/outkick-sports/texas-am-police-live-tweet-bizarre-fan-arrests-texas-game-massive-vegas-keno-win-woke-bianca",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/bravion-rogers-celebrates-kyle-field_001.jpg",
-   "w": "Sat 10:04 a.m.",
-   "iso": "2026-11-28T15:04:51+00:00"
+   "h": "Canned cocktails surge 26% even as US alcohol consumption hits a record low",
+   "u": "https://www.foxnews.com/food-drink/canned-cocktails-surge-26-even-us-alcohol-consumption-hits-record-low",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/High-Noon-Golfing.png",
+   "w": "Sat 10:14 a.m.",
+   "iso": "2026-11-28T15:14:36+00:00"
   },
   {
    "o": "NPR",
@@ -2876,9 +2867,9 @@
    {
     "t": "Fri 12:24 p.m.",
     "iso": "2026-11-27T17:24:19+00:00",
-    "outlet": "CP24",
+    "outlet": "BNN Bloomberg",
     "title": "Carney will ‘likely’ not oust Hoekstra but petition could help trade negotiations, Elizabeth May says",
-    "url": "https://www.cp24.com/news/canada/2026/11/27/canadas-parliament-receives-petition-to-oust-trumps-envoy/"
+    "url": "https://www.bnnbloomberg.ca/business/politics/2026/11/27/canadas-parliament-receives-petition-to-oust-trumps-envoy/"
    },
    {
     "t": "Fri 5:00 a.m.",
@@ -3244,6 +3235,16 @@
    "img": "https://yellowknifer.com/wp-content/uploads/sites/55/2026/11/Carney.jpg?w=1024"
   },
   {
+   "o": "CKOM / PAnow",
+   "region": "Saskatchewan",
+   "arctic": false,
+   "h": "RCMP warn of phoney police officers behind phone scam",
+   "u": "https://www.ckom.com/2026/11/28/rcmp-warn-of-phoney-police-officers-behind-phone-scam/",
+   "t": "Sat 10:25 a.m.",
+   "desc": "The Saskatchewan RCMP are warning people about a phone scam where the person calling is impersonating the Mounties. Last month, the RCMP warned about a similar scam involving emails.",
+   "img": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/648/files/2026/11/phone-office.webp"
+  },
+  {
    "o": "Prince George Citizen",
    "region": "Northern B.C.",
    "arctic": false,
@@ -3252,16 +3253,6 @@
    "t": "Sat 10:10 a.m.",
    "desc": "A hookup to Prince George's district energy system would cost around $771k",
    "img": "https://www.vmcdn.ca/f/files/princegeorgematters/250509-pgc-rd-office.JPG;w=1200;h=800;mode=crop"
-  },
-  {
-   "o": "CKOM / PAnow",
-   "region": "Saskatchewan",
-   "arctic": false,
-   "h": "Notes from the Gallery: Agribition, bank accounts, and Carney",
-   "u": "https://www.ckom.com/2026/11/28/notes-from-the-gallery-agribition-bank-accounts-and-carney/",
-   "t": "Sat 10:00 a.m.",
-   "desc": "Scott Moe predicts a Grey Cup result, a Carney heckler and supporter nearly got into a fistfight at the legislature, NDP keeps asking about Willowview, and four pieces of legislation were introduced.",
-   "img": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/648/files/2026/11/file-ls-legislative-building-across-the-water-fall-oct-16-2026-4-edit.jpg"
   }
  ],
  "clocks": [
@@ -3403,8 +3394,8 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 10:16 a.m.",
-   "iso": "2026-11-28T15:16:15+00:00",
+   "t": "Sat 10:28 a.m.",
+   "iso": "2026-11-28T15:28:49+00:00",
    "title": "Macy's Thanksgiving Day Parade kicks off after being postponed",
    "summary": "The Macy's Thanksgiving Day Parade is kicking off in New York City Saturday morning after it was postponed for the first time in its 100-year history.",
    "outlet": "CBS News, Toronto Star + CTV News + CP24 + Times Colonist + 1 more (AP), VOCM, Times Colonist, BBC News, CTV News",
@@ -3527,7 +3518,7 @@
    "iso": "2026-11-27T21:12:06+00:00",
    "title": "Ontario’s Doug Ford calls for US-style self-defense laws after violent home invasions",
    "summary": "",
-   "outlet": "The Hill, Toronto Star + CityNews Vancouver + CBC News (CP), CP24 + BNN Bloomberg",
+   "outlet": "The Hill, Toronto Star + CityNews Vancouver + CBC News (CP), BNN Bloomberg",
    "n": 3,
    "url": "https://thehill.com/policy/international/6245638-ontario-doug-ford-self-defense-toronto-home-invasions/",
    "img": ""
@@ -3868,16 +3859,16 @@
     "Employer denies nurse’s claims that she would lose her job for taking a photo with Poilievre",
     "AI can now do your holiday shopping. Many Canadians say no thanks",
     "Kinew calls Quebec's Bill 21 'legislative racism' after Supreme Court decision",
-    "Tiny bee hotels open a hidden world of city pollinators in South Africa",
-    "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns"
+    "This McMaster University Lab is looking to lower the costs of medications. Here’s how",
+    "Tiny bee hotels open a hidden world of city pollinators in South Africa"
    ],
    "u": [
     "https://www.ctvnews.ca/canada/article/important-to-tell-this-story-relatives-of-holodomor-survivors-speak-about-famine-genocide-93-years-later/",
     "https://www.ctvnews.ca/politics/article/employer-denies-allegation-nurse-contract-not-being-renewed-over-poilievre-photo/",
     "https://www.ctvnews.ca/lifestyle/article/ai-can-now-do-your-holiday-shopping-many-canadians-say-no-thanks/",
     "https://www.ctvnews.ca/winnipeg/article/kinew-calls-bill-21-legislative-racism-after-supreme-court-upholds-quebec-law/",
-    "https://www.ctvnews.ca/world/article/tiny-bee-hotels-open-a-hidden-world-of-city-pollinators-in-south-africa/",
-    "https://www.ctvnews.ca/world/article/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns/"
+    "https://www.ctvnews.ca/toronto/article/this-mcmaster-university-lab-is-looking-to-lower-the-costs-of-medications-heres-how/",
+    "https://www.ctvnews.ca/world/article/tiny-bee-hotels-open-a-hidden-world-of-city-pollinators-in-south-africa/"
    ]
   },
   {
@@ -4120,25 +4111,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "243"
-   },
-   {
-    "net": "Associated Press",
-    "r": "us",
-    "title": "LIVE: Crowds watch the Macy’s Thanksgiving Day Parade 2026",
-    "url": "https://www.youtube.com/watch?v=PLzntfFgQWI",
-    "img": "https://i.ytimg.com/vi/PLzntfFgQWI/hqdefault.jpg",
-    "story": "Crowds watch the Macy’s Thanksgiving Day Parade 2026",
-    "watching": "1K",
-    "reports": [
-     {
-      "outlet": "Global News",
-      "title": "Postponed Macy’s Thanksgiving Day Parade sees 100 balloons fly Saturday",
-      "url": "https://globalnews.ca/news/12170082/postponed-macys-thanksgiving-day-parade/",
-      "t": "Sat 9:54 a.m.",
-      "iso": "2026-11-28T14:54:57+00:00"
-     }
-    ]
+    "watching": "247"
    },
    {
     "net": "Bloomberg",
@@ -4147,7 +4120,7 @@
     "url": "https://www.youtube.com/watch?v=bJ8zMlyfCVA",
     "img": "https://i.ytimg.com/vi/bJ8zMlyfCVA/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "103",
+    "watching": "107",
     "rolling": true
    },
    {
@@ -4157,7 +4130,7 @@
     "url": "https://www.youtube.com/watch?v=vrsLj5o_es4",
     "img": "https://i.ytimg.com/vi/vrsLj5o_es4/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "2.1K",
+    "watching": "2.2K",
     "rolling": true
    }
   ],
