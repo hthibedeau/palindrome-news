@@ -53,6 +53,7 @@ FEEDS = [
     # 96.1 The Rush / CKRW (Whitehorse)
     ("North", "NWT News/North", "https://yellowknifer.com/feed/"), ("North", "Nunavut News", "https://nunavutnews.com/feed/"),
     ("North", "CKLB Radio", "https://cklbradio.com/feed/"), ("North", "CKRW The Rush", "https://www.ckrw.com/feed/"),
+    ("North", "Klondike Sun", "https://klondikesun.com/feed/"),  # Dawson City's community paper
     ("Canada", "The Narwhal", "https://thenarwhal.ca/feed/"), ("Canada", "APTN News", "https://www.aptnnews.ca/feed/"),
     ("Quebec", "Radio-Canada", "https://ici.radio-canada.ca/rss/4159"),
 ]

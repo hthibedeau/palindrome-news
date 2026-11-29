@@ -3528,6 +3528,9 @@ SMALL_FEEDS = [("Yellowknifer (NNSL)", "https://www.nnsl.com/feed/", "N.W.T.", T
                # more small and independent newsrooms across the country (Hannah, Fri Oct 30, 2026: "in the smaller
                # newsrooms bring in other small newsroom stories"); only their own local reporting counts (see smaller())
                ("Nunatsiaq News", "https://nunatsiaq.com/feed/", "Nunavut", True), ("Cabin Radio", "https://cabinradio.ca/feed/", "N.W.T.", True),
+               # more small northern newsrooms (Hannah, Sun Nov 29, 2026: "are there smaller papers that cover the north")
+               # (Nunavut News and CKRW also run national wire copy, so they feed only the Canada desk, which checks for a northern place)
+               ("CKLB Radio", "https://cklbradio.com/feed/", "N.W.T.", True), ("Klondike Sun", "https://klondikesun.com/feed/", "Yukon", True),
                ("The Local", "https://thelocal.to/feed/", "Toronto", False), ("The Breach", "https://breachmedia.ca/feed/", "National", False),
                ("The Coast", "https://www.thecoast.ca/feed/", "Halifax", False), ("CHEK News", "https://cheknews.ca/feed/", "Vancouver Island", False),
                ("The Discourse", "https://thediscourse.ca/feed", "Vancouver Island", False), ("Taproot Edmonton", "https://edmonton.taproot.news/feed", "Edmonton", False),
