@@ -1052,6 +1052,12 @@ header.site { border-bottom: 0; }
 /* the clock's story in plain words: its headline, two lines at most, and the newsroom (Hannah, Wed Nov 11, 2026) */
 .clk .cgo { white-space: normal !important; font-size: 12.5px; line-height: 1.3; font-weight: 600; color: var(--title); margin-top: 3px;
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+/* the headline alone is cut at two lines with one "…", and the newsroom's name always shows under it (Hannah, Sun Nov 29,
+   2026: the clocks read "Gower……" with no newsroom) */
+.clk .cgo { display: block !important; -webkit-line-clamp: unset !important; overflow: visible !important; }
+.clk .cgo .chl { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+/* the first clock no longer sits flush against the screen's edge */
+@media (max-width: 899px) { .clk:first-child { padding-left: 16px; } }
 .clk .cgo .csrc { display: block; margin-top: 2px; font-size: 10.5px; font-weight: 600; letter-spacing: .02em; color: var(--muted); }
 .clk.hot .cgo { color: var(--accent); }
 @media (max-width: 899px) { .clk { min-width: 168px; max-width: 200px; } }
@@ -5720,7 +5726,7 @@ header.site { border-bottom: 0; }
     $('clocks').innerHTML = clocks.map(([c, tz, w, h, hot, tip, label, src], i) => {
       let t = '';
       try { t = new Date().toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit', timeZone: tz }).replace(/\s?([ap])\.?m\.?/i, ' <small>$1.m.</small>'); } catch (e) {}
-      return '<div class="clk' + (hot ? ' hot' : '') + (i && clocks[i - 1][0] === 'Washington' ? ' clk-world' : '') + '"><span class="city">' + esc(c) + '</span><span class="t">' + t + '</span>' + (w && h ? '<a class="cgo" href="' + esc(lat(h)) + '" target="_blank" rel="noopener"' + (tip ? ' title="' + esc(tip) + '"' : '') + '>' + esc(label || w) + (label && src ? '<small class="csrc">' + esc(src) + '</small>' : '') + '</a>' : '') + '</div>';
+      return '<div class="clk' + (hot ? ' hot' : '') + (i && clocks[i - 1][0] === 'Washington' ? ' clk-world' : '') + '"><span class="city">' + esc(c) + '</span><span class="t">' + t + '</span>' + (w && h ? '<a class="cgo" href="' + esc(lat(h)) + '" target="_blank" rel="noopener"' + (tip ? ' title="' + esc(tip) + '"' : '') + '>' + (label ? '<span class="chl">' + esc(((tip || '').match(/^(.*) \([^()]*\)$/) || [0, label])[1].replace(/…$/, '')) + '</span>' : esc(w)) + (label && src ? '<small class="csrc">' + esc(src) + '</small>' : '') + '</a>' : '') + '</div>';
     }).join('');
   }
   drawClocks();
