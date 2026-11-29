@@ -1,6 +1,6 @@
 {
- "checked": "2026-11-29T05:09:16.201994+00:00",
- "checkedLabel": "Sun 12:09 a.m.",
+ "checked": "2026-11-29T05:13:39.156853+00:00",
+ "checkedLabel": "Sun 12:13 a.m.",
  "stories": [
   {
    "key": "top",
@@ -44,13 +44,22 @@
  ],
  "wire": [
   [
-   "Sun 12:07 a.m.",
+   "Sun 12:12 a.m.",
    "Latest",
    "Mike Love, co-founder of the Beach Boys, dies at 85",
    "CBS News",
    "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
-   "2026-11-29T05:07:41+00:00",
+   "2026-11-29T05:12:49+00:00",
    3
+  ],
+  [
+   "Sun 12:04 a.m.",
+   "World",
+   "AP News in Brief at 12:04 a.m. EST",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/world/2026/11/29/ap-news-in-brief-at-1204-a-m-est-516",
+   "2026-11-29T05:04:39+00:00",
+   1
   ],
   [
    "Sun 12:01 a.m.",
@@ -258,15 +267,6 @@
    "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
    "2026-11-29T02:28:05+00:00",
    1
-  ],
-  [
-   "Sat 9:27 p.m.",
-   "Latest",
-   "Pregnant prisoner who escaped in New Mexico remains at large",
-   "CBS News",
-   "https://www.cbsnews.com/video/pregnant-prisoner-who-escaped-in-new-mexico-remains-at-large/",
-   "2026-11-29T02:27:57+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -401,8 +401,8 @@
     "words": [
      "danielle",
      "smith",
-     "ndp",
-     "ucp"
+     "ucp",
+     "ndp"
     ],
     "score": 15,
     "outlets": 3,
@@ -656,34 +656,34 @@
     "weight": 38.0,
     "videos": [
      {
+      "net": "CBC News",
+      "url": "https://www.youtube.com/watch?v=3-gKdQyVlNQ",
+      "title": "Danielle Smith says NDP will win next Alberta election if UCP becomes divided",
+      "img": "https://i.ytimg.com/vi/3-gKdQyVlNQ/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CityNews",
+      "url": "https://www.youtube.com/watch?v=IdgA4mHTaHI",
+      "title": "Danielle Smith makes case for party unity in AGM speech",
+      "img": "https://i.ytimg.com/vi/IdgA4mHTaHI/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CityNews",
+      "url": "https://www.youtube.com/watch?v=eDpkuy-kp4w",
+      "title": "‘Accidental NDP government’: Conservative premiers warn against divided UCP",
+      "img": "https://i.ytimg.com/vi/eDpkuy-kp4w/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
       "net": "Global News",
       "url": "https://www.youtube.com/watch?v=FxFW4QatSd0",
       "title": "Global National: Nov. 28, 2026 | Can Alberta’s Smith unite UCP members after fractious referendum?",
       "img": "https://i.ytimg.com/vi/FxFW4QatSd0/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "Global News",
-      "url": "https://www.youtube.com/watch?v=GtinCLMl-1A",
-      "title": "Alberta Premier Smith looks to keep UCP party united at 1st general meeting since referendum",
-      "img": "https://i.ytimg.com/vi/GtinCLMl-1A/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "CTV News",
-      "url": "https://www.youtube.com/watch?v=zkY1lCruEjs",
-      "title": "Premier's message of unity met with somewhat divided response at UCP AGM",
-      "img": "https://i.ytimg.com/vi/zkY1lCruEjs/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "CTV News",
-      "url": "https://www.youtube.com/watch?v=6KQh868QPtw",
-      "title": "‘Disastrous’: Smith slams Alberta NDP, calls for unity within UCP",
-      "img": "https://i.ytimg.com/vi/6KQh868QPtw/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
@@ -1069,11 +1069,6 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "Why Liberals and Conservatives are both watching a Saskatchewan byelection closely",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1081,6 +1076,11 @@
    {
     "title": "U.K.’s biggest-spending government department confirms it was hit by a cyberattack",
     "score": 5,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Stellantis is playing Doug Ford for a sucker. Will Carney also buy what it’s selling?",
+    "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
@@ -1117,11 +1117,10 @@
      "alt": "Man seriously injured in Scarborough shooting: Toronto police",
      "outlet": "CityNews",
      "url": "https://toronto.citynews.ca/2026/11/28/man-seriously-injured-in-scarborough-shooting-toronto-police/",
-     "since": "2026-11-29T05:10:45.369007+00:00"
+     "since": "2026-11-29T05:16:25.440523+00:00"
     },
     "photo_seen": [
-     "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/04/89e02cbfd99751a7a130ea881e1960f836762ace4bda3510e08db601798849c7.jpg",
-     "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/1f/51f0232d-3dc1-58cb-a3f6-998a10c01748/6b0b83da253a4.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize"
+     "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/04/89e02cbfd99751a7a130ea881e1960f836762ace4bda3510e08db601798849c7.jpg"
     ],
     "photos": [
      {
@@ -1404,7 +1403,7 @@
    "id": "-tnjkyafcEA",
    "r": "ca",
    "o": "Global News",
-   "t": "Tensions flare between Kinew, Plamondon over Bill 21 ruling",
+   "t": "Kinew, Plamondon clash over Bill 21 ruling",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=-tnjkyafcEA",
@@ -1530,7 +1529,7 @@
    "id": "UQ0LiruhT14",
    "r": "us",
    "o": "CNN",
-   "t": "Trump pressures Nvidia, awards Giuliani & more | NewsNight this week",
+   "t": "Huang back at Nvidia, Trump/El-Sayed bromance & more | NewsNight this week",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=UQ0LiruhT14",
@@ -1745,7 +1744,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=bM0Gt1AmMbw",
    "img": "https://i.ytimg.com/vi/bM0Gt1AmMbw/hqdefault.jpg",
-   "up": "2026-11-29",
+   "up": "2026-11-28",
    "added": "2026-11-29T05:09:16.201994+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -1977,29 +1976,16 @@
    "auto": true
   },
   {
-   "inst": "Fraser Institute",
-   "place": "Vancouver",
+   "inst": "C.D. Howe Institute",
+   "place": "Toronto",
    "kind": "Publication",
    "by": "",
    "date": "Nov. 27, 2026",
    "d": "2026-11-27",
    "pic": "chart",
-   "u": "https://www.fraserinstitute.org/commentary/high-oil-prices-canadian-producers-and-pipeline-access",
-   "t": "High oil prices, Canadian producers and pipeline access",
-   "g": "High oil prices, Canadian producers and pipeline access beng Fri, 11/27/2026 - 08:23 EST. READ TIME 5 MIN. High oil prices have frustrated many Canadians this year, raising two questions: how much of the increase reaches domestic producers and governments, and how much is lost to market constraints and transportation…",
-   "auto": true
-  },
-  {
-   "inst": "Fraser Institute",
-   "place": "Vancouver",
-   "kind": "Publication",
-   "by": "",
-   "date": "Nov. 27, 2026",
-   "d": "2026-11-27",
-   "pic": "chart",
-   "u": "https://www.fraserinstitute.org/commentary/supreme-court-declines-mess-notwithstanding-clause",
-   "t": "Supreme Court declines to mess with notwithstanding clause",
-   "g": "Supreme Court declines to mess with notwithstanding clause beng Fri, 11/27/2026 - 12:35 EST. READ TIME 3 MIN. The Supreme Court of Canada has left the notwithstanding clause (NWC) mostly unscathed. In its decision , released November 27, on a challenge to the constitutionality of Quebec’s Bill 21 , the Court upheld…",
+   "u": "https://cdhowe.org/publication/ontario-is-taking-its-financial-sector-for-granted/",
+   "t": "Ontario is Taking its Financial Sector for Granted",
+   "g": "From: Harvey Naglie To: Economy watchers Date: November 27, 2026 Re: Ontario is Taking its Financial Sector for Granted Ontario’s Fall Economic Statement exposes a gap in the province’s growth strategy. It asks financial services to mobilize capital, grow businesses and keep investment and head offices in Ontario. In…",
    "auto": true
   },
   {
@@ -2039,6 +2025,19 @@
    "u": "https://www.policyalternatives.ca/news-research/what-major-projects-should-canada-say-yes-to/",
    "t": "What major projects should Canada say “yes” to?",
    "g": "Shift Storm newsletter—CCPA’s monthly newsletter which focuses on the intersection of work and climate change. October 2026 edition. The post What major projects should Canada say “yes” to? appeared first on CCPA .",
+   "auto": true
+  },
+  {
+   "inst": "C.D. Howe Institute",
+   "place": "Toronto",
+   "kind": "Publication",
+   "by": "",
+   "date": "Nov. 26, 2026",
+   "d": "2026-11-26",
+   "pic": "chart",
+   "u": "https://cdhowe.org/publication/spacs-the-backdoor-ipo-are-making-a-comeback-but-should-they/",
+   "t": "SPACs, the Backdoor IPO, Are Making a Comeback. But Should They?",
+   "g": "Published in The Globe and Mail By J. Ari Pandes Just when we thought the obituary had been written on special purpose acquisition companies, or SPACs, the numbers show they are clearly alive and well in the U.S. In 2025, the U.S. saw 144 of these companies – which have no operations and raise money […] The post…",
    "auto": true
   },
   {
@@ -2120,27 +2119,20 @@
    "auto": true
   },
   {
-   "inst": "AEI",
+   "inst": "Atlantic Council",
    "place": "Washington",
    "kind": "Publication",
    "by": "",
    "date": "Nov. 25, 2026",
    "d": "2026-11-25",
    "pic": "chart",
-   "u": "https://www.aei.org/domestic-policy/power-politics-and-the-changing-geography-of-americas-data-centers/",
-   "t": "Power, Politics, and the Changing Geography of America’s Data Centers",
-   "g": "The 2026 elections will change the geography and timing of America’s AI investment. Some states will lose opportunities to other states. Americans will continue to demand AI, but providing it will become more expensive as developers move to less advantageous locations and wait longer for electricity. The post Power,…",
+   "u": "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/",
+   "t": "What Trump should do next about Iran",
+   "g": "End the war, finish the job, or wait it out? Atlantic Council experts lay out how they think Trump should proceed on Iran. The post What Trump should do next about Iran appeared first on Atlantic Council .",
    "auto": true
   }
  ],
  "eds": [
-  [
-   "Toronto Star",
-   "Opinion",
-   "Janice Stein on what the China summit actually produced besides a photo op",
-   "https://www.thestar.com/opinion/janice-stein-on-what-the-china-summit-actually-produced-besides-a-photo-op/article_19fd2cd4-9903-4182-9ef9-eabaebf6e837.html",
-   "2026-11-28T11:00:00+00:00"
-  ],
   [
    "Toronto Sun",
    "Editorial",
@@ -2435,6 +2427,7 @@
    "Toronto Star",
    "Winnipeg Free Press",
    "Global News",
+   "Nunatsiaq News",
    "Daily Hive",
    "Calgary Herald",
    "Edmonton Journal"
@@ -2470,6 +2463,17 @@
       "Global News",
       1,
       "https://globalnews.ca/news/12170291/netanyahu-stepping-down/"
+     ]
+    ]
+   },
+   {
+    "h": "Iqaluit Northern store’s security guards get tactical makeover",
+    "u": "https://nunatsiaq.com/stories/article/iqaluit-northern-stores-security-guards-get-tactical-makeover/",
+    "o": [
+     [
+      "Nunatsiaq News",
+      1,
+      "https://nunatsiaq.com/stories/article/iqaluit-northern-stores-security-guards-get-tactical-makeover/"
      ]
     ]
    },
@@ -2538,21 +2542,20 @@
       "https://globalnews.ca/news/12170091/toyota-honda-ford-recall/"
      ]
     ]
-   },
-   {
-    "h": "Urbanized Highway 1's afternoon peak period on the North Shore can now start at noon, with traffic spilling onto local streets",
-    "u": "https://dailyhive.com/vancouver/north-vancouver-highway-1-congestion-peak-period-traffic",
-    "o": [
-     [
-      "Daily Hive",
-      2,
-      "https://dailyhive.com/vancouver/north-vancouver-highway-1-congestion-peak-period-traffic"
-     ]
-    ]
    }
   ]
  },
  "smaller": [
+  {
+   "o": "Nunatsiaq News",
+   "region": "Nunavut",
+   "arctic": true,
+   "h": "Clare’s Law could be tool to prevent gender-based violence",
+   "u": "https://nunatsiaq.com/stories/article/clares-law-could-be-tool-to-prevent-gender-based-violence/",
+   "t": "Sat 11:30 a.m.",
+   "desc": "Newspaper of record for Nunavut, and the Nunavik territory of Quebec",
+   "img": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/10/legislative-assembly-stock-photo-Venn-1200x630.jpg"
+  },
   {
    "o": "Yukon News",
    "region": "Yukon",
@@ -2592,16 +2595,6 @@
    "t": "Sat 9:04 p.m.",
    "desc": "The Employment & Training Department at Lheidli T’enneh First Nation offers its Band members access to employment opportunities to ensure a sustainable workforce that is required for the nation to advance.",
    "img": "https://www.vmcdn.ca/f/files/princegeorgematters/pgc-images/people/lheidli-tenneh-training-coordinator-barbara-allan-nov-6-2026.jpg;w=1200;h=800;mode=crop"
-  },
-  {
-   "o": "Moose Jaw Today",
-   "region": "Saskatchewan",
-   "arctic": false,
-   "h": "Canada's padel boom is surging, but Saskatchewan is still waiting",
-   "u": "https://www.moosejawtoday.com/local-news/canadas-padel-boom-is-surging-but-saskatchewan-is-still-waiting-13071325",
-   "t": "Sat 9:00 p.m.",
-   "desc": "",
-   "img": ""
   }
  ],
  "clocks": [
@@ -2848,10 +2841,10 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sun 12:07 a.m.",
-   "iso": "2026-11-29T05:07:41+00:00",
+   "t": "Sun 12:12 a.m.",
+   "iso": "2026-11-29T05:12:49+00:00",
    "title": "Mike Love, co-founder of the Beach Boys, dies at 85",
-   "summary": "Musician Mike Love, who co-founded the Beach Boys, whose powerful harmonies and intoxicating melodies became a staple of Southern California culture, has died at age 85.",
+   "summary": "Mike Love, who co-founded the Beach Boys, whose powerful harmonies and intoxicating melodies became a staple of Southern California culture, has died at age 85.",
    "outlet": "CBS News + NBC News, Toronto Star + CityNews + Global News + CKOM / PAnow + 2 more (AP)",
    "n": 2,
    "url": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
@@ -3448,7 +3441,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "61"
+    "watching": "66"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3457,7 +3450,7 @@
     "url": "https://www.youtube.com/watch?v=vrsLj5o_es4",
     "img": "https://i.ytimg.com/vi/vrsLj5o_es4/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "483",
+    "watching": "494",
     "rolling": true
    }
   ],
@@ -3532,7 +3525,7 @@
    "story": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
    "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-   "updated": "2026-11-29T05:01:10+00:00",
+   "updated": "2026-11-29T05:15:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b60eb5a1dd-1795907819.jpg?resize=1920%2C1440"
   }
@@ -3598,8 +3591,17 @@
   "https://www.youtube.com/watch?v=y1gs8O0sDOY": {
    "story": "Full coverage | Spain heads to polls in snap election",
    "us": true,
-   "specific": 0,
+   "specific": 1,
    "stories": [
+    {
+     "t": "Fri 8:30 a.m.",
+     "iso": "2026-11-27T13:30:08+00:00",
+     "outlet": "Nunatsiaq News",
+     "title": "Elections Canada seeks Senate approval for Inuktut ballots in Nunavut",
+     "url": "https://nunatsiaq.com/stories/article/elections-canada-seeks-senate-approval-for-inuktut-ballots-in-nunavut/",
+     "ca": false,
+     "tie": ""
+    },
     {
      "t": "Fri 4:12 p.m.",
      "iso": "2026-11-27T21:12:06+00:00",
@@ -4473,12 +4475,5 @@
   "Ka-_-2F_QTo",
   "STYNz1-m_Fk"
  ],
- "noembed": [
-  "8ITwByWccEA",
-  "J3FV4iY8p5w",
-  "L6qtnHZxwEw",
-  "NuEr0Q_AS6U",
-  "ldElU-Q5Qyo",
-  "t_HBrWb84eY"
- ]
+ "noembed": []
 }
