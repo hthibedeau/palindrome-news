@@ -33,6 +33,8 @@ import glob
 import json
 import os
 import re
+from concurrent.futures import ThreadPoolExecutor as _TPX
+import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -297,6 +299,33 @@ def todays_canada(page, now, links, per_region=2, total=18):
     return out
 
 
+def save_thumb(src, outdir, tag="ca"):
+    """Save an outlet photo to live/img for the Canada desk (see PHOTOS THAT ALWAYS LOAD in main())."""
+    import hashlib as _hl
+    import io as _io
+    fn = f"{tag}-{_hl.md5(src.encode()).hexdigest()[:12]}.jpg"
+    path = os.path.join(outdir, fn)
+    if os.path.exists(path):
+        return "live/img/" + fn
+    try:
+        from PIL import Image
+    except ImportError:
+        return None
+    data = subprocess.run(["curl", "-sL", "-m", "20", "-A", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 "
+                           "(KHTML, like Gecko) Version/17.0 Safari/605.1.15", "--", src], capture_output=True).stdout
+    try:
+        im = Image.open(_io.BytesIO(data))
+        im.load()
+    except Exception:
+        return None
+    if im.size[0] < 280:
+        return None
+    if im.size[0] > 960:
+        im = im.resize((960, round(im.size[1] * 960 / im.size[0])))
+    im.convert("RGB").save(path, quality=80, optimize=True)
+    return "live/img/" + fn
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--page", default="index.html")
@@ -443,12 +472,34 @@ def main():
         autopilot.place_moved_canada(out)
     except Exception as e:
         print("moved to Canada desk failed:", e)
+    # PHOTOS THAT ALWAYS LOAD (Hannah, Sat Nov 28, 2026: "our across canada section doesnt look good" — most of its
+    # pictures were blank: CBC and CityNews refuse to show their photos on other sites). Every Canada desk and desk
+    # photo is saved to Palindrome's own storage (live/img) and served from there; the outlet's original address is kept
+    # in img_src, and the credit stays with the outlet. A photo that can't be saved keeps its original address.
+    kept_desk = set()
+    def _localize(rows):
+        def one(r):
+            src = r.get("img") or ""
+            if not src.startswith("http"):
+                return
+            loc = save_thumb(src, imgdir)
+            if loc:
+                r["img_src"], r["img"] = src, loc
+        with _TPX(6) as ex:
+            list(ex.map(one, rows))
+        kept_desk.update(os.path.basename(r["img"]) for r in rows if (r.get("img") or "").startswith("live/img/"))
+    try:
+        _localize([r for r in (out.get("canada") or []) if isinstance(r, dict)])
+        _localize([r for r in (out.get("desks") or []) if isinstance(r, dict)])
+    except Exception as e:  # never block the run
+        print("photo localize failed:", e)
     os.makedirs(root, exist_ok=True)
     with open(a.out, "w", encoding="utf-8") as fh:
         json.dump(out, fh, ensure_ascii=False, indent=1)
     # keep only the photos still in use
     used = {os.path.basename(s["photo"]["src"]) for s in stories + (out.get("auto") or {}).get("stories", []) if s.get("photo")}
     used |= {os.path.basename(b["img"]) for b in out.get("bds") or [] if b.get("img")}
+    used |= kept_desk
     # and every photo in a top story's photo reel (Hannah, Wed Nov 4, 2026: the carousel on the top story all the time;
     # before this, the reel's other photos were deleted here and the carousel stopped after one update)
     au_ = out.get("auto") or {}
