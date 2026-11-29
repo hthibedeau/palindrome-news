@@ -7064,7 +7064,10 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
     // a story whose own Breaking event is showing right now is told there, so the next candidate takes its place
     const evShown = (() => { const e = document.getElementById('bkEvent'); return e && !e.hidden ? e.dataset.evid || '' : ''; })();
     const list = A && A.takeover ? (A.stories || []).filter((s) => !(evShown && (s.events || []).indexOf(evShown) > -1)).slice(0, A.top_n || 2) : [];  // two top stories, three when tools/autopilot.py finds a third big enough (top_n)
-    if (!list.length) { sec.hidden = true; sec.innerHTML = ''; if (bk && bk.dataset.autoHidden) { bk.hidden = false; delete bk.dataset.autoHidden; } return; }
+    // NEVER A MONTH-OLD HEADLINE (Hannah, Sat Nov 28, 2026): a hand-written top story with no development for a day
+    // is old news and is not shown as the headline, even when no auto story could be built.
+    const bkOld = bk && bk.dataset.lastdev && (Date.now() - Date.parse(bk.dataset.lastdev)) > 24 * 3600 * 1000;
+    if (!list.length) { sec.hidden = true; sec.innerHTML = ''; if (bkOld) { bk.hidden = true; bk.dataset.autoHidden = '1'; } else if (bk && bk.dataset.autoHidden) { bk.hidden = false; delete bk.dataset.autoHidden; } return; }
     if (bk && !bk.hidden) { bk.hidden = true; bk.dataset.autoHidden = '1'; }
     const a = (u, t) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + t + '</a>';
     // CREDIT WHERE IT IS DUE (Hannah, Wed Nov 11, 2026, on CTV News's Stellantis exclusive: "that exclusive needs to be
@@ -7123,7 +7126,7 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
             : '')
           + '<p class="pj-note">Each call is the network’s own, in its own words, linked to where it was made. A projection is not a final result.</p></div>';
       })() : '';
-      return '<article class="ab-story' + (i ? ' ab-second' : '') + (s.scoop || s.exclusive ? ' ab-scoop' : '') + (s.proj_lead ? ' ab-projlead' : '') + (s.aftermath ? ' ab-after' : '') + '" data-key="' + esc(s.key) + '">' + ph + '<span class="tag">' + (s.event_tag ? esc(s.event_tag) : s.scoop ? 'Exclusive · ' + esc(s.scoop_outlet || s.outlet) : onAir || (recent && s.tag === 'Breaking') ? 'Breaking' : 'Developing') + '</span>'
+      return '<article class="ab-story' + (i ? ' ab-second' : '') + (s.scoop || s.exclusive ? ' ab-scoop' : '') + (s.proj_lead ? ' ab-projlead' : '') + (s.aftermath ? ' ab-after' : '') + '" data-key="' + esc(s.key) + '">' + ph + '<span class="tag">' + (s.event_tag ? esc(s.event_tag) : s.scoop ? 'Exclusive · ' + esc(s.scoop_outlet || s.outlet) : onAir || (recent && s.tag === 'Breaking') ? 'Breaking' : s.tag === 'Top story' ? 'Top story' : 'Developing') + '</span>'
         + '<h2>' + a(s.url, esc(s.title)) + '</h2>' + exclBox(s) + (s.proj_lead ? '<p class="ab-projsrc">Projection by ' + a(s.proj_lead.url, esc(s.proj_lead.net)) + ' · ' + esc(s.proj_lead.t) + ' ET</p>' : '') + (sub ? '<p class="ab-sub">' + esc(sub.t) + (sub.own ? '' : ' <span class="ab-cr">— ' + a(sub.u, esc(sub.o)) + '</span>') + '</p>' : '') + (s.aftermath ? '' : projBox) + liveBar + moreBox
         + '<p class="first">LATEST ' + a(s.url, esc(s.outlet)) + ' · ' + esc(s.t) + firstLine + '</p>'
         + '<details class="ab-reps" data-key="' + esc(s.key) + '"' + (repsOpen(s.key, !i) ? ' open' : '') + '><summary><span class="ab-reps-t"><svg class="pn-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2V5zm13 4h3v8a2 2 0 0 1-2 2h-1M7 8h7M7 11h7M7 14h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>What each newsroom reports <span class="pn-n">' + nInd + ' independent report' + (nInd === 1 ? '' : 's') + '</span></span><span class="ab-reps-tog"><span class="o1">Show</span><span class="o2">Hide</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary><ol>' + reps + '</ol></details>'

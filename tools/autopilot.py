@@ -835,6 +835,7 @@ GENERIC_IMG = re.compile(r"overlay-base64|PM_Speech|PM_Statement|PM_Readout|PM_N
 
 
 WHY = ""  # why the last build_story() returned nothing (recorded for live/auto.json "considered")
+RELAXED = False  # set by auto_stories() for the never-stale fallback (see NEVER A MONTH-OLD HEADLINE there)
 
 
 def build_story(g, now, imgdir, prev):
@@ -860,6 +861,8 @@ def build_story(g, now, imgdir, prev):
     # a running event already named in lead_check.THEMES (one event, kept whole) is known news: two independent
     # newsrooms are enough to keep it a candidate (the Canada-EU summit fell off the top with two, Fri Oct 30, 2026)
     need = MIN_THEME_OUTLETS if g.get("theme") and g["theme"] not in SPLIT_THEMES else MIN_OUTLETS
+    if RELAXED:
+        need = 1  # the fallback: the story Canada's front pages lead with, even on one report (shown as "Top story")
     if len(reps) < need or independent(reps) < need:
         WHY = f"only {independent(reps)} independent report(s) ({len(reps)} sites)"
         return None  # one wire report republished by several sites is one report, not a top story
@@ -1001,6 +1004,28 @@ def auto_stories(groups, page, breaking, now, imgdir, prev):
             out.append(s)
         if len(out) >= CANDIDATES:
             break  # more than two: pick_by_canada() keeps the two with Canadian ties first
+    # NEVER A MONTH-OLD HEADLINE (Hannah, Sat Nov 28, 2026: "it has old news as the headline about the bc dog rescuer
+    # killed in ukraine"). On a quiet night no story reaches MIN_OUTLETS independent newsrooms, so nothing was built and
+    # the page fell back to the hand-written top story from Oct. 27. When the hand-written story is stale and nothing
+    # qualified, the biggest story on the front pages right now still leads: built from the outlets' own reports with
+    # the bar lowered to one report, and labelled "Top story", never "Breaking" (one wire report is not breaking news).
+    global RELAXED
+    if stale and not out:
+        RELAXED = True
+        try:
+            for g in _split_themes(groups[:16]):
+                try:
+                    s = build_story(g, now, imgdir, prev)
+                except Exception as e:
+                    print("fallback story failed:", e)
+                    s = None
+                if s:
+                    s.update(tag="Top story", replaces_top=True, events=[], theme=g.get("theme") or "", fallback=True)
+                    out.append(s)
+                if len(out) >= 2:
+                    break
+        finally:
+            RELAXED = False
     return {"takeover": bool(stale and out), "stale_since": lastdev.isoformat() if lastdev else None, "stories": out, "considered": considered}
 
 
