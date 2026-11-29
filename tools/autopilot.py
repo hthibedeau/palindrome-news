@@ -1921,7 +1921,7 @@ CAN_TIE = re.compile(r"\b(Canad(?:a|ian|ians|a's|a’s)|Ottawa|Carney|Anand|Glob
                      # Hamilton, London and Surrey stay out)
                      r"Brampton|Mississauga|Oshawa|Kitchener|Waterloo, Ont|Windsor, Ont|Regina|Saskatoon|Kelowna|Gatineau|Sudbury|"
                      r"Thunder Bay|Moncton|Fredericton|Charlottetown|Iqaluit|Yellowknife|Whitehorse|Unifor|Mélanie Joly|Joly|"
-                     r"Parliament Hill|Queen's Park|Queen’s Park|Bloc Québécois|NDP|"
+                     r"Parliament Hill|Queen's Park|Queen’s Park|Bloc Québécois|NDP|UCP|United Conservative|Parti Québécois|Forever Canadian|"
                      r"Lethbridge|Red Deer|Medicine Hat|Grande Prairie|Fort McMurray|Kamloops|Nanaimo|Prince George|Abbotsford|"
                      r"Chilliwack|Sherbrooke|Trois-Rivières|Laval|Longueuil|Markham|Vaughan|Guelph|Barrie|Sault Ste\. Marie|Timmins)(?!\w)")
 CAN_OUTLET = re.compile(r"^(CBC|CTV|Global News|The Canadian Press|Toronto Star|National Post|CityNews|CP24|APTN|CPAC|"
@@ -2112,7 +2112,15 @@ def _angle(name, words, mine, recent, eds, papers, otr, pool, anchor_words=None)
     from collections import Counter
     if CAN_TIE.search(name + " " + " ".join(words)):
         return None  # a Canadian story already
-    is_us = bool(US_STORY.search(name) or US_ELECTION.search(name))  # the headline itself is about the U.S. (or its election)
+    # A CANADIAN STORY NEVER GETS A CANADIAN ANGLE (Hannah, Sun Nov 29, 2026: "why in the top story does it have
+    # 'canadian angle' it IS a canadian story"). "Federalists sweep UCP board elections as Smith faces resistance to
+    # calls for unity" names no Canadian place in its own headline, and "elections" made it look like the U.S. election.
+    # Now a story is Canadian when most of its own reports name Canada (Alberta, Danielle Smith, the UCP ...), and an
+    # election headline counts as American only when something in it, or in its reports, is about the United States.
+    if mine and sum(1 for x in mine if CAN_TIE.search(x[2])) * 2 >= len(mine):
+        return None
+    us_reports = sum(1 for x in mine if US_TIE_STRICT.search(x[2]))
+    is_us = bool(US_STORY.search(name) or (US_ELECTION.search(name) and (US_TIE_STRICT.search(name) or us_reports * 2 >= max(1, len(mine)))))
     if not is_us:
         if len(mine) < 2 or sum(1 for x in mine if FOREIGN_SRC.search(x[3]) or au.US.search(x[1]) or au.WORLDO.search(x[1])) / len(mine) < FOREIGN_SHARE:
             return None  # a story from another country runs on world desks and foreign newsrooms; this one doesn't
@@ -5324,6 +5332,11 @@ def run(page, items, groups, breaking, now, imgdir, prev):
         res["canangle"] = canadian_angle(items, keyed, now, res.get("eds"), res.get("papers"), res.get("otr"), res.get("canus"))
         place_moved_angle(res)  # BIG NEWS DAY: a Canada-U.S. top story moves into the big story's Canadian angle
         angle_search(res, now)  # THE CANADIAN ANGLE, SEARCHED: what the feeds missed
+        # last word: a story the page shows as Canadian never carries a Canadian angle box, whatever step added it
+        canadian_keys = {s_["key"] for s_ in a.get("stories", []) + a.get("more", []) if s_.get("canada") == "canadian"}
+        for k_ in list(res.get("canangle") or {}):
+            if k_ in canadian_keys:
+                del res["canangle"][k_]
         res["canangle_live"] = canadian_angle_live(items, now, res)
     except Exception as e:
         print("autopilot canangle failed:", e)
