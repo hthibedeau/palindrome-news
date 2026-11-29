@@ -9503,4 +9503,141 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
 })();
 </script>
 <!-- come-back:end -->
+<!-- wire-look:start -->
+<!-- THE WIRE, in the site's own look (Hannah, Sun Nov 29, 2026: "What could we do with the wire to make it more
+     appealing and fit the rest of the visual look of the website?"). Same items and links (one tap to the outlet):
+       - a nameplate like "Across Canada": a small kicker, then "The Wire" with the accent italic, a live dot and a
+         one-line count;
+       - full width on a soft panel, in two columns on wide screens, so no half-empty band;
+       - serif headlines like the rest of the page; the newsroom in small caps under each;
+       - the time without the weekday when it's today, "12 min ago" under it, and a red "Just in" for the last
+         15 minutes;
+       - each desk as a coloured pill (Canada and the provinces red, U.S. blue, World teal, Business green,
+         Breaking red-filled); the empty "Latest" label is dropped;
+       - 12 items, with "More from the wire" for up to 30. -->
+<style id="wire-look">
+aside.latest.wl { position: relative; flex-basis: 100% !important; grid-column: 1 / -1 !important; border-left: 0 !important; padding: 22px 24px 18px !important;
+  background: linear-gradient(135deg, rgba(124, 77, 220, .10), rgba(216, 6, 33, .05)), var(--surface, #fff); border: 1px solid var(--line); border-radius: 18px; }
+aside.latest.wl::before { content: ""; position: absolute; left: 24px; right: 24px; top: 0; height: 3px; border-radius: 0 0 3px 3px; background: linear-gradient(90deg, var(--accent, #6A3FC8), var(--ca-red, #D80621)); }
+aside.latest.wl .label { display: grid !important; grid-template-columns: 1fr auto; align-items: end; gap: 2px 16px; border-bottom: 0 !important; padding: 0 0 14px !important; margin: 0; }
+.wl .wl-kick { grid-column: 1 / -1; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+.wl .wl-name { text-transform: none !important; letter-spacing: -.02em !important; font-family: var(--serif); font-size: clamp(30px, 4vw, 44px); font-weight: 700; line-height: 1.02; letter-spacing: -.02em; color: var(--title); }
+.wl .wl-name em { font-style: italic; font-weight: 600; color: var(--accent); }
+.wl .wl-meta { text-transform: none !important; letter-spacing: 0 !important; display: flex; align-items: center; gap: 8px; padding-bottom: 6px; font-size: 13px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+.wl .wl-meta .live { display: inline-flex; align-items: center; gap: 6px; color: var(--live, #E3121B); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.wl .wl-meta .live i { width: 8px; height: 8px; border-radius: 50%; background: currentColor; animation: wlPulse 1.6s ease-in-out infinite; }
+@keyframes wlPulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.75); } }
+@media (prefers-reduced-motion: reduce) { .wl .wl-meta .live i { animation: none; } }
+.wl #latestList { display: grid; grid-template-columns: 1fr; column-gap: 36px; border-top: 2px solid var(--title); }
+@media (min-width: 900px) { .wl #latestList { grid-template-columns: 1fr 1fr; } }
+.wl #latestList li { grid-template-columns: 74px minmax(0, 1fr) !important; gap: 12px; padding: 14px 0 !important; border-bottom: 1px solid var(--line); }
+.wl #latestList li.wt { grid-template-columns: 74px minmax(0, 1fr) 72px !important; }
+.wl #latestList time { font-size: 14px; line-height: 1.25; }
+.wl #latestList .ago { margin-top: 3px; }
+.wl #latestList .jin { display: inline-block; margin-top: 5px; padding: 2px 7px; border-radius: 4px; background: var(--live, #E3121B); color: #fff; font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.wl #latestList .k { display: inline-block; margin-bottom: 5px; padding: 2px 9px; border-radius: 999px; font-size: 10.5px; letter-spacing: .08em; background: var(--soft); color: var(--muted); }
+.wl #latestList .k.d-ca { background: var(--ca-tint, rgba(216, 6, 33, .07)); color: var(--ca-red); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ca-red) 35%, transparent); }
+.wl #latestList .k.d-us { background: rgba(37, 99, 235, .10); color: #2F6FE4; }
+.wl #latestList .k.d-world { background: rgba(13, 148, 136, .11); color: #0E8F84; }
+.wl #latestList .k.d-biz { background: rgba(22, 163, 74, .11); color: #178A43; }
+.wl #latestList .k.hot { background: var(--live, #E3121B); color: #fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .wl #latestList .k.d-us { color: #7FA8FF; } :root:not([data-theme="light"]) .wl #latestList .k.d-world { color: #4FD1C5; } :root:not([data-theme="light"]) .wl #latestList .k.d-biz { color: #5FD38D; } }
+:root[data-theme="dark"] .wl #latestList .k.d-us { color: #7FA8FF; } :root[data-theme="dark"] .wl #latestList .k.d-world { color: #4FD1C5; } :root[data-theme="dark"] .wl #latestList .k.d-biz { color: #5FD38D; }
+.wl #latestList .k.k-none { display: none; }
+.wl #latestList li > span > a:not(.wthumb) { font-family: var(--serif); font-size: 17.5px; font-weight: 600; line-height: 1.3; color: var(--title); }
+.wl #latestList li:hover > span > a:not(.wthumb) { color: var(--accent); }
+.wl #latestList .o { margin-top: 5px; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.wl #latestList .wthumb { width: 72px; border-radius: 10px; }
+.wl .wl-more { display: block; margin: 14px auto 0; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--chipline, var(--line)); background: transparent; color: var(--accent); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.wl .wl-more:hover { background: var(--soft); }
+@media (max-width: 560px) { aside.latest.wl { padding: 18px 16px 14px !important; } aside.latest.wl::before { left: 16px; right: 16px; } .wl #latestList li { grid-template-columns: 62px minmax(0, 1fr) !important; } .wl #latestList li > span > a:not(.wthumb) { font-size: 16.5px; } }
+</style>
+<script>
+(() => {
+  const aside = document.querySelector('aside.latest'), list = document.getElementById('latestList');
+  if (!aside || !list || !window.PAL_renderWire) return;
+  aside.classList.add('wl');
+  const SHOW = 12, MORE = 30; let open = false;
+  const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const nowET = () => new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Toronto' }));
+  // minutes since "Sun 1:39 p.m." (Eastern), for any day this week
+  function minsAgo(t) {
+    const m = /^(\w{3}) (\d+):(\d+) (a|p)/.exec(t || ''); if (!m) return null;
+    const now = nowET(), d = DAYS.indexOf(m[1]); if (d < 0) return null;
+    const when = new Date(now); when.setDate(now.getDate() - ((now.getDay() - d + 7) % 7));
+    when.setHours(Number(m[2]) % 12 + (m[4] === 'p' ? 12 : 0), Number(m[3]), 0, 0);
+    const mins = Math.round((now - when) / 60000);
+    return mins >= -5 ? Math.max(0, mins) : null;
+  }
+  const DESK = (k) => {
+    if (/^(Breaking)$/i.test(k)) return 'hot';
+    if (/^(Latest|Wire|News)$/i.test(k)) return 'k-none';
+    if (/^(U\.?S\.?|United States|Washington)/i.test(k)) return 'd-us';
+    if (/^World|Ukraine|Middle East|Europe|Asia|Africa/i.test(k)) return 'd-world';
+    if (/^(Business|Economy|Markets|Money|Tech)/i.test(k)) return 'd-biz';
+    if (/Canada|Ontario|Quebec|B\.C\.|Alberta|Saskatchewan|Manitoba|Nova Scotia|New Brunswick|P\.E\.I\.|N\.L\.|Newfoundland|North|Yukon|N\.W\.T\.|Nunavut|Ottawa|Toronto|Montreal|Vancouver|Calgary|Edmonton|Winnipeg|Halifax|CFB|votes/i.test(k)) return 'd-ca';
+    return '';
+  };
+  function head() {
+    const lab = aside.querySelector('.label'); if (!lab || lab.dataset.wl) return;
+    lab.dataset.wl = '1';
+    lab.innerHTML = '<span class="wl-kick">Every newsroom, as it files</span><span class="wl-name">The <em>Wire</em></span><span class="wl-meta"><span class="live"><i aria-hidden="true"></i>Live</span><span class="wl-n"></span></span>';
+  }
+  function dress() {
+    const today = DAYS[nowET().getDay()];
+    const items = [...list.children];
+    items.forEach((li) => {
+      if (li.dataset.wl) return; li.dataset.wl = '1';
+      const tm = li.querySelector('time'), k = li.querySelector('.k');
+      if (k) { const c = DESK(k.textContent.trim()); if (c) k.classList.add(c); }
+      if (tm) {
+        const raw = (tm.firstChild && tm.firstChild.nodeType === 3 ? tm.firstChild.textContent : tm.textContent).trim();
+        const mins = minsAgo(raw);
+        const shown = raw.startsWith(today + ' ') && (mins === null || mins < 20 * 60) ? raw.slice(4) : raw;
+        let extra = '';
+        if (mins !== null && mins < 15) extra = '<span class="jin">Just in</span>';
+        else if (mins !== null && mins < 60) extra = '<span class="ago">' + mins + ' min ago</span>';
+        else if (mins !== null && mins < 12 * 60) extra = '<span class="ago">' + Math.floor(mins / 60) + ' hr ago</span>';
+        tm.innerHTML = '';
+        tm.appendChild(document.createTextNode(shown));
+        if (extra) tm.insertAdjacentHTML('beforeend', extra);
+      }
+    });
+    const n = aside.querySelector('.wl-n'); if (n) n.textContent = '· newest first';
+  }
+  // show 12 (or 30 when opened) instead of 7: re-render from the same list the page keeps
+  const orig = window.PAL_renderWire;
+  function render() {
+    orig();
+    try {
+      const all = (window.PAL_latest || []);
+      const want = open ? MORE : SHOW;
+      if (list.children.length < want && all.length > list.children.length) {
+        // the original shows 7; add the next ones in the same markup
+        const have = new Set([...list.querySelectorAll('li > span > a')].map((a) => a.href));
+        const tpl = list.querySelector('li'); const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+        const seenH = new Set([...list.querySelectorAll('li > span > a')].map((a) => a.textContent.toLowerCase().slice(0, 60)));
+        for (const [t, k, h, o, u] of all) {
+          if (list.children.length >= want) break;
+          let full; try { full = new URL(u, location.href).href; } catch (e) { full = u; }
+          const hk = String(h).toLowerCase().slice(0, 60);
+          if (have.has(full) || seenH.has(hk)) continue;
+          have.add(full); seenH.add(hk);
+          list.insertAdjacentHTML('beforeend', '<li><time>' + esc(t) + '</time><span><span class="k' + (k === 'Breaking' ? ' hot' : '') + '">' + esc(k) + '</span><a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(h) + '</a><span class="o">' + esc(o) + '</span></span></li>');
+        }
+      }
+      head(); dress();
+      let b = aside.querySelector('.wl-more');
+      if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'wl-more'; aside.appendChild(b);
+        b.onclick = () => { open = !open; window.PAL_renderWire(); if (!open) aside.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; }
+      b.textContent = open ? 'Show fewer ▴' : 'More from the wire ▾';
+      b.hidden = !open && (window.PAL_latest || []).length <= SHOW;
+    } catch (e) {}
+  }
+  window.PAL_renderWire = render;
+  render();
+  setInterval(() => { try { list.querySelectorAll('li').forEach((li) => { delete li.dataset.wl; }); render(); } catch (e) {} }, 60000);
+})();
+</script>
+<!-- wire-look:end -->
 </body></html>
