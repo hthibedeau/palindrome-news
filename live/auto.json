@@ -1,6 +1,6 @@
 {
- "checked": "2026-11-29T11:39:05.554007+00:00",
- "checkedLabel": "Sun 6:39 a.m.",
+ "checked": "2026-11-29T11:49:05.854107+00:00",
+ "checkedLabel": "Sun 6:49 a.m.",
  "stories": [
   {
    "key": "top",
@@ -43,6 +43,15 @@
   }
  ],
  "wire": [
+  [
+   "Sun 6:34 a.m.",
+   "World",
+   "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+   "NBC News",
+   "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+   "2026-11-29T11:34:05+00:00",
+   3
+  ],
   [
    "Sun 6:26 a.m.",
    "World",
@@ -150,15 +159,6 @@
    "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
    "2026-11-29T10:35:29+00:00",
    1
-  ],
-  [
-   "Sun 5:32 a.m.",
-   "World",
-   "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-   "Toronto Star",
-   "https://www.thestar.com/news/world/middle-east/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government/article_b7f4cd42-2065-5974-a083-0c0498e75774.html",
-   "2026-11-29T10:32:56+00:00",
-   2
   ],
   [
    "Sun 5:29 a.m.",
@@ -338,6 +338,14 @@
   },
   {
    "score": 11,
+   "title": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+   "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+   "outlets": 9,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 11,
    "title": "'Space vegan poutine': Gravy-soaked fries set to launch to space for Joshua Kutryk",
    "url": "https://www.cp24.com/news/canada/2026/11/28/space-vegan-poutine-gravy-soaked-fries-set-to-launch-to-space-for-joshua-kutryk/",
    "outlets": 11,
@@ -360,14 +368,6 @@
    "why": [
     "National Newswatch #2"
    ],
-   "theme": ""
-  },
-  {
-   "score": 10,
-   "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-   "url": "https://www.thestar.com/news/world/middle-east/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government/article_b7f4cd42-2065-5974-a083-0c0498e75774.html",
-   "outlets": 8,
-   "why": [],
    "theme": ""
   },
   {
@@ -452,18 +452,6 @@
    "t": "Sun 6:00 a.m.",
    "iso": "2026-11-29T11:00:00+00:00",
    "region": "Ontario",
-   "title": "How unsold groceries are helping feed Canadians in need",
-   "summary": "Gravy, stuffing and other holiday staples will fill more than 500 Christmas hampers at P.E.I.’s Gifts from the Heart this year, as food rescue efforts help bridge the gap between surplus and need.",
-   "outlet": "CP24",
-   "n": 1,
-   "url": "https://www.cp24.com/news/canada/2026/11/29/how-unsold-groceries-are-helping-feed-canadians-in-need/",
-   "img": "live/img/ca-94cb8120649c.jpg",
-   "img_src": "https://www.cp24.com/resizer/v2/G3LH7OC5VVBO3KJWWZDVNKZ45I.png?smart=true&auth=94418ce85e51ee5e8dab202cc1778f514476c10d9d8ccc729e0d2881283cd93b&width=1200&height=630"
-  },
-  {
-   "t": "Sun 6:00 a.m.",
-   "iso": "2026-11-29T11:00:00+00:00",
-   "region": "Ontario",
    "title": "Is it possible to completely ban gambling ads? Here’s what experts say",
    "summary": "Mental health advocates are calling for a complete ban on gambling advertisements after Ontario Premier Doug Ford said his cabinet would examine the growing volume of sports betting ads.",
    "outlet": "CP24",
@@ -471,6 +459,18 @@
    "url": "https://www.cp24.com/news/canada/2026/11/29/is-it-possible-to-completely-ban-gambling-ads-heres-what-experts-say/",
    "img": "live/img/ca-c36920ffda56.jpg",
    "img_src": "https://www.cp24.com/resizer/v2/HJA35KQFPLFSVQ3VKD75JCCNNE.jpg?smart=true&auth=07f19ad6dc17a02c70eaa946601a62baf675df37a0ad5073435fcf4cd72a2572&width=1200&height=630"
+  },
+  {
+   "t": "Sun 6:00 a.m.",
+   "iso": "2026-11-29T11:00:00+00:00",
+   "region": "Ontario",
+   "title": "How unsold groceries are helping feed Canadians in need",
+   "summary": "Gravy, stuffing and other holiday staples will fill more than 500 Christmas hampers at P.E.I.’s Gifts from the Heart this year, as food rescue efforts help bridge the gap between surplus and need.",
+   "outlet": "CP24",
+   "n": 1,
+   "url": "https://www.cp24.com/news/canada/2026/11/29/how-unsold-groceries-are-helping-feed-canadians-in-need/",
+   "img": "live/img/ca-94cb8120649c.jpg",
+   "img_src": "https://www.cp24.com/resizer/v2/G3LH7OC5VVBO3KJWWZDVNKZ45I.png?smart=true&auth=94418ce85e51ee5e8dab202cc1778f514476c10d9d8ccc729e0d2881283cd93b&width=1200&height=630"
   },
   {
    "t": "Sun 5:05 a.m.",
@@ -858,31 +858,441 @@
       "up": ""
      },
      {
-      "net": "CityNews",
-      "url": "https://www.youtube.com/watch?v=IdgA4mHTaHI",
-      "title": "Danielle Smith makes case for party unity in AGM speech",
-      "img": "https://i.ytimg.com/vi/IdgA4mHTaHI/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "CityNews",
-      "url": "https://www.youtube.com/watch?v=eDpkuy-kp4w",
-      "title": "‘Accidental NDP government’: Conservative premiers warn against divided UCP",
-      "img": "https://i.ytimg.com/vi/eDpkuy-kp4w/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
       "net": "CTV News",
       "url": "https://www.youtube.com/watch?v=zkY1lCruEjs",
       "title": "Premier's message of unity met with somewhat divided response at UCP AGM",
       "img": "https://i.ytimg.com/vi/zkY1lCruEjs/hqdefault.jpg",
       "rec": false,
       "up": ""
+     },
+     {
+      "net": "CTV News",
+      "url": "https://www.youtube.com/watch?v=6KQh868QPtw",
+      "title": "‘Disastrous’: Smith slams Alberta NDP, calls for unity within UCP",
+      "img": "https://i.ytimg.com/vi/6KQh868QPtw/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CityNews",
+      "url": "https://www.youtube.com/watch?v=IdgA4mHTaHI",
+      "title": "Danielle Smith makes case for party unity in AGM speech",
+      "img": "https://i.ytimg.com/vi/IdgA4mHTaHI/hqdefault.jpg",
+      "rec": false,
+      "up": ""
      }
     ]
    },
+   {
+    "key": "auto-e49c5ab5",
+    "words": [
+     "netanyahu",
+     "eisenkot",
+     "pm"
+    ],
+    "score": 11,
+    "outlets": 4,
+    "carriers": 6,
+    "tag": "Breaking",
+    "title": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+    "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+    "outlet": "NBC News",
+    "t": "Sun 6:34 a.m.",
+    "iso": "2026-11-29T11:34:05+00:00",
+    "summary": "On Saturday, Benjamin Netanyahu said he would be willing to let his rival Gadi Eisenkot serve as prime minister first as part of a rotating arrangement that would see him temporarily relegated from power.",
+    "first": {
+     "outlet": "CP24",
+     "url": "https://www.cp24.com/news/world/2026/11/28/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/",
+     "t": "Sat 5:08 p.m.",
+     "title": "Eisenkot and Netanyahu to hold coalition talks Sunday after rotating PM offer",
+     "iso": "2026-11-28T22:08:41+00:00"
+    },
+    "newest": "2026-11-29T11:34:05+00:00",
+    "photo": {
+     "src": "live/img/auto-e49c5ab5-4691d1cba8.jpg",
+     "orig": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261129-israel-nd-268e93.jpg",
+     "caption": "From: Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock. — via NBC News",
+     "alt": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+     "since": "2026-11-29T11:50:50.388255+00:00"
+    },
+    "photo_seen": [
+     "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261129-israel-nd-268e93.jpg"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-e49c5ab5-4691d1cba8.jpg",
+      "orig": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261129-israel-nd-268e93.jpg",
+      "caption": "From: Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock. — via NBC News",
+      "alt": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+      "outlet": "NBC News",
+      "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753"
+     },
+     {
+      "src": "live/img/auto-e49c5ab5-50d71a2ecf.jpg",
+      "orig": "https://i.cbc.ca/ais/54889fd7-560c-4fe7-bc2b-c1ebf24b2650,1795905215924/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3BResize%3D620",
+      "caption": "Israeli Prime ‌Minister Benjamin Netanyahu, right, said on Saturday he would be willing to temporarily relinquish power in a unity government led first by former military chief Gadi Eisenkot. (Ronen Zvulun/Reuters) — via CBC News",
+      "alt": "Israeli Prime ‌Minister Benjamin Netanyahu, right, said on Saturday he would be willing to temporarily relinquish power in a unity government led first by forme",
+      "outlet": "CBC News",
+      "url": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662"
+     },
+     {
+      "src": "live/img/auto-e49c5ab5-a9dc48a1bc.jpg",
+      "orig": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/c2/7c2cfb54-346d-5fd6-bb40-e38cd48f17d7/6b0bffd542b4d.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
+      "caption": "From: Israel's Netanyahu and Eisenkot meet to discuss forming unity government. — via Toronto Star",
+      "alt": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+      "outlet": "Toronto Star",
+      "url": "https://www.thestar.com/news/world/middle-east/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government/article_b7f4cd42-2065-5974-a083-0c0498e75774.html"
+     }
+    ],
+    "independent": 4,
+    "reports": [
+     {
+      "t": "Sun 6:34 a.m.",
+      "iso": "2026-11-29T11:34:05+00:00",
+      "outlet": "NBC News",
+      "title": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+      "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+      "desc": "On Saturday, Benjamin Netanyahu said he would be willing to let his rival Gadi Eisenkot serve as prime minister first as part of a rotating arrangement that would see him temporarily relegated from power."
+     },
+     {
+      "t": "Sun 5:32 a.m.",
+      "iso": "2026-11-29T10:32:56+00:00",
+      "outlet": "Toronto Star",
+      "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+      "url": "https://www.thestar.com/news/world/middle-east/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government/article_b7f4cd42-2065-5974-a083-0c0498e75774.html",
+      "desc": "JERUSALEM (AP) — Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after"
+     },
+     {
+      "t": "Sun 5:32 a.m.",
+      "iso": "2026-11-29T10:32:56+00:00",
+      "outlet": "The Canadian Press (via Winnipeg Free Press)",
+      "title": "Israel’s Netanyahu and Eisenkot meet to discuss forming unity government",
+      "url": "https://www.winnipegfreepress.com/world/2026/11/29/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+      "desc": ""
+     },
+     {
+      "t": "Sat 5:42 p.m.",
+      "iso": "2026-11-28T22:42:26.480000+00:00",
+      "outlet": "CBC News",
+      "title": "At risk of losing power, Israel's Netanyahu offers to form unity government with rival",
+      "url": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662",
+      "desc": "Israeli Prime ‌Minister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, the latest sign that the former ​military chief may be close to forming ​an opposition-backed coalition intent on ousting Netanyahu."
+     },
+     {
+      "t": "Sat 5:08 p.m.",
+      "iso": "2026-11-28T22:08:41+00:00",
+      "outlet": "CTV News",
+      "title": "Eisenkot and Netanyahu to hold coalition talks Sunday after rotating PM offer",
+      "url": "https://www.ctvnews.ca/world/article/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/",
+      "desc": "Israeli caretaker prime minister Benjamin Netanyahu and his rival Gadi Eisenkot will meet on Sunday morning for coalition talks, the premier’s party said, after the incumbent suggested a unity government with a rotation deal for the top job."
+     },
+     {
+      "t": "Sat 5:08 p.m.",
+      "iso": "2026-11-28T22:08:41+00:00",
+      "outlet": "CP24",
+      "title": "Eisenkot and Netanyahu to hold coalition talks Sunday after rotating PM offer",
+      "url": "https://www.cp24.com/news/world/2026/11/28/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/",
+      "desc": ""
+     }
+    ],
+    "sources": [
+     {
+      "t": "Sun 6:34 a.m.",
+      "primary": false,
+      "outlet": "NBC News",
+      "title": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+      "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+      "desc": "On Saturday, Benjamin Netanyahu said he would be willing to let his rival Gadi Eisenkot serve as prime minister first as part of a rotating arrangement that would see him temporarily relegated from power.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "NBC News",
+        "src": "NBC News",
+        "byline": "own staff: journalist"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sun 5:32 a.m.",
+      "primary": false,
+      "outlet": "Toronto Star",
+      "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+      "url": "https://www.thestar.com/news/world/middle-east/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government/article_b7f4cd42-2065-5974-a083-0c0498e75774.html",
+      "desc": "JERUSALEM (AP) — Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "Toronto Star",
+        "src": "The Associated Press",
+        "byline": "\"Giovanna Dell'orto And Sam Metz The Associated Press\" \"Giovanna Dell'ort"
+       },
+       {
+        "outlet": "The Canadian Press (via Winnipeg Free Press)",
+        "src": "The Associated Press",
+        "byline": ": \"Giovanna Dell'orto And Sam Metz, The Associated Press\"\n\t\t\t} [{\"@type\":\"Pe"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "The Canadian Press (via Winnipeg Free Press)",
+        "url": "https://www.winnipegfreepress.com/world/2026/11/29/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+       }
+      ]
+     },
+     {
+      "t": "Sat 5:42 p.m.",
+      "primary": false,
+      "outlet": "CBC News",
+      "title": "At risk of losing power, Israel's Netanyahu offers to form unity government with rival",
+      "url": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662",
+      "desc": "Israeli Prime ‌Minister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, the latest sign that the former ​military chief may be close to forming ​an opposition-backed coalition intent on ousting Netanyahu.",
+      "wire": "Reuters",
+      "by": [
+       {
+        "outlet": "CBC News",
+        "src": "Reuters",
+        "byline": "toURL\":\"\"},\"recentContent\":{}} \"Thomson Reuters\"  Thomson Reuters"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 5:08 p.m.",
+      "primary": false,
+      "outlet": "CTV News",
+      "title": "Eisenkot and Netanyahu to hold coalition talks Sunday after rotating PM offer",
+      "url": "https://www.ctvnews.ca/world/article/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/",
+      "desc": "Israeli caretaker prime minister Benjamin Netanyahu and his rival Gadi Eisenkot will meet on Sunday morning for coalition talks, the premier’s party said, after the incumbent suggested a unity government with a rotation deal for the top job.",
+      "wire": "The Canadian Press",
+      "by": [
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "cair\" \"Michael Serapio\" \"Archie Niari\" \"The Canadian Press\" \"The Canadian Pres"
+       },
+       {
+        "outlet": "CP24",
+        "src": "AFP",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"AFP Staff\","
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/11/28/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/"
+       }
+      ]
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "none",
+    "canus": false,
+    "incoherent": false,
+    "popular": 5,
+    "us_election": false,
+    "fronts": 1,
+    "fronts_ca": 1,
+    "fronts_who": [
+     "Global News"
+    ],
+    "outled_ca": 2,
+    "judgment": "national",
+    "judgment_why": "National: affects some people; carried across the country (national desks).",
+    "weight": 37.0
+   }
+  ],
+  "considered": [
+   {
+    "title": "Federalists sweep UCP board elections as Smith faces resistance to calls for unity",
+    "url": "https://www.ctvnews.ca/canada/article/federalists-sweep-ucp-board-elections-as-smith-faces-resistance-to-calls-for-unity/",
+    "rank": 1,
+    "live": "",
+    "weight": 30.0,
+    "score": 12,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "canadian",
+    "theme": "",
+    "top": true,
+    "fronts": 2,
+    "fronts_who": [
+     "National Post",
+     "The Globe and Mail"
+    ],
+    "rule": "Canadian, older",
+    "carriers": 6,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
+   },
+   {
+    "title": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+    "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+    "rank": 2,
+    "live": "",
+    "weight": 37.0,
+    "score": 11,
+    "independent": 4,
+    "most_read": 5,
+    "canada": "none",
+    "theme": "",
+    "top": true,
+    "fronts": 1,
+    "fronts_who": [
+     "Global News"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 6,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
+    "title": "Man seriously injured in Scarborough shooting: Toronto police",
+    "url": "https://toronto.citynews.ca/2026/11/28/man-seriously-injured-in-scarborough-shooting-toronto-police/",
+    "rank": 3,
+    "live": "",
+    "weight": 6.0,
+    "score": 7,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "canadian",
+    "theme": "",
+    "top": false,
+    "fronts": 2,
+    "fronts_who": [
+     "Toronto Star",
+     "CP24"
+    ],
+    "rule": "Canadian, older",
+    "carriers": 4,
+    "judgment": "local",
+    "why_judged": "Local: a single incident touching a few people; carried only by Toronto desks."
+   },
+   {
+    "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
+    "url": "https://www.timescolonist.com/the-mix/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85-13071549",
+    "rank": 4,
+    "live": "",
+    "weight": 19.0,
+    "score": 14,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 4,
+    "fronts_who": [
+     "NBC News",
+     "CBS News",
+     "ABC News",
+     "NPR"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 4,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried by a few newsrooms."
+   },
+   {
+    "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
+    "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+    "rank": 5,
+    "live": "",
+    "weight": 18.0,
+    "score": 7,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "CBS News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 4,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
+    "title": "UPDATE: Santa Claus Parade Postponed to Next Sunday",
+    "url": "https://vocm.com/2026/11/29/no-word-yet-on-santa-claus-parade/",
+    "rank": 6,
+    "live": "",
+    "weight": 20.5,
+    "score": 10,
+    "independent": 5,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 2,
+    "fronts_who": [
+     "NBC News",
+     "CBS News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 5,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried only by London desks."
+   },
+   {
+    "title": "The Quebec Supreme Court ruling was the tip of the intolerance iceberg",
+    "score": 20,
+    "why": "not built: only 1 independent report(s) (12 sites)"
+   },
+   {
+    "title": "The European city 'on the edge of the free world' seals its gates to Russia",
+    "score": 13,
+    "why": "not built: only 2 independent report(s) (2 sites)"
+   },
+   {
+    "title": "'Space vegan poutine': Gravy-soaked fries set to launch to space for Joshua Kutryk",
+    "score": 11,
+    "why": "not built: only 1 independent report(s) (11 sites)"
+   },
+   {
+    "title": "CFB Wainwright soldier discharged following fire, 21 still in hospital: military",
+    "score": 11,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "‘Onerous, too long, duplicative’: House leader insists project approvals must change",
+    "score": 10,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Many nicotine pouches, vaping fluids used in Canada may be illegal: study",
+    "score": 7,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "AI can aggravate medical bias against women, domestic violence, MPs told",
+    "score": 7,
+    "why": "not built: only 1 independent report(s) (5 sites)"
+   },
+   {
+    "title": "Nasty exchanges among top Conservatives Byrne, Soudas, and DeLorey sign of party going in ‘wrong direction,’ say insiders",
+    "score": 6,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Canadians hang up on Quebecor’s proposed Telus acquisition, pointing to high prices, lack of competition",
+    "score": 6,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "St-Pierre Plamondon slams Manitoba premier's description of Bill 21 as 'legislative racism'",
+    "score": 6,
+    "why": "not built: only 2 independent report(s) (3 sites)"
+   }
+  ],
+  "moved": [],
+  "top_n": 2,
+  "more": [
    {
     "key": "auto-20ad5f22",
     "words": [
@@ -913,10 +1323,11 @@
      "alt": "Man seriously injured in Scarborough shooting: Toronto police",
      "outlet": "CityNews",
      "url": "https://toronto.citynews.ca/2026/11/28/man-seriously-injured-in-scarborough-shooting-toronto-police/",
-     "since": "2026-11-29T11:41:14.199131+00:00"
+     "since": "2026-11-29T11:50:56.162971+00:00"
     },
     "photo_seen": [
-     "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/04/89e02cbfd99751a7a130ea881e1960f836762ace4bda3510e08db601798849c7.jpg"
+     "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/04/89e02cbfd99751a7a130ea881e1960f836762ace4bda3510e08db601798849c7.jpg",
+     "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/1f/51f0232d-3dc1-58cb-a3f6-998a10c01748/6b0b83da253a4.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize"
     ],
     "photos": [
      {
@@ -1040,7 +1451,7 @@
     "canada": "canadian",
     "canus": false,
     "incoherent": false,
-    "popular": 4,
+    "popular": 0,
     "us_election": false,
     "fronts": 2,
     "fronts_ca": 2,
@@ -1050,204 +1461,13 @@
     ],
     "judgment": "local",
     "judgment_why": "Local: a single incident touching a few people; carried only by Toronto desks.",
-    "weight": 10.0
+    "weight": 6.0
    }
   ],
-  "considered": [
-   {
-    "title": "Federalists sweep UCP board elections as Smith faces resistance to calls for unity",
-    "url": "https://www.ctvnews.ca/canada/article/federalists-sweep-ucp-board-elections-as-smith-faces-resistance-to-calls-for-unity/",
-    "rank": 1,
-    "live": "",
-    "weight": 30.0,
-    "score": 12,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "canadian",
-    "theme": "",
-    "top": true,
-    "fronts": 2,
-    "fronts_who": [
-     "National Post",
-     "The Globe and Mail"
-    ],
-    "rule": "Canadian, older",
-    "carriers": 6,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (national desks)."
-   },
-   {
-    "title": "Man seriously injured in Scarborough shooting: Toronto police",
-    "url": "https://toronto.citynews.ca/2026/11/28/man-seriously-injured-in-scarborough-shooting-toronto-police/",
-    "rank": 2,
-    "live": "",
-    "weight": 10.0,
-    "score": 7,
-    "independent": 3,
-    "most_read": 4,
-    "canada": "canadian",
-    "theme": "",
-    "top": true,
-    "fronts": 2,
-    "fronts_who": [
-     "Toronto Star",
-     "CP24"
-    ],
-    "rule": "Canadian, older",
-    "carriers": 4,
-    "judgment": "local",
-    "why_judged": "Local: a single incident touching a few people; carried only by Toronto desks."
-   },
-   {
-    "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-    "url": "https://www.thestar.com/news/world/middle-east/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government/article_b7f4cd42-2065-5974-a083-0c0498e75774.html",
-    "rank": 3,
-    "live": "",
-    "weight": 31.5,
-    "score": 10,
-    "independent": 3,
-    "most_read": 5,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "Global News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 5,
-    "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (national desks)."
-   },
-   {
-    "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-    "url": "https://www.timescolonist.com/the-mix/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85-13071549",
-    "rank": 4,
-    "live": "",
-    "weight": 19.5,
-    "score": 14,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 4,
-    "fronts_who": [
-     "NBC News",
-     "CBS News",
-     "ABC News",
-     "NPR"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 5,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried by a few newsrooms."
-   },
-   {
-    "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
-    "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
-    "rank": 5,
-    "live": "",
-    "weight": 18.0,
-    "score": 7,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "CBS News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 4,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
-    "title": "UPDATE: Santa Claus Parade Postponed to Next Sunday",
-    "url": "https://vocm.com/2026/11/29/no-word-yet-on-santa-claus-parade/",
-    "rank": 6,
-    "live": "",
-    "weight": 20.5,
-    "score": 10,
-    "independent": 5,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 2,
-    "fronts_who": [
-     "NBC News",
-     "CBS News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 5,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried only by London desks."
-   },
-   {
-    "title": "The Quebec Supreme Court ruling was the tip of the intolerance iceberg",
-    "score": 20,
-    "why": "not built: only 1 independent report(s) (12 sites)"
-   },
-   {
-    "title": "The European city 'on the edge of the free world' seals its gates to Russia",
-    "score": 13,
-    "why": "not built: only 2 independent report(s) (2 sites)"
-   },
-   {
-    "title": "'Space vegan poutine': Gravy-soaked fries set to launch to space for Joshua Kutryk",
-    "score": 11,
-    "why": "not built: only 1 independent report(s) (11 sites)"
-   },
-   {
-    "title": "CFB Wainwright soldier discharged following fire, 21 still in hospital: military",
-    "score": 11,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "‘Onerous, too long, duplicative’: House leader insists project approvals must change",
-    "score": 10,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Many nicotine pouches, vaping fluids used in Canada may be illegal: study",
-    "score": 7,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "AI can aggravate medical bias against women, domestic violence, MPs told",
-    "score": 7,
-    "why": "not built: only 1 independent report(s) (5 sites)"
-   },
-   {
-    "title": "Nasty exchanges among top Conservatives Byrne, Soudas, and DeLorey sign of party going in ‘wrong direction,’ say insiders",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Canadians hang up on Quebecor’s proposed Telus acquisition, pointing to high prices, lack of competition",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "St-Pierre Plamondon slams Manitoba premier's description of Bill 21 as 'legislative racism'",
-    "score": 6,
-    "why": "not built: only 2 independent report(s) (3 sites)"
-   }
-  ],
-  "moved": [],
-  "top_n": 2,
-  "more": [],
   "passed_over": [
    {
     "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
     "url": "https://www.timescolonist.com/the-mix/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85-13071549"
-   },
-   {
-    "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-    "url": "https://www.thestar.com/news/world/middle-east/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government/article_b7f4cd42-2065-5974-a083-0c0498e75774.html"
    },
    {
     "title": "UPDATE: Santa Claus Parade Postponed to Next Sunday",
@@ -1404,7 +1624,7 @@
    "id": "g_d24h9qDPo",
    "r": "ca",
    "o": "CTV News",
-   "t": "CPKC Holiday Train begins northern Ontario trek Monday",
+   "t": "Holiday Train rolls north with stops in Sudbury, Parry Sound",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=g_d24h9qDPo",
@@ -1418,7 +1638,7 @@
    "id": "tolOwVPXRyc",
    "r": "ca",
    "o": "CTV News",
-   "t": "75 years of giving: Christmas Cheer Breakfast tops $300K",
+   "t": "Christmas Cheer Breakfast tops $300K",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=tolOwVPXRyc",
@@ -1432,7 +1652,7 @@
    "id": "NWNXjvkY6XY",
    "r": "ca",
    "o": "APTN News",
-   "t": "Slow Burn: The Resurgence of Indigenous Fire Stewardship | APTN Investigates",
+   "t": "Slow Burn: How ancestral knowledge can help mitigate wildfire disasters | APTN Investigates",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=NWNXjvkY6XY",
@@ -1516,7 +1736,7 @@
    "id": "UQ0LiruhT14",
    "r": "us",
    "o": "CNN",
-   "t": "Huang back at Nvidia, Trump/El-Sayed bromance & more | NewsNight this week",
+   "t": "Trump tells Nvidia to reinstate Huang, Trumpcare pitch & more | NewsNight this week",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=UQ0LiruhT14",
@@ -1530,7 +1750,7 @@
    "id": "D0eII3ZE4I8",
    "r": "us",
    "o": "CNN",
-   "t": "WH Nvidia story shifts, mystery $300M donation to Trump & more | Erin Burnett OutFront This Week",
+   "t": "Trump Nvidia intervention, impeachment prediction & more | Erin Burnett OutFront This Week",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=D0eII3ZE4I8",
@@ -1852,7 +2072,7 @@
    "id": "xLELZlGP5xo",
    "r": "world",
    "o": "Al Jazeera",
-   "t": "Did Abraham Lincoln really want to abolish slavery? | Nikole Hannah-Jones | Deja Vu",
+   "t": "Reconstruction: How America rewrote the end of slavery | Nikole Hannah-Jones | Deja Vu",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=xLELZlGP5xo",
@@ -1920,11 +2140,11 @@
   },
   {
    "o": "NPR",
-   "h": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-   "u": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4804x2702+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1e%2F3ed507534e918ea18e22aa3b2233%2Fap26333289990434.jpg",
-   "w": "Sun 6:29 a.m.",
-   "iso": "2026-11-29T11:29:44+00:00"
+   "h": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+   "u": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3159+0+293/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F3d%2F77f490a148a6b4f305f449794ccc%2Fap26321816304261.jpg",
+   "w": "Sun 6:46 a.m.",
+   "iso": "2026-11-29T11:46:08+00:00"
   },
   {
    "o": "The Hill",
@@ -2137,9 +2357,9 @@
   [
    "The Globe and Mail (subscribers)",
    "Editorial",
-   "The Maple Leaf shouldn’t be a grocer’s fig leaf",
-   "https://www.theglobeandmail.com/opinion/editorials/article-the-maple-leaf-shouldnt-be-a-grocers-fig-leaf/",
-   "2026-11-28T11:45:00+00:00"
+   "The high cost of a halfway approach to homelessness",
+   "https://www.theglobeandmail.com/opinion/editorials/article-the-high-cost-of-a-halfway-approach-to-homelessness/",
+   "2026-11-29T11:45:00+00:00"
   ],
   [
    "The Hub",
@@ -2173,6 +2393,13 @@
  "canus": {
   "talks": [
    {
+    "t": "Fri 12:29 p.m.",
+    "iso": "2026-11-27T17:29:21+00:00",
+    "outlet": "Toronto Star",
+    "title": "Poilievre heading to Washington next week as Canada-U.S. trade talks continue",
+    "url": "https://www.thestar.com/politics/federal/poilievre-heading-to-washington-next-week-as-canada-u-s-trade-talks-continue/article_83f4422a-cc12-5065-8d74-9a5054770a08.html"
+   },
+   {
     "t": "Fri 12:24 p.m.",
     "iso": "2026-11-27T17:24:19+00:00",
     "outlet": "BNN Bloomberg",
@@ -2185,13 +2412,6 @@
     "outlet": "CBC News",
     "title": "Is Canada neglecting NORAD? Former NATO official weighs in",
     "url": "https://www.cbc.ca/player/play/video/9.7436360"
-   },
-   {
-    "t": "Wed 6:45 a.m.",
-    "iso": "2026-11-25T11:45:25+00:00",
-    "outlet": "The Logic",
-    "title": "Ottawa is still assessing what Democrats’ midterm gains mean for Canada-U.S. trade talks, Jean Charest says",
-    "url": "https://thelogic.co/news/charest-negotiation-midterm-impact/"
    }
   ],
   "usmedia": [
@@ -2238,7 +2458,7 @@
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "Alberta Premier Danielle Smith’s call for unity was met with resistance at her party’s annual convention in Calgary this weekend, even as federalists secured a decisive victory in the United Conservative Party’s board elections, The Canadian Press reports.",
    "Toronto police are searching for a masked suspect following an “unprovoked” stabbing on a Scarborough hiking trail that left one person injured Saturday afternoon, The Canadian Press reports.",
-   "Mike Love , a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died, The Associated Press reports.",
+   "Mike Love, who co-founded the Beach Boys, whose powerful harmonies and intoxicating melodies became a staple of Southern California culture, has died at age 85, CBS News reports.",
    "Israeli caretaker prime minister Benjamin Netanyahu and his rival Gadi Eisenkot will meet on Sunday morning for coalition talks, the premier’s party said, after the incumbent suggested a unity government with a rotation deal for the top job, The Canadian Press reports.",
    "Macy’s Thanksgiving Day Parade brings out crowds after being postponed, CBS News reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
@@ -2376,7 +2596,6 @@
  ],
  "mostread": {
   "sites": [
-   "Toronto Star",
    "Winnipeg Free Press",
    "Global News",
    "Daily Hive",
@@ -2384,17 +2603,6 @@
    "Edmonton Journal"
   ],
   "list": [
-   {
-    "h": "Alleged Toronto-area gun-for-hire network linked to detailed home invasion plots",
-    "u": "https://www.thestar.com/news/gta/alleged-toronto-area-gun-for-hire-network-linked-to-detailed-home-invasion-plots/article_64805df5-9250-462a-a3ad-fa48b0cdadff.html",
-    "o": [
-     [
-      "Toronto Star",
-      1,
-      "https://www.thestar.com/news/gta/alleged-toronto-area-gun-for-hire-network-linked-to-detailed-home-invasion-plots/article_64805df5-9250-462a-a3ad-fa48b0cdadff.html"
-     ]
-    ]
-   },
    {
     "h": "Defence lets Jets top line shine",
     "u": "https://www.winnipegfreepress.com/breakingnews/2026/11/27/defence-lets-jets-top-line-shine",
@@ -2451,17 +2659,6 @@
     ]
    },
    {
-    "h": "Dad killed in fatal TTC bus stabbing was Toronto construction worker — ‘Our beloved Jordan’",
-    "u": "https://www.thestar.com/news/gta/dad-killed-in-fatal-ttc-bus-stabbing-was-toronto-construction-worker-our-beloved-jordan/article_8b28274e-10d7-4c11-99e5-49badb486f45.html",
-    "o": [
-     [
-      "Toronto Star",
-      2,
-      "https://www.thestar.com/news/gta/dad-killed-in-fatal-ttc-bus-stabbing-was-toronto-construction-worker-our-beloved-jordan/article_8b28274e-10d7-4c11-99e5-49badb486f45.html"
-     ]
-    ]
-   },
-   {
     "h": "(Manitoba) Time has not been on the side of Winnipeg sports",
     "u": "https://www.winnipegfreepress.com/breakingnews/2026/11/27/manitoba-time-has-not-been-on-the-side-of-winnipeg-sports",
     "o": [
@@ -2491,6 +2688,28 @@
       "Daily Hive",
       2,
       "https://dailyhive.com/vancouver/north-vancouver-highway-1-congestion-peak-period-traffic"
+     ]
+    ]
+   },
+   {
+    "h": "Why are flu, RSV cases rising?",
+    "u": "http://calgaryherald.com/news/health/why-are-cases-of-respiratory-illnesses-rising-rapidly-in-calgary/",
+    "o": [
+     [
+      "Calgary Herald",
+      2,
+      "http://calgaryherald.com/news/health/why-are-cases-of-respiratory-illnesses-rising-rapidly-in-calgary/"
+     ]
+    ]
+   },
+   {
+    "h": "Hail Mary of all Hail Marys stops Edmonton Oilers bleeding",
+    "u": "https://edmontonjournal.com/sports/edmonton-oilers-seattle-kraken-overtime-win/",
+    "o": [
+     [
+      "Edmonton Journal",
+      2,
+      "https://edmontonjournal.com/sports/edmonton-oilers-seattle-kraken-overtime-win/"
      ]
     ]
    }
@@ -2650,12 +2869,12 @@
    "tz": "Asia/Jerusalem",
    "world": true,
    "w": "Talks",
-   "label": "Israel's Netanyahu and Eisenkot meet to discuss forming…",
-   "u": "https://www.thestar.com/news/world/middle-east/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government/article_b7f4cd42-2065-5974-a083-0c0498e75774.html",
-   "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-   "outlet": "Toronto Star",
-   "t": "Sun 5:32 a.m.",
-   "hot": false
+   "label": "Israel’s Netanyahu and Eisenkot hold talks in push for a…",
+   "u": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+   "title": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+   "outlet": "NBC News",
+   "t": "Sun 6:34 a.m.",
+   "hot": true
   },
   {
    "city": "Kyiv",
@@ -2675,6 +2894,19 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Sun 6:34 a.m.",
+   "iso": "2026-11-29T11:34:05+00:00",
+   "title": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+   "summary": "On Saturday, Benjamin Netanyahu said he would be willing to let his rival Gadi Eisenkot serve as prime minister first as part of a rotating arrangement that would see him temporarily relegated from power.",
+   "outlet": "NBC News, Toronto Star + The Canadian Press (via Winnipeg Free Press), CBC News (Reuters), CTV News + CP24 (CP), Global News, The Hill, Euronews",
+   "n": 7,
+   "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+   "img": "live/img/ca-4691d1cba8ea.jpg",
+   "img_src": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261129-israel-nd-268e93.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Sun 5:50 a.m.",
    "iso": "2026-11-29T10:50:38+00:00",
    "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
@@ -2686,17 +2918,17 @@
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0bf6f7-1795946231.jpg?resize=1920%2C1440"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 5:32 a.m.",
-   "iso": "2026-11-29T10:32:56+00:00",
-   "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-   "summary": "JERUSALEM (AP) — Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after",
-   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press), CBC News (Reuters), CTV News + CP24 (CP), Global News, The Hill, Euronews",
-   "n": 6,
-   "url": "https://www.thestar.com/news/world/middle-east/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government/article_b7f4cd42-2065-5974-a083-0c0498e75774.html",
-   "img": "live/img/ca-a9dc48a1bc25.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/c2/7c2cfb54-346d-5fd6-bb40-e38cd48f17d7/6b0bffd542b4d.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sun 6:01 a.m.",
+   "iso": "2026-11-29T11:01:49+00:00",
+   "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
+   "summary": "LOS ANGELES (AP) — The ascension of progressive Jane Kim into one of California’s most powerful yet overlooked statewide offices could lead to a massive transformation of how the state",
+   "outlet": "Toronto Star + CityNews + CTV News + CP24 + 2 more, VOCM, NBC News + CBS News, CKOM / PAnow, Global News",
+   "n": 5,
+   "url": "https://www.thestar.com/news/world/united-states/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance/article_37ab384d-3283-5e94-96c7-a306860e2a24.html",
+   "img": "live/img/ca-b4d9b59bf3bf.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/35/535e32be-1803-5285-acb7-80fdc9ebdcc6/6b0c06e11bda1.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "world",
@@ -2723,19 +2955,6 @@
    "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
    "img": "live/img/ca-55f387be52e3.jpg",
    "img_src": "https://images.euronews.com/articles/stories/09/93/89/36/1200x675_cmsv2_3b3d6da3-37c5-5d74-8fb0-f612a1c3f369-9938936.jpg"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sun 6:01 a.m.",
-   "iso": "2026-11-29T11:01:49+00:00",
-   "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
-   "summary": "LOS ANGELES (AP) — The ascension of progressive Jane Kim into one of California’s most powerful yet overlooked statewide offices could lead to a massive transformation of how the state",
-   "outlet": "Toronto Star + CityNews + CKOM / PAnow + CTV News + 3 more, VOCM, NBC News + CBS News, Global News",
-   "n": 4,
-   "url": "https://www.thestar.com/news/world/united-states/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance/article_37ab384d-3283-5e94-96c7-a306860e2a24.html",
-   "img": "live/img/ca-b4d9b59bf3bf.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/35/535e32be-1803-5285-acb7-80fdc9ebdcc6/6b0c06e11bda1.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "world",
@@ -3443,7 +3662,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "65"
+    "watching": "66"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3452,7 +3671,7 @@
     "url": "https://www.youtube.com/watch?v=vrsLj5o_es4",
     "img": "https://i.ytimg.com/vi/vrsLj5o_es4/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "345",
+    "watching": "358",
     "rolling": true
    },
    {
@@ -3462,7 +3681,7 @@
     "url": "https://www.youtube.com/watch?v=y1gs8O0sDOY",
     "img": "https://i.ytimg.com/vi/y1gs8O0sDOY/hqdefault.jpg",
     "story": "Full coverage",
-    "watching": "240",
+    "watching": "250",
     "reports": [
      {
       "outlet": "Al Jazeera",
@@ -3525,7 +3744,7 @@
    "story": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes g",
    "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-   "updated": "2026-11-29T11:31:17+00:00",
+   "updated": "2026-11-29T11:46:19+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26333309889436-1795949259.jpg?resize=1920%2C1440"
   }
