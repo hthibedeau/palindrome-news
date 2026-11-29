@@ -9272,4 +9272,99 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
 })();
 </script>
 <!-- ca-explore:end -->
+<!-- come-back:start -->
+<!-- Bring readers back (Hannah, Sun Nov 29, 2026: "if you go away to another site for the news …is there a good way we
+     can convince them to come back to palindrome news"). Every story still opens at the outlet in one tap, in a new
+     tab, so Palindrome stays open behind it. When the reader returns to this tab:
+       - a "Welcome back" bar offers the same story from other newsrooms (the card's other outlet links), the next story
+         on the page, and how many stories are new since they left;
+       - stories they have opened are marked "Read" (kept in this browser only), so what's left to read stands out. -->
+<style id="come-back">
+#cbBar { position: fixed; left: 50%; bottom: 16px; transform: translate(-50%, 140%); z-index: 9999; width: min(560px, calc(100vw - 32px));
+  background: var(--surface, #fff); color: var(--body, #222); border: 1px solid var(--line, #d9d2ec); border-radius: 14px;
+  box-shadow: 0 10px 34px rgba(30, 15, 70, .22); padding: 14px 44px 14px 16px; font-size: 14px; line-height: 1.4; transition: transform .35s ease; }
+#cbBar.on { transform: translate(-50%, 0); }
+#cbBar b.cb-h { display: block; font-family: var(--serif, Georgia, serif); font-size: 17px; color: var(--title, #2B1B54); margin-bottom: 4px; }
+#cbBar .cb-row { margin-top: 6px; }
+#cbBar .cb-row span { color: var(--muted, #6b6280); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; margin-right: 6px; }
+#cbBar a, #cbBar button.cb-next { color: var(--accent, #6A3FC8); font-weight: 600; text-decoration: none; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; text-align: left; }
+#cbBar a:hover, #cbBar button.cb-next:hover { text-decoration: underline; }
+#cbBar .cb-x { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 22px; line-height: 1; color: var(--muted, #6b6280); cursor: pointer; padding: 4px; }
+.cb-read { opacity: .62; }
+.cb-read-tag { display: inline-block; margin-left: 6px; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted, #6b6280); vertical-align: middle; }
+.cb-flash { outline: 2px solid var(--accent, #6A3FC8); outline-offset: 4px; border-radius: 6px; transition: outline-color 1.5s; }
+@media (prefers-reduced-motion: reduce) { #cbBar { transition: none; } }
+</style>
+<script>
+(() => {
+  const KEY = 'pal-read', HOME = location.host;
+  let read = {}; try { read = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
+  const save = () => { try { const k = Object.keys(read); if (k.length > 400) k.slice(0, k.length - 400).forEach((x) => delete read[x]); localStorage.setItem(KEY, JSON.stringify(read)); } catch (e) {} };
+  const norm = (u) => { try { const x = new URL(u, location.href); return x.host + x.pathname.replace(/\/$/, '') + x.search; } catch (e) { return u; } };
+  const outside = (a) => a && a.href && /^https?:/.test(a.href) && a.host !== HOME;
+  const CARD = 'article, li, .card, .clk, .ca-card, .story, .st, .front-item, tr, .item';
+  const cardOf = (a) => a.closest(CARD) || a.parentElement;
+  const linksOf = () => [...document.querySelectorAll('main a[href^="http"], .clocks a[href^="http"]')].filter(outside);
+
+  function mark() {
+    linksOf().forEach((a) => {
+      if (!read[norm(a.href)]) return;
+      const c = cardOf(a); if (!c || c.classList.contains('cb-read') || c.querySelector('.cb-read-tag')) return;
+      // only the card's main link (its first outlet link) marks the whole card
+      if (linksOf.call && [...c.querySelectorAll('a[href^="http"]')].filter(outside)[0] !== a) return;
+      c.classList.add('cb-read');
+      const h = c.querySelector('h2, h3, h4, .chl, b, strong') ; if (h) { const t = document.createElement('span'); t.className = 'cb-read-tag'; t.textContent = '✓ Read'; h.appendChild(t); }
+    });
+  }
+
+  let left = null; // {href, card, at, count}
+  const storyCount = () => linksOf().length;
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a'); if (!outside(a)) return;
+    read[norm(a.href)] = Date.now(); save();
+    left = { href: a.href, card: cardOf(a), at: Date.now(), count: storyCount(), host: a.host };
+  }, true);
+
+  function nextCard(card) {
+    if (!card) return null;
+    let n = card.nextElementSibling;
+    while (n && !(n.matches(CARD) && [...n.querySelectorAll('a[href^="http"]')].some(outside) && !n.classList.contains('cb-read'))) n = n.nextElementSibling;
+    return n;
+  }
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  function show() {
+    if (!left || Date.now() - left.at < 4000) return; // a quick back-and-forth isn't a visit
+    const card = left.card && document.contains(left.card) ? left.card : null;
+    const others = card ? [...card.querySelectorAll('a[href^="http"]')].filter((a) => outside(a) && a.host !== left.host && !read[norm(a.href)])
+      .filter((a, i, all) => all.findIndex((b) => b.host === a.host) === i).slice(0, 3) : [];
+    const nx = nextCard(card);
+    // the next story's headline: its longest heading or link text (never a "VIDEO" badge)
+    const nxT = nx ? ([...nx.querySelectorAll('h2, h3, h4, .chl, a, b, strong')].map((e) => (e.textContent || '').replace('✓ Read', '').replace(/\s+/g, ' ').trim())
+      .filter((t) => t.length > 18).sort((x, y) => y.length - x.length)[0] || '').slice(0, 110) : '';
+    const fresh = Math.max(0, storyCount() - left.count);
+    let html = '<button class="cb-x" aria-label="Close">×</button><b class="cb-h">Welcome back to Palindrome News</b>';
+    if (others.length) html += '<div class="cb-row"><span>Same story</span>' + others.map((a) => '<a href="' + esc(a.href) + '" target="_blank" rel="noopener">' + esc((a.textContent || a.host).trim().slice(0, 40) || a.host) + ' ↗</a>').join(' · ') + '</div>';
+    if (nxT) html += '<div class="cb-row"><span>Next</span><button class="cb-next">' + esc(nxT) + ' ↓</button></div>';
+    if (fresh) html += '<div class="cb-row"><span>New</span>' + fresh + (fresh === 1 ? ' story' : ' stories') + ' since you left</div>';
+    if (!others.length && !nxT && !fresh) html += '<div class="cb-row">Here’s where you left off. Every story, every direction.</div>';
+    let bar = document.getElementById('cbBar');
+    if (!bar) { bar = document.createElement('div'); bar.id = 'cbBar'; bar.setAttribute('role', 'status'); document.body.appendChild(bar); }
+    bar.innerHTML = html;
+    const hide = () => bar.classList.remove('on');
+    bar.querySelector('.cb-x').onclick = hide;
+    const b = bar.querySelector('.cb-next');
+    if (b) b.onclick = () => { hide(); nx.scrollIntoView({ behavior: 'smooth', block: 'center' }); nx.classList.add('cb-flash'); setTimeout(() => nx.classList.remove('cb-flash'), 2500); };
+    requestAnimationFrame(() => bar.classList.add('on'));
+    clearTimeout(show.t); show.t = setTimeout(hide, 15000);
+    left = null;
+    mark();
+  }
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(show, 300); });
+  window.addEventListener('focus', () => setTimeout(show, 300));
+  const run = () => { try { mark(); } catch (e) {} };
+  run(); setTimeout(run, 2500); setInterval(run, 20000);
+})();
+</script>
+<!-- come-back:end -->
 </body></html>
