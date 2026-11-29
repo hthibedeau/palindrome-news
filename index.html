@@ -9381,7 +9381,9 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     // a tab's title is plain text and can't be coloured, so the bright red comes from a red emoji in the title (seen
     // on every device, iPad included) and a bright red arrow as the tab's icon (Hannah, Sun Nov 29, 2026: "make the
     // arrows in bright red to give optimal standout")
-    document.title = '🔴 ' + (awayTitle.k % 2 ? '↩' : '⬅') + ' Back to Palindrome News' + (fresh ? ' · ' + fresh + ' new' : '');
+    // Apple draws ↩ and ⬅ as blue emoji tiles; \uFE0E asks for the plain arrow instead (Hannah, Sun Nov 29, 2026:
+    // "make the arrow colours red instead of blue"; there is no red arrow emoji, so the red is the dot beside it)
+    document.title = '🔴 ' + (awayTitle.k % 2 ? '↩\uFE0E' : '⬅\uFE0E') + ' Back to Palindrome News' + (fresh ? ' · ' + fresh + ' new' : '');
     setIcon(awayTitle.k % 2 ? 1 : 2);
   }
   document.addEventListener('visibilitychange', () => {
