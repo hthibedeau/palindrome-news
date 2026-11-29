@@ -9383,7 +9383,8 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     // arrows in bright red to give optimal standout")
     // Apple draws ↩ and ⬅ as blue emoji tiles; \uFE0E asks for the plain arrow instead (Hannah, Sun Nov 29, 2026:
     // "make the arrow colours red instead of blue"; there is no red arrow emoji, so the red is the dot beside it)
-    document.title = '🔴 ' + (awayTitle.k % 2 ? '↩\uFE0E' : '⬅\uFE0E') + ' Back to Palindrome News' + (fresh ? ' · ' + fresh + ' new' : '');
+    // a red exclamation mark leads (Hannah, Sun Nov 29, 2026: "exclamation and red arrow like the one we have just in red")
+    document.title = '❗' + (awayTitle.k % 2 ? '↩\uFE0E' : '⬅\uFE0E') + ' Back to Palindrome News' + (fresh ? ' · ' + fresh + ' new' : '');
     setIcon(awayTitle.k % 2 ? 1 : 2);
   }
   document.addEventListener('visibilitychange', () => {
