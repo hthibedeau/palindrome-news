@@ -9522,6 +9522,7 @@ aside.latest.wl::before { content: ""; position: absolute; left: 24px; right: 24
 aside.latest.wl .label { display: grid !important; grid-template-columns: 1fr auto; align-items: end; gap: 2px 16px; border-bottom: 0 !important; padding: 0 0 14px !important; margin: 0; }
 .wl .wl-kick { grid-column: 1 / -1; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
 .wl .wl-name { text-transform: none !important; letter-spacing: -.02em !important; font-family: var(--serif); font-size: clamp(30px, 4vw, 44px); font-weight: 700; line-height: 1.02; letter-spacing: -.02em; color: var(--title); }
+.wl .wl-why { grid-column: 1 / -1; margin-top: 8px; max-width: 760px; font-size: 14.5px; line-height: 1.45; font-weight: 400; color: var(--body); text-transform: none !important; letter-spacing: 0 !important; }
 .wl .wl-name em { font-style: italic; font-weight: 600; color: var(--accent); }
 .wl .wl-meta { text-transform: none !important; letter-spacing: 0 !important; display: flex; align-items: center; gap: 8px; padding-bottom: 6px; font-size: 13px; font-weight: 600; color: var(--muted); white-space: nowrap; }
 .wl .wl-meta .live { display: inline-flex; align-items: center; gap: 6px; color: var(--live, #E3121B); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
@@ -9581,7 +9582,9 @@ aside.latest.wl .label { display: grid !important; grid-template-columns: 1fr au
   function head() {
     const lab = aside.querySelector('.label'); if (!lab || lab.dataset.wl) return;
     lab.dataset.wl = '1';
-    lab.innerHTML = '<span class="wl-kick">Every newsroom, as it files</span><span class="wl-name">The <em>Wire</em></span><span class="wl-meta"><span class="live"><i aria-hidden="true"></i>Live</span><span class="wl-n"></span></span>';
+    lab.innerHTML = '<span class="wl-kick">Every newsroom, as it files</span><span class="wl-name">The <em>Wire</em></span><span class="wl-meta"><span class="live"><i aria-hidden="true"></i>Live</span><span class="wl-n"></span></span>' +
+      // what the wire is for, in a line (Hannah, Sun Nov 29, 2026: "should we explain at the top of the wire the purpose of it, just quickly and briefly?")
+      '<span class="wl-why">Headlines the moment newsrooms publish them, before a story is confirmed enough to lead the page. Tap any to read it at the source.</span>';
   }
   function dress() {
     const today = DAYS[nowET().getDay()];
@@ -9607,7 +9610,15 @@ aside.latest.wl .label { display: grid !important; grid-template-columns: 1fr au
   }
   // show 12 (or 30 when opened) instead of 7: re-render from the same list the page keeps
   const orig = window.PAL_renderWire;
+  // no sports on the wire (Hannah, Sun Nov 29, 2026: "Take sports scores out of it, please."); same rule as
+  // WIRE_SPORTS in tools/autoupdate.py, applied to the wire items the page already holds
+  const WIRE_SPORTS = new RegExp('\\b(NHL|NFL|MLB|NBA|WNBA|CFL|MLS|NCAA|PGA|LPGA|ATP|WTA|UFC|NASCAR|F1|Formula 1|FIFA|UEFA|Premier League|Grey Cup|Stanley Cup|Super Bowl|World Series|World Cup|Olympics?|Paralympics?|playoffs?|postseason|quarterback|touchdowns?|goalie|goaltender|hat trick|shutout|innings?|home runs?|free agent|trade deadline|draft pick|head coach|football coach|basketball coach|hockey coach|football|basketball|hockey|baseball|soccer|curling|tennis|golf|figure skating|boxing|wrestling|marathon|Raptors|Leafs|Maple Leafs|Oilers|Flames|Canucks|Jets|Senators|Canadiens|Blue Jays|Argonauts|Argos|Redblacks|Roughriders|Stampeders|Elks|Tiger-Cats|Alouettes|Blue Bombers|Whitecaps|Toronto FC|CF Montr[eé]al|PWHL|No\\. \\d+ [A-Z]|scores? \\d+ (?:points|goals)|\\d+ points? and \\d+ rebounds)\\b|\\b(?:beat|beats|defeat|defeats|edge|edges|top|tops|rout|routs|blank|blanks|down|downs|stun|stuns|hold off|holds off)\\b[^.;]{0,60}\\b\\d{1,3}-\\d{1,3}\\b|/sports?/', 'i');
+  function noSports() {
+    const L = window.PAL_latest; if (!Array.isArray(L)) return;
+    for (let i = L.length - 1; i >= 0; i--) { const r = L[i]; if (r && WIRE_SPORTS.test(String(r[2]) + ' ' + String(r[4]))) L.splice(i, 1); }
+  }
   function render() {
+    noSports();
     orig();
     try {
       const all = (window.PAL_latest || []);

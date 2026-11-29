@@ -91,6 +91,10 @@ def _safe(f, args):
         return []
 
 
+# Sports never go on the wire (Hannah, Sun Nov 29, 2026: "Take sports scores out of it, please."): leagues, teams,
+# games and scores ("No. 20 Illinois women beat Saint Joseph's 73-59"), coaches, and any link under /sports/. The page
+# applies the same rule (WIRE_SPORTS in index.html) to the wire items it already holds.
+WIRE_SPORTS = re.compile('\\b(NHL|NFL|MLB|NBA|WNBA|CFL|MLS|NCAA|PGA|LPGA|ATP|WTA|UFC|NASCAR|F1|Formula 1|FIFA|UEFA|Premier League|Grey Cup|Stanley Cup|Super Bowl|World Series|World Cup|Olympics?|Paralympics?|playoffs?|postseason|quarterback|touchdowns?|goalie|goaltender|hat trick|shutout|innings?|home runs?|free agent|trade deadline|draft pick|head coach|football coach|basketball coach|hockey coach|football|basketball|hockey|baseball|soccer|curling|tennis|golf|figure skating|boxing|wrestling|marathon|Raptors|Leafs|Maple Leafs|Oilers|Flames|Canucks|Jets|Senators|Canadiens|Blue Jays|Argonauts|Argos|Redblacks|Roughriders|Stampeders|Elks|Tiger-Cats|Alouettes|Blue Bombers|Whitecaps|Toronto FC|CF Montr[eé]al|PWHL|No\\. \\d+ [A-Z]|scores? \\d+ (?:points|goals)|\\d+ points? and \\d+ rebounds)\\b|\\b(?:beat|beats|defeat|defeats|edge|edges|top|tops|rout|routs|blank|blanks|down|downs|stun|stuns|hold off|holds off)\\b[^.;]{0,60}\\b\\d{1,3}-\\d{1,3}\\b|/sports?/', re.I)
 CORP_RELEASE = re.compile(r"/press-releases?/|/news-releases?/(?!.*(?:gc\.ca|canada\.ca|gov))|newswire\.ca|globenewswire\.com|"
                           r"prnewswire\.com|businesswire\.com|accesswire\.com|/partner-content/|/sponsored", re.I)
 
@@ -430,6 +434,8 @@ def main():
             continue
         if re.search(gc.SKIP, title, re.I) or SOFT.search(title + " " + link) or OPINION.search(title + " " + link):
             continue
+        if WIRE_SPORTS.search(title + " " + link):
+            continue  # no sports scores or sports news on the wire (Hannah, Sun Nov 29, 2026: "Take sports scores out of it")
         n, kk = gc.names(title), gc.keys(title)
         for g in groups:
             if len(n & g["n"]) >= 2 or (len(n & g["n"]) >= 1 and len(kk & g["k"]) >= 2) or len(kk & g["k"]) >= 4:
