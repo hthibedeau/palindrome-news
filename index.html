@@ -9390,10 +9390,12 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     // News" take turns every 1.5 seconds while the reader is away, with a lavender dot on the tab's icon, and new
     // stories that arrive are counted in the title. Phones and tablets freeze background tabs, so there the title
     // simply stays on "↩ Back to Palindrome News".
-    clearInterval(flash); clearInterval(away); setIcon(false);
+    clearInterval(flash); clearTimeout(flash); clearInterval(away); setIcon(false);
     if (document.hidden) {
       awayTitle.t0 = document.title; awayTitle.k = 0; awayTitle(); setIcon(true);
-      flash = setInterval(awayTitle, 1500);
+      // the first change comes after 1 second (Hannah, Sun Nov 29, 2026: "after 1 second change it to a different
+      // arrow"), then the arrows keep taking turns every 1.5 seconds
+      flash = setTimeout(() => { if (!document.hidden) return; awayTitle(); flash = setInterval(awayTitle, 1500); }, 1000);
     }
     else if (awayTitle.t0) { document.title = awayTitle.t0; awayTitle.t0 = null; }
   });
