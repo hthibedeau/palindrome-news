@@ -456,7 +456,8 @@ def _page_info(url):
     if not x:
         return {}
     info = {"site": clean(ps.meta(x, "og:site_name")), "title": clean(ps.meta(x, "og:title")),
-            "desc": clean(ps.meta(x, "og:description") or ps.meta(x, "description")),
+            # a bot wall's text ("px-captcha", "Access denied") is never a summary (Hannah, Sun Nov 29, 2026)
+            "desc": _no_wall(clean(ps.meta(x, "og:description") or ps.meta(x, "description"))),
             "img": clean(ps.meta(x, "og:image")), "alt": clean(ps.meta(x, "og:image:alt")), "caption": "", "credit": ""}
     # the article's own time, latest first (a front-page headline is used only with the time its newsroom gives it)
     tm = ps.meta(x, "article:modified_time") or ps.meta(x, "article:published_time")
@@ -3920,6 +3921,13 @@ CLOCK_WEAK = re.compile(r"^(?:Liberals?|Conservatives|NDP|Bloc|Senate|Supreme Co
                         r"Sydney, N\.S\.|Saint John|Champagne|Anand|Joly|Washington|federal government)$")
 CLOCK_ELSEWHERE = r"\b(Quebec|Québec|Quebecers?|Legault|Montreal|Montréal|Ontario|Ontarians?|Doug Ford|Toronto|Queen's Park|Queen’s Park)\b"
 CLOCK_CANADA = r"\b(Canada|Canadians?|Carney|Poilievre|RCMP|Ottawa)\b"
+
+
+WALL_TEXT = re.compile(r"captcha|access denied|are you a robot|verify you are human|enable javascript|request blocked|just a moment", re.I)
+
+
+def _no_wall(t):
+    return "" if t and WALL_TEXT.search(t) else t
 
 
 def _clock_strong(rx, t):

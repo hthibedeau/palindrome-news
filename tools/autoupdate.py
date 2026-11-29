@@ -500,6 +500,21 @@ def main():
         _localize([r for r in (out.get("desks") or []) if isinstance(r, dict)])
     except Exception as e:  # never block the run
         print("photo localize failed:", e)
+    # a bot wall's text ("px-captcha", "Access denied") never shows as a story's summary (Hannah, Sun Nov 29, 2026)
+    def _scrub(v):
+        if isinstance(v, dict):
+            for k, x in list(v.items()):
+                if k in ("desc", "summary", "sum", "dek") and isinstance(x, str) and autopilot.WALL_TEXT.search(x):
+                    v[k] = ""
+                else:
+                    _scrub(x)
+        elif isinstance(v, list):
+            for x in v:
+                _scrub(x)
+    try:
+        _scrub(out)
+    except Exception as e:  # never block the run
+        print("scrub failed:", e)
     os.makedirs(root, exist_ok=True)
     with open(a.out, "w", encoding="utf-8") as fh:
         json.dump(out, fh, ensure_ascii=False, indent=1)

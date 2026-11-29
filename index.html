@@ -964,6 +964,10 @@ header.site { border-bottom: 0; }
 #sec-canada > h3 .ca-name em { font-style: italic; font-weight: 600; color: var(--accent); }
 #sec-canada > h3 small { margin-left: auto; align-self: flex-end; padding-bottom: 4px; font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: .02em; color: var(--muted); }
 @media (max-width: 560px) { #sec-canada > h3 small { flex-basis: 100%; margin-left: 0; padding-bottom: 0; } }
+/* less empty space (Hannah, Sun Nov 29, 2026: "There is still a lot of empty space"): the counts sit right after
+   "Across Canada" instead of at the far right, the title is a little smaller, and the gaps above and below are tighter */
+#sec-canada > h3 { font-size: clamp(30px, 4.2vw, 44px) !important; margin-bottom: 12px !important; padding-top: 8px !important; }
+#sec-canada > h3 small { margin-left: 0 !important; align-self: baseline !important; padding-bottom: 0 !important; }
 .fs-region { display: block; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--wine); }
 
 .lead.lead-gone { display: block; }
@@ -8155,16 +8159,29 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
     put(lead, 0);
     items.forEach((e, i) => { put(e, (best.m & (1 << i)) ? 0 : 1); });
     // fill what is left from the short column itself
-    if (!place.filling && place.filledFor !== setSig) {
-      place.filledFor = setSig;
+    // up to three passes: opening one column's content can make the OTHER column the short one, which then gets its
+    // own turn (Hannah, Sun Nov 29, 2026: the second story opened on the right, then the lead's side sat empty)
+    place.fills = place.fills || {};
+    // photos and video rows finish loading after the first split and change the heights, so the evening-out gets
+    // fresh turns once the page has settled
+    if (!place.settle) {
+      place.settle = 1;
+      [2500, 6000, 12000].forEach((ms) => setTimeout(() => { place.fills = {}; place.filledFor = null; place(root.classList.contains('pal-bal')); }, ms));
+    }
+    if (!place.filling && (place.fills[setSig] || 0) < 3) {
+      place.fills[setSig] = (place.fills[setSig] || 0) + 1;
       const shortC = col[0] < col[1] ? 0 : 1, gap = Math.abs(col[0] - col[1]);
       if (gap > 120) {
         const inShort = [lead].concat(items).filter((e) => (e.style.gridColumn === String(shortC + 1)));
         const tries = []; let opened = false;
         inShort.forEach((e) => {
-          const reps = e.querySelector('.ab-reps.cr-fold:not(.cr-open):not([data-user])');
+          const reps = e.querySelector('.ab-reps.cr-fold:not(.cr-open):not([data-user]):not([data-shut])');
           if (reps) tries.push(reps.querySelector(':scope > .cr-more'));
-          if (e.classList.contains('ab-second') && !e.classList.contains('cr-open') && !e.dataset.user) tries.push(e.querySelector(':scope > .cr-full'));
+          if (e.classList.contains('ab-second') && !e.classList.contains('cr-open') && !e.dataset.user && !e.dataset.shut) tries.push(e.querySelector(':scope > .cr-full'));
+          // the lead's "How this developed · full timeline" opens too when the lead's column is the short one (Hannah,
+          // Sun Nov 29, 2026, a photo of her laptop: "There is still a lot of empty space" under the Nvidia story)
+          const tl = e.querySelector('details.cmb-tl:not([open]):not([data-user])');
+          if (tl) tries.push(tl.querySelector(':scope > summary'));
         });
         place.filling = true;
         try {
@@ -8177,6 +8194,24 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
             box.dataset.auto = '1'; opened = true;
             col[shortC] += grow;
             if (Math.abs(col[0] - col[1]) <= 120) break;
+          }
+          // still uneven: close what the page itself opened in the TALL column (never what a reader opened), when that
+          // evens the bottoms (Hannah, Sun Nov 29, 2026: the second story had opened itself on the right and the lead's
+          // side sat empty). What is closed this way stays closed, so the columns don't keep swapping.
+          if (Math.abs(col[0] - col[1]) > 120) {
+            const tallC = col[0] < col[1] ? 1 : 0;
+            const shut = [lead].concat(items).filter((e) => e.style.gridColumn === String(tallC + 1))
+              .flatMap((e) => [e].concat([...e.querySelectorAll('.ab-reps')])).filter((x) => x.dataset.auto === '1');
+            for (const box of shut) {
+              const b = box.classList.contains('ab-reps') ? box.querySelector(':scope > .cr-more') : box.querySelector(':scope > .cr-full');
+              if (!b) continue;
+              const host = b.closest('#autoBreaking > *'), before = tall(host); b.click(); const shrink = before - tall(host);
+              const now = Math.abs(col[0] - col[1]);
+              if (shrink <= 0 || Math.abs(now - shrink) >= now) { b.click(); continue; }
+              delete box.dataset.auto; box.dataset.shut = '1'; opened = true;
+              col[tallC] -= shrink;
+              if (Math.abs(col[0] - col[1]) <= 120) break;
+            }
           }
         } finally { place.filling = false; }
         if (opened) setTimeout(() => place(root.classList.contains('pal-bal')), 30);
@@ -8708,6 +8743,7 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
       d.innerHTML = '<summary>How this developed · full timeline</summary>'; host.appendChild(d); }
     if (dev.parentElement !== d) d.appendChild(dev);
     d.hidden = !$$('.dev-list li', dev).length;
+    if (!d.dataset.watch) { d.dataset.watch = '1'; d.addEventListener('click', (ev) => { if (ev.isTrusted) d.dataset.user = '1'; }); }
   }
 
   // 3–5. Tabbed sections: one heading, the merged sections as tabs, each keeping its own description and links
