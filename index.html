@@ -9321,8 +9321,10 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
   let left = null; // {href, card, at, count}
   // new stories = headline links that weren't on the page when the reader left (not a count of every link, which
   // shifts as photos and video rows redraw; Hannah, Sun Nov 29, 2026: the tab said "1 new" with nothing new)
-  const headSet = () => new Set(heads().map((a) => norm(a.href)));
-  const newSince = (set) => set ? [...headSet()].filter((u) => !set.has(u) && !read[u]).length : 0;
+  // every headline this page has shown since it was opened, so a row that rotates or redraws never counts as new
+  const shown = new Set();
+  const headSet = () => { heads().forEach((a) => shown.add(norm(a.href))); return new Set(shown); };
+  const newSince = (set) => set ? heads().map((a) => norm(a.href)).filter((u, i, all) => all.indexOf(u) === i && !set.has(u) && !read[u]).length : 0;
   document.addEventListener('click', (e) => {
     const a = e.target.closest && e.target.closest('a'); if (!outside(a)) return;
     read[norm(a.href)] = Date.now(); save();
@@ -9442,7 +9444,7 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     }, 8000);
   }
   setTimeout(() => { try { sinceVisit(); } catch (e) {} }, 3000);
-  const run = () => { try { mark(); } catch (e) {} };
+  const run = () => { try { mark(); headSet(); } catch (e) {} };
   run(); setTimeout(run, 2500); setInterval(run, 20000);
 })();
 </script>
