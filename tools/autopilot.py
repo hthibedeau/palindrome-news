@@ -3601,9 +3601,15 @@ def smaller(items, page, now, imgdir):
             continue
         n_arc += 1 if arc else 0
         info = page_info(link)
+        # a picture for every story (Hannah, Sun Nov 29, 2026): the article's share image; if the page couldn't be read
+        # (a slow reply, or a bot wall we never get around), one more try, then the photo the newsroom's own feed carries
+        if not (info or {}).get("img"):
+            INFO_CACHE.pop(link, None)
+            info = page_info(link) or info or {}
+        img = (info or {}).get("img") or w.FEED_IMG.get(link, "")
         used.add(o)
         out.append({"o": o, "region": reg, "arctic": arc, "h": clean(title), "u": link, "t": w.eastern(dt),
-                    "desc": (info.get("desc") or "")[:240], "img": info.get("img", "")})
+                    "desc": ((info or {}).get("desc") or "")[:240], "img": img})
         if len(out) >= 5:
             break
     return out

@@ -173,6 +173,23 @@ def eastern(dt):
     return local.strftime("%a ") + f"{h}:{local.minute:02d} " + ("a.m." if local.hour < 12 else "p.m.")
 
 
+# each feed item's own photo, by link (enclosure, media:content, media:thumbnail or the first <img> in the item), for
+# stories whose article page has no share image or can't be read (Hannah, Sun Nov 29, 2026: "In the smaller newsrooms,
+# there's not a picture for every article")
+FEED_IMG = {}
+_IMG_RX = [r'<media:content[^>]*\burl="([^"]+)"[^>]*(?:type="image|medium="image)', r'<media:content[^>]*(?:type="image|medium="image)[^>]*\burl="([^"]+)"',
+           r'<enclosure[^>]*\burl="([^"]+)"[^>]*type="image', r'<enclosure[^>]*type="image[^>]*\burl="([^"]+)"',
+           r'<media:thumbnail[^>]*\burl="([^"]+)"', r'<img[^>]*\bsrc=["\']([^"\']+)["\']', r'&lt;img[^&]*?\bsrc=(?:&quot;|["\'])([^"\'&]+)']
+
+
+def _feed_img(it):
+    for rx in _IMG_RX:
+        m = re.search(rx, it, re.I | re.S)
+        if m and not re.search(r"pixel|spacer|1x1|gravatar|feedburner|/emoji/", m.group(1), re.I):
+            return html.unescape(m.group(1)).strip()
+    return ""
+
+
 def rss(outlet, url):
     out = []
     x = curl(url)
@@ -187,6 +204,9 @@ def rss(outlet, url):
         dt = to_utc(d.group(1).strip()) if d else None
         if dt and (url in UTC_MISLABELLED or '/arc/outboundfeeds/' in url):  # Arc feeds (CTV, CP24, BNN, Le Soleil) mark UTC as -0400
             dt = to_utc(re.sub(r"\s[+-]\d{4}$", " +0000", d.group(1).strip()))
+        im = _feed_img(it)
+        if im:
+            FEED_IMG[link] = im
         out.append((dt, outlet, title, link))
     return out
 
