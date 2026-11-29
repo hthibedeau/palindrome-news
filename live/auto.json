@@ -1,6 +1,6 @@
 {
- "checked": "2026-11-29T13:33:55.125750+00:00",
- "checkedLabel": "Sun 8:33 a.m.",
+ "checked": "2026-11-29T13:43:54.538770+00:00",
+ "checkedLabel": "Sun 8:43 a.m.",
  "stories": [
   {
    "key": "top",
@@ -44,6 +44,15 @@
  ],
  "wire": [
   [
+   "Sun 8:31 a.m.",
+   "World",
+   "Gunmen kill 11 in ambush on vehicles carrying coal miners in restive southwestern Pakistan",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/asia/gunmen-kill-11-in-ambush-on-vehicles-carrying-coal-miners-in-restive-southwestern-pakistan/article_b2d0ad12-36d6-51c3-9656-6091cdc0205b.html",
+   "2026-11-29T13:31:19+00:00",
+   2
+  ],
+  [
    "Sun 8:30 a.m.",
    "World",
    "The European city 'on the edge of the free world' seals its gates to Russia",
@@ -77,7 +86,7 @@
    "Al Jazeera",
    "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
    "2026-11-29T13:12:25+00:00",
-   1
+   2
   ],
   [
    "Sun 8:11 a.m.",
@@ -86,7 +95,7 @@
    "CTV News",
    "https://www.ctvnews.ca/world/article/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/",
    "2026-11-29T13:11:51+00:00",
-   4
+   5
   ],
   [
    "Sun 8:03 a.m.",
@@ -258,15 +267,6 @@
    "https://www.thestar.com/news/canada/she-s-been-an-ontario-nurse-for-three-years-and-is-already-burned-out-why-so-many-young-nurses-are-quitting/article_9d6ee3c3-2fa2-4828-ab7b-ed44b7fe10df.html",
    "2026-11-29T12:00:00+00:00",
    1
-  ],
-  [
-   "Sun 6:58 a.m.",
-   "World",
-   "2 dead, scores hurt in Bangladesh after ex-premier Sheikh Hasina's announcement to end exile",
-   "Toronto Star",
-   "https://www.thestar.com/news/world/asia/2-dead-scores-hurt-in-bangladesh-after-ex-premier-sheikh-hasina-s-announcement-to-end-exile/article_b425a893-71db-5319-9b33-20b35d8e46a8.html",
-   "2026-11-29T11:58:18+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -322,7 +322,7 @@
    "score": 15,
    "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
    "url": "https://www.thestar.com/news/world/united-states/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance/article_37ab384d-3283-5e94-96c7-a306860e2a24.html",
-   "outlets": 18,
+   "outlets": 16,
    "why": [],
    "theme": ""
   },
@@ -335,14 +335,6 @@
     "National Newswatch #4",
     "CBC News front #6"
    ],
-   "theme": ""
-  },
-  {
-   "score": 12,
-   "title": "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’",
-   "url": "https://www.ctvnews.ca/world/article/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/",
-   "outlets": 10,
-   "why": [],
    "theme": ""
   },
   {
@@ -361,6 +353,14 @@
    "why": [
     "CBC News front #1"
    ],
+   "theme": ""
+  },
+  {
+   "score": 11,
+   "title": "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’",
+   "url": "https://www.ctvnews.ca/world/article/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/",
+   "outlets": 9,
+   "why": [],
    "theme": ""
   },
   {
@@ -767,8 +767,8 @@
      {
       "src": "live/img/auto-cea5874a-a480cf6e8a.jpg",
       "orig": "https://i.cbc.ca/ais/a65cd3e9-fa29-4b9b-9d80-6ca3a6ea3941,1795906217243/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3BResize%3D620",
-      "caption": "At the UCP AGM, Health Minister Adriana LaGrange, left, seemed to suggest a review of abortion in Alberta was underway, though Premier Danielle Smith, right, later moved to clarify those statements. (The Canadian Press) — via CBC News",
-      "alt": "At the UCP AGM, Health Minister Adriana LaGrange, left, seemed to suggest a review of abortion in Alberta was underway, though Premier Danielle Smith, right, la",
+      "caption": "At the UCP AGM, Health Minister Adriana LaGrange, right, seemed to suggest a review of abortion in Alberta was underway, though Premier Danielle Smith, left, later moved to clarify those statements. (The Canadian Press) — via CBC News",
+      "alt": "At the UCP AGM, Health Minister Adriana LaGrange, right, seemed to suggest a review of abortion in Alberta was underway, though Premier Danielle Smith, left, la",
       "outlet": "CBC News",
       "url": "https://www.cbc.ca/news/canada/calgary/danielle-smith-walks-back-health-minister-s-comments-on-abortion-review-9.7440565?cmp=rss"
      },
@@ -863,7 +863,7 @@
        {
         "outlet": "CTV News",
         "src": "The Canadian Press",
-        "byline": "\"Cassidy McMackon\" \"Brittany Ekelund\" \"The Canadian Press\" \"Jennifer Heudes\""
+        "byline": "rte\" \"Hannah Kavanagh\" \"Maria Sarrouh\" \"The Canadian Press\" \"The Canadian Pres"
        },
        {
         "outlet": "CP24",
@@ -940,22 +940,6 @@
     "weight": 30.0,
     "videos": [
      {
-      "net": "CTV News",
-      "url": "https://www.youtube.com/watch?v=zkY1lCruEjs",
-      "title": "Premier's message of unity met with somewhat divided response at UCP AGM",
-      "img": "https://i.ytimg.com/vi/zkY1lCruEjs/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "CTV News",
-      "url": "https://www.youtube.com/watch?v=6KQh868QPtw",
-      "title": "‘Disastrous’: Smith slams Alberta NDP, calls for unity within UCP",
-      "img": "https://i.ytimg.com/vi/6KQh868QPtw/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
       "net": "CBC News",
       "url": "https://www.youtube.com/watch?v=3-gKdQyVlNQ",
       "title": "Danielle Smith says NDP will win next Alberta election if UCP becomes divided",
@@ -964,24 +948,40 @@
       "up": ""
      },
      {
-      "net": "CityNews",
-      "url": "https://www.youtube.com/watch?v=IdgA4mHTaHI",
-      "title": "Danielle Smith makes case for party unity in AGM speech",
-      "img": "https://i.ytimg.com/vi/IdgA4mHTaHI/hqdefault.jpg",
+      "net": "Global News",
+      "url": "https://www.youtube.com/watch?v=FxFW4QatSd0",
+      "title": "Global National: Nov. 28, 2026 | Can Alberta’s Smith unite UCP members after fractious referendum?",
+      "img": "https://i.ytimg.com/vi/FxFW4QatSd0/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "Global News",
+      "url": "https://www.youtube.com/watch?v=GtinCLMl-1A",
+      "title": "Alberta Premier Smith looks to keep UCP party united at 1st general meeting since referendum",
+      "img": "https://i.ytimg.com/vi/GtinCLMl-1A/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CTV News",
+      "url": "https://www.youtube.com/watch?v=zkY1lCruEjs",
+      "title": "Premier's message of unity met with somewhat divided response at UCP AGM",
+      "img": "https://i.ytimg.com/vi/zkY1lCruEjs/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
     ]
    },
    {
-    "key": "auto-8959a4ca",
+    "key": "auto-18a93b03",
     "words": [
      "netanyahu",
      "eisenkot"
     ],
-    "score": 12,
+    "score": 11,
     "outlets": 5,
-    "carriers": 9,
+    "carriers": 8,
     "tag": "Breaking",
     "title": "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’",
     "url": "https://www.ctvnews.ca/world/article/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/",
@@ -990,28 +990,28 @@
     "iso": "2026-11-29T13:11:51+00:00",
     "summary": "Israel’s Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met Sunday morning to discuss forming a unity government, three weeks after Israel’s president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive national elections.",
     "first": {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
-     "t": "Sat 1:02 p.m.",
-     "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
-     "iso": "2026-11-28T18:02:22+00:00"
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12170291/netanyahu-stepping-down/",
+     "t": "Sat 4:34 p.m.",
+     "title": "Netanyahu offers to step down, letting Eisenkot lead Israel first",
+     "iso": "2026-11-28T21:34:09+00:00"
     },
     "newest": "2026-11-29T13:11:51+00:00",
     "photo": {
-     "src": "live/img/auto-8959a4ca-87ee9b6c04.jpg",
+     "src": "live/img/auto-18a93b03-87ee9b6c04.jpg",
      "orig": "https://www.ctvnews.ca/resizer/v2/XQFKRHGMFBHWRDCPBXBBFG6GF4.jpg?smart=true&auth=3d4956e35b21da65da0a877516765bfdcd8d4bc8832c195b6ba39a19f49c91a6&width=1200&height=630",
      "caption": "Israeli Prime Minister Benjamin Netanyahu, and lawmaker Gadi Eisenkot, pose for a group photo after the swearing-in ceremony for Israeli lawmakers at the Knesset, Israel's parliament, in Jerusalem, Tuesday, Nov. 10, 2026. (AP Photo/Ohad Zwigenberg). — via CTV News",
      "alt": "Israeli Prime Minister Benjamin Netanyahu, and lawmaker Gadi Eisenkot, pose for a group photo after the swearing-in ceremony for Israeli lawmakers at the Knesse",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/world/article/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/",
-     "since": "2026-11-29T13:20:56.207941+00:00"
+     "since": "2026-11-29T13:45:54.677012+00:00"
     },
     "photo_seen": [
      "https://www.ctvnews.ca/resizer/v2/XQFKRHGMFBHWRDCPBXBBFG6GF4.jpg?smart=true&auth=3d4956e35b21da65da0a877516765bfdcd8d4bc8832c195b6ba39a19f49c91a6&width=1200&height=630"
     ],
     "photos": [
      {
-      "src": "live/img/auto-8959a4ca-87ee9b6c04.jpg",
+      "src": "live/img/auto-18a93b03-87ee9b6c04.jpg",
       "orig": "https://www.ctvnews.ca/resizer/v2/XQFKRHGMFBHWRDCPBXBBFG6GF4.jpg?smart=true&auth=3d4956e35b21da65da0a877516765bfdcd8d4bc8832c195b6ba39a19f49c91a6&width=1200&height=630",
       "caption": "Israeli Prime Minister Benjamin Netanyahu, and lawmaker Gadi Eisenkot, pose for a group photo after the swearing-in ceremony for Israeli lawmakers at the Knesset, Israel's parliament, in Jerusalem, Tuesday, Nov. 10, 2026. (AP Photo/Ohad Zwigenberg). — via CTV News",
       "alt": "Israeli Prime Minister Benjamin Netanyahu, and lawmaker Gadi Eisenkot, pose for a group photo after the swearing-in ceremony for Israeli lawmakers at the Knesse",
@@ -1019,7 +1019,7 @@
       "url": "https://www.ctvnews.ca/world/article/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/"
      },
      {
-      "src": "live/img/auto-8959a4ca-4691d1cba8.jpg",
+      "src": "live/img/auto-18a93b03-4691d1cba8.jpg",
       "orig": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261129-israel-nd-268e93.jpg",
       "caption": "From: Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock. — via NBC News",
       "alt": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
@@ -1027,7 +1027,15 @@
       "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753"
      },
      {
-      "src": "live/img/auto-8959a4ca-a9dc48a1bc.jpg",
+      "src": "live/img/auto-18a93b03-b2a63f9681.jpg",
+      "orig": "https://www.middleeasteye.net/sites/default/files/images-story/Former%20military%20chief%20and%20Yashar%20party%20leader%20Gadi%20Eisenkot%20speaks%20at%20the%20Knesset%20in%20Jerusalem%2C%2023%20November%202026%20%28Ronen%20Zvulun%20Reuters%29.jpg",
+      "caption": "From: Netanyahu and Eisenkot hold talks on unity government as both keep Arab parties out. — via Middle East Eye",
+      "alt": "Netanyahu and Eisenkot hold talks on unity government as both keep Arab parties out",
+      "outlet": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/netanyahu-eisenkot-hold-talks-unity-government-both-keep-arab-parties-out"
+     },
+     {
+      "src": "live/img/auto-18a93b03-a9dc48a1bc.jpg",
       "orig": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/c2/7c2cfb54-346d-5fd6-bb40-e38cd48f17d7/6b0bffd542b4d.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
       "caption": "From: Israel's Netanyahu and Eisenkot met to discuss forming \"national unity government\". — via Toronto Star",
       "alt": "Israel's Netanyahu and Eisenkot met to discuss forming \"national unity government\"",
@@ -1070,20 +1078,20 @@
       "desc": "On Saturday, Benjamin Netanyahu said he would be willing to let his rival Gadi Eisenkot serve as prime minister first as part of a rotating arrangement that would see him temporarily relegated from power."
      },
      {
+      "t": "Sun 6:20 a.m.",
+      "iso": "2026-11-29T11:20:55+00:00",
+      "outlet": "Middle East Eye",
+      "title": "Netanyahu and Eisenkot hold talks on unity government as both keep Arab parties out",
+      "url": "https://www.middleeasteye.net/news/netanyahu-eisenkot-hold-talks-unity-government-both-keep-arab-parties-out",
+      "desc": "Netanyahu offers rival Eisenkot first shot as prime minister who faces pressure from his own bloc"
+     },
+     {
       "t": "Sun 5:32 a.m.",
       "iso": "2026-11-29T10:32:56+00:00",
       "outlet": "Toronto Star",
       "title": "Israel's Netanyahu and Eisenkot met to discuss forming \"national unity government\"",
       "url": "https://www.thestar.com/news/world/middle-east/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government/article_b7f4cd42-2065-5974-a083-0c0498e75774.html",
       "desc": "JERUSALEM (AP) — Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met Sunday morning to discuss forming a unity government, three weeks after Israel's president tasked Eisenkot with"
-     },
-     {
-      "t": "Sun 5:32 a.m.",
-      "iso": "2026-11-29T10:32:56+00:00",
-      "outlet": "The Canadian Press (via Winnipeg Free Press)",
-      "title": "Israel’s Netanyahu and Eisenkot met to discuss forming “national unity government”",
-      "url": "https://www.winnipegfreepress.com/world/2026/11/29/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-      "desc": ""
      },
      {
       "t": "Sun 5:32 a.m.",
@@ -1100,14 +1108,6 @@
       "title": "Netanyahu offers to step down, letting Eisenkot lead Israel first",
       "url": "https://globalnews.ca/news/12170291/netanyahu-stepping-down/",
       "desc": "In an announcement made on social media Saturday, Netanyahu said he believes he should be the first to lead but that “unity is the need of the hour.”"
-     },
-     {
-      "t": "Sat 1:02 p.m.",
-      "iso": "2026-11-28T18:02:22+00:00",
-      "outlet": "Euronews",
-      "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
-      "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
-      "desc": ""
      }
     ],
     "sources": [
@@ -1126,11 +1126,6 @@
         "byline": "\"Giovanna Dell'orto And Sam Metz The Associated Press\" \"Giovanna Dell'ort"
        },
        {
-        "outlet": "The Canadian Press (via Winnipeg Free Press)",
-        "src": "The Associated Press",
-        "byline": ": \"Giovanna Dell'orto And Sam Metz, The Associated Press\"\n\t\t\t} [{\"@type\":\"Pe"
-       },
-       {
         "outlet": "CityNews",
         "src": "The Associated Press",
         "byline": "] \"Giovanna Dell'orto And Sam Metz, The Associated Press,\" News Staff \n\t\t\tBy"
@@ -1138,7 +1133,7 @@
        {
         "outlet": "CTV News",
         "src": "The Canadian Press",
-        "byline": "\"Cassidy McMackon\" \"Brittany Ekelund\" \"The Canadian Press\" \"Jennifer Heudes\""
+        "byline": "rte\" \"Hannah Kavanagh\" \"Maria Sarrouh\" \"The Canadian Press\" \"The Canadian Pres"
        },
        {
         "outlet": "CP24",
@@ -1147,10 +1142,6 @@
        }
       ],
       "copies": [
-       {
-        "outlet": "The Canadian Press (via Winnipeg Free Press)",
-        "url": "https://www.winnipegfreepress.com/world/2026/11/29/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
-       },
        {
         "outlet": "CityNews",
         "url": "https://toronto.citynews.ca/2026/11/29/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government/"
@@ -1200,6 +1191,23 @@
       "copies": []
      },
      {
+      "t": "Sun 6:20 a.m.",
+      "primary": false,
+      "outlet": "Middle East Eye",
+      "title": "Netanyahu and Eisenkot hold talks on unity government as both keep Arab parties out",
+      "url": "https://www.middleeasteye.net/news/netanyahu-eisenkot-hold-talks-unity-government-both-keep-arab-parties-out",
+      "desc": "Netanyahu offers rival Eisenkot first shot as prime minister who faces pressure from his own bloc",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Middle East Eye",
+        "src": "Middle East Eye",
+        "byline": "{ \"@type\": \"Person\", \"@id\": \"Middle East Eye\", \"name\": \"MEE staff\", } \"MEE staff\" https://www.facebook.com/middleeasteye"
+       }
+      ],
+      "copies": []
+     },
+     {
       "t": "Sat 4:34 p.m.",
       "primary": false,
       "outlet": "Global News",
@@ -1212,23 +1220,6 @@
         "outlet": "Global News",
         "src": "Corus",
         "byline": "{\"@type\":\"Person\",\"name\":\"Rachel Morgan\",} Name James E! Anonymous f*CK ISRAEL! Greedy Zi0-N@zi Ped0-banker Zionism is S"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 1:02 p.m.",
-      "primary": false,
-      "outlet": "Euronews",
-      "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
-      "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
-      "desc": "",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Euronews",
-        "src": "Euronews",
-        "byline": ""
        }
       ],
       "copies": []
@@ -1251,7 +1242,7 @@
     "outled_ca": 2,
     "judgment": "national",
     "judgment_why": "National: affects many people; carried across the country (national desks).",
-    "weight": 40.5
+    "weight": 39.0
    },
    {
     "key": "auto-da6b22ef",
@@ -1285,10 +1276,11 @@
      "alt": "EPA says no rise in lead found in Iowa drinking water after Army stockpile blast",
      "outlet": "Fox News",
      "url": "https://www.foxnews.com/us/epa-releases-latest-test-results-after-iowa-detonation-says-no-rise-lead-levels-water",
-     "since": "2026-11-29T13:11:01.327083+00:00"
+     "since": "2026-11-29T13:45:59.223472+00:00"
     },
     "photo_seen": [
-     "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/workers-soil-samples-middletown-iowa.jpg"
+     "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/workers-soil-samples-middletown-iowa.jpg",
+     "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/27/9c33dfc2-8f5a-4d22-93d7-8f4709477239/thumbnail/1200x630/e6fb08d5035b6126780688da658a21f2/ap26329781838480.jpg"
     ],
     "photos": [
      {
@@ -1486,8 +1478,8 @@
     "url": "https://www.ctvnews.ca/world/article/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/",
     "rank": 2,
     "live": "",
-    "weight": 40.5,
-    "score": 12,
+    "weight": 39.0,
+    "score": 11,
     "independent": 5,
     "most_read": 5,
     "canada": "none",
@@ -1499,7 +1491,7 @@
      "NBC News"
     ],
     "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 9,
+    "carriers": 8,
     "judgment": "national",
     "why_judged": "National: affects many people; carried across the country (national desks)."
    },
@@ -1525,43 +1517,20 @@
     "why_judged": "National: affects many people; carried across the country (national desks)."
    },
    {
-    "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-    "url": "https://www.timescolonist.com/the-mix/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85-13071549",
-    "rank": 4,
-    "live": "",
-    "weight": 31.5,
-    "score": 15,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "general",
-    "theme": "",
-    "top": false,
-    "fronts": 4,
-    "fronts_who": [
-     "NBC News",
-     "CBS News",
-     "ABC News",
-     "NPR"
-    ],
-    "rule": "From abroad, tied to Canada",
-    "carriers": 11,
-    "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (7 cities)."
-   },
-   {
     "title": "Youth left with serious injuries after shooting in Scarborough: Police",
     "url": "https://www.ctvnews.ca/toronto/article/youth-left-with-serious-injuries-after-shooting-in-scarborough-police/",
-    "rank": 5,
+    "rank": 4,
     "live": "",
-    "weight": 21.0,
+    "weight": 13.0,
     "score": 7,
     "independent": 3,
-    "most_read": 9,
+    "most_read": 0,
     "canada": "canadian",
     "theme": "",
     "top": false,
-    "fronts": 1,
+    "fronts": 2,
     "fronts_who": [
+     "Toronto Star",
      "CP24"
     ],
     "rule": "Canadian, older",
@@ -1570,9 +1539,9 @@
     "why_judged": "Local: a single incident touching a few people; carried only by Toronto desks."
    },
    {
-    "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
-    "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
-    "rank": 6,
+    "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
+    "rank": 5,
     "live": "",
     "weight": 16.5,
     "score": 8,
@@ -1593,7 +1562,7 @@
    {
     "title": "UPDATE: Santa Claus Parade Postponed to Next Sunday",
     "url": "https://vocm.com/2026/11/29/no-word-yet-on-santa-claus-parade/",
-    "rank": 7,
+    "rank": 6,
     "live": "",
     "weight": 16.0,
     "score": 10,
@@ -1625,6 +1594,11 @@
     "title": "Parents of soldier killed in Wainwright fire say no peace without more answers",
     "score": 17,
     "why": "not built: only 1 independent report(s) (8 sites)"
+   },
+   {
+    "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
+    "score": 15,
+    "why": "not built: only 2 independent report(s) (10 sites)"
    },
    {
     "title": "AI can aggravate medical bias against women, domestic violence, MPs told",
@@ -1661,293 +1635,6 @@
   "top_n": 3,
   "more": [
    {
-    "key": "auto-8277b823",
-    "words": [
-     "beach",
-     "girls",
-     "boys",
-     "love"
-    ],
-    "score": 15,
-    "outlets": 3,
-    "carriers": 11,
-    "tag": "Developing",
-    "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-    "url": "https://www.timescolonist.com/the-mix/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85-13071549",
-    "outlet": "Times Colonist",
-    "t": "Sun 3:16 a.m.",
-    "iso": "2026-11-29T08:16:19+00:00",
-    "summary": "Mike Love , a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died. He was 85.",
-    "first": {
-     "outlet": "NBC News",
-     "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
-     "t": "Sat 11:36 p.m.",
-     "title": "Mike Love, Beach Boys co-founder, dies at 85",
-     "iso": "2026-11-29T04:36:23+00:00"
-    },
-    "newest": "2026-11-29T08:16:19+00:00",
-    "photo": {
-     "src": "live/img/auto-8277b823-7e5dd8c484.jpg",
-     "orig": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/235d67dd7e421e69e488f45052c8e8a42e2272270fb8e8ceb0332978a5f8c14c.jpg;w=1200;h=800;mode=crop",
-     "caption": "From: Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85. — via Times Colonist",
-     "alt": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-     "outlet": "Times Colonist",
-     "url": "https://www.timescolonist.com/the-mix/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85-13071549",
-     "since": "2026-11-29T13:36:57.016594+00:00"
-    },
-    "photo_seen": [
-     "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/235d67dd7e421e69e488f45052c8e8a42e2272270fb8e8ceb0332978a5f8c14c.jpg;w=1200;h=800;mode=crop"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-8277b823-7e5dd8c484.jpg",
-      "orig": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/235d67dd7e421e69e488f45052c8e8a42e2272270fb8e8ceb0332978a5f8c14c.jpg;w=1200;h=800;mode=crop",
-      "caption": "From: Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85. — via Times Colonist",
-      "alt": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-      "outlet": "Times Colonist",
-      "url": "https://www.timescolonist.com/the-mix/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85-13071549"
-     }
-    ],
-    "independent": 3,
-    "reports": [
-     {
-      "t": "Sun 3:16 a.m.",
-      "iso": "2026-11-29T08:16:19+00:00",
-      "outlet": "Times Colonist",
-      "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-      "url": "https://www.timescolonist.com/the-mix/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85-13071549",
-      "desc": "Mike Love , a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died. He was 85."
-     },
-     {
-      "t": "Sun 3:10 a.m.",
-      "iso": "2026-11-29T08:10:55+00:00",
-      "outlet": "Euronews",
-      "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
-      "url": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
-      "desc": ""
-     },
-     {
-      "t": "Sun 1:14 a.m.",
-      "iso": "2026-11-29T06:14:51+00:00",
-      "outlet": "CityNews Winnipeg",
-      "title": "Mike Love, Beach Boys co-founder who sang lead on ‘California Girls’ and other hits, dies at 85",
-      "url": "https://winnipeg.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/",
-      "desc": ""
-     },
-     {
-      "t": "Sun 1:14 a.m.",
-      "iso": "2026-11-29T06:14:51+00:00",
-      "outlet": "CityNews Vancouver",
-      "title": "Mike Love, Beach Boys co-founder who sang lead on ‘California Girls’ and other hits, dies at 85",
-      "url": "https://vancouver.citynews.ca/2026/11/28/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/",
-      "desc": ""
-     },
-     {
-      "t": "Sun 1:14 a.m.",
-      "iso": "2026-11-29T06:14:51+00:00",
-      "outlet": "CityNews Ottawa",
-      "title": "Mike Love, Beach Boys co-founder who sang lead on ‘California Girls’ and other hits, dies at 85",
-      "url": "https://ottawa.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/",
-      "desc": ""
-     },
-     {
-      "t": "Sun 1:14 a.m.",
-      "iso": "2026-11-29T06:14:51+00:00",
-      "outlet": "CityNews Montreal",
-      "title": "Mike Love, Beach Boys co-founder who sang lead on ‘California Girls’ and other hits, dies at 85",
-      "url": "https://montreal.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/",
-      "desc": ""
-     },
-     {
-      "t": "Sun 1:14 a.m.",
-      "iso": "2026-11-29T06:14:51+00:00",
-      "outlet": "CityNews Edmonton",
-      "title": "Mike Love, Beach Boys co-founder who sang lead on ‘California Girls’ and other hits, dies at 85",
-      "url": "https://edmonton.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/",
-      "desc": ""
-     },
-     {
-      "t": "Sun 1:14 a.m.",
-      "iso": "2026-11-29T06:14:51+00:00",
-      "outlet": "CityNews Calgary",
-      "title": "Mike Love, Beach Boys co-founder who sang lead on ‘California Girls’ and other hits, dies at 85",
-      "url": "https://calgary.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/",
-      "desc": ""
-     },
-     {
-      "t": "Sun 1:14 a.m.",
-      "iso": "2026-11-29T06:14:51+00:00",
-      "outlet": "CityNews",
-      "title": "Mike Love, Beach Boys co-founder who sang lead on ‘California Girls’ and other hits, dies at 85",
-      "url": "https://toronto.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/",
-      "desc": ""
-     },
-     {
-      "t": "Sun 12:23 a.m.",
-      "iso": "2026-11-29T05:23:29+00:00",
-      "outlet": "CBS News",
-      "title": "Mike Love, co-founder of the Beach Boys, dies at 85",
-      "url": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
-      "desc": ""
-     },
-     {
-      "t": "Sat 11:36 p.m.",
-      "iso": "2026-11-29T04:36:23+00:00",
-      "outlet": "NBC News",
-      "title": "Mike Love, Beach Boys co-founder, dies at 85",
-      "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
-      "desc": ""
-     }
-    ],
-    "sources": [
-     {
-      "t": "Sun 1:14 a.m.",
-      "primary": false,
-      "outlet": "CityNews Winnipeg",
-      "title": "Mike Love, Beach Boys co-founder who sang lead on ‘California Girls’ and other hits, dies at 85",
-      "url": "https://winnipeg.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/",
-      "desc": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls” and was the group’s longtime frontman on stage, has died. He was 85.",
-      "wire": "The Associated Press",
-      "by": [
-       {
-        "outlet": "CityNews Winnipeg",
-        "src": "The Associated Press",
-        "byline": "[] \"Hillel Italie, The Associated Press,\" News Staff \n\t\t\tBy"
-       },
-       {
-        "outlet": "CityNews Vancouver",
-        "src": "The Associated Press",
-        "byline": "[] \"Hillel Italie, The Associated Press,\" News Staff \n\t\t\tBy"
-       },
-       {
-        "outlet": "CityNews Ottawa",
-        "src": "The Associated Press",
-        "byline": "[] \"Hillel Italie, The Associated Press,\" News Staff \n\t\t\tBy"
-       },
-       {
-        "outlet": "CityNews Montreal",
-        "src": "The Associated Press",
-        "byline": "[] \"Hillel Italie, The Associated Press,\" News Staff \n\t\t\tBy"
-       },
-       {
-        "outlet": "CityNews Edmonton",
-        "src": "The Associated Press",
-        "byline": "[] \"Hillel Italie, The Associated Press,\" News Staff \n\t\t\tBy"
-       },
-       {
-        "outlet": "CityNews Calgary",
-        "src": "The Associated Press",
-        "byline": "[] \"Hillel Italie, The Associated Press,\" News Staff \n\t\t\tBy"
-       },
-       {
-        "outlet": "CityNews",
-        "src": "The Associated Press",
-        "byline": ""
-       },
-       {
-        "outlet": "Times Colonist",
-        "src": "The Associated Press",
-        "byline": "\"Hillel Italie, The Associated Press\" \r\n             \r\nH"
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CityNews Vancouver",
-        "url": "https://vancouver.citynews.ca/2026/11/28/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/"
-       },
-       {
-        "outlet": "CityNews Ottawa",
-        "url": "https://ottawa.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/"
-       },
-       {
-        "outlet": "CityNews Montreal",
-        "url": "https://montreal.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/"
-       },
-       {
-        "outlet": "CityNews Edmonton",
-        "url": "https://edmonton.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/"
-       },
-       {
-        "outlet": "CityNews Calgary",
-        "url": "https://calgary.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/"
-       },
-       {
-        "outlet": "CityNews",
-        "url": "https://toronto.citynews.ca/2026/11/29/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85/"
-       },
-       {
-        "outlet": "Times Colonist",
-        "url": "https://www.timescolonist.com/the-mix/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85-13071549"
-       }
-      ]
-     },
-     {
-      "t": "Sun 3:10 a.m.",
-      "primary": false,
-      "outlet": "Euronews",
-      "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
-      "url": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
-      "desc": "",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Euronews",
-        "src": "Euronews",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 11:36 p.m.",
-      "primary": false,
-      "outlet": "NBC News",
-      "title": "Mike Love, Beach Boys co-founder, dies at 85",
-      "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
-      "desc": "Love joined cousins Brian, Dennis, and Carl Wilson, neighbor David Marks, and high school friend Alan Jardine to form the group in Los Angeles’ South Bay in 1961.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "NBC News",
-        "src": "NBC News",
-        "byline": "own staff: Reporter"
-       },
-       {
-        "outlet": "CBS News",
-        "src": "CBS News",
-        "byline": " Jesse Grant "
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CBS News",
-        "url": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/"
-       }
-      ]
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "canada": "general",
-    "canus": false,
-    "incoherent": false,
-    "popular": 0,
-    "us_election": false,
-    "fronts": 4,
-    "fronts_ca": 0,
-    "fronts_who": [
-     "NBC News",
-     "CBS News",
-     "ABC News",
-     "NPR"
-    ],
-    "outled_ca": 2,
-    "judgment": "national",
-    "judgment_why": "National: affects some people; carried across the country (7 cities).",
-    "weight": 31.5
-   },
-   {
     "key": "auto-20ad5f22",
     "words": [
      "scarborough"
@@ -1977,7 +1664,7 @@
      "alt": "Police at the scene of an overnight shooting in the area of Kingston Road & Galloway Road . (Source: Jacob Estrin)",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/toronto/article/youth-left-with-serious-injuries-after-shooting-in-scarborough-police/",
-     "since": "2026-11-29T13:37:26.241415+00:00"
+     "since": "2026-11-29T13:45:59.503827+00:00"
     },
     "photo_seen": [
      "https://www.ctvnews.ca/resizer/v2/SS6ZUC2VONGM5MQIEH72KHTMWU.jpeg?smart=true&auth=e70ea2b102ac31b9077933506acf12d4e23a548eec29672223c6461d8c4eb7f9&width=1200&height=630"
@@ -2096,16 +1783,17 @@
     "canada": "canadian",
     "canus": false,
     "incoherent": false,
-    "popular": 9,
+    "popular": 0,
     "us_election": false,
-    "fronts": 1,
-    "fronts_ca": 1,
+    "fronts": 2,
+    "fronts_ca": 2,
     "fronts_who": [
+     "Toronto Star",
      "CP24"
     ],
     "judgment": "local",
     "judgment_why": "Local: a single incident touching a few people; carried only by Toronto desks.",
-    "weight": 21.0
+    "weight": 13.0
    }
   ],
   "passed_over": [
@@ -2114,8 +1802,8 @@
     "url": "https://vocm.com/2026/11/29/no-word-yet-on-santa-claus-parade/"
    },
    {
-    "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
-    "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks"
+    "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541"
    }
   ]
  },
@@ -2124,7 +1812,7 @@
    "id": "-tnjkyafcEA",
    "r": "ca",
    "o": "Global News",
-   "t": "Tensions flaring up between Quebec, Manitoba premiers over Bill 21 ruling",
+   "t": "Kinew, Plamondon clash over Bill 21 ruling",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=-tnjkyafcEA",
@@ -2180,7 +1868,7 @@
    "id": "NWNXjvkY6XY",
    "r": "ca",
    "o": "APTN News",
-   "t": "Slow Burn: How ancestral knowledge can help mitigate wildfire disasters | APTN Investigates",
+   "t": "Slow Burn: How cultural fire practices can end wildfire catastrophes | APTN Investigates",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=NWNXjvkY6XY",
@@ -2285,6 +1973,34 @@
    "img": "https://i.ytimg.com/vi/X2cxX614be4/hqdefault.jpg",
    "up": "2026-11-28",
    "added": "2026-11-29T13:18:11.297644+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "CLSc0RtgUfo",
+   "r": "ca",
+   "o": "CP24",
+   "t": "Toronto’s annual Cavalcade of Lights begins | CTV News Toronto at Six for Nov. 28, 2026",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=CLSc0RtgUfo",
+   "img": "https://i.ytimg.com/vi/CLSc0RtgUfo/hqdefault.jpg",
+   "up": "2026-11-28",
+   "added": "2026-11-29T13:43:54.538770+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "OCHp2LN6wZw",
+   "r": "ca",
+   "o": "CP24",
+   "t": "Toronto’s Cavalcade of Lights kicks off at Nathan Phillips Square",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=OCHp2LN6wZw",
+   "img": "https://i.ytimg.com/vi/OCHp2LN6wZw/hqdefault.jpg",
+   "up": "2026-11-28",
+   "added": "2026-11-29T13:43:54.538770+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2600,7 +2316,7 @@
    "id": "Bk1_7z20vnA",
    "r": "world",
    "o": "Sky News",
-   "t": "AI broke maths. What's next?",
+   "t": "AI is solving math’s hardest problems. This could be just the start",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=Bk1_7z20vnA",
@@ -2656,7 +2372,7 @@
    "id": "xLELZlGP5xo",
    "r": "world",
    "o": "Al Jazeera",
-   "t": "Reconstruction: How America rewrote the end of slavery | Nikole Hannah-Jones | Deja Vu",
+   "t": "How did America go from abolishing slavery to Jim Crow? | Nikole Hannah-Jones | Deja Vu",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=xLELZlGP5xo",
@@ -2670,7 +2386,7 @@
    "id": "zHBq-qkUBGc",
    "r": "world",
    "o": "DW News",
-   "t": "Why everyone wants to do business with India | The Dip Podcast",
+   "t": "US-India trade talks – why tariffs are coming now | The Dip Podcast",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=zHBq-qkUBGc",
@@ -2795,6 +2511,19 @@
    "auto": true
   },
   {
+   "inst": "C.D. Howe Institute",
+   "place": "Toronto",
+   "kind": "Publication",
+   "by": "",
+   "date": "Nov. 27, 2026",
+   "d": "2026-11-27",
+   "pic": "chart",
+   "u": "https://cdhowe.org/publication/ontario-is-taking-its-financial-sector-for-granted/",
+   "t": "Ontario is Taking its Financial Sector for Granted",
+   "g": "From: Harvey Naglie To: Economy watchers Date: November 27, 2026 Re: Ontario is Taking its Financial Sector for Granted Ontario’s Fall Economic Statement exposes a gap in the province’s growth strategy. It asks financial services to mobilize capital, grow businesses and keep investment and head offices in Ontario. In…",
+   "auto": true
+  },
+  {
    "inst": "Macdonald-Laurier Institute",
    "place": "Ottawa",
    "kind": "Publication",
@@ -2831,6 +2560,19 @@
    "u": "https://www.policyalternatives.ca/news-research/what-major-projects-should-canada-say-yes-to/",
    "t": "What major projects should Canada say “yes” to?",
    "g": "Shift Storm newsletter—CCPA’s monthly newsletter which focuses on the intersection of work and climate change. October 2026 edition. The post What major projects should Canada say “yes” to? appeared first on CCPA .",
+   "auto": true
+  },
+  {
+   "inst": "C.D. Howe Institute",
+   "place": "Toronto",
+   "kind": "Publication",
+   "by": "",
+   "date": "Nov. 26, 2026",
+   "d": "2026-11-26",
+   "pic": "chart",
+   "u": "https://cdhowe.org/publication/spacs-the-backdoor-ipo-are-making-a-comeback-but-should-they/",
+   "t": "SPACs, the Backdoor IPO, Are Making a Comeback. But Should They?",
+   "g": "Published in The Globe and Mail By J. Ari Pandes Just when we thought the obituary had been written on special purpose acquisition companies, or SPACs, the numbers show they are clearly alive and well in the U.S. In 2025, the U.S. saw 144 of these companies – which have no operations and raise money […] The post…",
    "auto": true
   },
   {
@@ -2922,32 +2664,6 @@
    "u": "https://www.heritage.org/progressivism/commentary/the-common-thread-among-congressional-immigrants-thats-shaping-politics",
    "t": "The Common Thread Among Congressional Immigrants That’s Shaping Politics",
    "g": "Whatever one thinks of the midterms, we know this: we’re about to get a lot more anti-Westernism, socialism, and Islamism thanks in part to several young, immigrant socialists who have run for office . Among them are Ethiopian-born Melat Kiros, who just won a seat in Congress for Colorado; Ugandan-born Zohran Mamdani,…",
-   "auto": true
-  },
-  {
-   "inst": "Heritage Foundation",
-   "place": "Washington",
-   "kind": "Publication",
-   "by": "",
-   "date": "Nov. 24, 2026",
-   "d": "2026-11-24",
-   "pic": "chart",
-   "u": "https://www.heritage.org/education/commentary/aft-boss-randi-weingartens-sleazy-book-scam-keeps-growing-and-teachers-paid-it",
-   "t": "AFT Boss Randi Weingarten’s Sleazy Book Scam Keeps Growing—and Teachers Paid for It All",
-   "g": "Becoming a teacher is no way to get rich, but becoming the head of a teachers union? That’s a different story. Take Randi Weingarten, president of the American Federation of Teachers , who received $546,158 in total compensation last year, according to the union’s latest financial disclosure. That’s over seven times…",
-   "auto": true
-  },
-  {
-   "inst": "Peterson Institute",
-   "place": "Washington",
-   "kind": "Publication",
-   "by": "",
-   "date": "Nov. 24, 2026",
-   "d": "2026-11-24",
-   "pic": "chart",
-   "u": "https://www.piie.com/blogs/realtime-economics/2026/policy-driven-trade-imbalances-case-sovereign-wealth-funds",
-   "t": "Policy driven trade imbalances: The case of sovereign wealth funds",
-   "g": "Our recent working paper is the latest in a series of papers demonstrating the important role official policies play in driving global trade imbalances. The core results are that each $1 increase in a country's fiscal balance raises its trade balance $0.30 and each $1 purchase of official foreign assets raises the…",
    "auto": true
   }
  ],
@@ -3077,9 +2793,9 @@
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "Alberta Premier Danielle Smith’s call for unity was met with resistance at her party’s annual convention in Calgary this weekend, even as federalists secured a decisive victory in the United Conservative Party’s board elections, The Canadian Press reports.",
    "Toronto police are investigating an overnight shooting in Scarborough, The Canadian Press reports.",
-   "Mike Love , a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died, The Associated Press reports.",
    "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’, The Canadian Press reports.",
    "Macy’s Thanksgiving Day Parade brings out crowds after being postponed, CBS News reports.",
+   "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks, The Associated Press reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -3098,38 +2814,6 @@
    "href": "https://www.pm.gc.ca/en/news/statements/2026/11/28/statement-prime-minister-carney-holodomor-memorial-day",
    "report": false,
    "iso": "2026-11-28T14:00:00+00:00",
-   "auto": true
-  },
-  {
-   "cat": "intl",
-   "media": "none",
-   "initials": "UN",
-   "name": "United Nations",
-   "role": "UN News",
-   "date": "Nov 28",
-   "platform": "Official statement",
-   "handle": "news.un.org",
-   "hed": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-   "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the…",
-   "href": "https://news.un.org/feed/view/en/story/2026/11/1168895",
-   "report": false,
-   "iso": "2026-11-28T12:00:00+00:00",
-   "auto": true
-  },
-  {
-   "cat": "intl",
-   "media": "none",
-   "initials": "UN",
-   "name": "United Nations",
-   "role": "UN News",
-   "date": "Nov 28",
-   "platform": "Official statement",
-   "handle": "news.un.org",
-   "hed": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-   "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
-   "href": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-   "report": false,
-   "iso": "2026-11-28T12:00:00+00:00",
    "auto": true
   },
   {
@@ -3211,11 +2895,42 @@
    "report": false,
    "iso": "2026-11-27T19:00:00+00:00",
    "auto": true
+  },
+  {
+   "cat": "premier",
+   "media": "none",
+   "initials": "BC",
+   "name": "Government of B.C.",
+   "role": "Provincial government news",
+   "date": "Nov 27",
+   "platform": "Official statement",
+   "handle": "news.gov.bc.ca",
+   "hed": "Increasing electricity capacity to boost natural-gas growth in South Peace region",
+   "summary": "Infrastructure upgrades will set stage for as much as $3 billion in industrial investment",
+   "href": "https://news.gov.bc.ca/releases/2026EMPR0057-001149",
+   "report": false,
+   "iso": "2026-11-27T16:45:00+00:00",
+   "auto": true
+  },
+  {
+   "cat": "premier",
+   "media": "none",
+   "initials": "BC",
+   "name": "Government of B.C.",
+   "role": "Provincial government news",
+   "date": "Nov 27",
+   "platform": "Official statement",
+   "handle": "news.gov.bc.ca",
+   "hed": "Attorney general’s statement on Supreme Court of Canada decision in English Montreal School Board case",
+   "summary": "Caroline Elliott, Attorney General, has released the following statement about the Supreme Court of Canada decision in the English Montreal School Board, et al. v. AG QC case:",
+   "href": "https://news.gov.bc.ca/releases/2026AG0069-001150",
+   "report": false,
+   "iso": "2026-11-27T16:30:00+00:00",
+   "auto": true
   }
  ],
  "mostread": {
   "sites": [
-   "Toronto Star",
    "Winnipeg Free Press",
    "Global News",
    "Nunatsiaq News",
@@ -3224,17 +2939,6 @@
    "Edmonton Journal"
   ],
   "list": [
-   {
-    "h": "Dad killed in fatal TTC bus stabbing was Toronto construction worker — ‘Our beloved Jordan’",
-    "u": "https://www.thestar.com/news/gta/dad-killed-in-fatal-ttc-bus-stabbing-was-toronto-construction-worker-our-beloved-jordan/article_8b28274e-10d7-4c11-99e5-49badb486f45.html",
-    "o": [
-     [
-      "Toronto Star",
-      1,
-      "https://www.thestar.com/news/gta/dad-killed-in-fatal-ttc-bus-stabbing-was-toronto-construction-worker-our-beloved-jordan/article_8b28274e-10d7-4c11-99e5-49badb486f45.html"
-     ]
-    ]
-   },
    {
     "h": "Defence lets Jets top line shine",
     "u": "https://www.winnipegfreepress.com/breakingnews/2026/11/27/defence-lets-jets-top-line-shine",
@@ -3302,17 +3006,6 @@
     ]
    },
    {
-    "h": "Mike Wilner: Jazz Chisholm Jr. brings baggage to the Blue Jays, and a style that Toronto fans have always loved",
-    "u": "https://www.thestar.com/sports/blue-jays/jazz-chisholm-jr-brings-baggage-to-the-blue-jays-and-a-style-that-toronto-fans-have-always-loved/article_b36e5340-e65e-4334-9b96-231920fd565d.html",
-    "o": [
-     [
-      "Toronto Star",
-      2,
-      "https://www.thestar.com/sports/blue-jays/jazz-chisholm-jr-brings-baggage-to-the-blue-jays-and-a-style-that-toronto-fans-have-always-loved/article_b36e5340-e65e-4334-9b96-231920fd565d.html"
-     ]
-    ]
-   },
-   {
     "h": "Jets frustrated by Hellebuyck in loss to Devils",
     "u": "https://www.winnipegfreepress.com/breakingnews/2026/11/28/jets-frustrated-by-hellebuyck-in-loss-to-devils",
     "o": [
@@ -3331,6 +3024,28 @@
       "Global News",
       2,
       "https://globalnews.ca/news/12170091/toyota-honda-ford-recall/"
+     ]
+    ]
+   },
+   {
+    "h": "‘There’s probably 10,000 reasons’: MLA Brian Koonoo resigns from cabinet",
+    "u": "https://nunatsiaq.com/stories/article/theres-probably-10000-reasons-mla-brian-koonoo-resigns-from-cabinet/",
+    "o": [
+     [
+      "Nunatsiaq News",
+      2,
+      "https://nunatsiaq.com/stories/article/theres-probably-10000-reasons-mla-brian-koonoo-resigns-from-cabinet/"
+     ]
+    ]
+   },
+   {
+    "h": "Urbanized Highway 1's afternoon peak period on the North Shore can now start at noon, with traffic spilling onto local streets",
+    "u": "https://dailyhive.com/vancouver/north-vancouver-highway-1-congestion-peak-period-traffic",
+    "o": [
+     [
+      "Daily Hive",
+      2,
+      "https://dailyhive.com/vancouver/north-vancouver-highway-1-congestion-peak-period-traffic"
      ]
     ]
    }
@@ -3417,12 +3132,12 @@
    "city": "Ottawa",
    "tz": "America/Toronto",
    "world": false,
-   "w": "Protests",
-   "label": "Rally held on Parliament Hill calling to protect Canada’s…",
-   "u": "https://www.ctvnews.ca/ottawa/article/rally-held-on-parliament-hill-calling-to-protect-canadas-public-health-care-system/",
-   "title": "Rally held on Parliament Hill calling to protect Canada’s public health-care system",
+   "w": "CHEO",
+   "label": "Child, 3, taken to CHEO after being struck by vehicle in…",
+   "u": "https://www.ctvnews.ca/ottawa/article/child-3-taken-to-cheo-after-being-struck-by-vehicle-in-shawville-que/",
+   "title": "Child, 3, taken to CHEO after being struck by vehicle in Shawville, Que.",
    "outlet": "CTV News",
-   "t": "Sat 8:43 p.m.",
+   "t": "Sun 8:30 a.m.",
    "hot": false
   },
   {
@@ -3474,15 +3189,15 @@
    "hot": false
   },
   {
-   "city": "Moscow",
-   "tz": "Europe/Moscow",
+   "city": "Tehran",
+   "tz": "Asia/Tehran",
    "world": true,
    "w": "Attacks",
-   "label": "Russian strikes on Ukraine kill three as Moscow claims to…",
-   "u": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-   "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+   "label": "Did Iran use Musk’s Starlink in attacks against US forces?",
+   "u": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+   "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
    "outlet": "Al Jazeera",
-   "t": "Sun 5:50 a.m.",
+   "t": "Sun 7:05 a.m.",
    "hot": false
   },
   {
@@ -3519,7 +3234,7 @@
    "iso": "2026-11-29T13:11:51+00:00",
    "title": "Israel’s Netanyahu and Eisenkot met to discuss forming ‘national unity government’",
    "summary": "Israel’s Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met Sunday morning to discuss forming a unity government, three weeks after Israel’s president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive national elections.",
-   "outlet": "CTV News + Toronto Star + The Canadian Press (via Winnipeg Free Press) + CityNews + 1 more, The Hill, NBC News, CBC News (Reuters), Global News, Euronews",
+   "outlet": "CTV News + Toronto Star + CityNews + CP24 (AP), The Hill, NBC News, Middle East Eye, CBC News, Global News",
    "n": 6,
    "url": "https://www.ctvnews.ca/world/article/eisenkot-and-netanyahu-to-hold-coalition-talks-sunday-after-rotating-pm-offer/",
    "img": "live/img/ca-87ee9b6c0494.jpg",
@@ -3571,7 +3286,7 @@
    "iso": "2026-11-29T13:12:25+00:00",
    "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
    "summary": "Aden, the government's interim capital and Yemen's aid hub, could be the next front line.",
-   "outlet": "Al Jazeera, Euronews, Toronto Star + Times Colonist + ABC News (AP), CBS News",
+   "outlet": "Al Jazeera, Middle East Eye, Toronto Star + Times Colonist + ABC News (AP), CBS News",
    "n": 4,
    "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
    "img": "live/img/ca-0fa066abadf8.jpg",
@@ -3589,6 +3304,19 @@
    "url": "https://www.foxnews.com/us/epa-releases-latest-test-results-after-iowa-detonation-says-no-rise-lead-levels-water",
    "img": "live/img/ca-ceea8b1cb8ef.jpg",
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/workers-soil-samples-middletown-iowa.jpg"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sun 6:01 a.m.",
+   "iso": "2026-11-29T11:01:49+00:00",
+   "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
+   "summary": "LOS ANGELES (AP) — The ascension of progressive Jane Kim into one of California’s most powerful yet overlooked statewide offices could lead to a massive transformation of how the state",
+   "outlet": "Toronto Star + CityNews Vancouver + CityNews Ottawa + CityNews Montreal + 4 more (AP), VOCM, NBC News + CBS News, CTV News",
+   "n": 4,
+   "url": "https://www.thestar.com/news/world/united-states/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance/article_37ab384d-3283-5e94-96c7-a306860e2a24.html",
+   "img": "live/img/ca-b4d9b59bf3bf.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/35/535e32be-1803-5285-acb7-80fdc9ebdcc6/6b0c06e11bda1.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "us",
@@ -3617,17 +3345,17 @@
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2024/11/polis.jpg"
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sun 6:01 a.m.",
-   "iso": "2026-11-29T11:01:49+00:00",
-   "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
-   "summary": "LOS ANGELES (AP) — The ascension of progressive Jane Kim into one of California’s most powerful yet overlooked statewide offices could lead to a massive transformation of how the state",
-   "outlet": "Toronto Star + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 5 more (AP), VOCM, NBC News + CBS News",
+   "desk": "business",
+   "pic": "chart",
+   "t": "Sun 5:29 a.m.",
+   "iso": "2026-11-29T10:29:24+00:00",
+   "title": "Israeli settler industries in West Bank strangling the Palestinian economy",
+   "summary": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
+   "outlet": "Al Jazeera, Toronto Star (AP), Middle East Eye",
    "n": 3,
-   "url": "https://www.thestar.com/news/world/united-states/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance/article_37ab384d-3283-5e94-96c7-a306860e2a24.html",
-   "img": "live/img/ca-b4d9b59bf3bf.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/35/535e32be-1803-5285-acb7-80fdc9ebdcc6/6b0c06e11bda1.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+   "url": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+   "img": "live/img/ca-d878c06a6e9f.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP25070540308820-1795950884.jpg?resize=1920%2C1440"
   },
   {
    "desk": "politics",
@@ -3682,19 +3410,6 @@
    "img_src": "https://www.narcity.com/media-library/nightmares-plague-mom-of-soldier-killed-in-fire.jpg?id=68794358&width=1200&height=600&coordinates=0%2C470%2C0%2C470"
   },
   {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sun 5:29 a.m.",
-   "iso": "2026-11-29T10:29:24+00:00",
-   "title": "Israeli settler industries in West Bank strangling the Palestinian economy",
-   "summary": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
-   "outlet": "Al Jazeera, Toronto Star (AP)",
-   "n": 2,
-   "url": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
-   "img": "live/img/ca-d878c06a6e9f.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP25070540308820-1795950884.jpg?resize=1920%2C1440"
-  },
-  {
    "desk": "us",
    "pic": "podium",
    "t": "Sat 8:32 p.m.",
@@ -3721,18 +3436,6 @@
    "img_src": "https://i.cbc.ca/ais/eeee4456-3c6c-4865-88bf-d753dbfabe46,1795889187061/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 4:42 p.m.",
-   "iso": "2026-11-28T21:42:17+00:00",
-   "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
-   "summary": "",
-   "outlet": "Euronews, Toronto Star + CityNews + PBS NewsHour (AP)",
-   "n": 2,
-   "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
-   "img": ""
-  },
-  {
    "desk": "business",
    "pic": "chart",
    "t": "Sun 8:23 a.m.",
@@ -3746,17 +3449,17 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/HDLBBQPNIQQJJRBBYQFXLJ3BFI.jpg?smart=true&auth=a2ec9b8e263795cd4dc38c3df5819cbd632a1629fbb5afb98d8b4231ef57d645&width=1200&height=630"
   },
   {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sun 8:11 a.m.",
-   "iso": "2026-11-29T13:11:13+00:00",
-   "title": "Swiss voters set to ease arms export rules in tightly contested referendum, polling forecast says",
-   "summary": "Initial projections show that 54% of Swiss voters agreed to facilitate weapons export in a referendum following several previous decisions loosening arms regulations. #EuropeNews",
-   "outlet": "Euronews",
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sun 8:22 a.m.",
+   "iso": "2026-11-29T13:22:30+00:00",
+   "title": "‘Onerous, too long, duplicative’: House leader insists project approvals must change",
+   "summary": "Government House leader Steven MacKinnon says the regulatory process for projects is too onerous, and legislation he is shepherding through the House of Commons intends to fix that.",
+   "outlet": "CTV News + CP24 + BNN Bloomberg",
    "n": 1,
-   "url": "https://www.euronews.com/2026/11/29/swiss-voters-set-to-ease-arms-export-rules-in-tightly-contested-referendum-polling-forecas",
-   "img": "live/img/ca-7391df439ad2.jpg",
-   "img_src": "https://images.euronews.com/articles/stories/10/01/30/73/1200x675_cmsv2_3a232d3b-83da-5bae-a776-c876f3c356b1-10013073.jpg"
+   "url": "https://www.ctvnews.ca/politics/article/onerous-too-long-duplicative-house-leader-insists-project-approvals-must-change/",
+   "img": "live/img/ca-96aab29bd045.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/7ECDAGXFZZFEEZYU34NV62PIQY.jpg?smart=true&auth=1233b45e4796827ce8ac10bdbd8e1fb4aabdd221236d84c9d0b1da18b930d69c&width=1200&height=630"
   },
   {
    "desk": "business",
@@ -3765,7 +3468,7 @@
    "iso": "2026-11-29T13:03:25+00:00",
    "title": "Voters in Switzerland consider easing weapons export rules in a test of country's neutrality",
    "summary": "Voters in Switzerland are deciding whether to ease the rich Alpine country’s strict rules on the export of weaponry, seen as a test of vaunted Swiss neutrality",
-   "outlet": "CTV News + Toronto Star + CP24 (AP)",
+   "outlet": "CTV News + CP24 (CP)",
    "n": 1,
    "url": "https://www.ctvnews.ca/world/article/voters-in-switzerland-consider-easing-weapons-export-rules-in-a-test-of-countrys-neutrality/",
    "img": "live/img/ca-2e15c5179d2f.jpg",
@@ -3777,12 +3480,11 @@
    "t": "Sun 8:02 a.m.",
    "iso": "2026-11-29T13:02:55+00:00",
    "title": "After helping Democrats win, left-wing creators consider how to champion and challenge them",
-   "summary": "NEW YORK (AP) — As Democrats reeled from massive defeats in 2024, one of the few things they could agree on was that Republicans had drowned them out online.",
+   "summary": "",
    "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press)",
    "n": 1,
    "url": "https://www.thestar.com/news/world/united-states/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them/article_31e1e610-953e-5385-831d-fb7fa9a4b1f0.html",
-   "img": "live/img/ca-edbee146950c.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/66/566e3ffc-b98d-53be-af92-a95ff513a252/6b0c22fe25fb8.image.jpg?crop=1440%2C756%2C0%2C162&resize=1200%2C630&order=crop%2Cresize"
+   "img": ""
   },
   {
    "desk": "us",
@@ -3809,6 +3511,19 @@
    "url": "https://www.ctvnews.ca/politics/article/demonstrators-call-on-the-prime-minister-to-stand-up-for-the-canada-health-act/",
    "img": "live/img/ca-219ddd6507e7.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/CAOOQWTTQNEUNK76KSPV4KAUZM.JPG?smart=true&auth=ef5bb3775a1c0b203ab91a495877125f6723bf3ca3e87f00bd93a6fbf89b15a3&width=1200&height=630"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Sun 7:07 a.m.",
+   "iso": "2026-11-29T12:07:00+00:00",
+   "title": "Neutral Swiss vote on easing arms export rules",
+   "summary": "The Swiss government argued that Russia’s 2022 invasion of Ukraine has changed Europe’s security calculations.",
+   "outlet": "The Japan Times (AFP)",
+   "n": 1,
+   "url": "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/",
+   "img": "live/img/ca-af8d6f31daa3.jpg",
+   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576557.jpg?v=3.1"
   },
   {
    "desk": "business",
@@ -3925,18 +3640,6 @@
    "href": "https://thelogic.co/commentary/macklem-steels-bank-of-canada-shock-prone-world/",
    "img": "https://thelogic.co/wp-content/uploads/2026/11/Tiff_Macklem-Ottawa-Jan_2026-P-Justin_Tang-Tiff-Macklem-JDT123-1920x1280-1.jpeg",
    "dek": "The outgoing governor thinks supply shocks are the new normal. “Much of what we’ve done has been trying to adapt,” he said in an interview.",
-   "auto": true
-  },
-  {
-   "pic": "city",
-   "author": "",
-   "outlet": "The Tyee",
-   "date": "Fri 8:40 p.m.",
-   "iso": "2026-11-28T01:40:00+00:00",
-   "hed": "What Happens When Winter Is No Longer Cold?",
-   "href": "https://thetyee.ca/Culture/2026/11/27/Nuisance-Bear-Film-Human-Animal-Relations-Warming-Planet/",
-   "img": "",
-   "dek": "",
    "auto": true
   }
  ],
@@ -4060,17 +3763,17 @@
     "Toronto Star News - Breaking News Stories",
     "She’s been an Ontario nurse for three years — and is already burned out. Why so many young nurses are quitting",
     "Power bills are rising in Ottawa. The utility is raising the alarm about one huge energy user: data centres",
+    "Teen killed in Scarborough shooting remembered at candlelight vigil: ‘It’s clear this kid was loved’",
     "Toronto’s Thorncliffe Park fire burned for 18 days, and 40 units are still locked out a year on",
-    "This Toronto scientist helped take down Elizabeth Holmes. Now he’s turning to AI — to imagine life after death",
-    "Meet the next generation taking over Toronto-area family restaurants — with help from a group chat"
+    "This Toronto scientist helped take down Elizabeth Holmes. Now he’s turning to AI — to imagine life after death"
    ],
    "u": [
     "",
     "https://www.thestar.com/news/canada/she-s-been-an-ontario-nurse-for-three-years-and-is-already-burned-out-why-so-many-young-nurses-are-quitting/article_9d6ee3c3-2fa2-4828-ab7b-ed44b7fe10df.html",
     "https://www.thestar.com/business/hydro-ottawa-wanted-to-raise-electricity-distribution-rates-by-over-50-are-data-centres-to-blame/article_5bc1f968-380b-4ad9-a860-790cfe93925f.html",
+    "https://www.thestar.com/news/gta/teen-killed-in-scarborough-shooting-remembered-at-candlelight-vigil-it-s-clear-this-kid-was-loved/article_7878aa5c-e542-4ef7-a379-76477d467083.html",
     "https://www.thestar.com/news/insight/fea-fire-brown/article_955869a5-6e89-4cc8-a8c7-c270efa90bef.html",
-    "https://www.thestar.com/news/gta/a-toronto-scientist-helped-take-down-elizabeth-holmes-now-he-s-turning-to-ai-just-not-in-the-way-you-d-think/article_d4f45792-2989-47a6-995f-d9de463188f9.html",
-    "https://www.thestar.com/life/food-and-drink/meet-the-next-generation-taking-over-toronto-area-family-restaurants-and-finding-support-in-a-group-chat/article_0086e341-2e5a-492e-a383-b38140d028ad.html"
+    "https://www.thestar.com/news/gta/a-toronto-scientist-helped-take-down-elizabeth-holmes-now-he-s-turning-to-ai-just-not-in-the-way-you-d-think/article_d4f45792-2989-47a6-995f-d9de463188f9.html"
    ]
   },
   {
@@ -4273,7 +3976,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "102"
+    "watching": "92"
    },
    {
     "net": "Bloomberg",
@@ -4282,7 +3985,7 @@
     "url": "https://www.youtube.com/watch?v=ISFLe4s81_0",
     "img": "https://i.ytimg.com/vi/ISFLe4s81_0/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "143",
+    "watching": "138",
     "rolling": true
    },
    {
@@ -4292,7 +3995,7 @@
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA",
     "img": "https://i.ytimg.com/vi/6aEKgJxPryA/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "928",
+    "watching": "974",
     "rolling": true
    },
    {
@@ -4302,7 +4005,7 @@
     "url": "https://www.youtube.com/watch?v=y1gs8O0sDOY",
     "img": "https://i.ytimg.com/vi/y1gs8O0sDOY/hqdefault.jpg",
     "story": "Full coverage",
-    "watching": "216",
+    "watching": "257",
     "reports": [
      {
       "outlet": "Al Jazeera",
@@ -4361,11 +4064,47 @@
  "pm": [],
  "blogs_auto": [
   {
+   "net": "Middle East Eye",
+   "story": "Iran says UN nuclear watchdog must condemn strikes before inspections,",
+   "title": "Iran says UN nuclear watchdog must condemn strikes before inspections, state media",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-un-nuclear-watchdog-must-condemn-strikes-inspections-state",
+   "updated": "2026-11-29T12:55:12+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/images-story/Saudi-military-weapons-2026.jpg"
+  },
+  {
+   "net": "Middle East Eye",
+   "story": "Iran warns ships against using 'unauthorised' routes in the Strait of ",
+   "title": "Iran warns ships against using 'unauthorised' routes in the Strait of Hormuz",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-ships-against-using-unauthorised-routes-strait-hormuz",
+   "updated": "2026-11-29T12:24:12+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/images-story/Saudi-military-weapons-2026.jpg"
+  },
+  {
+   "net": "Middle East Eye",
+   "story": "Houthis say air strikes struck multiple areas in Yemen",
+   "title": "Houthis say air strikes struck multiple areas in Yemen",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-air-strikes-struck-multiple-areas-yemen",
+   "updated": "2026-11-29T12:16:59+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/images-story/Saudi-military-weapons-2026.jpg"
+  },
+  {
+   "net": "Middle East Eye",
+   "story": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led c",
+   "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition",
+   "updated": "2026-11-29T10:47:11+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/images-story/Saudi-military-weapons-2026.jpg"
+  },
+  {
    "net": "Al Jazeera",
    "story": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes g",
    "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-   "updated": "2026-11-29T13:15:00+00:00",
+   "updated": "2026-11-29T13:45:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T091020Z_1212095517_RC2KXOAUU5WB_RTRMADP_3_SPAIN-ELECTION-1795953086.jpg?resize=1920%2C1440"
   }
@@ -5164,6 +4903,7 @@
   "L6qtnHZxwEw",
   "NuEr0Q_AS6U",
   "ldElU-Q5Qyo",
+  "nfy6JJILPJI",
   "t_HBrWb84eY"
  ]
 }
