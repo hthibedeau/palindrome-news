@@ -9293,6 +9293,8 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
 #cbBar .cb-x { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 22px; line-height: 1; color: var(--muted, #6b6280); cursor: pointer; padding: 4px; }
 .cb-read { opacity: .62; }
 .cb-read-tag { display: inline-block; margin-left: 6px; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted, #6b6280); vertical-align: middle; }
+/* the bar's arrows in bright red (Hannah, Sun Nov 29, 2026: "could you change the coloour") */
+#cbBar .cb-arr, #cbBar .cb-row .cb-arr { color: #E3121B; font-weight: 800; font-size: 1.15em; text-transform: none; letter-spacing: 0; margin: 0; }
 .cb-new { display: inline-block; margin-right: 7px; padding: 1px 6px; border-radius: 4px; font-family: var(--sans, sans-serif); font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; vertical-align: middle; background: var(--accent, #6A3FC8); color: #fff; }
 .cb-flash { outline: 2px solid var(--accent, #6A3FC8); outline-offset: 4px; border-radius: 6px; transition: outline-color 1.5s; }
 @media (prefers-reduced-motion: reduce) { #cbBar { transition: none; } }
@@ -9350,9 +9352,9 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     const nxT = nx ? ([...nx.querySelectorAll('h2, h3, h4, .chl, a, b, strong')].map((e) => (e.textContent || '').replace('✓ Read', '').replace(/\s+/g, ' ').trim())
       .filter((t) => t.length > 18).sort((x, y) => y.length - x.length)[0] || '').slice(0, 110) : '';
     const fresh = newSince(left.had);
-    let html = '<button class="cb-x" aria-label="Close">×</button><b class="cb-h">Welcome back to Palindrome News</b>';
-    if (others.length) html += '<div class="cb-row"><span>Same story</span>' + others.map((a) => '<a href="' + esc(a.href) + '" target="_blank" rel="noopener">' + esc((a.textContent || a.host).trim().slice(0, 40) || a.host) + ' ↗</a>').join(' · ') + '</div>';
-    if (nxT) html += '<div class="cb-row"><span>Next</span><button class="cb-next">' + esc(nxT) + ' ↓</button></div>';
+    let html = '<button class="cb-x" aria-label="Close">×</button><b class="cb-h"><span class="cb-arr">↩&#xFE0E;</span> Welcome back to Palindrome News</b>';
+    if (others.length) html += '<div class="cb-row"><span>Same story</span>' + others.map((a) => '<a href="' + esc(a.href) + '" target="_blank" rel="noopener">' + esc((a.textContent || a.host).trim().slice(0, 40) || a.host) + ' <span class="cb-arr">↗&#xFE0E;</span></a>').join(' · ') + '</div>';
+    if (nxT) html += '<div class="cb-row"><span>Next</span><button class="cb-next">' + esc(nxT) + ' <span class="cb-arr">↓&#xFE0E;</span></button></div>';
     if (fresh) html += '<div class="cb-row"><span>New</span>' + fresh + (fresh === 1 ? ' story' : ' stories') + ' since you left</div>';
     if (!others.length && !nxT && !fresh) html += '<div class="cb-row">Here’s where you left off. Every story, every direction.</div>';
     let bar = document.getElementById('cbBar');
@@ -9436,7 +9438,7 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
       const fresh = hs.filter((a) => !seenBefore[norm(a.href)]);
       fresh.forEach((a) => { const c = cardOf(a); const h = c && c.querySelector('h2, h3, h4, .chl'); if (h && !h.querySelector('.cb-new')) { const t = document.createElement('span'); t.className = 'cb-new'; t.textContent = 'New'; h.prepend(t); } });
       const when = new Date(lastVisit).toLocaleString('en-CA', { weekday: 'short', hour: 'numeric', minute: '2-digit', timeZone: 'America/Toronto' });
-      if (fresh.length) bar2('<b class="cb-h">Welcome back to Palindrome News</b><div class="cb-row"><span>Since ' + esc(when) + '</span>' + fresh.length + (fresh.length === 1 ? ' new story' : ' new stories') + ', marked “New”</div><div class="cb-row"><button class="cb-next">Start with the top story ↓</button></div>',
+      if (fresh.length) bar2('<b class="cb-h"><span class="cb-arr">↩&#xFE0E;</span> Welcome back to Palindrome News</b><div class="cb-row"><span>Since ' + esc(when) + '</span>' + fresh.length + (fresh.length === 1 ? ' new story' : ' new stories') + ', marked “New”</div><div class="cb-row"><button class="cb-next">Start with the top story <span class="cb-arr">↓&#xFE0E;</span></button></div>',
         () => { const t = document.getElementById('top') || document.querySelector('main'); if (t) t.scrollIntoView({ behavior: 'smooth' }); });
     } else homeTip();
     const keep = {}; hs.forEach((a) => { keep[norm(a.href)] = 1; }); Object.keys(seenBefore).slice(-600).forEach((k) => { keep[k] = 1; });
