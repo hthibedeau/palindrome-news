@@ -9130,6 +9130,17 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
 #sec-canada .ca-grid.ca-scroll > .fs.top h4 { font-size: 21px !important; }
 #sec-canada .ca-grid.ca-scroll > .fs p { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 #sec-canada .ca-grid.ca-scroll > .fs.ca-off { display: none !important; }
+/* Tap to open, tap again to close (Hannah, Sun Nov 29, 2026: "maybe it is tapping all of canada stories ... and it can
+   show them, then tap again and they are all collapsed"). The desk opens as the row of tiles only; a tile shows its
+   stories, the same tile again folds them away. */
+#sec-canada.ca-closed .ca-now, #sec-canada.ca-closed .ca-grid.ca-scroll, #sec-canada.ca-closed .ca-grid-rail { display: none !important; }
+#sec-canada .ca-grid-rail.ca-opening { animation: caOpen .35s ease both; }
+@keyframes caOpen { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+#sec-canada .ca-tile .ca-open { margin-top: 8px; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: #fff; }
+#sec-canada .ca-tile .ca-open::after { content: '▾'; transition: transform .2s ease; }
+#sec-canada .ca-tile[aria-expanded="true"] .ca-open::after { transform: rotate(180deg); }
+#sec-canada .ca-now button { margin-left: auto; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--title); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { #sec-canada .ca-grid-rail.ca-opening { animation: none; } }
 @media (min-width: 1100px) { #sec-canada .ca-grid.ca-scroll { grid-auto-columns: calc((100% - 32px) / 3.15); } }
 @media (prefers-reduced-motion: reduce) { #sec-canada .ca-tile, #sec-canada .ca-tile .ca-bg img { transition: none; } }
 </style>
@@ -9185,15 +9196,15 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     const order = present.slice().sort((p, q) => (q[0] === own) - (p[0] === own));
     const thumb = (a) => { const p = a.querySelector('.fimg, .fthumb'); return p ? p.innerHTML : ''; };
     const head = document.createElement('div'); head.className = 'ca-pick-h';
-    head.innerHTML = '<b>Go to your region</b><span>' + present.length + ' provinces and territories with news today · slide for more</span>';
+    head.innerHTML = '<b>Go to your region</b><span>' + present.length + ' provinces and territories with news today · tap one to see its stories</span>';
     const tiles = document.createElement('div'); tiles.className = 'ca-scroll ca-regions'; tiles.setAttribute('role', 'group'); tiles.setAttribute('aria-label', 'Choose a region');
-    tiles.innerHTML = '<button type="button" class="ca-tile all" data-k="">' + leaf + '<span><span class="ca-rname">All of Canada</span><span class="ca-rcount" style="display:block">' + cards.length + ' stories</span></span></button>' +
+    tiles.innerHTML = '<button type="button" class="ca-tile all" data-k="">' + leaf + '<span><span class="ca-rname">All of Canada</span><span class="ca-rcount" style="display:block">' + cards.length + ' stories</span><span class="ca-open">Show all stories</span></span></button>' +
       order.map(([k, name]) => {
         const list = by.get(k), first = list[0], h = (first.querySelector('h4') || {}).textContent || '';
         return '<button type="button" class="ca-tile" data-k="' + esc(k) + '"><span class="ca-bg" aria-hidden="true">' + thumb(first) + '</span>' +
           (k === own ? '<span class="ca-yours">Your region</span>' : '') +
           '<span class="ca-rname' + (name.split(' ').some((x) => x.length > 10) ? ' long' : '') + '">' + esc(name) + '</span><span class="ca-rcount">' + list.length + (list.length === 1 ? ' story' : ' stories') + '</span>' +
-          '<span class="ca-rhead">' + esc(h) + '</span></button>';
+          '<span class="ca-rhead">' + esc(h) + '</span><span class="ca-open">Show stories</span></button>';
       }).join('');
     tiles.querySelectorAll('.ca-bg a, .ca-bg [href]').forEach((x) => x.removeAttribute('href'));
     const now = document.createElement('div'); now.className = 'ca-now';
@@ -9203,18 +9214,30 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     sec.insertBefore(now, anchor);
     grid.classList.add('ca-scroll');
     if (!grid.parentNode.classList.contains('ca-rail')) rail(grid);
+    grid.parentNode.classList.add('ca-grid-rail');
+    let open = null;  // the tile whose stories are showing (null: all folded away)
+    const close = () => {
+      open = null;
+      sec.classList.add('ca-closed');
+      tiles.querySelectorAll('.ca-tile').forEach((t) => { t.setAttribute('aria-pressed', 'false'); t.setAttribute('aria-expanded', 'false'); });
+    };
     const show = (k, save) => {
-      tiles.querySelectorAll('.ca-tile').forEach((t) => t.setAttribute('aria-pressed', String(t.dataset.k === k)));
+      open = k;
+      sec.classList.remove('ca-closed');
+      const gr = grid.parentNode; gr.classList.remove('ca-opening'); void gr.offsetWidth; gr.classList.add('ca-opening');
+      tiles.querySelectorAll('.ca-tile').forEach((t) => { t.setAttribute('aria-pressed', String(t.dataset.k === k)); t.setAttribute('aria-expanded', String(t.dataset.k === k)); });
       let n = 0;
       cards.forEach((a) => { const on = !k || a.dataset.region === k; a.classList.toggle('ca-off', !on); if (on) n += 1; });
       const name = k ? (REGIONS.find((r) => r[0] === k) || [k, k])[1] : 'All of Canada';
-      now.innerHTML = '<h4>' + esc(name) + '</h4><span>' + n + (n === 1 ? ' story today' : ' stories today') + (n > 1 ? ' · slide to read them all' : '') + '</span>';
+      now.innerHTML = '<h4>' + esc(name) + '</h4><span>' + n + (n === 1 ? ' story today' : ' stories today') + (n > 1 ? ' · slide to read them all' : '') + '</span><button type="button" class="ca-close">Hide stories</button>';
+      now.querySelector('.ca-close').onclick = () => { const t = tiles.querySelector('.ca-tile[aria-expanded="true"]'); close(); (t || tiles).scrollIntoView({ block: 'nearest' }); };
       grid.scrollLeft = 0;
       grid.parentNode._fade && grid.parentNode._fade();
       if (save) { try { if (k) localStorage.setItem(KEY, k); else localStorage.removeItem(KEY); } catch (e) {} }
     };
     tiles.addEventListener('click', (e) => {
       const t = e.target.closest('.ca-tile'); if (!t) return;
+      if (open === t.dataset.k) { close(); return; }  // the same tile again folds the stories away
       show(t.dataset.k, true);
       if (t.dataset.k && !t.querySelector('.ca-yours')) {  // the reader's pick becomes "Your region"
         tiles.querySelectorAll('.ca-yours').forEach((x) => x.remove());
@@ -9222,8 +9245,8 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
       }
       now.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
     });
-    // a reader who chose a region before sees it; a first-time visitor sees All of Canada, with their region's tile first
-    show(chose() && by.has(own) ? own : '', false);
+    // the desk opens folded: the tiles only, the reader's region first; a tap opens a region's stories
+    close();
     grid.dataset.stamp = grid.dataset.stamp || String(Date.now() + Math.random());
     sec.dataset.explore = grid.dataset.stamp;
   }
