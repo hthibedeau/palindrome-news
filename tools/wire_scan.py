@@ -177,6 +177,7 @@ def eastern(dt):
 # stories whose article page has no share image or can't be read (Hannah, Sun Nov 29, 2026: "In the smaller newsrooms,
 # there's not a picture for every article")
 FEED_IMG = {}
+FEED_DESC = {}  # each feed item's own summary, by link
 _IMG_RX = [r'<media:content[^>]*\burl="([^"]+)"[^>]*(?:type="image|medium="image)', r'<media:content[^>]*(?:type="image|medium="image)[^>]*\burl="([^"]+)"',
            r'<enclosure[^>]*\burl="([^"]+)"[^>]*type="image', r'<enclosure[^>]*type="image[^>]*\burl="([^"]+)"',
            r'<media:thumbnail[^>]*\burl="([^"]+)"', r'<img[^>]*\bsrc=["\']([^"\']+)["\']', r'&lt;img[^&]*?\bsrc=(?:&quot;|["\'])([^"\'&]+)']
@@ -207,6 +208,12 @@ def rss(outlet, url):
         im = _feed_img(it)
         if im:
             FEED_IMG[link] = im
+        dd = re.search(r"<description>(.*?)</description>", it, re.S)
+        if dd:
+            txt = html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", dd.group(1)))))
+            txt = re.sub(r"\s+", " ", re.sub(r"The post .*? appeared first on .*$", "", txt)).strip()
+            if len(txt) > 40:
+                FEED_DESC[link] = txt
         out.append((dt, outlet, title, link))
     return out
 

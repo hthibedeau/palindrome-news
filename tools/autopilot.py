@@ -3559,6 +3559,22 @@ SMALL_SKIP = re.compile(r"/(national|world|canada|provincial-national|business|n
                         r"^\s*(LETTER|COMMENTARY|OPINION|EDITORIAL|COLUMN|News release|Press release)\b|\bObituar", re.I)
 
 
+_TAGLINES = {}
+
+
+def _site_tagline(link, desc):
+    """True when `desc` is the site's own description (its homepage's), not the article's."""
+    from urllib.parse import urlsplit
+    p_ = urlsplit(link); home = f"{p_.scheme}://{p_.netloc}/"
+    if home not in _TAGLINES:
+        try:
+            _TAGLINES[home] = ((page_info(home) or {}).get("desc") or "").strip()
+        except Exception:
+            _TAGLINES[home] = ""
+    t, d = _TAGLINES[home], (desc or "").strip()
+    return bool(t) and (d == t or d.startswith(t[:60]) or t.startswith(d[:60]))
+
+
 def smaller(items, page, now, imgdir):
     import autoupdate as au
     pool = []
@@ -3607,9 +3623,15 @@ def smaller(items, page, now, imgdir):
             INFO_CACHE.pop(link, None)
             info = page_info(link) or info or {}
         img = (info or {}).get("img") or w.FEED_IMG.get(link, "")
+        # the story's own summary, never the newspaper's tagline (Hannah, Sun Nov 29, 2026: Nunatsiaq's tile read
+        # "Newspaper of record for Nunavut…"): a summary that is the site's own homepage description is dropped for the
+        # feed's summary of the story
+        desc = (info or {}).get("desc") or ""
+        if not desc or _site_tagline(link, desc):
+            desc = w.FEED_DESC.get(link, "") or ("" if desc and _site_tagline(link, desc) else desc)
         used.add(o)
         out.append({"o": o, "region": reg, "arctic": arc, "h": clean(title), "u": link, "t": w.eastern(dt),
-                    "desc": ((info or {}).get("desc") or "")[:240], "img": img})
+                    "desc": desc[:240], "img": img})
         if len(out) >= 5:
             break
     return out
