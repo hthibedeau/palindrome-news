@@ -247,7 +247,12 @@ def todays_canada(page, now, links, per_region=2, total=18):
     import html as _h
     import canada_scan as cs
     day = w.eastern(now).split()[0]
-    all_rows = [r for r in cs.collect(18, now) if w.eastern(r[0]).split()[0] == day]
+    # Overnight (midnight to 6 a.m. Eastern) the desk keeps last evening's stories, so a reader at 12:15 a.m. never finds
+    # an empty Across Canada (Hannah, Sun Nov 29, 2026: the desk had nothing at all just after midnight)
+    from zoneinfo import ZoneInfo as _Z
+    _et = now.astimezone(_Z("America/Toronto"))
+    days = {day} | ({w.eastern(now - timedelta(hours=7)).split()[0]} if _et.hour < 6 else set())
+    all_rows = [r for r in cs.collect(18, now) if w.eastern(r[0]).split()[0] in days]
     rows = list(all_rows)
     rows = [r for r in rows if r[4].split("?")[0].rstrip("/") not in links and not FRENCH.search(r[2])
             and not OPINION.search(r[3] + " " + r[4]) and not SOFT.search(r[3] + " " + r[4]) and not re.search(gc.SKIP, r[3], re.I)

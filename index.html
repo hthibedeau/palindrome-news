@@ -3921,7 +3921,8 @@ header.site { border-bottom: 0; }
   window.PAL_handFresh = (x, maxH) => { const t = window.PAL_handDate(x); return !isNaN(t) && Date.now() - t < maxH * 3600e3; };
   function renderFronts() {
     const autoCa = ((window.PAL_autoupdate && window.PAL_autoupdate.data && window.PAL_autoupdate.data.canada) || [])
-      .filter((r) => isToday(r.t) && !stories.some((x) => x[6] === r.url))
+      // overnight (midnight to 6 a.m. Eastern) last evening's regional stories stay up until today's arrive
+      .filter((r) => (isToday(r.t) || (+new Date().toLocaleString('en-US', { timeZone: 'America/Toronto', hour: 'numeric', hourCycle: 'h23' }) < 6 && Date.now() - Date.parse(r.iso) < 12 * 3600e3)) && !stories.some((x) => x[6] === r.url))
       .map((r) => ['city', 'Canada', '', r.title, r.summary, r.outlet, r.url, r.img || '', r.t, r.region]);
     // Politics, Business & Economy and World: today's stories from each update (tools/autopilot.py desks; Hannah,
     // Sat Oct 31, 2026: "Why is the day so far section so old?"). The hand-written list only fills in on a day the update
@@ -9068,4 +9069,178 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
 })();
 </script>
 <!-- secpage:end -->
+<!-- ca-explore:start -->
+<style id="ca-explore">
+/* ACROSS CANADA, PICK YOUR REGION (Hannah, Sun Nov 29, 2026: "not sure the redesign is visually pleasing ... could it be
+   some form of scrollable, make it so people want to go to their region"). The desk opens with a row of region tiles
+   that slides sideways, east to west like the clocks: each tile is that region's own photo with its name large over
+   it, how many stories it has today and its newest headline. A reader's own region (their last pick, or a first guess
+   from their device's time zone) comes first, marked "Your region". Tapping a tile shows that region's stories as a
+   row of cards that also slides sideways; "All of Canada" shows every story. Every story card still goes straight to
+   the outlet in one tap. Nothing is dropped: every story stays reachable under All of Canada. */
+#sec-canada .ca-pick-h { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 0 0 10px; }
+#sec-canada .ca-pick-h b { font-family: var(--serif); font-size: clamp(20px, 2.4vw, 26px); font-weight: 600; font-style: italic; color: var(--title); }
+#sec-canada .ca-pick-h span { font-size: 13px; color: var(--muted); }
+#sec-canada .ca-rail { position: relative; }
+#sec-canada .ca-scroll { display: grid; grid-auto-flow: column; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 2px;
+  padding: 4px 2px 12px; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+#sec-canada .ca-scroll::-webkit-scrollbar { display: none; }
+#sec-canada .ca-scroll > * { scroll-snap-align: start; }
+#sec-canada .ca-rail.more-r .ca-scroll { -webkit-mask-image: linear-gradient(to right, #000 88%, transparent); mask-image: linear-gradient(to right, #000 88%, transparent); }
+#sec-canada .ca-rail.more-l.more-r .ca-scroll { -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 88%, transparent); mask-image: linear-gradient(to right, transparent, #000 8%, #000 88%, transparent); }
+#sec-canada .ca-rail.more-l:not(.more-r) .ca-scroll { -webkit-mask-image: linear-gradient(to right, transparent, #000 8%); mask-image: linear-gradient(to right, transparent, #000 8%); }
+#sec-canada .ca-arrow { position: absolute; top: calc(50% - 26px); z-index: 2; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line);
+  background: var(--surface); color: var(--title); font-size: 20px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(43, 27, 84, .18); display: none; }
+#sec-canada .ca-arrow.l { left: -12px; } #sec-canada .ca-arrow.r { right: -12px; }
+@media (hover: hover) and (min-width: 700px) { #sec-canada .ca-rail.more-l .ca-arrow.l, #sec-canada .ca-rail.more-r .ca-arrow.r { display: block; } }
+/* the region tiles */
+#sec-canada .ca-regions { grid-auto-columns: clamp(156px, 46vw, 196px); }
+@media (max-width: 560px) { #sec-canada .ca-tile { padding: 12px; height: 220px; } #sec-canada .ca-tile .ca-rname { font-size: 21px; } }
+#sec-canada .ca-tile .ca-rname.long { font-size: 22px; }
+@media (max-width: 560px) { #sec-canada .ca-tile .ca-rname.long { font-size: 18px; } }
+#sec-canada .ca-tile { position: relative; display: flex; flex-direction: column; justify-content: flex-end; height: 236px; padding: 14px; border: 0; border-radius: 14px;
+  overflow: hidden; cursor: pointer; text-align: left; color: #fff; background: #3A1A3E; font: inherit; isolation: isolate;
+  box-shadow: 0 2px 6px rgba(43, 27, 84, .12); transition: transform .2s ease, box-shadow .2s ease; }
+#sec-canada .ca-tile .ca-bg { position: absolute; inset: 0; z-index: -2; }
+#sec-canada .ca-tile .ca-bg img, #sec-canada .ca-tile .ca-bg .ph, #sec-canada .ca-tile .ca-bg svg { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 6s ease; }
+#sec-canada .ca-tile::after { content: ''; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(180deg, rgba(20, 8, 26, .05) 0%, rgba(20, 8, 26, .25) 38%, rgba(32, 10, 30, .9) 100%); }
+#sec-canada .ca-tile .ca-rname { font-family: var(--serif); font-size: 26px; font-weight: 700; line-height: 1.02; letter-spacing: -.01em; text-shadow: 0 1px 8px rgba(0, 0, 0, .35); }
+#sec-canada .ca-tile .ca-rcount { margin-top: 4px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #F6C9D4; }
+#sec-canada .ca-tile .ca-rhead { margin-top: 6px; font-size: 13px; line-height: 1.3; color: rgba(255, 255, 255, .9); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+#sec-canada .ca-tile .ca-yours { position: absolute; top: 10px; left: 10px; padding: 3px 9px; border-radius: 999px; background: #fff; color: #9C2F48; font-size: 11px; font-weight: 700; letter-spacing: .04em; }
+#sec-canada .ca-tile.all { background: linear-gradient(145deg, #4B2370 0%, #7A2752 60%, #B23A55 100%); justify-content: space-between; }
+#sec-canada .ca-tile.all .ca-leafbig { width: 64px; height: 64px; color: rgba(255, 255, 255, .9); }
+#sec-canada .ca-tile[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--surface), 0 0 0 6px var(--ca-red, #B23A55), 0 10px 24px rgba(43, 27, 84, .22); }
+#sec-canada .ca-tile:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (hover: hover) { #sec-canada .ca-tile:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(43, 27, 84, .25); }
+  #sec-canada .ca-tile:hover .ca-bg img { transform: scale(1.06); } }
+/* the stories of the chosen region, sliding sideways */
+#sec-canada .ca-now { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin: 18px 0 10px; }
+#sec-canada .ca-now h4 { margin: 0; font-family: var(--serif); font-size: clamp(24px, 3vw, 32px); font-weight: 700; color: var(--title); }
+#sec-canada .ca-now span { font-size: 13px; color: var(--muted); }
+#sec-canada .ca-grid.ca-scroll { display: grid !important; grid-template-columns: none !important; grid-auto-flow: column; grid-auto-columns: min(320px, 82vw); gap: 16px; align-items: stretch; }
+#sec-canada .ca-grid.ca-scroll > .fs { grid-column: auto !important; grid-row: auto !important; display: flex !important; flex-direction: column; min-height: 100%; padding: 0 0 14px !important; }
+#sec-canada .ca-grid.ca-scroll > .fs > * { grid-column: auto !important; }
+#sec-canada .ca-grid.ca-scroll > .fs.top { grid-template-columns: none !important; }
+#sec-canada .ca-grid.ca-scroll > .fs > .fimg { margin: 0 0 4px !important; aspect-ratio: 16 / 9 !important; min-height: 0 !important; height: auto !important; }
+#sec-canada .ca-grid.ca-scroll > .fs.top > :not(.fimg) { margin-left: 16px !important; margin-right: 16px !important; }
+#sec-canada .ca-grid.ca-scroll > .fs.top > .fs-region { margin-top: 0 !important; }
+#sec-canada .ca-grid.ca-scroll > .fs.top > :last-child { margin-bottom: 0 !important; }
+#sec-canada .ca-grid.ca-scroll > .fs.top h4 { font-size: 21px !important; }
+#sec-canada .ca-grid.ca-scroll > .fs p { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+#sec-canada .ca-grid.ca-scroll > .fs.ca-off { display: none !important; }
+@media (min-width: 1100px) { #sec-canada .ca-grid.ca-scroll { grid-auto-columns: calc((100% - 32px) / 3.15); } }
+@media (prefers-reduced-motion: reduce) { #sec-canada .ca-tile, #sec-canada .ca-tile .ca-bg img { transition: none; } }
+</style>
+<script>
+(function canadaExplore() {
+  // east to west, like the clock strip; the name readers see, and the region names the stories carry
+  const REGIONS = [
+    ['N.L.', 'Newfoundland and Labrador', /^(N\.?L\.?|Newfoundland)/i], ['P.E.I.', 'Prince Edward Island', /^(P\.?E\.?I\.?|Prince Edward)/i],
+    ['N.S.', 'Nova Scotia', /^(N\.?S\.?|Nova Scotia)/i], ['N.B.', 'New Brunswick', /^(N\.?B\.?|New Brunswick)/i],
+    ['Quebec', 'Quebec', /^(Quebec|Québec|Montreal)/i], ['Ontario', 'Ontario', /^(Ontario|Ottawa|Toronto)/i],
+    ['Manitoba', 'Manitoba', /^Manitoba/i], ['Saskatchewan', 'Saskatchewan', /^Saskatchewan/i], ['Alberta', 'Alberta', /^Alberta/i],
+    ['B.C.', 'British Columbia', /^(B\.?C\.?|British Columbia)/i], ['North', 'The North', /^(North|Yukon|N\.?W\.?T\.?|Northwest|Nunavut)/i]
+  ];
+  // a first guess at a reader's region, from their device's time zone (nothing leaves the device)
+  const ZONE = { 'America/St_Johns': 'N.L.', 'America/Goose_Bay': 'N.L.', 'America/Halifax': 'N.S.', 'America/Glace_Bay': 'N.S.', 'America/Moncton': 'N.B.',
+    'America/Toronto': 'Ontario', 'America/Nipigon': 'Ontario', 'America/Thunder_Bay': 'Ontario', 'America/Montreal': 'Quebec', 'America/Winnipeg': 'Manitoba',
+    'America/Regina': 'Saskatchewan', 'America/Swift_Current': 'Saskatchewan', 'America/Edmonton': 'Alberta', 'America/Vancouver': 'B.C.',
+    'America/Whitehorse': 'North', 'America/Yellowknife': 'North', 'America/Iqaluit': 'North', 'America/Rankin_Inlet': 'North', 'America/Inuvik': 'North' };
+  const KEY = 'pal-ca-region';
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const keyOf = (label) => { const r = REGIONS.find(([, , rx]) => rx.test(String(label || '').trim())); return r ? r[0] : null; };
+  const mine = () => { let k = null; try { k = localStorage.getItem(KEY); } catch (e) {} return k || ZONE[(Intl.DateTimeFormat().resolvedOptions() || {}).timeZone] || null; };
+  const chose = () => { try { return !!localStorage.getItem(KEY); } catch (e) { return false; } };
+  const leaf = '<svg class="ca-leafbig" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 4 L53 6 Q55 13 59 15 L61 12 Q61 20 64 24 L70 20 Q66 30 63 38 Q70 36 76 30 L78 34 Q84 28 92 26 Q88 33 87 38 L91 41 Q84 45 81 50 Q84 53 86 56 Q76 57 68 56 Q71 62 76 66 Q70 67 66 66 L67 71 Q59 68 54 70 Q52 74 51 78 Q53 88 57 97 L55.4 97.6 Q51 89 49 78 Q48 74 46 70 Q41 68 33 71 L34 66 Q30 67 24 66 Q29 62 32 56 Q24 57 14 56 Q16 53 19 50 Q16 45 9 41 L13 38 Q12 33 8 26 Q16 28 22 34 L24 30 Q30 36 37 38 Q34 30 30 20 L36 24 Q39 20 39 12 L41 15 Q45 13 47 6 Z"/></svg>';
+
+  function rail(scroller) {  // arrows on a computer, a soft fade at the edge while there is more to slide to
+    const wrap = document.createElement('div'); wrap.className = 'ca-rail';
+    scroller.before(wrap); wrap.appendChild(scroller);
+    const l = document.createElement('button'), r = document.createElement('button');
+    l.className = 'ca-arrow l'; r.className = 'ca-arrow r'; l.type = r.type = 'button';
+    l.setAttribute('aria-label', 'Scroll back'); r.setAttribute('aria-label', 'Scroll forward'); l.textContent = '‹'; r.textContent = '›';
+    wrap.append(l, r);
+    const step = () => Math.max(200, scroller.clientWidth * 0.85);
+    l.onclick = () => scroller.scrollBy({ left: -step(), behavior: 'smooth' });
+    r.onclick = () => scroller.scrollBy({ left: step(), behavior: 'smooth' });
+    const f = () => { wrap.classList.toggle('more-l', scroller.scrollLeft > 4); wrap.classList.toggle('more-r', scroller.scrollLeft + scroller.clientWidth < scroller.scrollWidth - 4); };
+    scroller.addEventListener('scroll', f, { passive: true }); addEventListener('resize', f); setTimeout(f, 50);
+    wrap._fade = f;
+    return wrap;
+  }
+
+  function build() {
+    const sec = document.getElementById('sec-canada'); if (!sec) return;
+    const grid = sec.querySelector('.ca-grid'); if (!grid || (grid.dataset.stamp && sec.dataset.explore === grid.dataset.stamp)) return;
+    const cards = [...grid.querySelectorAll(':scope > article.fs')].filter((a) => !a.hidden);
+    const by = new Map();
+    cards.forEach((a) => { const k = keyOf((a.querySelector('.fs-region') || {}).textContent); a.dataset.region = k || ''; if (k) { if (!by.has(k)) by.set(k, []); by.get(k).push(a); } });
+    const present = REGIONS.filter(([k]) => by.has(k));
+    if (!cards.length) return;
+    sec.querySelectorAll(':scope > .ca-pick-h, :scope > .ca-rail, :scope > .ca-now').forEach((x) => { if (!x.contains(grid)) x.remove(); });
+    // the reader's own region first, then east to west
+    const own = mine();
+    const order = present.slice().sort((p, q) => (q[0] === own) - (p[0] === own));
+    const thumb = (a) => { const p = a.querySelector('.fimg, .fthumb'); return p ? p.innerHTML : ''; };
+    const head = document.createElement('div'); head.className = 'ca-pick-h';
+    head.innerHTML = '<b>Go to your region</b><span>' + present.length + ' provinces and territories with news today · slide for more</span>';
+    const tiles = document.createElement('div'); tiles.className = 'ca-scroll ca-regions'; tiles.setAttribute('role', 'group'); tiles.setAttribute('aria-label', 'Choose a region');
+    tiles.innerHTML = '<button type="button" class="ca-tile all" data-k="">' + leaf + '<span><span class="ca-rname">All of Canada</span><span class="ca-rcount" style="display:block">' + cards.length + ' stories</span></span></button>' +
+      order.map(([k, name]) => {
+        const list = by.get(k), first = list[0], h = (first.querySelector('h4') || {}).textContent || '';
+        return '<button type="button" class="ca-tile" data-k="' + esc(k) + '"><span class="ca-bg" aria-hidden="true">' + thumb(first) + '</span>' +
+          (k === own ? '<span class="ca-yours">Your region</span>' : '') +
+          '<span class="ca-rname' + (name.split(' ').some((x) => x.length > 10) ? ' long' : '') + '">' + esc(name) + '</span><span class="ca-rcount">' + list.length + (list.length === 1 ? ' story' : ' stories') + '</span>' +
+          '<span class="ca-rhead">' + esc(h) + '</span></button>';
+      }).join('');
+    tiles.querySelectorAll('.ca-bg a, .ca-bg [href]').forEach((x) => x.removeAttribute('href'));
+    const now = document.createElement('div'); now.className = 'ca-now';
+    const anchor = grid.parentNode.classList.contains('ca-rail') ? grid.parentNode : grid;
+    sec.insertBefore(head, anchor);
+    const tw = rail(tiles); sec.insertBefore(tw, anchor);
+    sec.insertBefore(now, anchor);
+    grid.classList.add('ca-scroll');
+    if (!grid.parentNode.classList.contains('ca-rail')) rail(grid);
+    const show = (k, save) => {
+      tiles.querySelectorAll('.ca-tile').forEach((t) => t.setAttribute('aria-pressed', String(t.dataset.k === k)));
+      let n = 0;
+      cards.forEach((a) => { const on = !k || a.dataset.region === k; a.classList.toggle('ca-off', !on); if (on) n += 1; });
+      const name = k ? (REGIONS.find((r) => r[0] === k) || [k, k])[1] : 'All of Canada';
+      now.innerHTML = '<h4>' + esc(name) + '</h4><span>' + n + (n === 1 ? ' story today' : ' stories today') + (n > 1 ? ' · slide to read them all' : '') + '</span>';
+      grid.scrollLeft = 0;
+      grid.parentNode._fade && grid.parentNode._fade();
+      if (save) { try { if (k) localStorage.setItem(KEY, k); else localStorage.removeItem(KEY); } catch (e) {} }
+    };
+    tiles.addEventListener('click', (e) => {
+      const t = e.target.closest('.ca-tile'); if (!t) return;
+      show(t.dataset.k, true);
+      if (t.dataset.k && !t.querySelector('.ca-yours')) {  // the reader's pick becomes "Your region"
+        tiles.querySelectorAll('.ca-yours').forEach((x) => x.remove());
+        t.insertAdjacentHTML('afterbegin', '<span class="ca-yours">Your region</span>');
+      }
+      now.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
+    });
+    // a reader who chose a region before sees it; a first-time visitor sees All of Canada, with their region's tile first
+    show(chose() && by.has(own) ? own : '', false);
+    grid.dataset.stamp = grid.dataset.stamp || String(Date.now() + Math.random());
+    sec.dataset.explore = grid.dataset.stamp;
+  }
+  window.PAL_canadaExplore = build;
+  const wrapRender = () => {
+    const f = window.PAL_renderFronts; if (!f || f._explore) return;
+    const g = function () { const out = f.apply(this, arguments); setTimeout(build, 0); return out; };
+    g._explore = true; window.PAL_renderFronts = g;
+  };
+  wrapRender();
+  const go = () => { wrapRender(); build(); };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+  addEventListener('load', () => setTimeout(go, 0));
+  // anything else that redraws or moves the desk (one story, one place; the section pages) is followed
+  new MutationObserver(() => { const s = document.getElementById('sec-canada'); const g = s && s.querySelector('.ca-grid'); if (g && (!g.dataset.stamp || s.dataset.explore !== g.dataset.stamp)) setTimeout(build, 0); })
+    .observe(document.body, { childList: true, subtree: true });
+})();
+</script>
+<!-- ca-explore:end -->
 </body></html>
