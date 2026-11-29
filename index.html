@@ -3955,7 +3955,7 @@ header.site { border-bottom: 0; }
       const list = placed.filter((x) => desk[x[1]] === id);
       const wide = id === 'canada';
       const regions = wide ? [...new Set(list.map((x) => x[8]).filter(Boolean))] : [];
-      return '<div class="front' + (wide ? ' front-wide' : '') + '" id="sec-' + id + '"><h3>' + (wide ? '<span class="ca-kick">The Canada desk · provinces and territories</span><span class="ca-name">Across <em>Canada</em></span>' : esc(name)) + '<small>' + list.length + (list.length === 1 ? ' story' : ' stories') + (regions.length ? ' · ' + esc(regions.join(', ')) : '') + '</small></h3>' + (wide ? '<div class="ca-grid">' : '') +
+      return '<div class="front' + (wide ? ' front-wide' : '') + '" id="sec-' + id + '"><h3>' + (wide ? '<span class="ca-kick">The Canada desk</span><span class="ca-name">Across <em>Canada</em></span>' : esc(name)) + '<small>' + list.length + (list.length === 1 ? ' story' : ' stories') + (wide ? (regions.length ? ' · ' + regions.length + (regions.length === 1 ? ' region' : ' provinces and territories') : '') + ' · tap your region' : (regions.length ? ' · ' + esc(regions.join(', ')) : '')) + '</small></h3>' + (wide ? '<div class="ca-grid">' : '') +
         list.map(([pic, , h, sum, src, link, img, time, region], i) => {
           const n = src.split(',').length;
           return '<article class="fs' + (i === 0 ? ' top' : img ? ' th' : '') + '">' +
@@ -9084,7 +9084,11 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
    from their device's time zone) comes first, marked "Your region". Tapping a tile shows that region's stories as a
    row of cards that also slides sideways; "All of Canada" shows every story. Every story card still goes straight to
    the outlet in one tap. Nothing is dropped: every story stays reachable under All of Canada. */
-#sec-canada .ca-pick-h { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 0 0 10px; }
+/* RULE (Hannah, Sun Nov 29, 2026: "Take this and condense it a bit more. Rule"): the Across Canada header is short.
+   The kicker is just "The Canada desk"; under the name, one line: "37 stories · 10 provinces and territories · tap your
+   region" (the tiles below already name every region, so no list of them); and no separate "Go to your region" line. */
+#sec-canada .ca-pick-h { display: none !important; }
+#sec-canada .ca-pick-h-old { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 0 0 10px; }
 #sec-canada .ca-pick-h b { font-family: var(--serif); font-size: clamp(20px, 2.4vw, 26px); font-weight: 600; font-style: italic; color: var(--title); }
 #sec-canada .ca-pick-h span { font-size: 13px; color: var(--muted); }
 #sec-canada .ca-rail { position: relative; }
