@@ -9516,8 +9516,17 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
          Breaking red-filled); the empty "Latest" label is dropped;
        - 12 items, with "More from the wire" for up to 30. -->
 <style id="wire-look">
-aside.latest.wl { position: relative; flex-basis: 100% !important; grid-column: 1 / -1 !important; border-left: 0 !important; padding: 22px 24px 18px !important;
-  background: linear-gradient(135deg, rgba(124, 77, 220, .10), rgba(216, 6, 33, .05)), var(--surface, #fff); border: 1px solid var(--line); border-radius: 18px; }
+/* Fits the page (Hannah, Sun Nov 29, 2026: "It doesn't seem to fit the rest of the website"): beside the lead story
+   the wire is the lead's sidebar again, one column, as the page was designed; only when there is no lead story beside
+   it does it run full width in two columns. The panel is the page's own card colour, with no tint of its own. */
+aside.latest.wl { position: relative; border-left: 0 !important; padding: 20px 22px 16px !important;
+  background: var(--surface, #fff); border: 1px solid var(--line); border-radius: 14px; }
+aside.latest.wl.wl-full { flex-basis: 100% !important; grid-column: 1 / -1 !important; }
+aside.latest.wl.wl-side { align-self: start; }
+aside.latest.wl.wl-side .wl-name { font-size: clamp(26px, 2.6vw, 34px) !important; }
+aside.latest.wl.wl-side .wl-why { font-size: 13.5px; }
+aside.latest.wl.wl-side #latestList { grid-template-columns: 1fr !important; }
+aside.latest.wl.wl-side #latestList li > span > a:not(.wthumb) { font-size: 16px; }
 aside.latest.wl::before { content: ""; position: absolute; left: 24px; right: 24px; top: 0; height: 3px; border-radius: 0 0 3px 3px; background: linear-gradient(90deg, var(--accent, #6A3FC8), var(--ca-red, #D80621)); }
 aside.latest.wl .label { display: grid !important; grid-template-columns: 1fr auto; align-items: end; gap: 2px 16px; border-bottom: 0 !important; padding: 0 0 14px !important; margin: 0; }
 .wl .wl-kick { grid-column: 1 / -1; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
@@ -9617,12 +9626,21 @@ aside.latest.wl .label { display: grid !important; grid-template-columns: 1fr au
     const L = window.PAL_latest; if (!Array.isArray(L)) return;
     for (let i = L.length - 1; i >= 0; i--) { const r = L[i]; if (r && WIRE_SPORTS.test(String(r[2]) + ' ' + String(r[4]))) L.splice(i, 1); }
   }
+  // sidebar beside a visible lead story, full width when there is none
+  function mode() {
+    const art = aside.parentElement && aside.parentElement.querySelector(':scope > article');
+    const side = !!(art && art.offsetHeight > 0 && getComputedStyle(art).display !== 'none' && window.innerWidth >= 900);
+    aside.classList.toggle('wl-side', side); aside.classList.toggle('wl-full', !side);
+  }
+  window.addEventListener('resize', () => { try { mode(); } catch (e) {} });
   function render() {
     noSports();
     orig();
+    mode();
     try {
       const all = (window.PAL_latest || []);
-      const want = open ? MORE : SHOW;
+      // beside the lead story, about as many as fit its height (7); full width, 12
+      const want = open ? MORE : (aside.classList.contains('wl-side') ? 7 : SHOW);
       if (list.children.length < want && all.length > list.children.length) {
         // the original shows 7; add the next ones in the same markup
         const have = new Set([...list.querySelectorAll('li > span > a')].map((a) => a.href));
@@ -9642,7 +9660,7 @@ aside.latest.wl .label { display: grid !important; grid-template-columns: 1fr au
       if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'wl-more'; aside.appendChild(b);
         b.onclick = () => { open = !open; window.PAL_renderWire(); if (!open) aside.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; }
       b.textContent = open ? 'Show fewer ▴' : 'More from the wire ▾';
-      b.hidden = !open && (window.PAL_latest || []).length <= SHOW;
+      b.hidden = !open && (window.PAL_latest || []).length <= want;
     } catch (e) {}
   }
   window.PAL_renderWire = render;
