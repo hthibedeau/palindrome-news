@@ -9365,7 +9365,10 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
   // (Hannah, Sun Nov 29, 2026: "Is there anyway to put it on the external site. remind them to return"). Nothing is
   // put on the outlet's page: after a minute away the tab's title becomes "↩ Back to Palindrome News", and when
   // stories arrive while they're gone, "(3 new) Palindrome News". The title is restored the moment they return.
-  const TITLE0 = document.title; let away = 0;
+  const TITLE0 = document.title; let away = 0, flash = 0; const FLASH_SECS = 120;
+  function setIcon(dot) {
+    const l = document.querySelector('link[rel="icon"]'); if (l) l.href = dot ? 'img/icon/favicon-dot.png' : 'img/icon/favicon.png';
+  }
   function awayTitle() {
     if (!document.hidden) return;
     const base = left ? left.count : 0, fresh = base ? Math.max(0, storyCount() - base) : 0;
@@ -9376,7 +9379,19 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     // Safari pauses a page's timers once its tab is in the background, so the title changes the instant the reader
     // leaves (Hannah, Sun Nov 29, 2026: "I dont see the back to palindrome news"); the count of new stories follows
     // where the browser lets the page keep running
-    if (document.hidden) { awayTitle.t0 = document.title; document.title = '↩ Back to Palindrome News'; away = setInterval(awayTitle, 60000); }
+    // The tab flashes (Hannah, Sun Nov 29, 2026: "could it flash on the tab"): the title swaps between "↩ Back to
+    // Palindrome News" and "● Palindrome News", and the tab's icon gets a lavender dot, every 1.5 seconds for
+    // FLASH_SECS, then stays on "↩ Back to Palindrome News". Phones and tablets freeze background tabs, so there the
+    // title simply stays on "↩ Back to Palindrome News".
+    clearInterval(flash); setIcon(false);
+    if (document.hidden) {
+      awayTitle.t0 = document.title; document.title = '↩ Back to Palindrome News'; setIcon(true);
+      const t0 = Date.now(); let on = true;
+      flash = setInterval(() => {
+        if (Date.now() - t0 > FLASH_SECS * 1000) { clearInterval(flash); document.title = '↩ Back to Palindrome News'; setIcon(true); away = setInterval(awayTitle, 60000); return; }
+        on = !on; document.title = on ? '↩ Back to Palindrome News' : '● Palindrome News'; setIcon(on);
+      }, 1500);
+    }
     else if (awayTitle.t0) { document.title = awayTitle.t0; awayTitle.t0 = null; }
   });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(show, 300); });
