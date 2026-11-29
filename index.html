@@ -9372,13 +9372,17 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
   // stories arrive while they're gone, "(3 new) Palindrome News". The title is restored the moment they return.
   const TITLE0 = document.title; let away = 0, flash = 0; 
   function setIcon(dot) {
-    const l = document.querySelector('link[rel="icon"]'); if (l) l.href = dot ? 'img/icon/favicon-dot.png' : 'img/icon/favicon.png';
+    const l = document.querySelector('link[rel="icon"]'); if (l) l.href = dot ? 'img/icon/favicon-red-' + (dot === 2 ? 2 : 1) + '.png' : 'img/icon/favicon.png';
   }
   function awayTitle() {
     if (!document.hidden) return;
     const fresh = left ? newSince(left.had) : 0;
     awayTitle.k = (awayTitle.k || 0) + 1;
-    document.title = (awayTitle.k % 2 ? '↩' : '⬅') + ' Back to Palindrome News' + (fresh ? ' · ' + fresh + ' new' : '');
+    // a tab's title is plain text and can't be coloured, so the bright red comes from a red emoji in the title (seen
+    // on every device, iPad included) and a bright red arrow as the tab's icon (Hannah, Sun Nov 29, 2026: "make the
+    // arrows in bright red to give optimal standout")
+    document.title = '🔴 ' + (awayTitle.k % 2 ? '↩' : '⬅') + ' Back to Palindrome News' + (fresh ? ' · ' + fresh + ' new' : '');
+    setIcon(awayTitle.k % 2 ? 1 : 2);
   }
   document.addEventListener('visibilitychange', () => {
     clearInterval(away);
@@ -9392,7 +9396,7 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     // simply stays on "↩ Back to Palindrome News".
     clearInterval(flash); clearTimeout(flash); clearInterval(away); setIcon(false);
     if (document.hidden) {
-      awayTitle.t0 = document.title; awayTitle.k = 0; awayTitle(); setIcon(true);
+      awayTitle.t0 = document.title; awayTitle.k = 0; awayTitle();
       // the first change comes after 1 second (Hannah, Sun Nov 29, 2026: "after 1 second change it to a different
       // arrow"), and repeat" — the arrows keep taking turns every second
       flash = setTimeout(() => { if (!document.hidden) return; awayTitle(); flash = setInterval(awayTitle, 1000); }, 1000);
