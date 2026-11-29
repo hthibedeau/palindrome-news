@@ -3911,6 +3911,31 @@ def _clock_story(city, rx, items, groups, now):
     return best or [], top_n
 
 
+# A clock story must be ABOUT its place (Hannah, Sun Nov 29, 2026: "what is going on…this is my site now…", with
+# Halifax and Washington showing a Quebec premier's Bill 21 story, and Ottawa and Vancouver an Alberta story). A
+# newsroom in a city also runs wire copy from elsewhere, and party names (NDP, Liberals) and "Supreme Court" are not
+# only Ottawa's or Washington's. So a headline that names another region, and names this one only weakly or only
+# through the newsroom's address, never goes on this clock.
+CLOCK_WEAK = re.compile(r"^(?:Liberals?|Conservatives|NDP|Bloc|Senate|Supreme Court|Parliament|Congress|Victoria|Richmond|Thompson|Brandon|"
+                        r"Sydney, N\.S\.|Saint John|Champagne|Anand|Joly|Washington|federal government)$")
+CLOCK_ELSEWHERE = r"\b(Quebec|Québec|Quebecers?|Legault|Montreal|Montréal|Ontario|Ontarians?|Doug Ford|Toronto|Queen's Park|Queen’s Park)\b"
+CLOCK_CANADA = r"\b(Canada|Canadians?|Carney|Poilievre|RCMP|Ottawa)\b"
+
+
+def _clock_strong(rx, t):
+    return any(not CLOCK_WEAK.match(m.group(0)) for m in rx.finditer(t))
+
+
+def _clock_elsewhere(city, t, wider=False):
+    """True when the headline names somewhere else in Canada (or, for Washington, Canada at all)."""
+    for c, _, r in CLOCK_CITIES:
+        if c != city and c != "Washington" and _clock_strong(re.compile(r), t):
+            return True
+    if not (city == "Ottawa" and wider) and re.search(CLOCK_ELSEWHERE, t):
+        return True
+    return city == "Washington" and bool(re.search(CLOCK_CANADA, t))
+
+
 def _clock_candidates(city, rx, items, groups, now, wider=False):
     """Every story that can sit on a region's clock, best first: the biggest stories in its news (most newsrooms), then
     its newest headlines over longer and longer windows. With wider=True, the region's wider area (CLOCK_WIDER)."""
@@ -3921,7 +3946,11 @@ def _clock_candidates(city, rx, items, groups, now, wider=False):
     else:
         prx = re.compile(CLOCK_PATHS[city], re.I) if city in CLOCK_PATHS else None
 
+    base = re.compile(dict((c, r) for c, _, r in CLOCK_CITIES)[city])
+
     def fits(t, l):
+        if _clock_elsewhere(city, t, wider) and not (_clock_strong(base, t) or (wider and _clock_strong(rx, t))):
+            return False  # about another region: wire copy in a local feed, or a party name that isn't Ottawa's
         return (rx.search(t) or (prx is not None and prx.search(l))) and not SPORT.search(t + " " + l) and not au.OPINION.search(t + " " + l) \
             and not NOT_NEWS.search(t + " " + l) and not re.search(r"/(sports?|opinion|entertainment|life|arts)/", l) \
             and not re.match(r"\s*(Investigation|Analysis|Opinion|Explainer|Feature|Podcast|Watch|Video)\b\s*[:|]", t, re.I)
