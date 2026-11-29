@@ -46,6 +46,8 @@ FEEDS = [
     ("Manitoba", "Winnipeg Free Press", "https://www.winnipegfreepress.com/rss/?path=%2Flocal"),
     ("Nova Scotia", "Halifax Examiner", "https://www.halifaxexaminer.ca/feed/"),
     ("North", "Yukon News", "https://www.yukon-news.com/feed/"), ("North", "Nunatsiaq News", "https://nunatsiaq.com/feed/"),
+    # the N.W.T.'s own newsroom, so the North covers all three territories (Hannah, Sun Nov 29, 2026: "what does the north include")
+    ("North", "Cabin Radio", "https://cabinradio.ca/feed/"),
     ("Canada", "The Narwhal", "https://thenarwhal.ca/feed/"), ("Canada", "APTN News", "https://www.aptnnews.ca/feed/"),
     ("Quebec", "Radio-Canada", "https://ici.radio-canada.ca/rss/4159"),
 ]
