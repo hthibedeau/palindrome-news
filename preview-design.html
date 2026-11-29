@@ -1608,6 +1608,13 @@ header.site { border-bottom: 0; }
 .sn li::before { content: counter(sn); position: absolute; z-index: 2; top: 18px; left: 8px; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; background: var(--wine); color: #FFFFFF; font-family: var(--serif); font-weight: 700; font-size: 19px; }
 .sn .snimg { aspect-ratio: 3 / 2; overflow: hidden; background: #2B1B54; }
 .sn .snimg svg { width: 100%; height: 100%; display: block; }
+/* never a blank tile (Hannah, Sun Nov 29, 2026: "not a picture for every article"): under every photo sits a designed
+   card with the newsroom's name and region, which shows if the story has no photo or the photo fails to load */
+.sn a.snimg { position: relative; background: radial-gradient(120% 90% at 85% 10%, rgba(240, 138, 160, .35), transparent 60%), linear-gradient(135deg, #2B1B54, #4A2A8A 60%, #6A3FC8); }
+.sn a.snimg::before { content: attr(data-o); position: absolute; left: 14px; right: 14px; bottom: 30px; font-family: var(--serif); font-size: clamp(17px, 1.7vw, 22px); font-weight: 700; line-height: 1.1; color: #fff; }
+.sn a.snimg::after { content: attr(data-r); position: absolute; left: 14px; bottom: 12px; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #F2B8C6; }
+.sn a.snimg img { position: relative; z-index: 1; }
+@media (max-width: 560px) { .sn a.snimg::before { font-size: 14px; left: 9px; right: 9px; bottom: 24px; } .sn a.snimg::after { left: 9px; bottom: 9px; font-size: 9.5px; } }
 .sn .snk { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; font-size: 12px; color: var(--muted); }
 .sn .snk b { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
 .sn .arc, .sn .lab { font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 1px 6px; border: 1px solid currentColor; }
@@ -7620,7 +7627,7 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
   // Smaller newsrooms: today's top five from independent and northern newsrooms, the Arctic first (their own words).
   function smaller() {
     const S = AUTO.d.smaller || [], ol = document.querySelector('ol.sn'); if (!ol || S.length < 3) return;
-    ol.innerHTML = S.map((x) => '<li class="tap"><a class="snimg" href="' + esc(x.u) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + (x.img ? '<img src="' + esc(x.img) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : '') + '</a><div class="snt"><span class="snk"><b>' + esc(x.o) + '</b><span>' + esc(x.region) + ' </span>' + (x.arctic ? '<span class="arc">Arctic</span>' : '') + '</span><h3><a class="card-link" href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.h) + '</a></h3>' + (x.desc ? '<p>' + esc(x.desc) + '</p>' : '') + '<span class="snw">' + esc(x.t) + '</span></div></li>').join('');
+    ol.innerHTML = S.map((x) => '<li class="tap"><a class="snimg" data-o="' + esc(x.o) + '" data-r="' + esc(x.region || '') + '" href="' + esc(x.u) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + (x.img ? '<img src="' + esc(x.img) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : '') + '</a><div class="snt"><span class="snk"><b>' + esc(x.o) + '</b><span>' + esc(x.region) + ' </span>' + (x.arctic ? '<span class="arc">Arctic</span>' : '') + '</span><h3><a class="card-link" href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.h) + '</a></h3>' + (x.desc ? '<p>' + esc(x.desc) + '</p>' : '') + '<span class="snw">' + esc(x.t) + '</span></div></li>').join('');
     const n = document.getElementById('snNote'); if (n) n.textContent = 'Today’s top five from independent and northern newsrooms, the Arctic first. Checked automatically at ' + fmt(AUTO.d.checked) + ' ET.';
   }
 
