@@ -9369,11 +9369,14 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
   function awayTitle() {
     if (!document.hidden) return;
     const base = left ? left.count : 0, fresh = base ? Math.max(0, storyCount() - base) : 0;
-    document.title = fresh ? '(' + fresh + ' new) Palindrome News' : (document.title.startsWith('↩') ? TITLE0 : '↩ Back to Palindrome News');
+    document.title = fresh ? '(' + fresh + ' new) Palindrome News' : '↩ Back to Palindrome News';
   }
   document.addEventListener('visibilitychange', () => {
     clearInterval(away);
-    if (document.hidden) { const t0 = document.title; away = setInterval(awayTitle, 60000); awayTitle.t0 = t0; }
+    // Safari pauses a page's timers once its tab is in the background, so the title changes the instant the reader
+    // leaves (Hannah, Sun Nov 29, 2026: "I dont see the back to palindrome news"); the count of new stories follows
+    // where the browser lets the page keep running
+    if (document.hidden) { awayTitle.t0 = document.title; document.title = '↩ Back to Palindrome News'; away = setInterval(awayTitle, 60000); }
     else if (awayTitle.t0) { document.title = awayTitle.t0; awayTitle.t0 = null; }
   });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(show, 300); });
