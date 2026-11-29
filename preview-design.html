@@ -1,5 +1,5 @@
 <!doctype html><html><head>
-<meta name="robots" content="noindex"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}#autoBreaking .ab-story + .ab-story { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.28); }
+<meta name="robots" content="noindex"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="img/icon/favicon.png"><link rel="apple-touch-icon" href="img/icon/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Palindrome"><meta name="theme-color" content="#2B1B54"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}#autoBreaking .ab-story + .ab-story { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.28); }
 #autoBreaking .ab-second h2 { font-size: clamp(22px, 2.8vw, 32px); }
 #autoBreaking .first a, #autoBreaking h2 a { color: inherit; }
 #autoBreaking .ab-cr { opacity: .8; font-size: 14px; }
@@ -9273,6 +9273,162 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
 })();
 </script>
 <!-- ca-explore:end -->
+<!-- come-back:start -->
+<!-- Bring readers back (Hannah, Sun Nov 29, 2026: "if you go away to another site for the news …is there a good way we
+     can convince them to come back to palindrome news"). Every story still opens at the outlet in one tap, in a new
+     tab, so Palindrome stays open behind it. When the reader returns to this tab:
+       - a "Welcome back" bar offers the same story from other newsrooms (the card's other outlet links), the next story
+         on the page, and how many stories are new since they left;
+       - stories they have opened are marked "Read" (kept in this browser only), so what's left to read stands out. -->
+<style id="come-back">
+#cbBar { position: fixed; left: 50%; bottom: 16px; transform: translate(-50%, 140%); z-index: 9999; width: min(560px, calc(100vw - 32px));
+  background: var(--surface, #fff); color: var(--body, #222); border: 1px solid var(--line, #d9d2ec); border-radius: 14px;
+  box-shadow: 0 10px 34px rgba(30, 15, 70, .22); padding: 14px 44px 14px 16px; font-size: 14px; line-height: 1.4; transition: transform .35s ease; }
+#cbBar.on { transform: translate(-50%, 0); }
+#cbBar b.cb-h { display: block; font-family: var(--serif, Georgia, serif); font-size: 17px; color: var(--title, #2B1B54); margin-bottom: 4px; }
+#cbBar .cb-row { margin-top: 6px; }
+#cbBar .cb-row span { color: var(--muted, #6b6280); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; margin-right: 6px; }
+#cbBar a, #cbBar button.cb-next { color: var(--accent, #6A3FC8); font-weight: 600; text-decoration: none; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; text-align: left; }
+#cbBar a:hover, #cbBar button.cb-next:hover { text-decoration: underline; }
+#cbBar .cb-x { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 22px; line-height: 1; color: var(--muted, #6b6280); cursor: pointer; padding: 4px; }
+.cb-read { opacity: .62; }
+.cb-read-tag { display: inline-block; margin-left: 6px; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted, #6b6280); vertical-align: middle; }
+.cb-new { display: inline-block; margin-right: 7px; padding: 1px 6px; border-radius: 4px; font-family: var(--sans, sans-serif); font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; vertical-align: middle; background: var(--accent, #6A3FC8); color: #fff; }
+.cb-flash { outline: 2px solid var(--accent, #6A3FC8); outline-offset: 4px; border-radius: 6px; transition: outline-color 1.5s; }
+@media (prefers-reduced-motion: reduce) { #cbBar { transition: none; } }
+</style>
+<script>
+(() => {
+  const KEY = 'pal-read', HOME = location.host;
+  let read = {}; try { read = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
+  const save = () => { try { const k = Object.keys(read); if (k.length > 400) k.slice(0, k.length - 400).forEach((x) => delete read[x]); localStorage.setItem(KEY, JSON.stringify(read)); } catch (e) {} };
+  const norm = (u) => { try { const x = new URL(u, location.href); return x.host + x.pathname.replace(/\/$/, '') + x.search; } catch (e) { return u; } };
+  const outside = (a) => a && a.href && /^https?:/.test(a.href) && a.host !== HOME;
+  const CARD = 'article, li, .card, .clk, .ca-card, .story, .st, .front-item, tr, .item';
+  const cardOf = (a) => a.closest(CARD) || a.parentElement;
+  const linksOf = () => [...document.querySelectorAll('main a[href^="http"], .clocks a[href^="http"]')].filter(outside);
+
+  function mark() {
+    linksOf().forEach((a) => {
+      if (!read[norm(a.href)]) return;
+      const c = cardOf(a); if (!c || c.classList.contains('cb-read') || c.querySelector('.cb-read-tag')) return;
+      // only the card's main link (its first outlet link) marks the whole card
+      if (linksOf.call && [...c.querySelectorAll('a[href^="http"]')].filter(outside)[0] !== a) return;
+      c.classList.add('cb-read');
+      const h = c.querySelector('h2, h3, h4, .chl, b, strong') ; if (h) { const t = document.createElement('span'); t.className = 'cb-read-tag'; t.textContent = '✓ Read'; h.appendChild(t); }
+    });
+  }
+
+  let left = null; // {href, card, at, count}
+  const storyCount = () => linksOf().length;
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a'); if (!outside(a)) return;
+    read[norm(a.href)] = Date.now(); save();
+    left = { href: a.href, card: cardOf(a), at: Date.now(), count: storyCount(), host: a.host };
+  }, true);
+
+  function nextCard(card) {
+    if (!card) return null;
+    let n = card.nextElementSibling;
+    while (n && !(n.matches(CARD) && [...n.querySelectorAll('a[href^="http"]')].some(outside) && !n.classList.contains('cb-read'))) n = n.nextElementSibling;
+    return n;
+  }
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  function show() {
+    if (!left || Date.now() - left.at < 4000) return; // a quick back-and-forth isn't a visit
+    const card = left.card && document.contains(left.card) ? left.card : null;
+    const others = card ? [...card.querySelectorAll('a[href^="http"]')].filter((a) => outside(a) && a.host !== left.host && !read[norm(a.href)])
+      .filter((a, i, all) => all.findIndex((b) => b.host === a.host) === i).slice(0, 3) : [];
+    const nx = nextCard(card);
+    // the next story's headline: its longest heading or link text (never a "VIDEO" badge)
+    const nxT = nx ? ([...nx.querySelectorAll('h2, h3, h4, .chl, a, b, strong')].map((e) => (e.textContent || '').replace('✓ Read', '').replace(/\s+/g, ' ').trim())
+      .filter((t) => t.length > 18).sort((x, y) => y.length - x.length)[0] || '').slice(0, 110) : '';
+    const fresh = Math.max(0, storyCount() - left.count);
+    let html = '<button class="cb-x" aria-label="Close">×</button><b class="cb-h">Welcome back to Palindrome News</b>';
+    if (others.length) html += '<div class="cb-row"><span>Same story</span>' + others.map((a) => '<a href="' + esc(a.href) + '" target="_blank" rel="noopener">' + esc((a.textContent || a.host).trim().slice(0, 40) || a.host) + ' ↗</a>').join(' · ') + '</div>';
+    if (nxT) html += '<div class="cb-row"><span>Next</span><button class="cb-next">' + esc(nxT) + ' ↓</button></div>';
+    if (fresh) html += '<div class="cb-row"><span>New</span>' + fresh + (fresh === 1 ? ' story' : ' stories') + ' since you left</div>';
+    if (!others.length && !nxT && !fresh) html += '<div class="cb-row">Here’s where you left off. Every story, every direction.</div>';
+    let bar = document.getElementById('cbBar');
+    if (!bar) { bar = document.createElement('div'); bar.id = 'cbBar'; bar.setAttribute('role', 'status'); document.body.appendChild(bar); }
+    bar.innerHTML = html;
+    const hide = () => bar.classList.remove('on');
+    bar.querySelector('.cb-x').onclick = hide;
+    const b = bar.querySelector('.cb-next');
+    if (b) b.onclick = () => { hide(); nx.scrollIntoView({ behavior: 'smooth', block: 'center' }); nx.classList.add('cb-flash'); setTimeout(() => nx.classList.remove('cb-flash'), 2500); };
+    requestAnimationFrame(() => bar.classList.add('on'));
+    clearTimeout(show.t); show.t = setTimeout(hide, 15000);
+    left = null;
+    mark();
+  }
+  // While the reader is on the outlet's site, Palindrome's own tab (in the tab bar beside theirs) calls them back
+  // (Hannah, Sun Nov 29, 2026: "Is there anyway to put it on the external site. remind them to return"). Nothing is
+  // put on the outlet's page: after a minute away the tab's title becomes "↩ Back to Palindrome News", and when
+  // stories arrive while they're gone, "(3 new) Palindrome News". The title is restored the moment they return.
+  const TITLE0 = document.title; let away = 0;
+  function awayTitle() {
+    if (!document.hidden) return;
+    const base = left ? left.count : 0, fresh = base ? Math.max(0, storyCount() - base) : 0;
+    document.title = fresh ? '(' + fresh + ' new) Palindrome News' : (document.title.startsWith('↩') ? TITLE0 : '↩ Back to Palindrome News');
+  }
+  document.addEventListener('visibilitychange', () => {
+    clearInterval(away);
+    if (document.hidden) { const t0 = document.title; away = setInterval(awayTitle, 60000); awayTitle.t0 = t0; }
+    else if (awayTitle.t0) { document.title = awayTitle.t0; awayTitle.t0 = null; }
+  });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(show, 300); });
+  window.addEventListener('focus', () => setTimeout(show, 300));
+  // NEW SINCE YOUR LAST VISIT and A HOME-SCREEN ICON (Hannah, Sun Nov 29, 2026: "yes please"). A reader who comes
+  // back after VISIT_GAP hours gets a bar with how many stories are new since their last visit (counted against the
+  // stories this browser saw then), and new stories carry a small "New" mark. From the second visit, a one-time tip
+  // to put Palindrome on their home screen (Safari: Share, then Add to Home Screen; Chrome: an Install button).
+  const VISIT_GAP = 3, SEENK = 'pal-seen', LASTK = 'pal-last-visit', TIPK = 'pal-home-tip';
+  const get = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const put = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+  const heads = () => linksOf().filter((a) => { const c = cardOf(a); return c && [...c.querySelectorAll('a[href^="http"]')].filter(outside)[0] === a; });
+  const lastVisit = +get(LASTK) || 0;
+  let seenBefore = {}; try { seenBefore = JSON.parse(get(SEENK) || '{}') || {}; } catch (e) {}
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  function bar2(html, onGo) {
+    let bar = document.getElementById('cbBar');
+    if (!bar) { bar = document.createElement('div'); bar.id = 'cbBar'; bar.setAttribute('role', 'status'); document.body.appendChild(bar); }
+    bar.innerHTML = '<button class="cb-x" aria-label="Close">×</button>' + html;
+    const hide = () => bar.classList.remove('on');
+    bar.querySelector('.cb-x').onclick = hide;
+    const go = bar.querySelector('.cb-next'); if (go && onGo) go.onclick = () => { hide(); onGo(); };
+    requestAnimationFrame(() => bar.classList.add('on'));
+    clearTimeout(show.t); show.t = setTimeout(hide, 20000);
+  }
+  function sinceVisit() {
+    const now = Date.now(), hs = heads();
+    if (lastVisit && now - lastVisit > VISIT_GAP * 3600e3 && Object.keys(seenBefore).length) {
+      const fresh = hs.filter((a) => !seenBefore[norm(a.href)]);
+      fresh.forEach((a) => { const c = cardOf(a); const h = c && c.querySelector('h2, h3, h4, .chl'); if (h && !h.querySelector('.cb-new')) { const t = document.createElement('span'); t.className = 'cb-new'; t.textContent = 'New'; h.prepend(t); } });
+      const when = new Date(lastVisit).toLocaleString('en-CA', { weekday: 'short', hour: 'numeric', minute: '2-digit', timeZone: 'America/Toronto' });
+      if (fresh.length) bar2('<b class="cb-h">Welcome back to Palindrome News</b><div class="cb-row"><span>Since ' + esc(when) + '</span>' + fresh.length + (fresh.length === 1 ? ' new story' : ' new stories') + ', marked “New”</div><div class="cb-row"><button class="cb-next">Start with the top story ↓</button></div>',
+        () => { const t = document.getElementById('top') || document.querySelector('main'); if (t) t.scrollIntoView({ behavior: 'smooth' }); });
+    } else homeTip();
+    const keep = {}; hs.forEach((a) => { keep[norm(a.href)] = 1; }); Object.keys(seenBefore).slice(-600).forEach((k) => { keep[k] = 1; });
+    put(SEENK, JSON.stringify(keep)); put(LASTK, String(now));
+  }
+  let installEv = null; window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEv = e; });
+  function homeTip() {
+    if (standalone || get(TIPK) || !lastVisit) return; // never in the app itself, once only, from the second visit
+    const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    setTimeout(() => {
+      if (installEv) bar2('<b class="cb-h">Keep Palindrome one tap away</b><div class="cb-row">Add it to your home screen and it opens like an app.</div><div class="cb-row"><button class="cb-next">Install Palindrome News</button></div>', () => { installEv.prompt(); });
+      else if (ios) bar2('<b class="cb-h">Keep Palindrome one tap away</b><div class="cb-row">Tap <b>Share</b> <span aria-hidden="true">⬆︎</span>, then <b>Add to Home Screen</b>. It opens like an app.</div>');
+      else return;
+      put(TIPK, '1');
+    }, 8000);
+  }
+  setTimeout(() => { try { sinceVisit(); } catch (e) {} }, 3000);
+  const run = () => { try { mark(); } catch (e) {} };
+  run(); setTimeout(run, 2500); setInterval(run, 20000);
+})();
+</script>
+<!-- come-back:end -->
 <!-- dz:start -->
 <!-- DESIGN PREVIEW LAYER (Hannah, Sun Nov 1, 2026: "Should we try them and if i dont like it go back to what we have now?")
      Chris T's design review of Nov 1, 2026, minus three points Hannah's own rules rule out:
