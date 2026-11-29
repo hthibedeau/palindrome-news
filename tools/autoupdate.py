@@ -239,7 +239,9 @@ def blog_times(page):
     return out
 
 
-def todays_canada(page, now, links, per_region=2, total=18):
+# Hannah, Sun Nov 29, 2026: "is there a reason to limit to 15 stories". The old limit (2 a region, 18 in all) kept a
+# long grid of cards short. Now the stories open from the region tiles, so each region shows up to 5 and the desk up to 50.
+def todays_canada(page, now, links, per_region=5, total=50):
     """Today's Canada desk (Hannah, Wed Oct 21, 2026: "some of the stories in the Canada section are too old. Make them
     all today stories"). Regional stories published TODAY (Eastern), from every province and territory
     (tools/canada_scan.py), not already on the page, one per story, up to `per_region` per region, most widely

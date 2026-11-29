@@ -48,9 +48,22 @@ FEEDS = [
     ("North", "Yukon News", "https://www.yukon-news.com/feed/"), ("North", "Nunatsiaq News", "https://nunatsiaq.com/feed/"),
     # the N.W.T.'s own newsroom, so the North covers all three territories (Hannah, Sun Nov 29, 2026: "what does the north include")
     ("North", "Cabin Radio", "https://cabinradio.ca/feed/"),
+    # more northern newsrooms (Hannah, Sun Nov 29, 2026: "are there more sources we can include for the north"):
+    # N.W.T. News/North and Yellowknifer, Nunavut News (NNSL), CKLB Radio (Yellowknife, Dene and Métis radio) and
+    # 96.1 The Rush / CKRW (Whitehorse)
+    ("North", "NWT News/North", "https://yellowknifer.com/feed/"), ("North", "Nunavut News", "https://nunavutnews.com/feed/"),
+    ("North", "CKLB Radio", "https://cklbradio.com/feed/"), ("North", "CKRW The Rush", "https://www.ckrw.com/feed/"),
     ("Canada", "The Narwhal", "https://thenarwhal.ca/feed/"), ("Canada", "APTN News", "https://www.aptnnews.ca/feed/"),
     ("Quebec", "Radio-Canada", "https://ici.radio-canada.ca/rss/4159"),
 ]
+# Northern papers and stations also run national wire copy (a B.C. curling rink, B.C. MPs on the budget): from these, a
+# story counts for the North only when it names a northern place or people
+NORTH_PLACE = re.compile(r"\b(Yukon\w*|Whitehorse|Dawson|Watson Lake|Haines Junction|Old Crow|N\.W\.T\.?|NWT|Northwest Territories|Yellowknife\w*|"
+    r"Inuvik|Hay River|Fort Smith|Fort Simpson|Fort McPherson|Fort Providence|Fort Good Hope|Behchok\S*|Tlicho|T\S*ch\S*|Dene|M[ée]tis|Gwich\S*|"
+    r"Beaufort|Mackenzie|Tuktoyaktuk|Aklavik|Norman Wells|D\S*l\S*n\S*|Ulukhaktok|Sahtu|Nunavut\w*|Iqaluit|Iqalummiut|Rankin Inlet|"
+    r"Cambridge Bay|Kivalliq|Kitikmeot|Qikiqtaaluk|Baffin|Inuit|Inuk|Arctic|Nunavik|Kuujjuaq|Pond Inlet|Arviat|Igloolik|Baker Lake|"
+    r"Pangnirtung|Kugluktuk|Gjoa Haven|Cape Dorset|Kinngait|the North|northern|territor\w+)\b", re.I)
+NORTH_CHECK = {"NWT News/North", "Nunavut News", "CKRW The Rush"}
 SKIP = r"\b(NHL|NFL|MLB|NBA|CFL|Leafs|Oilers|Flames|Canucks|Jets|Senators|Canadiens|Raptors|Blue Jays|Argonauts|Redblacks|Roughriders|Stampeders|Elks|Lions|score|horoscope|recipe|contest|podcast)\b"
 NOTLOCAL = r"/(world|business|money|entertainment|sports|lifestyle|health|science|tech|uncategorized)/|cp-newsalert"  # wire copy in local feeds
 STOP = set("the a an and of in on at to for from with after before over says say said is are was were be as by new".split())
@@ -75,6 +88,8 @@ def collect(hours=18, now=None):
                 rows.append((dt, region, "Global News", t, u))
     for region, outlet, url in FEEDS:
         for dt, o, t, u in w.rss(outlet, url):
+            if outlet in NORTH_CHECK and not NORTH_PLACE.search(t):
+                continue
             rows.append((dt, region, outlet, t, u))
     seen, keep = set(), []
     for dt, region, outlet, t, u in rows:
