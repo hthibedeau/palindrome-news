@@ -9394,8 +9394,8 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     if (document.hidden) {
       awayTitle.t0 = document.title; awayTitle.k = 0; awayTitle(); setIcon(true);
       // the first change comes after 1 second (Hannah, Sun Nov 29, 2026: "after 1 second change it to a different
-      // arrow"), then the arrows keep taking turns every 1.5 seconds
-      flash = setTimeout(() => { if (!document.hidden) return; awayTitle(); flash = setInterval(awayTitle, 1500); }, 1000);
+      // arrow"), and repeat" — the arrows keep taking turns every second
+      flash = setTimeout(() => { if (!document.hidden) return; awayTitle(); flash = setInterval(awayTitle, 1000); }, 1000);
     }
     else if (awayTitle.t0) { document.title = awayTitle.t0; awayTitle.t0 = null; }
   });
