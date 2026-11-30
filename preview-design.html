@@ -4021,6 +4021,8 @@ header.site { border-bottom: 0; }
       note: 'Statistics Canada’s Labour Force Survey.' },
     { start: '2026-12-07', title: 'Six federal byelections', url: 'https://www.pm.gc.ca/en/news/news-releases/2026/11/01/prime-minister-carney-announces-elections',
       note: 'Brantford—Brant South and Scarborough North in Ontario, three Quebec ridings including Laurier—Sainte-Marie, and one in Saskatchewan.' },
+    { start: '2026-12-08', end: '2026-12-10', title: 'AFN Special Chiefs Assembly', url: 'https://afn.ca/events/special-chiefs-assembly-2026/',
+      note: 'First Nations chiefs meet at the Rogers Centre in Ottawa to set the Assembly of First Nations’ mandates through resolutions.' },
     { start: '2026-12-09', title: 'Bank of Canada rate decision', url: 'https://www.bankofcanada.ca/2025/08/bank-canada-publishes-2026-schedule-policy-interest-rate-announcements-other-major-publications/',
       note: 'The last interest rate announcement of the year, 9:45 a.m. ET.' },
     { start: '2026-12-09', title: 'U.S. Federal Reserve rate decision', url: 'https://www.federalreserve.gov/newsevents/2026-december.htm',
@@ -4031,10 +4033,14 @@ header.site { border-bottom: 0; }
       note: 'Statistics Canada’s consumer price index, 8:30 a.m. ET.' },
     { start: '2026-12-14', end: '2026-12-15', title: 'G20 summit near Miami', url: 'https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20',
       note: 'Trump hosts G20 leaders at his Doral resort in Florida.' },
-    { start: '2026-12-16', title: 'Last House sitting of 2026', url: 'https://www.ourcommons.ca/en/sitting-calendar',
-      note: 'The final day on the House of Commons calendar before the holiday break.' },
+    // Hannah, Nov 30, 2026: last possible sitting day is Dec. 11 (was wrongly Dec. 16); ourcommons.ca shows no sittings after Dec. 11.
+    { start: '2026-12-11', title: 'Last House sitting of 2026', url: 'https://www.ourcommons.ca/en/sitting-calendar',
+      note: 'The last possible day on the House of Commons calendar before the holiday break.' },
     { start: '2027-01-27', title: 'Bank of Canada rate decision', url: 'https://www.bankofcanada.ca/press/upcoming-events/',
-      note: 'The first interest rate announcement of 2027, with the Monetary Policy Report, 9:45 a.m. ET.' }
+      note: 'The first interest rate announcement of 2027, with the Monetary Policy Report, 9:45 a.m. ET.' },
+    // Hannah, Nov 30, 2026: keep the 2028 U.S. election in the list from now on (show covers the whole run-up).
+    { start: '2028-11-07', show: 800, title: '2028 U.S. presidential election', url: 'https://www.usa.gov/when-to-vote',
+      note: 'Americans elect a president, the whole House and a third of the Senate.' }
   ];
   (function aheadCalendar() {
     const list = document.querySelector('aside.watch ol');
