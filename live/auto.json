@@ -1,6 +1,6 @@
 {
- "checked": "2026-11-30T02:48:06.838048+00:00",
- "checkedLabel": "Sun 9:48 p.m.",
+ "checked": "2026-11-30T02:51:56.243569+00:00",
+ "checkedLabel": "Sun 9:51 p.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,15 @@
   }
  ],
  "wire": [
+  [
+   "Sun 9:49 p.m.",
+   "U.S.",
+   "LeJuan Watts, Nikola Dzepina lead Washington to 68-59 win over Norfolk State",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/uncategorized/2026/11/29/lejuan-watts-nikola-dzepina-lead-washington-to-68-59-win-over-norfolk-state",
+   "2026-11-30T02:49:18+00:00",
+   1
+  ],
   [
    "Sun 9:41 p.m.",
    "World",
@@ -245,15 +254,6 @@
    "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
    "2026-11-30T00:34:11+00:00",
    1
-  ],
-  [
-   "Sun 7:29 p.m.",
-   "U.S.",
-   "Why Argentina’s Congress passed gambling restrictions after years of delay",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
-   "2026-11-30T00:29:00+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -304,22 +304,6 @@
    "theme": ""
   },
   {
-   "score": 10,
-   "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
-   "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
-   "outlets": 8,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 10,
-   "title": "Israel to seek death penalty for Palestinian in first case under new law",
-   "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
-   "outlets": 8,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 9,
    "title": "Quebec Conservative leader celebrates Bill 21 ruling but calls it 'huge loss' for separatists",
    "url": "https://www.cbc.ca/news/politics/bill-21-ruling-secularism-law-separatists-duhaime-st-pierre-plamondon-9.7441096",
@@ -328,6 +312,14 @@
     "National Newswatch #2",
     "CBC News front #1"
    ],
+   "theme": ""
+  },
+  {
+   "score": 8,
+   "title": "LeJuan Watts, Nikola Dzepina lead Washington to 68-59 win over Norfolk State",
+   "url": "https://www.winnipegfreepress.com/uncategorized/2026/11/29/lejuan-watts-nikola-dzepina-lead-washington-to-68-59-win-over-norfolk-state",
+   "outlets": 6,
+   "why": [],
    "theme": ""
   },
   {
@@ -356,6 +348,14 @@
    "why": [
     "CBC News front #6"
    ],
+   "theme": ""
+  },
+  {
+   "score": 7,
+   "title": "Israel to seek death penalty for Palestinian in first case under new law",
+   "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+   "outlets": 5,
+   "why": [],
    "theme": ""
   },
   {
@@ -902,8 +902,8 @@
    {
     "key": "auto-979e2563",
     "words": [
-     "sánchez",
-     "spain’s"
+     "spain’s",
+     "sánchez"
     ],
     "score": 10,
     "outlets": 3,
@@ -1102,7 +1102,7 @@
      "huang",
      "alice"
     ],
-    "score": 10,
+    "score": 8,
     "outlets": 4,
     "carriers": 5,
     "tag": "Developing",
@@ -1298,7 +1298,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: affects some people; carried across the country (national desks).",
-    "weight": 27.5
+    "weight": 25.5
    }
   ],
   "considered": [
@@ -1330,8 +1330,8 @@
     "url": "https://www.ctvnews.ca/world/article/incoming-house-intel-chair-says-investigation-into-nvidia-scandal-should-focus-on-alice-huang/",
     "rank": 2,
     "live": "",
-    "weight": 27.5,
-    "score": 10,
+    "weight": 25.5,
+    "score": 8,
     "independent": 4,
     "most_read": 0,
     "canada": "none",
@@ -1366,14 +1366,28 @@
     "why_judged": "Regional: affects some people; carried by a few newsrooms."
    },
    {
+    "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
+    "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
+    "rank": 4,
+    "live": "",
+    "weight": 15.5,
+    "score": 5,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "No Canadian tie",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried by a few newsrooms."
+   },
+   {
     "title": "Listing Masar Badil as a terrorist entity is a start. List its leaders too",
     "score": 16,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Israel to seek death penalty for Palestinian in first case under new law",
-    "score": 10,
-    "why": "not built: only 2 independent report(s) (8 sites)"
    },
    {
     "title": "Quebec Conservative leader celebrates Bill 21 ruling but calls it 'huge loss' for separatists",
@@ -1394,6 +1408,11 @@
     "title": "2nd Montreal borough mayor announces decision to leave mayor's party over tax hike",
     "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Israel to seek death penalty for Palestinian in first case under new law",
+    "score": 7,
+    "why": "not built: only 2 independent report(s) (5 sites)"
    },
    {
     "title": "Suspect in fatal Thanksgiving crash that killed Florida detective received green card during Obama, DHS says",
@@ -1424,11 +1443,6 @@
     "title": "Los Angeles to unveil world's largest wildlife crossing",
     "score": 5,
     "why": "not built: only 2 independent report(s) (3 sites)"
-   },
-   {
-    "title": "‘Onerous, too long, duplicative’: House leader insists project approvals must change",
-    "score": 4,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
@@ -1438,6 +1452,10 @@
    {
     "title": "SpaceX denies report that Iran used Starlink in attacks against U.S.",
     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+   },
+   {
+    "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
+    "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan"
    }
   ]
  },
@@ -1446,7 +1464,7 @@
    "id": "wPM5zBw9BmE",
    "r": "ca",
    "o": "Global News",
-   "t": "Quebec doctors speak out as survey finds 4 in 5 are experiencing burnout",
+   "t": "Quebec doctors face rising burnout amid paperwork pressures and fallout from pay dispute",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=wPM5zBw9BmE",
@@ -1488,7 +1506,7 @@
    "id": "NWNXjvkY6XY",
    "r": "ca",
    "o": "APTN News",
-   "t": "Slow Burn: The Resurgence of Indigenous Fire Stewardship | APTN Investigates",
+   "t": "Slow Burn: How cultural fire practices can end wildfire catastrophes | APTN Investigates",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=NWNXjvkY6XY",
@@ -1544,7 +1562,7 @@
    "id": "T-T-pYOrcAo",
    "r": "ca",
    "o": "CTV News",
-   "t": "18-year-old dies in stabbing",
+   "t": "No arrests in Kanata homicide",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=T-T-pYOrcAo",
@@ -1558,7 +1576,7 @@
    "id": "ua3cPD0ZwKg",
    "r": "ca",
    "o": "CTV News",
-   "t": "'We cannot sustain this workload': Nurses warn of burnout",
+   "t": "Ontario nurses demand staffing ratios",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ua3cPD0ZwKg",
@@ -1586,7 +1604,7 @@
    "id": "ME7zed9l0wQ",
    "r": "ca",
    "o": "CBC News",
-   "t": "Her chickens were dying. The CFIA refused to test them for avian flu | Go Public",
+   "t": "Her chicken flock was dying. The CFIA refused to test for avian flu | Go Public",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ME7zed9l0wQ",
@@ -1880,7 +1898,7 @@
    "id": "LEmUekwki_M",
    "r": "world",
    "o": "Sky News",
-   "t": "Spain's centre-right appears on course for joint majority with far-right, polls predict",
+   "t": "Centre-right victory predicted in Spain snap election",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=LEmUekwki_M",
@@ -1936,7 +1954,7 @@
    "id": "UtaAuPVTN90",
    "r": "world",
    "o": "BBC News",
-   "t": "Duterte's drug war left thousands dead. Now he's on trial | BBC News",
+   "t": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=UtaAuPVTN90",
@@ -2029,19 +2047,6 @@
  ],
  "papers": [
   {
-   "inst": "Frontier Centre for Public Policy",
-   "place": "Winnipeg",
-   "kind": "Publication",
-   "by": "",
-   "date": "Nov. 29, 2026",
-   "d": "2026-11-29",
-   "pic": "chart",
-   "u": "https://frontiercentre.org/2026/11/29/a-debt-crisis-is-brewing-across-canadas-provinces/?utm_source=rss&utm_medium=rss&utm_campaign=a-debt-crisis-is-brewing-across-canadas-provinces",
-   "t": "A debt crisis is brewing across Canada’s provinces",
-   "g": "Canada’s provinces face mounting debt pressures as spending rises and populations age. Stronger private investment, spending restraint, tax reform and more efficient healthcare delivery are needed to protect public services and secure sustainable provincial finances.",
-   "auto": true
-  },
-  {
    "inst": "Atlantic Council",
    "place": "Washington",
    "kind": "Publication",
@@ -2091,19 +2096,6 @@
    "u": "https://www.lowyinstitute.org/the-interpreter/cop31-antalya-s-no-deal-outcome-isn-t-the-real-story",
    "t": "COP31: Antalya’s no-deal outcome isn’t the real story",
    "g": "The geopolitics of climate action are getting harder – the task now is to drive change through coalitions, not consensus.",
-   "auto": true
-  },
-  {
-   "inst": "Frontier Centre for Public Policy",
-   "place": "Winnipeg",
-   "kind": "Publication",
-   "by": "",
-   "date": "Nov. 28, 2026",
-   "d": "2026-11-28",
-   "pic": "chart",
-   "u": "https://frontiercentre.org/2026/11/28/canada-is-missing-the-real-indo-pacific-energy-boom/?utm_source=rss&utm_medium=rss&utm_campaign=canada-is-missing-the-real-indo-pacific-energy-boom",
-   "t": "Canada is missing the real Indo-Pacific energy boom",
-   "g": "Joseph Fournier argues that Canada should expand Alberta’s refineries to capture Indo-Pacific demand for refined fuels. Targeted tax credits and faster approvals could unlock export opportunities, create jobs and strengthen energy security while retaining more value.",
    "auto": true
   },
   {
@@ -2208,6 +2200,32 @@
    "u": "https://broadbentinstitute.ca/2027nominations/",
    "t": "NOW OPEN: 2027 Jack Layton Prize & Charles Taylor Prize Nominations",
    "g": "Nominations are now open for the 2027 Jack Layton Progress Prize and 2027 Charles Taylor Prize for Excellence The post NOW OPEN: 2027 Jack Layton Prize & Charles Taylor Prize Nominations appeared first on Broadbent Institute .",
+   "auto": true
+  },
+  {
+   "inst": "Pew Research Center",
+   "place": "Washington",
+   "kind": "Publication",
+   "by": "",
+   "date": "Nov. 25, 2026",
+   "d": "2026-11-25",
+   "pic": "chart",
+   "u": "https://www.pewresearch.org/newsletter/religion-weekly/religion-weekly-update-nov-25-202/",
+   "t": "Gratitude and prayer at the Thanksgiving dinner table",
+   "g": "Religion & Public Life A weekly digest of the Center’s latest research on religion and public life in the U.S. and around the world · Subscribe ↗ Media mentions Nigeria projected to have world’s third-largest Muslim population by 2035 − ReportNov. 20 – Punch Islam set to be the largest religion by 2035: Where will…",
+   "auto": true
+  },
+  {
+   "inst": "Heritage Foundation",
+   "place": "Washington",
+   "kind": "Publication",
+   "by": "",
+   "date": "Nov. 24, 2026",
+   "d": "2026-11-24",
+   "pic": "chart",
+   "u": "https://www.heritage.org/progressivism/commentary/the-common-thread-among-congressional-immigrants-thats-shaping-politics",
+   "t": "The Common Thread Among Congressional Immigrants That’s Shaping Politics",
+   "g": "Whatever one thinks of the midterms, we know this: we’re about to get a lot more anti-Westernism, socialism, and Islamism thanks in part to several young, immigrant socialists who have run for office . Among them are Ethiopian-born Melat Kiros, who just won a seat in Congress for Colorado; Ugandan-born Zohran Mamdani,…",
    "auto": true
   }
  ],
@@ -2635,12 +2653,12 @@
    "tz": "America/New_York",
    "world": false,
    "w": "Huang",
-   "label": "Israel greenlights troop deployment to disarm Hamas in…",
-   "u": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
-   "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
-   "outlet": "Fox News",
-   "t": "Sun 9:06 p.m.",
-   "hot": true
+   "label": "Jensen Huang back at Nvidia and set to testify before…",
+   "u": "https://www.cbsnews.com/video/jensen-huang-return-60-minutes-video-2026-11-29/",
+   "title": "Jensen Huang back at Nvidia and set to testify before Congress | 60 Minutes",
+   "outlet": "CBS News",
+   "t": "Sun 7:00 p.m.",
+   "hot": false
   },
   {
    "city": "Beijing",
@@ -2665,6 +2683,18 @@
    "outlet": "CBS News",
    "t": "Sun 9:30 p.m.",
    "hot": true
+  },
+  {
+   "city": "Jerusalem",
+   "tz": "Asia/Jerusalem",
+   "world": true,
+   "w": "Tibi",
+   "label": "Israel greenlights troop deployment to disarm Hamas in…",
+   "u": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
+   "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
+   "outlet": "Fox News",
+   "t": "Sun 9:06 p.m.",
+   "hot": true
   }
  ],
  "bigweek": [],
@@ -2681,19 +2711,6 @@
    "url": "https://www.timescolonist.com/the-mix/conservative-and-far-right-parties-win-spains-national-election-defeating-sanchez-13072159",
    "img": "live/img/ca-6de783da0bad.jpg",
    "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/415f48624a38afa69bb44a05c2b92dfeb5a00a9988490834d840cf0440adcbd8.jpg;w=1200;h=800;mode=crop"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 9:06 p.m.",
-   "iso": "2026-11-30T02:06:35+00:00",
-   "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
-   "summary": "Israel approved the initial International Stabilization Force deployment to Gaza, saying no reconstruction will begin before Hamas is disarmed.",
-   "outlet": "Fox News, Al Jazeera, CTV News + CP24 (CP), Middle East Eye, The Hill, PBS NewsHour (AP)",
-   "n": 6,
-   "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
-   "img": "live/img/ca-1206cd116dc3.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2025/10/israeli-soldiers-enter-gaza.jpg"
   },
   {
    "desk": "business",
@@ -2735,6 +2752,19 @@
    "img_src": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/28/0ff638e5-e007-4748-94d4-b63f2346e1c7/thumbnail/1200x630/619b101a9878af6bcaf7e5c185a55d10/gettyimages-2306688209.jpg"
   },
   {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sun 9:06 p.m.",
+   "iso": "2026-11-30T02:06:35+00:00",
+   "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
+   "summary": "Israel approved the initial International Stabilization Force deployment to Gaza, saying no reconstruction will begin before Hamas is disarmed.",
+   "outlet": "Fox News, Al Jazeera, Middle East Eye",
+   "n": 3,
+   "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
+   "img": "live/img/ca-1206cd116dc3.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2025/10/israeli-soldiers-enter-gaza.jpg"
+  },
+  {
    "desk": "us",
    "pic": "podium",
    "t": "Sun 8:44 p.m.",
@@ -2759,6 +2789,19 @@
    "url": "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port",
    "img": "live/img/ca-2029620e59ea.jpg",
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/benghazi-zelenskyy.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sun 6:32 p.m.",
+   "iso": "2026-11-29T23:32:39+00:00",
+   "title": "Incoming U.S. House intel chair says investigation into Nvidia scandal should focus on Alice Huang",
+   "summary": "The incoming chairman of the House Intelligence Committee said Sunday that the investigation into how advanced Nvidia chips reached China should focus less on the company’s CEO Jensen Huang, and more on Alice Huang, the woman at the center of a growing controversy around the U.S. chipmaker.",
+   "outlet": "CTV News + CP24 (CP), The Hill, PBS NewsHour (AP)",
+   "n": 3,
+   "url": "https://www.ctvnews.ca/world/article/incoming-house-intel-chair-says-investigation-into-nvidia-scandal-should-focus-on-alice-huang/",
+   "img": "live/img/ca-4301d2081b10.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/7OHLSKXEPBHAVG4YQHHANK2OWY.jpg?smart=true&auth=c7074dd36a0966a6a32daaed81e99ac7b9bc5bfddb818169e0f1c6814ec12afb&width=1200&height=630"
   },
   {
    "desk": "world",
@@ -2793,24 +2836,11 @@
    "iso": "2026-11-30T02:04:11+00:00",
    "title": "Israel to seek death penalty for Palestinian in first case under new law",
    "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
-   "outlet": "Al Jazeera, Toronto Star + Times Colonist + CKOM / PAnow + CBC News + 3 more (CP)",
+   "outlet": "Al Jazeera, CBC News + Global News + CTV News + CP24 (CP)",
    "n": 2,
    "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
    "img": "live/img/ca-035b309f5105.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cc4c1ba-1795998913.jpg?resize=1920%2C1440"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 8:05 p.m.",
-   "iso": "2026-11-30T01:05:00+00:00",
-   "title": "International Criminal Court meets under cloud of U.S. sanctions",
-   "summary": "U.S. sanctions, due to take effect next year, overshadow the court’s annual meeting of member states, which usually deals with procedural matters.",
-   "outlet": "The Japan Times (Reuters), Toronto Star (AP)",
-   "n": 2,
-   "url": "https://www.japantimes.co.jp/news/2026/11/30/world/politics/international-criminal-court-us-sanctions/",
-   "img": "live/img/ca-79cbbe82e180.jpg",
-   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576614.JPG?v=3.1"
   },
   {
    "desk": "politics",
@@ -2990,6 +3020,19 @@
    "url": "https://www.ctvnews.ca/world/article/voters-in-switzerland-consider-easing-weapons-export-rules-in-a-test-of-countrys-neutrality/",
    "img": "live/img/ca-2e15c5179d2f.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/5WZQ7U4QCVKS6VMLXLJNIBKZM4.jpg?smart=true&auth=b6e7942e142c4850b73578d483f29bbc58ef90b25fcd234e29c517a08ae8e0d8&width=1200&height=630"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Sun 3:49 p.m.",
+   "iso": "2026-11-29T20:49:26+00:00",
+   "title": "Anand joins other foreign ministers in call for Palestinian elections early next year",
+   "summary": "OTTAWA — Canada has joined seven other countries in expressing \"deep regret\" over the postponement of Palestinian elections, saying they are essential to preserve democratic principles and must take place early next year.",
+   "outlet": "Times Colonist (CP)",
+   "n": 1,
+   "url": "https://www.timescolonist.com/national-news/anand-joins-other-foreign-ministers-in-call-for-palestinian-elections-early-next-year-13072255",
+   "img": "live/img/ca-b04b49748aa2.jpg",
+   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/b638800d4a4dab39a1202d1f0ede09b450a455fdc57b5691b165f5cedfc2b2d8.jpg;w=1200;h=800;mode=crop"
   },
   {
    "desk": "politics",
@@ -3239,7 +3282,7 @@
     "2 in hospital following west-end stabbing: Toronto police",
     "Teen linked to 2 fatal Etobicoke shootings arrested, final suspect in Brandon Blake case also apprehended",
     "Motorcade honours Toronto soldier who died in CFB Wainwright fire",
-    "‘We’ve done nothing wrong:’ Mother of five loses OSAP amid pause on loans for private colleges",
+    "Barnes matches career high 41 points as undermanned Raptors stun Nuggets 118-105",
     "Pedestrian hit in collision involving a streetcar in the city’s west end has died: Toronto police"
    ],
    "u": [
@@ -3247,7 +3290,7 @@
     "https://www.cp24.com/local/toronto/2026/11/30/2-in-hospital-following-west-end-stabbing-toronto-police/",
     "https://www.cp24.com/local/toronto/2026/11/29/teen-linked-to-2-fatal-etobicoke-shootings-arrested-final-suspect-in-brandon-blake-case-also-apprehended/",
     "https://www.cp24.com/news/canada/2026/11/28/barrie-ont-motorcade-honours-5th-fallen-soldier-who-died-in-cfb-wainwright-fire/",
-    "https://www.cp24.com/local/toronto/2026/11/29/weve-done-nothing-wrong-mother-of-five-loses-osap-amid-pause-on-loans-for-private-colleges/",
+    "https://www.cp24.com/news/sports/2026/11/30/barnes-matches-career-high-41-points-as-undermanned-raptors-stun-nuggets-118-105/",
     "https://www.cp24.com/local/toronto/2026/11/29/pedestrian-hit-in-collision-involving-a-streetcar-in-the-citys-west-end-has-died-toronto-police/"
    ]
   },
@@ -3391,7 +3434,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "57"
+    "watching": "55"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3400,7 +3443,7 @@
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA",
     "img": "https://i.ytimg.com/vi/6aEKgJxPryA/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "460",
+    "watching": "430",
     "rolling": true
    }
   ],
@@ -3502,27 +3545,11 @@
      "tie": "Spain"
     },
     {
-     "t": "Sun 10:34 a.m.",
-     "iso": "2026-11-29T15:34:08+00:00",
-     "outlet": "Euronews",
-     "title": "Spain's election sees voter turnout surge to 68%, up 15 percentage points from 2023",
-     "url": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour",
-     "tie": "Spain"
-    },
-    {
      "t": "Sun 4:00 a.m.",
      "iso": "2026-11-29T09:00:00+00:00",
      "outlet": "The Japan Times",
      "title": "Spain kicks off a year of EU elections with far right advancing",
      "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
-     "tie": "Spain"
-    },
-    {
-     "t": "Sat 8:50 a.m.",
-     "iso": "2026-11-28T13:50:33+00:00",
-     "outlet": "Euronews",
-     "title": "Spain heads into decisive election as campaigning falls silent",
-     "url": "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent",
      "tie": "Spain"
     }
    ],
@@ -3644,8 +3671,8 @@
    "at": "2026-11-26T17:35:39.767948+00:00"
   },
   "4gYbC34aZNE": {
-   "v": "unknown",
-   "at": "2026-11-26T17:35:39.767948+00:00"
+   "v": "ok",
+   "at": "2026-11-30T02:51:56.243569+00:00"
   },
   "4yU_RBjlbPY": {
    "v": "unknown",
@@ -4307,12 +4334,5 @@
  "geo_blocked": [
   "-NabWfv-VdA"
  ],
- "noembed": [
-  "BGFQIzG9Upw",
-  "J3FV4iY8p5w",
-  "L6qtnHZxwEw",
-  "NuEr0Q_AS6U",
-  "ldElU-Q5Qyo",
-  "t_HBrWb84eY"
- ]
+ "noembed": []
 }
