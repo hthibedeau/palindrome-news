@@ -1,6 +1,6 @@
 {
- "checked": "2026-11-30T08:46:53.147166+00:00",
- "checkedLabel": "Mon 3:46 a.m.",
+ "checked": "2026-11-30T08:56:52.727953+00:00",
+ "checkedLabel": "Mon 3:56 a.m.",
  "stories": [
   {
    "key": "top",
@@ -31,6 +31,15 @@
  ],
  "wire": [
   [
+   "Mon 3:47 a.m.",
+   "World",
+   "Spain's Vox leader Abascal calls for \"profound\" change as supporters react to election result",
+   "Euronews",
+   "https://www.euronews.com/video/2026/11/30/spains-vox-leader-abascal-calls-for-profound-change-as-supporters-react-to-election-result",
+   "2026-11-30T08:47:44+00:00",
+   2
+  ],
+  [
    "Mon 3:11 a.m.",
    "World",
    "Picasso, Miró artworks recovered in Malaysia's 1MDB scandal go on display",
@@ -55,7 +64,7 @@
    "ABC News",
    "https://abcnews.com/International/wireStory/bus-school-trip-crashes-myanmar-ravine-killing-24-138525744",
    "2026-11-30T08:00:52+00:00",
-   3
+   4
   ],
   [
    "Mon 2:51 a.m.",
@@ -200,15 +209,6 @@
    "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
    "2026-11-30T06:02:15+00:00",
    1
-  ],
-  [
-   "Mon 12:47 a.m.",
-   "World",
-   "Spain election exposes deep divisions over Sanchez’s legacy",
-   "Al Jazeera",
-   "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
-   "2026-11-30T05:47:11+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -243,9 +243,19 @@
    "score": 20,
    "title": "The European city 'on the edge of the free world' seals its gates to Russia",
    "url": "https://www.cbc.ca/news/world/estonia-russia-border-closing-9.7438481",
-   "outlets": 17,
+   "outlets": 18,
    "why": [
     "CBC News front #3"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 18,
+   "title": "Conservative, far-right parties defeat Socialist PM in Spain's election",
+   "url": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027",
+   "outlets": 13,
+   "why": [
+    "CBC News front #6"
    ],
    "theme": ""
   },
@@ -253,18 +263,8 @@
    "score": 17,
    "title": "In the new ‘sheconomy’ of China, men are the eye candy for women",
    "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/society/sheconomy-china-men-women/",
-   "outlets": 18,
+   "outlets": 19,
    "why": [],
-   "theme": ""
-  },
-  {
-   "score": 16,
-   "title": "Conservative, far-right parties defeat Socialist PM in Spain's election",
-   "url": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027",
-   "outlets": 11,
-   "why": [
-    "CBC News front #6"
-   ],
    "theme": ""
   },
   {
@@ -300,9 +300,17 @@
    "theme": ""
   },
   {
+   "score": 9,
+   "title": "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
+   "url": "https://www.euronews.com/2026/11/30/myanmar-bus-carrying-high-school-students-crashes-into-ravine-killing-at-least-24",
+   "outlets": 7,
+   "why": [],
+   "theme": ""
+  },
+  {
    "score": 8,
-   "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
-   "url": "https://abcnews.com/International/wireStory/bus-school-trip-crashes-myanmar-ravine-killing-24-138525744",
+   "title": "Texas man accused of shooting ex to death in front of their kids as she was making food for Thanksgiving",
+   "url": "https://www.foxnews.com/us/texas-man-accused-shooting-ex-death-front-kids-she-making-food-thanksgiving",
    "outlets": 6,
    "why": [],
    "theme": ""
@@ -312,14 +320,6 @@
    "title": "Lock De-Icers recalled due to potential leakage and fire hazard",
    "url": "https://www.timescolonist.com/the-mix/lock-de-icers-recalled-due-to-potential-leakage-and-fire-hazard-13072107",
    "outlets": 6,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 7,
-   "title": "Texas man accused of shooting ex to death in front of their kids as she was making food for Thanksgiving",
-   "url": "https://www.foxnews.com/us/texas-man-accused-shooting-ex-death-front-kids-she-making-food-thanksgiving",
-   "outlets": 5,
    "why": [],
    "theme": ""
   },
@@ -707,9 +707,9 @@
      "kim"
     ],
     "score": 17,
-    "outlets": 3,
-    "carriers": 14,
-    "tag": "Developing",
+    "outlets": 4,
+    "carriers": 15,
+    "tag": "Breaking",
     "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit",
     "url": "https://www.timescolonist.com/world-news/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit-13072538",
     "outlet": "Times Colonist",
@@ -766,7 +766,7 @@
       "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/"
      }
     ],
-    "independent": 3,
+    "independent": 4,
     "reports": [
      {
       "t": "Mon 3:04 a.m.",
@@ -783,6 +783,14 @@
       "title": "Kim Jong Un to visit China, says state media",
       "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
       "desc": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
+     },
+     {
+      "t": "Mon 12:20 a.m.",
+      "iso": "2026-11-30T05:20:22+00:00",
+      "outlet": "Euronews",
+      "title": "North Korean leader Kim Jong-un to head to China on state visit",
+      "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
+      "desc": ""
      },
      {
       "t": "Mon 12:14 a.m.",
@@ -871,31 +879,18 @@
       "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit",
       "url": "https://toronto.citynews.ca/2026/11/29/kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/",
       "desc": ""
-     },
-     {
-      "t": "Sun 8:32 p.m.",
-      "iso": "2026-11-30T01:32:52+00:00",
-      "outlet": "Toronto Star",
-      "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit",
-      "url": "https://www.thestar.com/news/world/asia/kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article_bfdd3d62-3703-500d-9302-6d038c35377d.html",
-      "desc": ""
      }
     ],
     "sources": [
      {
-      "t": "Sun 8:32 p.m.",
+      "t": "Sun 8:40 p.m.",
       "primary": false,
-      "outlet": "Toronto Star",
-      "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit",
-      "url": "https://www.thestar.com/news/world/asia/kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article_bfdd3d62-3703-500d-9302-6d038c35377d.html",
-      "desc": "SEOUL, South Korea (AP) — North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus",
+      "outlet": "CityNews Winnipeg",
+      "title": "Kim Jong Un to visit China at the invitation of President Xi Jinping",
+      "url": "https://winnipeg.citynews.ca/2026/11/29/kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/",
+      "desc": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
       "wire": "The Associated Press",
       "by": [
-       {
-        "outlet": "Toronto Star",
-        "src": "The Associated Press",
-        "byline": "\"Hyung-jin Kim And Kim Tong-hyung The Associated Press\" \"Hyung-jin Kim And"
-       },
        {
         "outlet": "CityNews Winnipeg",
         "src": "The Associated Press",
@@ -953,10 +948,6 @@
        }
       ],
       "copies": [
-       {
-        "outlet": "CityNews Winnipeg",
-        "url": "https://winnipeg.citynews.ca/2026/11/29/kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/"
-       },
        {
         "outlet": "CityNews Vancouver",
         "url": "https://vancouver.citynews.ca/2026/11/29/kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/"
@@ -1017,6 +1008,23 @@
       "copies": []
      },
      {
+      "t": "Mon 12:20 a.m.",
+      "primary": false,
+      "outlet": "Euronews",
+      "title": "North Korean leader Kim Jong-un to head to China on state visit",
+      "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Euronews",
+        "src": "Euronews",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
       "t": "Mon 12:14 a.m.",
       "primary": false,
       "outlet": "The Japan Times",
@@ -1049,15 +1057,15 @@
     ],
     "judgment": "national",
     "judgment_why": "National: affects some people; carried across the country (8 cities).",
-    "weight": 40
+    "weight": 41
    },
    {
     "key": "auto-b323d650",
     "words": [
      "houthis",
+     "houthi",
      "jeddah",
      "arabia",
-     "houthi",
      "saudi"
     ],
     "score": 5,
@@ -1228,9 +1236,9 @@
     "url": "https://www.timescolonist.com/world-news/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit-13072538",
     "rank": 1,
     "live": "",
-    "weight": 40,
+    "weight": 41,
     "score": 17,
-    "independent": 3,
+    "independent": 4,
     "most_read": 0,
     "canada": "general",
     "theme": "",
@@ -1240,7 +1248,7 @@
      "BBC News"
     ],
     "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 14,
+    "carriers": 15,
     "judgment": "national",
     "why_judged": "National: affects some people; carried across the country (8 cities)."
    },
@@ -1264,13 +1272,34 @@
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
+    "title": "Iraq hands life terms to seven more French nationals over Islamic State membership",
+    "url": "https://www.euronews.com/2026/11/30/iraq-hands-life-terms-to-seven-more-french-nationals-over-islamic-state-membership",
+    "rank": 3,
+    "live": "",
+    "weight": 15.5,
+    "score": 5,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "BBC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried by a few newsrooms."
+   },
+   {
     "title": "The European city 'on the edge of the free world' seals its gates to Russia",
     "score": 20,
     "why": "not built: only 2 independent report(s) (11 sites)"
    },
    {
     "title": "Conservative, far-right parties defeat Socialist PM in Spain's election",
-    "score": 16,
+    "score": 18,
     "why": "not built: only 1 independent report(s) (5 sites)"
    },
    {
@@ -1289,19 +1318,19 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
-    "score": 8,
+    "title": "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
+    "score": 9,
     "why": "not built: only 2 independent report(s) (6 sites)"
+   },
+   {
+    "title": "Texas man accused of shooting ex to death in front of their kids as she was making food for Thanksgiving",
+    "score": 8,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Lock De-Icers recalled due to potential leakage and fire hazard",
     "score": 8,
     "why": "not built: only 1 independent report(s) (6 sites)"
-   },
-   {
-    "title": "Texas man accused of shooting ex to death in front of their kids as she was making food for Thanksgiving",
-    "score": 7,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Israel to seek death penalty for Palestinian in first case under new law",
@@ -1310,11 +1339,6 @@
    },
    {
     "title": "Nasty exchanges among top Conservatives Byrne, Soudas, and DeLorey sign of party going in ‘wrong direction,’ say insiders",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning",
     "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1337,14 +1361,19 @@
   "moved": [],
   "top_n": 2,
   "more": [],
-  "passed_over": []
+  "passed_over": [
+   {
+    "title": "Iraq hands life terms to seven more French nationals over Islamic State membership",
+    "url": "https://www.euronews.com/2026/11/30/iraq-hands-life-terms-to-seven-more-french-nationals-over-islamic-state-membership"
+   }
+  ]
  },
  "clips": [
   {
    "id": "NWNXjvkY6XY",
    "r": "ca",
    "o": "APTN News",
-   "t": "Slow Burn: How cultural fire practices can end wildfire catastrophes | APTN Investigates",
+   "t": "Slow Burn: The Resurgence of Indigenous Fire Stewardship | APTN Investigates",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=NWNXjvkY6XY",
@@ -1407,34 +1436,6 @@
    "img": "https://i.ytimg.com/vi/UJqvTfy0an4/hqdefault.jpg",
    "up": "2026-11-30",
    "added": "2026-11-30T05:01:44.775903+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "5vuywzwkpv0",
-   "r": "ca",
-   "o": "Global News",
-   "t": "Has remaining on Daylight Saving Time in some provinces, territories helped?",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=5vuywzwkpv0",
-   "img": "https://i.ytimg.com/vi/5vuywzwkpv0/hqdefault.jpg",
-   "up": "2026-11-29",
-   "added": "2026-11-30T07:39:44.253643+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "lbUYwlZN-SM",
-   "r": "ca",
-   "o": "Global News",
-   "t": "Ukraine taking its fight deeper into Russian territory with multiple drone strikes",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=lbUYwlZN-SM",
-   "img": "https://i.ytimg.com/vi/lbUYwlZN-SM/hqdefault.jpg",
-   "up": "2026-11-29",
-   "added": "2026-11-30T07:39:44.253643+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1503,7 +1504,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=5ACj04Vv9Ic",
    "img": "https://i.ytimg.com/vi/5ACj04Vv9Ic/hqdefault.jpg",
-   "up": "2026-11-30",
+   "up": "2026-11-29",
    "added": "2026-11-30T08:33:16.712593+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -1820,7 +1821,7 @@
    "id": "UtaAuPVTN90",
    "r": "world",
    "o": "BBC News",
-   "t": "Duterte is finally on trial. Will his victims get justice? | BBC News",
+   "t": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=UtaAuPVTN90",
@@ -1834,7 +1835,7 @@
    "id": "SZYf8kys9hA",
    "r": "world",
    "o": "BBC News",
-   "t": "‘Brutal work left me in agonising pain and now dentists won't touch my Turkey teeth’ | BBC News",
+   "t": "‘I've been in pain for years, but dentists won't touch my Turkey teeth’ | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=SZYf8kys9hA",
@@ -2242,7 +2243,16 @@
    }
   ]
  },
- "brief": null,
+ "brief": {
+  "edition": "Monday morning, November 30",
+  "lines": [
+   "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
+   "SEOUL, South Korea (AP) — North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping , both countries announced Monday, a trip expected to focus on further expanding their cooperation, The Associated Press reports.",
+   "The shift marks a turnaround for the fund manager, who had sold all his French government bonds amid concerns over the country’s fiscal position, The Japan Times reports.",
+   "Houthis say Saudi-led coalition launched 100 air attacks in Yemen in 24 hours, Middle East Eye reports.",
+   "That’s your brief. We’ll keep watching, so you don’t have to."
+  ]
+ },
  "otr": [
   {
    "cat": "intl",
@@ -2537,12 +2547,12 @@
    "city": "Vancouver",
    "tz": "America/Vancouver",
    "world": false,
-   "w": "Police",
-   "label": "Makeshift memorial honours nurse killed in tragic…",
-   "u": "https://www.ctvnews.ca/vancouver/article/makeshift-memorial-honours-nurse-killed-in-tragic-vancouver-crash/",
-   "title": "Makeshift memorial honours nurse killed in tragic Vancouver crash",
-   "outlet": "CTV News",
-   "t": "Sun 6:47 p.m.",
+   "w": "Xi Jinping",
+   "label": "China’s Xi Jinping to host North Korea’s Kim Jong Un in…",
+   "u": "https://www.timescolonist.com/world-news/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit-13072538",
+   "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit",
+   "outlet": "Times Colonist",
+   "t": "Mon 3:04 a.m.",
    "hot": false
   },
   {
@@ -2558,18 +2568,6 @@
    "hot": false
   },
   {
-   "city": "Seoul",
-   "tz": "Asia/Seoul",
-   "world": true,
-   "w": "Jong Un",
-   "label": "China’s Xi Jinping to host North Korea’s Kim Jong Un in…",
-   "u": "https://www.timescolonist.com/world-news/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit-13072538",
-   "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit",
-   "outlet": "Times Colonist",
-   "t": "Mon 3:04 a.m.",
-   "hot": true
-  },
-  {
    "city": "Beijing",
    "tz": "Asia/Shanghai",
    "world": true,
@@ -2580,6 +2578,18 @@
    "outlet": "The Japan Times",
    "t": "Mon 3:37 a.m.",
    "hot": true
+  },
+  {
+   "city": "Kyiv",
+   "tz": "Europe/Kyiv",
+   "world": true,
+   "w": "In court",
+   "label": "What happens if Putin never faces trial? Council of Europe…",
+   "u": "https://kyivindependent.com/what-happens-if-putin-never-faces-trial-council-of-europe-chief-on-justice-for-ukraine/",
+   "title": "What happens if Putin never faces trial? Council of Europe chief on justice for Ukraine",
+   "outlet": "Kyiv Independent",
+   "t": "Mon 12:41 a.m.",
+   "hot": false
   },
   {
    "city": "Jerusalem",
@@ -2599,15 +2609,26 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Mon 1:41 a.m.",
-   "iso": "2026-11-30T06:41:50+00:00",
-   "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
-   "summary": "MADRID (AP) — Conservative and far-right parties defeated Spain’s long-standing Prime Minister Pedro Sánchez in Sunday's elections whose results reflect a wider European demand for tighter immigration restrictions.",
-   "outlet": "Times Colonist + CTV News + CP24 + Toronto Star (CP), Middle East Eye, Al Jazeera, CBS News, Kyiv Independent, Global News",
+   "t": "Mon 1:31 a.m.",
+   "iso": "2026-11-30T06:31:43+00:00",
+   "title": "Last people cross from Estonia into Russia ahead of border closure after alleged sabotage attempt",
+   "summary": "",
+   "outlet": "Euronews, Kyiv Independent, Fox News, The Japan Times (AFP), CBS News, Global News, CityNews Winnipeg + CityNews Vancouver + CKOM / PAnow (CP)",
+   "n": 7,
+   "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-",
+   "img": ""
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Mon 1:55 a.m.",
+   "iso": "2026-11-30T06:55:53+00:00",
+   "title": "World leaders congratulate Spain's Alberto Núñez Feijóo on election win",
+   "summary": "",
+   "outlet": "Euronews, CTV News + CP24 + Toronto Star + Times Colonist (CP), Middle East Eye, Al Jazeera, CBS News, Kyiv Independent",
    "n": 6,
-   "url": "https://www.timescolonist.com/the-mix/conservative-and-far-right-parties-win-spains-national-election-defeating-sanchez-13072159",
-   "img": "live/img/ca-6de783da0bad.jpg",
-   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/415f48624a38afa69bb44a05c2b92dfeb5a00a9988490834d840cf0440adcbd8.jpg;w=1200;h=800;mode=crop"
+   "url": "https://www.euronews.com/2026/11/30/world-leaders-congratulate-spains-alberto-nunez-feijoo-on-election-win",
+   "img": ""
   },
   {
    "desk": "us",
@@ -2629,8 +2650,8 @@
    "iso": "2026-11-30T08:37:00+00:00",
    "title": "In the new ‘sheconomy’ of China, men are the eye candy for women",
    "summary": "Across China, businesses are cashing in on a lucrative new market: women’s enjoyment.",
-   "outlet": "The Japan Times, CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + CTV News + 3 more (AP), BBC News, The Hill",
-   "n": 4,
+   "outlet": "The Japan Times, CityNews Winnipeg + CTV News + CP24 + Toronto Star + 1 more (AP), BBC News, Euronews, The Hill",
+   "n": 5,
    "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/society/sheconomy-china-men-women/",
    "img": "live/img/ca-877537c6f8ab.jpg",
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576694.jpg?v=3.1"
@@ -2677,6 +2698,31 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Mon 3:43 a.m.",
+   "iso": "2026-11-30T08:43:54+00:00",
+   "title": "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
+   "summary": "",
+   "outlet": "Euronews, CTV News + CP24 + Toronto Star + Times Colonist + 1 more (CP), Al Jazeera",
+   "n": 3,
+   "url": "https://www.euronews.com/2026/11/30/myanmar-bus-carrying-high-school-students-crashes-into-ravine-killing-at-least-24",
+   "img": ""
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Mon 3:23 a.m.",
+   "iso": "2026-11-30T08:23:35+00:00",
+   "title": "Iraq hands life terms to seven more French nationals over Islamic State membership",
+   "summary": "IS swept through Syria and Iraq in 2014, committing massacres and forcing women and girls into sexual slavery. Supporters travelled from Europe and elsewhere to join its ranks.",
+   "outlet": "Euronews, BBC News, The Japan Times",
+   "n": 3,
+   "url": "https://www.euronews.com/2026/11/30/iraq-hands-life-terms-to-seven-more-french-nationals-over-islamic-state-membership",
+   "img": "live/img/ca-f55d8b666377.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/01/36/33/1200x675_cmsv2_bc261600-98a8-54d0-8050-16c216b6fea6-10013633.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Mon 2:19 a.m.",
    "iso": "2026-11-30T07:19:10+00:00",
    "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
@@ -2701,19 +2747,6 @@
    "img_src": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/28/0ff638e5-e007-4748-94d4-b63f2346e1c7/thumbnail/1200x630/619b101a9878af6bcaf7e5c185a55d10/gettyimages-2306688209.jpg"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Mon 3:00 a.m.",
-   "iso": "2026-11-30T08:00:52+00:00",
-   "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
-   "summary": "Rescuers and local media say a bus carrying students and staff from a private school veered off a mountain road and plunged into a ravine in Myanmar, killing 24 people",
-   "outlet": "ABC News + CTV News + CP24 + Toronto Star + 1 more (CP), Al Jazeera",
-   "n": 2,
-   "url": "https://abcnews.com/International/wireStory/bus-school-trip-crashes-myanmar-ravine-killing-24-138525744",
-   "img": "live/img/ca-1537cc051aec.jpg",
-   "img_src": "https://i.abcnewsfe.com/a/1d92f2b4-b1b3-4c4c-9647-ac46ec92ed32/wirestory_0d2dd80892b9ab7737399fc9092134e4_16x9.jpg?w=1600"
-  },
-  {
    "desk": "politics",
    "pic": "parliament",
    "t": "Sun 9:04 p.m.",
@@ -2725,32 +2758,6 @@
    "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
    "img": "live/img/ca-035b309f5105.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cc4c1ba-1795998913.jpg?resize=1920%2C1440"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 7:43 p.m.",
-   "iso": "2026-11-30T00:43:02+00:00",
-   "title": "Police probing stabbing in North York, man critical, 2 suspects fled area",
-   "summary": "Police are investigating a stabbing in North York.",
-   "outlet": "CTV News + CP24 (CP), CityNews",
-   "n": 2,
-   "url": "https://www.ctvnews.ca/toronto/article/police-probing-stabbing-in-north-york-man-seriously-injured-2-suspects-fled-area/",
-   "img": "live/img/ca-f4644c1aa281.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/5ZURLBRTJDWLWDO2LTMCOTQH5Q.jpg?smart=true&auth=78c5c10e5333e27d89c9d10a5a6f165502d0d34a442e70fb88b008bcfc34ca82&width=1200&height=630"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 7:38 p.m.",
-   "iso": "2026-11-30T00:38:46+00:00",
-   "title": "Eisenkot and Netanyahu meet to discuss Israel's unity government",
-   "summary": "",
-   "outlet": "Middle East Eye, PBS NewsHour + CTV News + CP24 (AP)",
-   "n": 2,
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-and-netanyahu-meet-discuss-israels-unity-government",
-   "img": "live/img/ca-5afca2b67e58.jpg",
-   "img_src": "https://www.middleeasteye.net/sites/default/files/images-story/Saudi-military-weapons-2026.jpg"
   },
   {
    "desk": "politics",
@@ -2789,6 +2796,18 @@
    "url": "https://www.cbc.ca/news/politics/bill-21-ruling-secularism-law-separatists-duhaime-st-pierre-plamondon-9.7441096",
    "img": "live/img/ca-ef31afb31867.jpg",
    "img_src": "https://i.cbc.ca/ais/33a26ef3-c3f8-4ba7-9ff7-1d47e3080cde,1795976515002/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4500%2C2531%29%3BResize%3D620"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Mon 12:15 a.m.",
+   "iso": "2026-11-30T05:15:05+00:00",
+   "title": "Markets extend gains as technology firms build on recovery",
+   "summary": "",
+   "outlet": "Euronews",
+   "n": 1,
+   "url": "https://www.euronews.com/2026/11/30/markets-extend-gains-as-technology-firms-build-on-recovery",
+   "img": ""
   },
   {
    "desk": "us",
@@ -2930,19 +2949,6 @@
    "n": 1,
    "url": "https://thehill.com/homenews/6247354-moreno-khanna-nvidia-stock-controversy/",
    "img": ""
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sun 4:20 p.m.",
-   "iso": "2026-11-29T21:20:09+00:00",
-   "title": "Swiss voters approve easing arms export rules for Western partners",
-   "summary": "Voters in Switzerland are deciding whether to ease the rich Alpine country’s strict rules on the export of weaponry, seen as a test of vaunted Swiss neutrality",
-   "outlet": "CTV News + CP24 (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/world/article/voters-in-switzerland-consider-easing-weapons-export-rules-in-a-test-of-countrys-neutrality/",
-   "img": "live/img/ca-2e15c5179d2f.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/5WZQ7U4QCVKS6VMLXLJNIBKZM4.jpg?smart=true&auth=b6e7942e142c4850b73578d483f29bbc58ef90b25fcd234e29c517a08ae8e0d8&width=1200&height=630"
   },
   {
    "desk": "politics",
@@ -3136,7 +3142,7 @@
     "Toyota, Honda, Ford issue recalls for thousands of vehicles",
     "Spain’s Sanchez defeated by conservative, far-right parties in election",
     "CFB Wainwright soldier discharged following fire, 21 still in hospital: military",
-    "Netanyahu offers to step down, letting Eisenkot lead Israel first"
+    "82% of nicotine pouches, some vaping liquids in Canada may be illegal: report"
    ],
    "u": [
     "",
@@ -3302,19 +3308,19 @@
    "ca": false,
    "h": [
     "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning",
+    "Good Morning America First Look",
     "Pregnant prisoner captured after escape in New Mexico, officials say",
     "Police launch use-of-force investigation after video shows woman dragged from home",
     "College Board investigating possible AI cyberattack that exposed user data",
-    "2 earthquakes, aftershocks shake Los Angeles",
-    "House Republican says Trump intervening to get Huang reinstated not appropriate"
+    "2 earthquakes, aftershocks shake Los Angeles"
    ],
    "u": [
     "https://abcnews.com/US/magnitude-75-earthquake-alaskas-aleutian-islands-prompts-tsunami/story?id=138523925",
+    "",
     "https://abcnews.com/US/pregnant-prisoner-captured-after-escape-new-mexico-officials/story?id=138525805",
     "https://abcnews.com/US/police-launch-force-investigation-after-video-shows-woman/story?id=138518423",
     "https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837",
-    "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-    "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296"
+    "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975"
    ]
   },
   {
@@ -3367,7 +3373,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "47"
+    "watching": "48"
    },
    {
     "net": "Associated Press",
@@ -3376,7 +3382,7 @@
     "url": "https://www.youtube.com/watch?v=bu_rkz9B0Eo",
     "img": "https://i.ytimg.com/vi/bu_rkz9B0Eo/hqdefault.jpg",
     "story": "WATCH: Former Philippines President Duterte goes on trial at the ICC",
-    "watching": "842",
+    "watching": "831",
     "reports": [
      {
       "outlet": "The Japan Times",
@@ -3384,6 +3390,13 @@
       "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/crime-legal/philippines-duterte-icc-trial/",
       "t": "Sun 11:35 p.m.",
       "iso": "2026-11-30T04:35:00+00:00"
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Duterte on ICC trial over Philippines drug war killings",
+      "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+      "t": "Sun 2:40 p.m.",
+      "iso": "2026-11-29T19:40:26+00:00"
      }
     ]
    },
@@ -3394,7 +3407,7 @@
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA",
     "img": "https://i.ytimg.com/vi/6aEKgJxPryA/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "317",
+    "watching": "335",
     "rolling": true
    },
    {
@@ -3404,8 +3417,15 @@
     "url": "https://www.youtube.com/watch?v=6ZdKJdVsosk",
     "img": "https://i.ytimg.com/vi/6ZdKJdVsosk/hqdefault.jpg",
     "story": "Spain's right-wing parties win majority in election to end eight years",
-    "watching": "708",
+    "watching": "714",
     "reports": [
+     {
+      "outlet": "Euronews",
+      "title": "World leaders congratulate Spain's Alberto Núñez Feijóo on election win",
+      "url": "https://www.euronews.com/2026/11/30/world-leaders-congratulate-spains-alberto-nunez-feijoo-on-election-win",
+      "t": "Mon 1:55 a.m.",
+      "iso": "2026-11-30T06:55:53+00:00"
+     },
      {
       "outlet": "Times Colonist",
       "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
@@ -3562,6 +3582,24 @@
    ],
    "official": [],
    "views": []
+  },
+  "https://www.youtube.com/watch?v=bu_rkz9B0Eo": {
+   "story": "WATCH: Former Philippines President Duterte goes on trial at the ICC",
+   "us": false,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Sun 8:27 p.m.",
+     "iso": "2026-11-30T01:27:18+00:00",
+     "outlet": "CTV News",
+     "title": "Former Edmonton city councillor seeking Liberal MP nomination",
+     "url": "https://www.ctvnews.ca/edmonton/article/former-edmonton-city-councillor-seeking-liberal-mp-nomination/",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
   }
  },
  "bds": [],
@@ -3631,8 +3669,8 @@
    "at": "2026-11-26T17:35:39.767948+00:00"
   },
   "4gYbC34aZNE": {
-   "v": "ok",
-   "at": "2026-11-30T02:51:56.243569+00:00"
+   "v": "unknown",
+   "at": "2026-11-30T08:56:52.727953+00:00"
   },
   "4yU_RBjlbPY": {
    "v": "unknown",
@@ -3715,8 +3753,8 @@
    "at": "2026-11-25T15:51:33.366436+00:00"
   },
   "A_p82aTTRbE": {
-   "v": "unplayable",
-   "at": "2026-11-30T08:46:53.147166+00:00"
+   "v": "ok",
+   "at": "2026-11-30T08:56:52.727953+00:00"
   },
   "AjJr_wCVx70": {
    "v": "unknown",
@@ -4292,8 +4330,15 @@
   }
  },
  "geo_blocked": [
-  "-NabWfv-VdA",
-  "A_p82aTTRbE"
+  "-NabWfv-VdA"
  ],
- "noembed": []
+ "noembed": [
+  "A_p82aTTRbE",
+  "BGFQIzG9Upw",
+  "J3FV4iY8p5w",
+  "L6qtnHZxwEw",
+  "NuEr0Q_AS6U",
+  "ldElU-Q5Qyo",
+  "t_HBrWb84eY"
+ ]
 }
