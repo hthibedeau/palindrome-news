@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-01T01:33:55.981795+00:00",
- "checkedLabel": "Mon 8:33 p.m.",
+ "checked": "2026-12-01T01:43:55.937731+00:00",
+ "checkedLabel": "Mon 8:43 p.m.",
  "stories": [
   {
    "key": "top",
@@ -31,6 +31,24 @@
  ],
  "wire": [
   [
+   "Mon 8:40 p.m.",
+   "U.S.",
+   "Senate Democrats to elect leaders as Van Hollen takes on Schumer",
+   "CBS News",
+   "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
+   "2026-12-01T01:40:43+00:00",
+   4
+  ],
+  [
+   "Mon 8:35 p.m.",
+   "Politics",
+   "Former PMs Chretien, Harper credit Trump with strengthening Canadian unity",
+   "CTV News",
+   "https://www.ctvnews.ca/politics/article/former-pms-chretien-harper-credit-trump-with-strengthening-canadian-unity/",
+   "2026-12-01T01:35:50+00:00",
+   7
+  ],
+  [
    "Mon 8:31 p.m.",
    "U.S.",
    "Persons of interest identified in shooting of teen at Florida campsite",
@@ -38,15 +56,6 @@
    "https://www.cbsnews.com/news/carey-wash-vinson-florida-campsite-shooting-persons-of-interest/",
    "2026-12-01T01:31:23+00:00",
    1
-  ],
-  [
-   "Mon 8:24 p.m.",
-   "Politics",
-   "Former PMs Harper, Chrétien say Canadians should be confident U.S. trade friction will subside",
-   "CBC News",
-   "https://www.cbc.ca/news/politics/harper-chretien-u-s-trade-friction-9.7442743?cmp=rss",
-   "2026-12-01T01:24:59+00:00",
-   5
   ],
   [
    "Mon 8:22 p.m.",
@@ -136,7 +145,7 @@
    "CBS News",
    "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
    "2026-12-01T01:08:22+00:00",
-   2
+   1
   ],
   [
    "Mon 8:07 p.m.",
@@ -145,7 +154,7 @@
    "Toronto Star",
    "https://www.thestar.com/news/canada/british-columbia/judge-in-author-galloway-s-defamation-trial-won-t-hear-contempt-case-before-ruling/article_92a9cfb3-7619-5f42-9f1c-d18e30e99755.html",
    "2026-12-01T01:07:49+00:00",
-   5
+   6
   ],
   [
    "Mon 8:07 p.m.",
@@ -155,6 +164,15 @@
    "https://www.cbsnews.com/video/nearly-25-billion-packages-expected-ship-holiday-season/",
    "2026-12-01T01:07:11+00:00",
    1
+  ],
+  [
+   "Mon 8:04 p.m.",
+   "Canada",
+   "Calgary puppeteer collective wins prestigious $100K Siminovitch theatre prize",
+   "Times Colonist",
+   "https://www.timescolonist.com/the-mix/calgary-puppeteer-collective-wins-prestigious-100k-siminovitch-theatre-prize-13077263",
+   "2026-12-01T01:04:36+00:00",
+   2
   ],
   [
    "Mon 8:04 p.m.",
@@ -213,10 +231,10 @@
   [
    "Mon 7:55 p.m.",
    "Canada",
-   "Calgary mayor apologizes to man with Tourette’s syndrome after tense public hearing",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/uncategorized/2026/11/30/calgary-mayor-apologizes-to-man-with-tourettes-syndrome-after-tense-public-hearing",
-   "2026-12-01T00:55:24+00:00",
+   "Calgary mayor apologizes to man with Tourette's syndrome after tense public hearing",
+   "Narcity",
+   "https://www.narcity.com/calgary/calgary-mayor-apologizes-to-man-with-tourettes",
+   "2026-12-01T00:55:31+00:00",
    2
   ],
   [
@@ -235,24 +253,6 @@
    "CBS News",
    "https://www.cbsnews.com/video/california-earthquake-raises-concern-about-future-disasters-along-fault-lines/",
    "2026-12-01T00:51:29+00:00",
-   1
-  ],
-  [
-   "Mon 7:49 p.m.",
-   "U.S.",
-   "Southern California under rare, dangerous flood risk",
-   "CBS News",
-   "https://www.cbsnews.com/video/southern-california-under-rare-dangerous-flood-risk/",
-   "2026-12-01T00:49:16+00:00",
-   1
-  ],
-  [
-   "Mon 7:48 p.m.",
-   "World",
-   "Lawmakers in Chile vote down impeachment bid against justice minister",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
-   "2026-12-01T00:48:30+00:00",
    1
   ]
  ],
@@ -285,14 +285,26 @@
  ],
  "leads": [
   {
-   "score": 17,
+   "score": 18,
    "title": "U.S. judge temporarily halts firing squad execution of Fort Hood shooter Nidal Hasan",
    "url": "https://www.cbc.ca/news/world/nidal-hasan-execution-temporarily-halted-9.7442492",
-   "outlets": 12,
+   "outlets": 13,
    "why": [
-    "CBC News front #4"
+    "CBC News front #6"
    ],
    "theme": ""
+  },
+  {
+   "score": 16,
+   "title": "Harper says Trump launched ‘fundamental assault on Canadian sovereignty’",
+   "url": "https://ca.news.yahoo.com/harper-says-trump-launched-fundamental-183637989.html",
+   "outlets": 6,
+   "why": [
+    "National Newswatch #6",
+    "CBC News front #1",
+    "National Newswatch #18"
+   ],
+   "theme": "Canada and the U.S."
   },
   {
    "score": 15,
@@ -300,35 +312,52 @@
    "url": "https://www.thestar.com/business/stellantis-is-playing-doug-ford-for-a-sucker-will-carney-also-buy-what-it-s-selling/article_26e5b264-6d86-4e34-81e3-4a4300d5d53b.html",
    "outlets": 6,
    "why": [
+    "National Newswatch #14",
     "National Newswatch #15",
-    "National Newswatch #16",
-    "CBC News front #3"
+    "CBC News front #4"
    ],
    "theme": ""
   },
   {
    "score": 13,
-   "title": "Vance, El-Sayed had a 'polite' conversation at the Capitol after trading attacks in the midterms",
-   "url": "https://www.ctvnews.ca/world/article/vance-el-sayed-had-a-polite-conversation-at-the-capitol-after-trading-attacks-in-the-midterms/",
+   "title": "Senate Democrats to elect leaders as Van Hollen takes on Schumer",
+   "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
    "outlets": 11,
    "why": [],
    "theme": ""
   },
   {
-   "score": 13,
-   "title": "Harper says Trump launched ‘fundamental assault on Canadian sovereignty’",
-   "url": "https://ca.news.yahoo.com/harper-says-trump-launched-fundamental-183637989.html",
-   "outlets": 6,
+   "score": 12,
+   "title": "84 arrested as police, security units shut down Toronto event allegedly run by group on federal terrorist list",
+   "url": "https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226",
+   "outlets": 8,
    "why": [
-    "National Newswatch #7",
-    "National Newswatch #19"
+    "National Newswatch #20"
    ],
-   "theme": "Canada and the U.S."
+   "theme": ""
   },
   {
    "score": 11,
-   "title": "Liberals limit debate on Bill C-39, feds’ major projects bill",
-   "url": "https://globalnews.ca/news/12172287/liberals-debate-limited-bill-c39/",
+   "title": "Harper says Trump launched ‘fundamental assault on Canadian sovereignty’",
+   "url": "https://ca.news.yahoo.com/harper-says-trump-launched-fundamental-183637989.html",
+   "outlets": 9,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 11,
+   "title": "Driver pleads guilty to killing former Calgary Flames player Gaudreau and his brother in a crash",
+   "url": "https://www.cbc.ca/sports/hockey/nhl/gaudreau-brothers-trial-guilty-plea-9.7442727",
+   "outlets": 6,
+   "why": [
+    "CBC News front #2"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 11,
+   "title": "Trudeau-era emissions plan bent the curve but wasn't built to last, Dabrusin says",
+   "url": "https://www.cp24.com/news/canada/2026/11/30/trudeau-era-emissions-plan-bent-the-curve-but-wasnt-built-to-last-dabrusin-says/",
    "outlets": 11,
    "why": [],
    "theme": ""
@@ -339,36 +368,8 @@
    "url": "https://www.ctvnews.ca/politics/article/tom-mulcair-the-quebec-supreme-court-ruling-was-the-tip-of-the-intolerance-iceberg/",
    "outlets": 6,
    "why": [
-    "National Newswatch #11"
+    "National Newswatch #10"
    ],
-   "theme": ""
-  },
-  {
-   "score": 10,
-   "title": "Former PMs Harper, Chrétien say Canadians should be confident U.S. trade friction will subside",
-   "url": "https://www.cbc.ca/news/politics/harper-chretien-u-s-trade-friction-9.7442743",
-   "outlets": 5,
-   "why": [
-    "CBC News front #1"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 10,
-   "title": "Driver pleads guilty to killing former Calgary Flames player Gaudreau and his brother in a crash",
-   "url": "https://www.cbc.ca/sports/hockey/nhl/gaudreau-brothers-trial-guilty-plea-9.7442727",
-   "outlets": 5,
-   "why": [
-    "CBC News front #2"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 10,
-   "title": "Questions swirl around arrests of 84 at Toronto conference of newly listed terror group. Here’s what police are saying",
-   "url": "https://www.thestar.com/politics/federal/questions-swirl-around-arrests-of-84-at-toronto-conference-of-newly-listed-terror-group-here-s-what-police-are-saying/article_f3df9544-210f-4994-829c-6e651d1bf033.html",
-   "outlets": 8,
-   "why": [],
    "theme": ""
   },
   {
@@ -1189,168 +1190,272 @@
     ]
    },
    {
-    "key": "auto-b0cc536e",
+    "key": "auto-d41cc9f9",
     "words": [
-     "jensen",
-     "huang",
-     "ceo",
-     "gop",
-     "ai"
+     "hasan’s",
+     "hasan",
+     "nidal",
+     "fort",
+     "hood"
     ],
-    "score": 13,
-    "outlets": 6,
-    "carriers": 7,
+    "score": 18,
+    "outlets": 7,
+    "carriers": 10,
     "tag": "Breaking",
-    "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
-    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/",
-    "outlet": "BNN Bloomberg",
-    "t": "Mon 4:54 p.m.",
-    "iso": "2026-11-30T21:54:54+00:00",
-    "summary": "Nvidia's new compliance chief will report to CEO Jensen Huang and the board, raising governance concerns ahead of U.S. congressional hearings.",
+    "title": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
+    "url": "https://www.cp24.com/news/world/2026/11/30/fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/",
+    "outlet": "CP24",
+    "t": "Mon 6:39 p.m.",
+    "iso": "2026-11-30T23:39:43+00:00",
+    "summary": "Former Army Maj. Nidal Hasan, who is set to die by firing squad this week for killing 13 people during a 2009 attack at Fort Hood, was expected in court Monday as he tries halting what would be the U.S. military’s first execution in decades.",
     "first": {
-     "outlet": "The Hill",
-     "url": "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules/",
-     "t": "Mon 2:59 p.m.",
-     "title": "Anthropic CEO outlines 5 principles for AI legislation",
-     "iso": "2026-11-30T19:59:31+00:00"
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554",
+     "t": "Mon 5:47 p.m.",
+     "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
+     "iso": "2026-11-30T22:47:53+00:00"
     },
-    "newest": "2026-12-01T01:08:22+00:00",
+    "newest": "2026-12-01T01:24:51+00:00",
     "photo": {
-     "src": "live/img/auto-b0cc536e-fff5b7a735.jpg",
-     "orig": "https://www.bnnbloomberg.ca/resizer/v2/IG6QHGKUDWLLZQXKT74FCWYWZI.jpg?smart=true&auth=05415aee8947ff870990c73179f0a23086bf52441d17a81d55f0239b24b5bf3d&width=1200&height=630",
-     "caption": "A person walks up the stairs outside Nvidia HQ in Santa Clara, Calif., on Thursday, Nov. 12, 2026. (AP Photo/Haven Daley). — via BNN Bloomberg",
-     "alt": "A person walks up the stairs outside Nvidia HQ in Santa Clara, Calif., on Thursday, Nov. 12, 2026. (AP Photo/Haven Daley)",
-     "outlet": "BNN Bloomberg",
-     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/",
-     "since": "2026-12-01T01:20:10.398290+00:00"
+     "src": "live/img/auto-d41cc9f9-14a7c093d1.jpg",
+     "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+     "caption": "Nidal Hassan looks straight ahead. He has a beard and mustache and wears an orange prison uniform. — via BBC News",
+     "alt": "Nidal Hassan looks straight ahead. He has a beard and mustache and wears an orange prison uniform.",
+     "outlet": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+     "since": "2026-12-01T01:46:07.169304+00:00"
     },
     "photo_seen": [
-     "https://www.bnnbloomberg.ca/resizer/v2/IG6QHGKUDWLLZQXKT74FCWYWZI.jpg?smart=true&auth=05415aee8947ff870990c73179f0a23086bf52441d17a81d55f0239b24b5bf3d&width=1200&height=630"
+     "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c085c3fdddcaea18432ca7ac1e25de41f3613727663aa67a3e7e78ae27f22598.jpg;w=1200;h=800;mode=crop"
     ],
     "photos": [
      {
-      "src": "live/img/auto-b0cc536e-fff5b7a735.jpg",
-      "orig": "https://www.bnnbloomberg.ca/resizer/v2/IG6QHGKUDWLLZQXKT74FCWYWZI.jpg?smart=true&auth=05415aee8947ff870990c73179f0a23086bf52441d17a81d55f0239b24b5bf3d&width=1200&height=630",
-      "caption": "A person walks up the stairs outside Nvidia HQ in Santa Clara, Calif., on Thursday, Nov. 12, 2026. (AP Photo/Haven Daley). — via BNN Bloomberg",
-      "alt": "A person walks up the stairs outside Nvidia HQ in Santa Clara, Calif., on Thursday, Nov. 12, 2026. (AP Photo/Haven Daley)",
-      "outlet": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
+      "src": "live/img/auto-d41cc9f9-14a7c093d1.jpg",
+      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+      "caption": "Nidal Hassan looks straight ahead. He has a beard and mustache and wears an orange prison uniform. — via BBC News",
+      "alt": "Nidal Hassan looks straight ahead. He has a beard and mustache and wears an orange prison uniform.",
+      "outlet": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "src": "live/img/auto-b0cc536e-becfce3ee0.jpg",
-      "orig": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/30/ffe4ffdd-45b4-45b9-9556-9eefd7278563/thumbnail/1200x630/cabb7903d1ac6119b3bbdb8a92f85517/gettyimages-2300707653.jpg",
-      "caption": "From: Nvidia's Jensen Huang to appear before House committees. — via CBS News",
-      "alt": "Nvidia's Jensen Huang to appear before House committees",
-      "outlet": "CBS News",
-      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
-     },
-     {
-      "src": "live/img/auto-b0cc536e-acade26006.jpg",
-      "orig": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/party-1024x683.jpg",
-      "caption": "From: Van Hollen on Huang, economic risks from AI, his case to lead Democrats. — via PBS NewsHour",
-      "alt": "Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
-      "outlet": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead-democrats"
-     },
-     {
-      "src": "live/img/auto-b0cc536e-1844766547.jpg",
-      "orig": "https://i.abcnewsfe.com/a/855d2906-234b-44f1-8934-f6d86713df40/261130_abcnl_3p_joshi_hpMain_16x9.jpg?w=992",
-      "caption": "From: WATCH: Jensen Huang heads to Capitol Hill amid scrutiny over security concerns. — via ABC News",
-      "alt": "WATCH: Jensen Huang heads to Capitol Hill amid scrutiny over security concerns",
-      "outlet": "ABC News",
-      "url": "https://abcnews.com/video/138542894/"
+      "src": "live/img/auto-d41cc9f9-b28e83d56b.jpg",
+      "orig": "https://globalnews.ca/wp-content/uploads/2026/10/718ba8255c2ca063900915af116b034019580d6b8b363f49a53da845a98e9618_e02753.jpg?quality=65&strip=all&w=720&h=379&crop=1",
+      "caption": "FILE - This undated photo provided by the Bell County Sheriff's Department shows former Army psychiatrist Maj. Nidal Hasan. — via Global News",
+      "alt": "FILE - This undated photo provided by the Bell County Sheriff's Department shows former Army psychiatrist Maj. Nidal Hasan.",
+      "outlet": "Global News",
+      "url": "https://globalnews.ca/news/12172340/fort-hood-nidal-hasan-firing-squad-execution-delayed/"
      }
     ],
-    "independent": 6,
+    "independent": 7,
     "reports": [
      {
-      "t": "Mon 8:08 p.m.",
-      "iso": "2026-12-01T01:08:22+00:00",
-      "outlet": "CBS News",
-      "title": "Nvidia's Jensen Huang to appear before House committees",
-      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
-      "desc": "The reinstalled CEO is set to appear before the House Foreign Affairs Committee and the House China Committee."
+      "t": "Mon 8:24 p.m.",
+      "iso": "2026-12-01T01:24:51+00:00",
+      "outlet": "Times Colonist",
+      "title": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
+      "url": "https://www.timescolonist.com/world-news/judge-pauses-nidal-hasans-execution-this-week-for-killing-13-at-fort-hood-in-texas-in-2009-13076815",
+      "desc": "KANSAS CITY, Kan. (AP) — This week's planned firing-squad execution of former Army Maj."
      },
      {
-      "t": "Mon 6:40 p.m.",
-      "iso": "2026-11-30T23:40:42+00:00",
-      "outlet": "PBS NewsHour",
-      "title": "Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
-      "url": "https://www.pbs.org/newshour/show/van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead-democrats",
-      "desc": "On Tuesday, Senate Democrats are set to choose their leaders. Ahead of the vote, Geoff Bennett spoke with Sen. Chris Van Hollen about his leadership bid and the expected congressional testimony of Nvidia CEO Jensen Huang."
+      "t": "Mon 7:45 p.m.",
+      "iso": "2026-12-01T00:45:45+00:00",
+      "outlet": "ABC News",
+      "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+      "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
+      "desc": "Hasan, a former Army major, is scheduled to die by firing squad on Dec. 3."
+     },
+     {
+      "t": "Mon 7:23 p.m.",
+      "iso": "2026-12-01T00:23:39+00:00",
+      "outlet": "CBS News",
+      "title": "Judge temporarily halts Fort Hood gunman's firing squad execution",
+      "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/",
+      "desc": "The man who killed 13 people and wounded 31 others in a shooting at the Army post in Fort Hood, Texas, in 2009 was set to die by firing squad Thursday, Dec. 3."
+     },
+     {
+      "t": "Mon 7:21 p.m.",
+      "iso": "2026-12-01T00:21:48+00:00",
+      "outlet": "BBC News",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "desc": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others."
+     },
+     {
+      "t": "Mon 6:59 p.m.",
+      "iso": "2026-11-30T23:59:43+00:00",
+      "outlet": "Al Jazeera",
+      "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+      "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+      "desc": "Hasan plans to file a habeas corpus petition, citing 'unlawful command influence' in the approval of his execution."
+     },
+     {
+      "t": "Mon 6:39 p.m.",
+      "iso": "2026-11-30T23:39:43+00:00",
+      "outlet": "CTV News",
+      "title": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
+      "url": "https://www.ctvnews.ca/world/article/fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/",
+      "desc": "Former Army Maj. Nidal Hasan, who is set to die by firing squad this week for killing 13 people during a 2009 attack at Fort Hood, was expected in court Monday as he tries halting what would be the U.S. military’s first execution in decades."
+     },
+     {
+      "t": "Mon 6:39 p.m.",
+      "iso": "2026-11-30T23:39:43+00:00",
+      "outlet": "CP24",
+      "title": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
+      "url": "https://www.cp24.com/news/world/2026/11/30/fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/",
+      "desc": ""
+     },
+     {
+      "t": "Mon 6:18 p.m.",
+      "iso": "2026-11-30T23:18:11.055000+00:00",
+      "outlet": "CBC News",
+      "title": "U.S. judge temporarily halts firing squad execution of Fort Hood shooter Nidal Hasan",
+      "url": "https://www.cbc.ca/news/world/nidal-hasan-execution-temporarily-halted-9.7442492",
+      "desc": "A federal judge in Kansas on Monday temporarily halted this week's scheduled execution of Nidal Hasan, the former U.S. army major convicted of ‌killing 13 people in a 2009 shooting rampage at Fort Hood, Texas."
+     },
+     {
+      "t": "Mon 5:57 p.m.",
+      "iso": "2026-11-30T22:57:21+00:00",
+      "outlet": "Global News",
+      "title": "Fort Hood shooter Nidal Hasan’s firing squad execution paused by judge",
+      "url": "https://globalnews.ca/news/12172340/fort-hood-nidal-hasan-firing-squad-execution-delayed/",
+      "desc": ""
      },
      {
       "t": "Mon 5:47 p.m.",
-      "iso": "2026-11-30T22:47:13+00:00",
-      "outlet": "The Hill",
-      "title": "AI safety group urges lawmakers to press Huang on Nvidia chip diversions",
-      "url": "https://thehill.com/policy/technology/6249674-ari-urges-lawmakers-nvidias-huang/",
-      "desc": ""
-     },
-     {
-      "t": "Mon 4:54 p.m.",
-      "iso": "2026-11-30T21:54:54+00:00",
-      "outlet": "CP24",
-      "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
-      "url": "https://www.cp24.com/news/money/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/",
-      "desc": "Nvidia's new compliance chief will report to CEO Jensen Huang and the board, raising governance concerns ahead of U.S. congressional hearings."
-     },
-     {
-      "t": "Mon 4:54 p.m.",
-      "iso": "2026-11-30T21:54:54+00:00",
-      "outlet": "BNN Bloomberg",
-      "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
-      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/",
-      "desc": ""
-     },
-     {
-      "t": "Mon 4:02 p.m.",
-      "iso": "2026-11-30T21:02:09+00:00",
-      "outlet": "ABC News",
-      "title": "WATCH: Jensen Huang heads to Capitol Hill amid scrutiny over security concerns",
-      "url": "https://abcnews.com/video/138542894/",
-      "desc": "The Economist’s Shashank Joshi examines Nvidia CEO Jensen Huang’s meeting with lawmakers as bipartisan criticism grows over his return."
-     },
-     {
-      "t": "Mon 3:03 p.m.",
-      "iso": "2026-11-30T20:03:52+00:00",
-      "outlet": "Politico",
-      "title": "Top Intel Democrat accuses GOP chair of cutting panel out of Huang interview",
-      "url": "https://www.politico.com/live-updates/2026/11/30/congress/intel-democrat-huang-interview-01185165",
+      "iso": "2026-11-30T22:47:53+00:00",
+      "outlet": "NBC News",
+      "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
+      "url": "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554",
       "desc": ""
      }
     ],
     "sources": [
      {
-      "t": "Mon 8:08 p.m.",
+      "t": "Mon 5:57 p.m.",
       "primary": false,
-      "outlet": "CBS News",
-      "title": "Nvidia's Jensen Huang to appear before House committees",
-      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
-      "desc": "The reinstalled CEO is set to appear before the House Foreign Affairs Committee and the House China Committee.",
+      "outlet": "Global News",
+      "title": "Fort Hood shooter Nidal Hasan’s firing squad execution paused by judge",
+      "url": "https://globalnews.ca/news/12172340/fort-hood-nidal-hasan-firing-squad-execution-delayed/",
+      "desc": "The ruling is a setback for the administration after Trump approved Hasan’s execution in October, and the Justice Department filed an appeal.",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "Global News",
+        "src": "The Associated Press",
+        "byline": "By Heather Hollingsworth \n\t\t\t\t\t\t\t\t\t\tThe Associated Press"
+       },
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "en Wood\" \"Leah Larocque\" \"Dylan Dyson\" \"The Canadian Press\" \"The Canadian Pres"
+       },
+       {
+        "outlet": "CP24",
+        "src": "The Associated Press",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
+       },
+       {
+        "outlet": "Times Colonist",
+        "src": "The Associated Press",
+        "byline": "her Hollingsworth And Gene Johnson, The Associated Press\" \r\n             \r\nH"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CTV News",
+        "url": "https://www.ctvnews.ca/world/article/fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/"
+       },
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/11/30/fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/"
+       },
+       {
+        "outlet": "Times Colonist",
+        "url": "https://www.timescolonist.com/world-news/judge-pauses-nidal-hasans-execution-this-week-for-killing-13-at-fort-hood-in-texas-in-2009-13076815"
+       }
+      ]
+     },
+     {
+      "t": "Mon 7:45 p.m.",
+      "primary": false,
+      "outlet": "ABC News",
+      "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
+      "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
+      "desc": "Hasan, a former Army major, is scheduled to die by firing squad on Dec. 3.",
       "wire": "",
       "by": [
        {
-        "outlet": "CBS News",
-        "src": "CBS News",
-        "byline": "own staff: correspondent"
+        "outlet": "ABC News",
+        "src": "ABC News",
+        "byline": "[{\"name\":\"Steven Beynon\",,\"@type\":\"Person\"},{\"name\":\"Catherine Alaimo\",,\"@type\":\"Person\"}] \"Steven Beynon, Catherine Ala"
        }
       ],
       "copies": []
      },
      {
-      "t": "Mon 6:40 p.m.",
+      "t": "Mon 7:23 p.m.",
       "primary": false,
-      "outlet": "PBS NewsHour",
-      "title": "Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
-      "url": "https://www.pbs.org/newshour/show/van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead-democrats",
-      "desc": "On Tuesday, Senate Democrats are set to choose their leaders. Ahead of the vote, Geoff Bennett spoke with Sen. Chris Van Hollen about his leadership bid and the expected congressional testimony of Nvidia CEO Jensen Huang.",
+      "outlet": "CBS News",
+      "title": "Judge temporarily halts Fort Hood gunman's firing squad execution",
+      "url": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/",
+      "desc": "The man who killed 13 people and wounded 31 others in a shooting at the Army post in Fort Hood, Texas, in 2009 was set to die by firing squad Thursday, Dec. 3.",
       "wire": "",
       "by": [
        {
-        "outlet": "PBS NewsHour",
-        "src": "PBS NewsHour",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"Geoff Bennett\"},{\"@type\":\"Person\",\"name\":\"Jonah Anderson\"}] By — Geoff Bennett Geoff Bennett "
+        "outlet": "CBS News",
+        "src": "CBS News",
+        "byline": " AP Photo/Tony Gutierrez Bell County Sheriff's Department via AP, File "
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Mon 7:21 p.m.",
+      "primary": false,
+      "outlet": "BBC News",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "desc": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "BBC News",
+        "src": "BBC News",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Brandon Drenon\"}] https://www.facebook.com/bbcnews"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Mon 6:59 p.m.",
+      "primary": false,
+      "outlet": "Al Jazeera",
+      "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+      "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+      "desc": "Hasan plans to file a habeas corpus petition, citing 'unlawful command influence' in the approval of his execution.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Al Jazeera",
+        "src": "Al Jazeera",
+        "byline": "{\"@type\":\"Person\",\"name\":\"Al Jazeera Staff\",} Al Jazeera Staff Add Al Jazeera on Google By "
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Mon 6:18 p.m.",
+      "primary": false,
+      "outlet": "CBC News",
+      "title": "U.S. judge temporarily halts firing squad execution of Fort Hood shooter Nidal Hasan",
+      "url": "https://www.cbc.ca/news/world/nidal-hasan-execution-temporarily-halted-9.7442492",
+      "desc": "A federal judge in Kansas on Monday temporarily halted this week's scheduled execution of Nidal Hasan, the former U.S. army major convicted of ‌killing 13 people in a 2009 shooting rampage at Fort Hood, Texas.",
+      "wire": "Reuters",
+      "by": [
+       {
+        "outlet": "CBC News",
+        "src": "Reuters",
+        "byline": "toURL\":\"\"},\"recentContent\":{}} \"Thomson Reuters\" \"Reuters\" \"Reuters"
        }
       ],
       "copies": []
@@ -1358,77 +1463,16 @@
      {
       "t": "Mon 5:47 p.m.",
       "primary": false,
-      "outlet": "The Hill",
-      "title": "AI safety group urges lawmakers to press Huang on Nvidia chip diversions",
-      "url": "https://thehill.com/policy/technology/6249674-ari-urges-lawmakers-nvidias-huang/",
-      "desc": "",
+      "outlet": "NBC News",
+      "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
+      "url": "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554",
+      "desc": "A federal judge has delayed the execution of former Army Maj. Nidal Hasan, who was set to die by firing squad for killing 13 people during a 2009 attack at Fort Hood. The Justice Department has called the decision to delay meritless and argued it would harm families of the victims. NBC News' Courtney Kube reports.",
       "wire": "",
       "by": [
        {
-        "outlet": "The Hill",
-        "src": "The Hill",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Mon 4:54 p.m.",
-      "primary": false,
-      "outlet": "CP24",
-      "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
-      "url": "https://www.cp24.com/news/money/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/",
-      "desc": "Nvidia's new compliance chief will report to CEO Jensen Huang and the board, raising governance concerns ahead of U.S. congressional hearings.",
-      "wire": "Reuters",
-      "by": [
-       {
-        "outlet": "CP24",
-        "src": "Reuters",
-        "byline": "\"@type\": \"Person\",\n      \"name\": \"Reuters Staff\","
-       },
-       {
-        "outlet": "BNN Bloomberg",
-        "src": "Reuters",
-        "byline": "\"@type\": \"Person\",\n      \"name\": \"Reuters Staff\","
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "BNN Bloomberg",
-        "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
-       }
-      ]
-     },
-     {
-      "t": "Mon 4:02 p.m.",
-      "primary": false,
-      "outlet": "ABC News",
-      "title": "WATCH: Jensen Huang heads to Capitol Hill amid scrutiny over security concerns",
-      "url": "https://abcnews.com/video/138542894/",
-      "desc": "The Economist’s Shashank Joshi examines Nvidia CEO Jensen Huang’s meeting with lawmakers as bipartisan criticism grows over his return.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "ABC News",
-        "src": "ABC News",
-        "byline": "ABC News"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Mon 3:03 p.m.",
-      "primary": false,
-      "outlet": "Politico",
-      "title": "Top Intel Democrat accuses GOP chair of cutting panel out of Huang interview",
-      "url": "https://www.politico.com/live-updates/2026/11/30/congress/intel-democrat-huang-interview-01185165",
-      "desc": "",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Politico",
-        "src": "Politico",
-        "byline": ""
+        "outlet": "NBC News",
+        "src": "NBC News",
+        "byline": "\"NBCNews.com\" [{\"@context\":\"https://schema.org/\",\"@type\":\"NewsMediaOrganization\",\"name\":\"NBC News\",}] \"mps\" "
        }
       ],
       "copies": []
@@ -1440,235 +1484,22 @@
     "canada": "none",
     "canus": false,
     "incoherent": false,
-    "popular": 0,
+    "popular": 5,
     "us_election": false,
-    "fronts": 3,
-    "fronts_ca": 1,
-    "fronts_who": [
-     "BNN Bloomberg",
-     "NBC News",
-     "ABC News"
-    ],
-    "outled_ca": 3,
-    "judgment": "national",
-    "judgment_why": "National: affects some people; carried across the country (national desks).",
-    "weight": 36.5
-   }
-  ],
-  "considered": [
-   {
-    "title": "Canada's Prime Minister Carney slams World Aquatics for revoking Montreal event over Russian athlete ban",
-    "url": "https://kyivindependent.com/canadas-prime-minister-carney-slams-world-aquatics-for-revoking-montreal-event-over-russian-athlete-ban/",
-    "rank": 1,
-    "live": "",
-    "weight": 35.0,
-    "score": 15,
-    "independent": 4,
-    "most_read": 0,
-    "canada": "canadian",
-    "theme": "",
-    "top": true,
-    "fronts": 2,
-    "fronts_who": [
-     "CBC News",
-     "Global News"
-    ],
-    "rule": "Canadian and breaking",
-    "carriers": 4,
-    "judgment": "regional",
-    "why_judged": "Regional: affects many people; carried only by British-Columbia desks."
-   },
-   {
-    "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
-    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/",
-    "rank": 2,
-    "live": "",
-    "weight": 36.5,
-    "score": 13,
-    "independent": 6,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": true,
-    "fronts": 3,
-    "fronts_who": [
-     "BNN Bloomberg",
-     "NBC News",
-     "ABC News"
-    ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 7,
-    "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (national desks)."
-   },
-   {
-    "title": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
-    "url": "https://www.cp24.com/news/world/2026/11/30/fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/",
-    "rank": 3,
-    "live": "",
-    "weight": 47.5,
-    "score": 17,
-    "independent": 7,
-    "most_read": 5,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 4,
+    "fronts": 5,
+    "fronts_ca": 0,
     "fronts_who": [
      "NBC News",
+     "CBS News",
      "ABC News",
      "BBC News",
      "NPR"
     ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 9,
+    "outled_ca": 3,
     "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (national desks)."
+    "judgment_why": "National: affects some people; carried across the country (national desks).",
+    "weight": 49.0
    },
-   {
-    "title": "Driver pleads guilty to vehicular homicide in crash that killed Gaudreau brothers",
-    "url": "https://abcnews.com/US/driver-pleads-guilty-vehicular-homicide-crash-killed-gaudreau/story?id=138547131",
-    "rank": 4,
-    "live": "",
-    "weight": 21.0,
-    "score": 10,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "general",
-    "theme": "",
-    "top": false,
-    "fronts": 4,
-    "fronts_who": [
-     "CBC News",
-     "CTV News",
-     "CP24",
-     "ABC News"
-    ],
-    "rule": "From abroad, tied to Canada",
-    "carriers": 4,
-    "judgment": "regional",
-    "why_judged": "Regional: a single incident touching a few people; carried beyond one city."
-   },
-   {
-    "title": "Suspect vehicle sought in deadly Casa Loma-area home invasion located in Mississauga: Toronto police",
-    "url": "https://www.ctvnews.ca/toronto/article/suspect-vehicle-sought-in-deadly-casa-loma-area-home-invasion-recovered-toronto-police/",
-    "rank": 5,
-    "live": "",
-    "weight": 16.0,
-    "score": 10,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "canadian",
-    "theme": "",
-    "top": false,
-    "fronts": 3,
-    "fronts_who": [
-     "Toronto Star",
-     "The Globe and Mail",
-     "CP24"
-    ],
-    "rule": "Canadian, older",
-    "carriers": 4,
-    "judgment": "local",
-    "why_judged": "Local: a single incident touching a few people; carried only by Toronto desks."
-   },
-   {
-    "title": "Mississippi governor calls for lawmakers to redraw the state’s Supreme Court districts",
-    "url": "https://www.nbcnews.com/politics/elections/mississippi-governor-redraw-state-supreme-court-districts-rcna612050",
-    "rank": 6,
-    "live": "",
-    "weight": 17.5,
-    "score": 10,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "No Canadian tie",
-    "carriers": 3,
-    "judgment": "regional",
-    "why_judged": "Regional: a single incident touching a few people; carried by a few newsrooms."
-   },
-   {
-    "title": "RFK Jr. raised vaccine concerns in Samoa, but that wasn’t why he visited, former leader says",
-    "url": "https://www.thestar.com/news/world/united-states/rfk-jr-raised-vaccine-concerns-in-samoa-but-that-wasn-t-why-he-visited-former-leader-says/article_93ba1fae-ad5b-59dc-8982-1541b5adcbb4.html",
-    "rank": 7,
-    "live": "",
-    "weight": 5.5,
-    "score": 0,
-    "independent": 1,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "Big Canadian exclusive: a major newsroom's interview or scoop, shown as Exclusive with the newsroom credited; ahead of any story from abroad",
-    "carriers": 1,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried beyond one city."
-   },
-   {
-    "title": "Hungary's new government tables legislation to ratify EU trade deal with Canada",
-    "score": 13,
-    "why": "not built: only 1 independent report(s) (5 sites)"
-   },
-   {
-    "title": "Canada makes fresh energy pitch to Trump administration",
-    "score": 13,
-    "why": "not built: only 1 independent report(s) (1 sites)"
-   },
-   {
-    "title": "Liberals limit debate on Bill C-39, feds’ major projects bill",
-    "score": 11,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Former PMs Harper, Chrétien say Canadians should be confident U.S. trade friction will subside",
-    "score": 10,
-    "why": "not built: only 2 independent report(s) (5 sites)"
-   },
-   {
-    "title": "Hungary's new government tables legislation to ratify EU trade deal with Canada",
-    "score": 10,
-    "why": "not built: only 1 independent report(s) (5 sites)"
-   },
-   {
-    "title": "Pizza Pizza notifies customers of breach possibly affecting checkout info",
-    "score": 10,
-    "why": "not built: only 1 independent report(s) (10 sites)"
-   },
-   {
-    "title": "Trudeau-era emissions plan bent the curve but wasn't built to last, Dabrusin says",
-    "score": 10,
-    "why": "not built: only 1 independent report(s) (10 sites)"
-   },
-   {
-    "title": "North Korea's Kim Jong Un heads to China for state visit",
-    "score": 9,
-    "why": "not built: only 2 independent report(s) (3 sites)"
-   },
-   {
-    "title": "‘Digital transformation’ office to make federal sites more user-friendly: minister",
-    "score": 9,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Canada and European allies sign deal on new global defence bank",
-    "score": 7,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Judge in author Galloway's defamation trial won't hear contempt case before ruling",
-    "score": 7,
-    "why": "not built: only 1 independent report(s) (3 sites)"
-   }
-  ],
-  "moved": [],
-  "top_n": 2,
-  "more": [
    {
     "key": "auto-4a787cd0",
     "words": [
@@ -1676,10 +1507,10 @@
      "higgins",
      "sean"
     ],
-    "score": 10,
-    "outlets": 3,
-    "carriers": 4,
-    "tag": "Developing",
+    "score": 11,
+    "outlets": 4,
+    "carriers": 5,
+    "tag": "Breaking",
     "title": "Driver pleads guilty to vehicular homicide in crash that killed Gaudreau brothers",
     "url": "https://abcnews.com/US/driver-pleads-guilty-vehicular-homicide-crash-killed-gaudreau/story?id=138547131",
     "outlet": "ABC News",
@@ -1693,7 +1524,7 @@
      "title": "Reports: Sean Higgins pleads guilty in deaths of Gaudreau brothers",
      "iso": "2026-11-30T23:40:08+00:00"
     },
-    "newest": "2026-12-01T00:41:53+00:00",
+    "newest": "2026-12-01T01:35:29+00:00",
     "photo": {
      "src": "live/img/auto-4a787cd0-15207977df.jpg",
      "orig": "https://i.abcnewsfe.com/a/c4dab13c-801c-4876-8d96-d5448d35f74b/gaudreau-gty-er-261130_1796080772866_hpMain_16x9.jpg?w=1600",
@@ -1701,7 +1532,7 @@
      "alt": "Driver pleads guilty to vehicular homicide in crash that killed Gaudreau brothers",
      "outlet": "ABC News",
      "url": "https://abcnews.com/US/driver-pleads-guilty-vehicular-homicide-crash-killed-gaudreau/story?id=138547131",
-     "since": "2026-12-01T01:35:58.406656+00:00"
+     "since": "2026-12-01T01:46:10.461921+00:00"
     },
     "photo_seen": [
      "https://i.abcnewsfe.com/a/c4dab13c-801c-4876-8d96-d5448d35f74b/gaudreau-gty-er-261130_1796080772866_hpMain_16x9.jpg?w=1600"
@@ -1724,8 +1555,16 @@
       "url": "https://edmonton.citynews.ca/2026/11/30/reports-sean-higgins-pleads-guilty-in-deaths-of-gaudreau-brothers/"
      }
     ],
-    "independent": 3,
+    "independent": 4,
     "reports": [
+     {
+      "t": "Mon 8:35 p.m.",
+      "iso": "2026-12-01T01:35:29+00:00",
+      "outlet": "Toronto Sun",
+      "title": "Driver accused of killing Gaudreau brothers pleads guilty to vehicular homicide: Report",
+      "url": "https://torontosun.com/news/crime/driver-accused-of-gaudreau-deaths-pleads-guilty",
+      "desc": ""
+     },
      {
       "t": "Mon 7:41 p.m.",
       "iso": "2026-12-01T00:41:53+00:00",
@@ -1760,6 +1599,23 @@
      }
     ],
     "sources": [
+     {
+      "t": "Mon 8:35 p.m.",
+      "primary": false,
+      "outlet": "Toronto Sun",
+      "title": "Driver accused of killing Gaudreau brothers pleads guilty to vehicular homicide: Report",
+      "url": "https://torontosun.com/news/crime/driver-accused-of-gaudreau-deaths-pleads-guilty",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Toronto Sun",
+        "src": "Postmedia",
+        "byline": "own staff: editor"
+       }
+      ],
+      "copies": []
+     },
      {
       "t": "Mon 7:41 p.m.",
       "primary": false,
@@ -1840,7 +1696,7 @@
     ],
     "judgment": "regional",
     "judgment_why": "Regional: a single incident touching a few people; carried beyond one city.",
-    "weight": 21.0,
+    "weight": 23.5,
     "videos": [
      {
       "net": "CityNews",
@@ -1851,7 +1707,229 @@
       "up": ""
      }
     ]
+   }
+  ],
+  "considered": [
+   {
+    "title": "Canada's Prime Minister Carney slams World Aquatics for revoking Montreal event over Russian athlete ban",
+    "url": "https://kyivindependent.com/canadas-prime-minister-carney-slams-world-aquatics-for-revoking-montreal-event-over-russian-athlete-ban/",
+    "rank": 1,
+    "live": "",
+    "weight": 35.0,
+    "score": 15,
+    "independent": 4,
+    "most_read": 0,
+    "canada": "canadian",
+    "theme": "",
+    "top": true,
+    "fronts": 2,
+    "fronts_who": [
+     "CBC News",
+     "Global News"
+    ],
+    "rule": "Canadian and breaking",
+    "carriers": 4,
+    "judgment": "regional",
+    "why_judged": "Regional: affects many people; carried only by British-Columbia desks."
    },
+   {
+    "title": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
+    "url": "https://www.cp24.com/news/world/2026/11/30/fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/",
+    "rank": 2,
+    "live": "",
+    "weight": 49.0,
+    "score": 18,
+    "independent": 7,
+    "most_read": 5,
+    "canada": "none",
+    "theme": "",
+    "top": true,
+    "fronts": 5,
+    "fronts_who": [
+     "NBC News",
+     "CBS News",
+     "ABC News",
+     "BBC News",
+     "NPR"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 10,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
+    "title": "Driver pleads guilty to vehicular homicide in crash that killed Gaudreau brothers",
+    "url": "https://abcnews.com/US/driver-pleads-guilty-vehicular-homicide-crash-killed-gaudreau/story?id=138547131",
+    "rank": 3,
+    "live": "",
+    "weight": 23.5,
+    "score": 11,
+    "independent": 4,
+    "most_read": 0,
+    "canada": "general",
+    "theme": "",
+    "top": true,
+    "fronts": 4,
+    "fronts_who": [
+     "CBC News",
+     "CTV News",
+     "CP24",
+     "ABC News"
+    ],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 5,
+    "judgment": "regional",
+    "why_judged": "Regional: a single incident touching a few people; carried beyond one city."
+   },
+   {
+    "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/",
+    "rank": 4,
+    "live": "",
+    "weight": 36.5,
+    "score": 13,
+    "independent": 6,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 4,
+    "fronts_who": [
+     "BNN Bloomberg",
+     "NBC News",
+     "CBS News",
+     "ABC News"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 7,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
+    "title": "Suspect vehicle sought in deadly Casa Loma-area home invasion located in Mississauga: Toronto police",
+    "url": "https://www.ctvnews.ca/toronto/article/suspect-vehicle-sought-in-deadly-casa-loma-area-home-invasion-recovered-toronto-police/",
+    "rank": 5,
+    "live": "",
+    "weight": 18.0,
+    "score": 12,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "canadian",
+    "theme": "",
+    "top": false,
+    "fronts": 3,
+    "fronts_who": [
+     "Toronto Star",
+     "The Globe and Mail",
+     "CP24"
+    ],
+    "rule": "Canadian, older",
+    "carriers": 4,
+    "judgment": "local",
+    "why_judged": "Local: a single incident touching a few people; carried only by Toronto desks."
+   },
+   {
+    "title": "Mississippi governor calls for lawmakers to redraw the state’s Supreme Court districts",
+    "url": "https://www.nbcnews.com/politics/elections/mississippi-governor-redraw-state-supreme-court-districts-rcna612050",
+    "rank": 6,
+    "live": "",
+    "weight": 17.5,
+    "score": 10,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "No Canadian tie",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: a single incident touching a few people; carried by a few newsrooms."
+   },
+   {
+    "title": "RFK Jr. raised vaccine concerns in Samoa, but that wasn’t why he visited, former leader says",
+    "url": "https://www.thestar.com/news/world/united-states/rfk-jr-raised-vaccine-concerns-in-samoa-but-that-wasn-t-why-he-visited-former-leader-says/article_93ba1fae-ad5b-59dc-8982-1541b5adcbb4.html",
+    "rank": 7,
+    "live": "",
+    "weight": 5.5,
+    "score": 0,
+    "independent": 1,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "Big Canadian exclusive: a major newsroom's interview or scoop, shown as Exclusive with the newsroom credited; ahead of any story from abroad",
+    "carriers": 1,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried beyond one city."
+   },
+   {
+    "title": "Hungary's new government tables legislation to ratify EU trade deal with Canada",
+    "score": 16,
+    "why": "not built: only 1 independent report(s) (5 sites)"
+   },
+   {
+    "title": "Former PMs Chretien, Harper credit Trump with strengthening Canadian unity",
+    "score": 16,
+    "why": "not built: only 1 independent report(s) (2 sites)"
+   },
+   {
+    "title": "Canada makes fresh energy pitch to Trump administration",
+    "score": 16,
+    "why": "not built: only 1 independent report(s) (1 sites)"
+   },
+   {
+    "title": "Harper says Trump launched ‘fundamental assault on Canadian sovereignty’",
+    "score": 11,
+    "why": "not built: only 2 independent report(s) (5 sites)"
+   },
+   {
+    "title": "Trudeau-era emissions plan bent the curve but wasn't built to last, Dabrusin says",
+    "score": 11,
+    "why": "not built: only 1 independent report(s) (11 sites)"
+   },
+   {
+    "title": "Hungary's new government tables legislation to ratify EU trade deal with Canada",
+    "score": 11,
+    "why": "not built: only 1 independent report(s) (5 sites)"
+   },
+   {
+    "title": "Pizza Pizza notifies customers of breach possibly affecting checkout info",
+    "score": 10,
+    "why": "not built: only 1 independent report(s) (10 sites)"
+   },
+   {
+    "title": "'Digital transformation' office to make federal sites more user-friendly: minister",
+    "score": 10,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "North Korea's Kim Jong Un heads to China for state visit",
+    "score": 9,
+    "why": "not built: only 2 independent report(s) (3 sites)"
+   },
+   {
+    "title": "Judge in author Galloway's defamation trial won't hear contempt case before ruling",
+    "score": 8,
+    "why": "not built: only 1 independent report(s) (3 sites)"
+   },
+   {
+    "title": "Canada and European allies sign deal on new global defence bank",
+    "score": 7,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Southern California under rare, dangerous flood risk",
+    "score": 7,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   }
+  ],
+  "moved": [],
+  "top_n": 3,
+  "more": [
    {
     "key": "auto-3ecf8cf7",
     "words": [
@@ -1859,7 +1937,7 @@
      "loma",
      "casa"
     ],
-    "score": 10,
+    "score": 12,
     "outlets": 3,
     "carriers": 4,
     "tag": "Developing",
@@ -1884,7 +1962,7 @@
      "alt": "Toronto Police say they recovered a vehicle used in connection to a deadly home invasion in Toronto's Casa Loma neighbourhood last week. (Supplied)",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/toronto/article/suspect-vehicle-sought-in-deadly-casa-loma-area-home-invasion-recovered-toronto-police/",
-     "since": "2026-12-01T01:35:58.781010+00:00"
+     "since": "2026-12-01T01:46:09.219894+00:00"
     },
     "photo_seen": [
      "https://www.ctvnews.ca/resizer/v2/52LUJ34GBFFYLPWQVJMR45ONFU.png?smart=true&auth=7744a8c4bc0966975eacc5d3a4f940cd9abca6135940f69c646e865d392efb10&width=1200&height=630"
@@ -2023,7 +2101,7 @@
     "leads_ca": true,
     "judgment": "local",
     "judgment_why": "Local: a single incident touching a few people; carried only by Toronto desks.",
-    "weight": 16.0,
+    "weight": 18.0,
     "videos": [
      {
       "net": "CP24",
@@ -2038,8 +2116,8 @@
   ],
   "passed_over": [
    {
-    "title": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
-    "url": "https://www.cp24.com/news/world/2026/11/30/fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/"
+    "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
    },
    {
     "title": "Mississippi governor calls for lawmakers to redraw the state’s Supreme Court districts",
@@ -2126,7 +2204,7 @@
    "id": "hpoLXXigzhk",
    "r": "ca",
    "o": "Global News",
-   "t": "Canadian MPs probe the use of AI-based surveillance pricing",
+   "t": "Ticketmaster, Air Canada, Amazon and Walmart all deny using surveillance pricing",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=hpoLXXigzhk",
@@ -2147,20 +2225,6 @@
    "img": "https://i.ytimg.com/vi/rxqqoRPQMKM/hqdefault.jpg",
    "up": "2026-11-30",
    "added": "2026-12-01T00:58:07.030198+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "x7kslFzNH9A",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "The smelly seaweed issue that could ruin your winter beach getaway",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=x7kslFzNH9A",
-   "img": "https://i.ytimg.com/vi/x7kslFzNH9A/hqdefault.jpg",
-   "up": "2026-11-30",
-   "added": "2026-12-01T01:23:55.705750+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2207,20 +2271,6 @@
    "geo": "unknown"
   },
   {
-   "id": "7Ady1l-EqXc",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "$2M raised for diagnostic imaging at North Bay hospital",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=7Ady1l-EqXc",
-   "img": "https://i.ytimg.com/vi/7Ady1l-EqXc/hqdefault.jpg",
-   "up": "2026-11-30",
-   "added": "2026-12-01T01:33:55.981795+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "VP27Ri-F8FY",
    "r": "ca",
    "o": "CP24",
@@ -2245,6 +2295,34 @@
    "img": "https://i.ytimg.com/vi/j4ery8tC0J4/hqdefault.jpg",
    "up": "2026-11-30",
    "added": "2026-12-01T01:33:55.981795+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "H2ZpFZSifjs",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "U.S. judge halts mass shooter’s firing squad execution, despite push from Trump",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=H2ZpFZSifjs",
+   "img": "https://i.ytimg.com/vi/H2ZpFZSifjs/hqdefault.jpg",
+   "up": "2026-11-30",
+   "added": "2026-12-01T01:43:55.937731+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "B3UFYln9ouU",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "Sudbury Tim Hortons cookie campaign aids Big Brothers Big Sisters",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=B3UFYln9ouU",
+   "img": "https://i.ytimg.com/vi/B3UFYln9ouU/hqdefault.jpg",
+   "up": "2026-11-30",
+   "added": "2026-12-01T01:43:55.937731+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2280,7 +2358,7 @@
    "id": "NHzWKuXD2cw",
    "r": "us",
    "o": "CNN",
-   "t": "How Populism left Trump behind | Fareed’s Take",
+   "t": "Can populism survive without its ‘godfather’? | Fareed’s Take",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=NHzWKuXD2cw",
@@ -2487,34 +2565,6 @@
    "geo": "unknown"
   },
   {
-   "id": "dsUNATwBNfY",
-   "r": "us",
-   "o": "NBC News",
-   "t": "Judge halts execution of Fort Hood shooter days before firing squad",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=dsUNATwBNfY",
-   "img": "https://i.ytimg.com/vi/dsUNATwBNfY/hqdefault.jpg",
-   "up": "2026-11-30",
-   "added": "2026-12-01T01:33:55.981795+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "hUMyveClUoI",
-   "r": "us",
-   "o": "NBC News",
-   "t": "Video shows ICE officer dragging man out of California grocery store",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=hUMyveClUoI",
-   "img": "https://i.ytimg.com/vi/hUMyveClUoI/hqdefault.jpg",
-   "up": "2026-11-30",
-   "added": "2026-12-01T01:33:55.981795+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "NoUwMm7_jSA",
    "r": "us",
    "o": "Associated Press",
@@ -2525,6 +2575,34 @@
    "img": "https://i.ytimg.com/vi/NoUwMm7_jSA/hqdefault.jpg",
    "up": "2026-11-30",
    "added": "2026-12-01T01:33:55.981795+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "w3s3Qhu-b8A",
+   "r": "us",
+   "o": "NBC News",
+   "t": "Hallie Jackson NOW - Nov. 30 | NBC News NOW",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=w3s3Qhu-b8A",
+   "img": "https://i.ytimg.com/vi/w3s3Qhu-b8A/hqdefault.jpg",
+   "up": "2026-11-30",
+   "added": "2026-12-01T01:43:55.937731+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "paBYdbMAcVg",
+   "r": "us",
+   "o": "NBC News",
+   "t": "High-profile marathon deaths spark new warnings over rare condition",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=paBYdbMAcVg",
+   "img": "https://i.ytimg.com/vi/paBYdbMAcVg/hqdefault.jpg",
+   "up": "2026-11-30",
+   "added": "2026-12-01T01:43:55.937731+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2546,7 +2624,7 @@
    "id": "x6tfYPhz9W4",
    "r": "world",
    "o": "DW News",
-   "t": "What will Spain's far right demand for power? | DW News",
+   "t": "What a PP-Vox government could change in Spain | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=x6tfYPhz9W4",
@@ -2602,7 +2680,7 @@
    "id": "ISDg88qtxa0",
    "r": "world",
    "o": "Sky News",
-   "t": "Far-right Vox party gets a foothold on power as Spain votes out socialist Sánchez",
+   "t": "Spain swings from socialist to right-wing as public open the door for far-right Vox party",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ISDg88qtxa0",
@@ -2616,7 +2694,7 @@
    "id": "OpxK0zKu9SU",
    "r": "world",
    "o": "Sky News",
-   "t": "'Alarm bells rang': Why Sir Craig Oliver rejected Edwards documentary",
+   "t": "Has Channel 4 failed to properly challenge Huw Edwards?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=OpxK0zKu9SU",
@@ -2672,11 +2750,11 @@
  "ledes": [
   {
    "o": "CBS News",
-   "h": "Persons of interest identified in shooting of teen at Florida campsite",
-   "u": "https://www.cbsnews.com/news/carey-wash-vinson-florida-campsite-shooting-persons-of-interest/",
-   "img": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/25/97b107a4-70b4-4f63-b730-efdd26d14cb6/thumbnail/1200x630g2/cb0fb74a410bd1f18884b89f7387db50/vinson.jpg",
-   "w": "Mon 8:31 p.m.",
-   "iso": "2026-12-01T01:31:23+00:00"
+   "h": "Pregnant inmate captured 4 days after escaping in prison SUV",
+   "u": "https://www.cbsnews.com/news/pregnant-inmate-captured-escape-corrections-suv-whataburger-stop/",
+   "img": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/30/275d5874-a5a6-4922-9878-28b23ff7625e/thumbnail/1200x630/d64d011fe0a2731c18b2e1fa479b0ca6/escaped-inmate-new-mexico.png",
+   "w": "Mon 8:40 p.m.",
+   "iso": "2026-12-01T01:40:58+00:00"
   },
   {
    "o": "ABC News",
@@ -2704,11 +2782,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Vikings cut Jauan Jennings weeks after he killed 49ers trade as WR fires back at 'haters'",
-   "u": "https://www.foxnews.com/outkick-sports/vikings-cut-jauan-jennings-weeks-after-killed-49ers-trade-wr-fires-back-haters",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/jauan-jennings-vikings-falcons-nfl_002.jpg",
-   "w": "Mon 8:15 p.m.",
-   "iso": "2026-12-01T01:15:46+00:00"
+   "h": "Candace Cameron Bure says 'The View' promised less politics before she joined as co-host",
+   "u": "https://www.foxnews.com/media/candace-cameron-bure-says-the-view-promised-less-politics-before-she-joined-co-host",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2025/11/candace-cameron-bure-hollywood.jpg",
+   "w": "Mon 8:30 p.m.",
+   "iso": "2026-12-01T01:30:53+00:00"
   },
   {
    "o": "NPR",
@@ -2984,6 +3062,13 @@
     "outlet": "CP24",
     "title": "‘It is a pain’: Japanese ambassador says of Canada-U.S. trade war impact on auto industry",
     "url": "https://www.cp24.com/news/canada/2026/11/30/japanese-ambassador-says-ongoing-canada-us-trade-war-is-a-pain-for-automaking-companies/"
+   },
+   {
+    "t": "Fri 12:29 p.m.",
+    "iso": "2026-11-27T17:29:21+00:00",
+    "outlet": "Toronto Star",
+    "title": "Poilievre heading to Washington next week as Canada-U.S. trade talks continue",
+    "url": "https://www.thestar.com/politics/federal/poilievre-heading-to-washington-next-week-as-canada-u-s-trade-talks-continue/article_83f4422a-cc12-5065-8d74-9a5054770a08.html"
    }
   ],
   "usmedia": [
@@ -3344,25 +3429,25 @@
    "city": "Halifax",
    "tz": "America/Halifax",
    "world": false,
-   "w": "Shooting",
-   "label": "Despite challenges, board ‘fairly optimistic’ 2027 Nova…",
-   "u": "https://www.ctvnews.ca/atlantic/nova-scotia/article/despite-challenges-board-fairly-optimistic-2027-nova-scotia-tattoo-will-proceed/",
-   "title": "Despite challenges, board ‘fairly optimistic’ 2027 Nova Scotia Tattoo will proceed",
+   "w": "Fire",
+   "label": "Record number of weekend fires in Woodstock, N.B.",
+   "u": "https://www.ctvnews.ca/atlantic/new-brunswick/article/record-number-of-weekend-fires-in-woodstock-nb-not-connected/",
+   "title": "Record number of weekend fires in Woodstock, N.B., not connected",
    "outlet": "CTV News",
-   "t": "Mon 5:35 p.m.",
+   "t": "Mon 6:53 p.m.",
    "hot": false
   },
   {
    "city": "Ottawa",
    "tz": "America/Toronto",
    "world": false,
-   "w": "C-39",
-   "label": "Liberals limit debate on Bill C-39",
-   "u": "https://globalnews.ca/news/12172287/liberals-debate-limited-bill-c39/",
-   "title": "Liberals limit debate on Bill C-39, feds’ major projects bill",
-   "outlet": "Global News",
-   "t": "Mon 5:26 p.m.",
-   "hot": false
+   "w": "World Aquatics",
+   "label": "Canada's Prime Minister Carney slams World Aquatics for…",
+   "u": "https://kyivindependent.com/canadas-prime-minister-carney-slams-world-aquatics-for-revoking-montreal-event-over-russian-athlete-ban/",
+   "title": "Canada's Prime Minister Carney slams World Aquatics for revoking Montreal event over Russian athlete ban",
+   "outlet": "Kyiv Independent",
+   "t": "Mon 8:05 p.m.",
+   "hot": true
   },
   {
    "city": "Winnipeg",
@@ -3380,12 +3465,12 @@
    "city": "Edmonton",
    "tz": "America/Edmonton",
    "world": false,
-   "w": "City hall",
-   "label": "Calgary mayor apologizes to man with Tourette's syndrome…",
-   "u": "https://www.narcity.com/calgary/calgary-mayor-apologizes-to-man-with-tourettes",
-   "title": "Calgary mayor apologizes to man with Tourette's syndrome after tense public hearing",
-   "outlet": "Narcity",
-   "t": "Mon 7:55 p.m.",
+   "w": "Siminovitch",
+   "label": "Calgary puppeteer collective wins prestigious $100K…",
+   "u": "https://www.timescolonist.com/the-mix/calgary-puppeteer-collective-wins-prestigious-100k-siminovitch-theatre-prize-13077263",
+   "title": "Calgary puppeteer collective wins prestigious $100K Siminovitch theatre prize",
+   "outlet": "Times Colonist",
+   "t": "Mon 8:04 p.m.",
    "hot": false
   },
   {
@@ -3394,7 +3479,7 @@
    "world": false,
    "w": "Gary Collins",
    "label": "Former B.C. finance minister Gary Collins to lead panel to…",
-   "u": "https://www.timescolonist.com/the-mix/former-bc-finance-minister-gary-collins-to-lead-panel-to-review-books-milobar-13076615",
+   "u": "https://www.timescolonist.com/national-news/former-bc-finance-minister-gary-collins-to-lead-panel-to-review-books-milobar-13076739",
    "title": "Former B.C. finance minister Gary Collins to lead panel to review books: Milobar",
    "outlet": "Times Colonist",
    "t": "Mon 6:57 p.m.",
@@ -3405,11 +3490,11 @@
    "tz": "America/New_York",
    "world": false,
    "w": "Midterms",
-   "label": "Vance, El-Sayed had a 'polite' conversation at the Capitol…",
-   "u": "https://www.ctvnews.ca/world/article/vance-el-sayed-had-a-polite-conversation-at-the-capitol-after-trading-attacks-in-the-midterms/",
-   "title": "Vance, El-Sayed had a 'polite' conversation at the Capitol after trading attacks in the midterms",
-   "outlet": "CTV News",
-   "t": "Mon 8:13 p.m.",
+   "label": "Senate Democrats to elect leaders as Van Hollen takes on…",
+   "u": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
+   "title": "Senate Democrats to elect leaders as Van Hollen takes on Schumer",
+   "outlet": "CBS News",
+   "t": "Mon 8:40 p.m.",
    "hot": true
   },
   {
@@ -3440,30 +3525,30 @@
  "bigweek": [],
  "desks": [
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Mon 7:45 p.m.",
-   "iso": "2026-12-01T00:45:45+00:00",
-   "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
-   "summary": "Hasan, a former Army major, is scheduled to die by firing squad on Dec. 3.",
-   "outlet": "ABC News, CBS News, BBC News, Al Jazeera, Global News + CTV News + CP24 (AP), CBC News (Reuters), The Hill, Politico",
-   "n": 8,
-   "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586",
-   "img": "live/img/ca-64fa8b3f079a.jpg",
-   "img_src": "https://i.abcnewsfe.com/a/81df12ab-1242-4866-a966-56faa6762f5f/hasan-ap-er-261008_1791492476826_hpMain_3_16x9.jpg?w=1600"
+   "desk": "us",
+   "pic": "podium",
+   "t": "Mon 8:24 p.m.",
+   "iso": "2026-12-01T01:24:51+00:00",
+   "title": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
+   "summary": "KANSAS CITY, Kan. (AP) — This week's planned firing-squad execution of former Army Maj.",
+   "outlet": "Times Colonist + Global News + CTV News + CP24 (AP), ABC News, CBS News, BBC News, Al Jazeera, CBC News (Reuters), The Hill",
+   "n": 7,
+   "url": "https://www.timescolonist.com/world-news/judge-pauses-nidal-hasans-execution-this-week-for-killing-13-at-fort-hood-in-texas-in-2009-13076815",
+   "img": "live/img/ca-39f0f4202b71.jpg",
+   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c085c3fdddcaea18432ca7ac1e25de41f3613727663aa67a3e7e78ae27f22598.jpg;w=1200;h=800;mode=crop"
   },
   {
    "desk": "us",
    "pic": "podium",
-   "t": "Mon 8:13 p.m.",
-   "iso": "2026-12-01T01:13:02+00:00",
-   "title": "Vance, El-Sayed had a 'polite' conversation at the Capitol after trading attacks in the midterms",
-   "summary": "Vice President JD Vance and Michigan Sen.-elect Abdul El-Sayed met for a “polite” and “productive” conversation Monday at the U.S. Capitol after the two men spent the midterm campaign season trading pointed and personal attacks.",
-   "outlet": "CTV News + Toronto Star + The Canadian Press (via Winnipeg Free Press) + CP24, CBS News, NBC News, The Hill, PBS NewsHour, Politico",
+   "t": "Mon 8:40 p.m.",
+   "iso": "2026-12-01T01:40:43+00:00",
+   "title": "Senate Democrats to elect leaders as Van Hollen takes on Schumer",
+   "summary": "Senate Democrats are set to elect their new leadership on Tuesday, determining who will helm their sizable majority in the new Congress following massive midterm gains.",
+   "outlet": "CBS News, Toronto Star + The Canadian Press (via Winnipeg Free Press) + CTV News + CP24, NBC News, The Hill, PBS NewsHour, Politico",
    "n": 6,
-   "url": "https://www.ctvnews.ca/world/article/vance-el-sayed-had-a-polite-conversation-at-the-capitol-after-trading-attacks-in-the-midterms/",
-   "img": "live/img/ca-137f7fd1ccb7.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/N2KDBI4VP6KUXHMGGECWD7YYCA.jpg?smart=true&auth=ba74edb23120984ac16964501ca166768994ec236c5c4c0ae1a029c06859668e&width=1200&height=630"
+   "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
+   "img": "live/img/ca-272ab0e0525c.jpg",
+   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/30/07f93607-1c98-4006-86ad-d981628590c0/thumbnail/1200x630g6/79fcb6d5dd36842f0b0ea8f5e807bd78/gettyimages-1246745281.jpg"
   },
   {
    "desk": "politics",
@@ -3481,6 +3566,18 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Mon 8:35 p.m.",
+   "iso": "2026-12-01T01:35:29+00:00",
+   "title": "Driver accused of killing Gaudreau brothers pleads guilty to vehicular homicide: Report",
+   "summary": "",
+   "outlet": "Toronto Sun, ABC News, CTV News, CityNews Edmonton + CityNews Calgary",
+   "n": 4,
+   "url": "https://torontosun.com/news/crime/driver-accused-of-gaudreau-deaths-pleads-guilty",
+   "img": ""
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Mon 8:11 p.m.",
    "iso": "2026-12-01T01:11:55+00:00",
    "title": "North Korea's Kim Jong Un heads to China for state visit",
@@ -3490,32 +3587,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
    "img": "live/img/ca-3b4a26e98aac.jpg",
    "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3235/live/ea1accb0-ed1f-11f1-a95c-0f040ec5e70c.jpg"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Mon 6:54 p.m.",
-   "iso": "2026-11-30T23:54:52+00:00",
-   "title": "Melania Trump covers the White House in blooms for Christmas - and there's a hologram tree",
-   "summary": "WASHINGTON (AP) — First lady Melania Trump on Monday unveiled the Christmas decorations at the White House, filling it with flora ranging from succulents to hanging amaranth to traditional evergreens and, in one room, a futuristic sparkling hologra",
-   "outlet": "Times Colonist + CP24 (AP), CTV News (CP), The Japan Times, The Hill",
-   "n": 4,
-   "url": "https://www.timescolonist.com/the-mix/melania-trump-covers-the-white-house-in-blooms-for-christmas-and-theres-a-hologram-tree-13073036",
-   "img": "live/img/ca-18ed06770c83.jpg",
-   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/2c43fa4b716219b4506b22c6753c1d818b1c07193a7dc09fdb8494c37cec9a89.jpg;w=1200;h=800;mode=crop"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Mon 7:41 p.m.",
-   "iso": "2026-12-01T00:41:53+00:00",
-   "title": "Driver pleads guilty to vehicular homicide in crash that killed Gaudreau brothers",
-   "summary": "Sean Higgins pleaded guilty to two counts of second-degree vehicular homicide.",
-   "outlet": "ABC News, CTV News, CityNews Edmonton + CityNews Calgary",
-   "n": 3,
-   "url": "https://abcnews.com/US/driver-pleads-guilty-vehicular-homicide-crash-killed-gaudreau/story?id=138547131",
-   "img": "live/img/ca-15207977dfac.jpg",
-   "img_src": "https://i.abcnewsfe.com/a/c4dab13c-801c-4876-8d96-d5448d35f74b/gaudreau-gty-er-261130_1796080772866_hpMain_16x9.jpg?w=1600"
   },
   {
    "desk": "politics",
@@ -3531,17 +3602,42 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/AF67OMQ6XJCNNEQAZ6CZBSNCRY.png?smart=true&auth=8e0847d48280956aa61c11f32077961f8cbaf6e83a653e95766f91f745aabb28&width=1200&height=630"
   },
   {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Mon 6:09 p.m.",
-   "iso": "2026-11-30T23:09:20+00:00",
-   "title": "Hungary's new government tables legislation to ratify EU trade deal with Canada",
-   "summary": "The new Hungarian government has tabled legislation to ratify a continental trade deal with Canada.",
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Mon 8:35 p.m.",
+   "iso": "2026-12-01T01:35:50+00:00",
+   "title": "Former PMs Chretien, Harper credit Trump with strengthening Canadian unity",
+   "summary": "Chretien and Harper both agreed that the biggest threat facing the country right now comes from the U.S. as Trump continues to wage a trade war on Canada.",
    "outlet": "CTV News + Toronto Star + Lethbridge Herald + CP24 + 1 more (CP), CBC News",
    "n": 2,
-   "url": "https://www.ctvnews.ca/politics/article/hungarys-new-government-tables-legislation-to-ratify-eu-trade-deal-with-canada/",
-   "img": "live/img/ca-5cb4ac6d8502.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/GLIYPHSLECRY7DWXIPCDBG2MTU.jpg?smart=true&auth=1f2ff02e836c899f0ddaf0f551b1bb40681f756a57d2dcf808c9eec6f7a98383&width=1200&height=630"
+   "url": "https://www.ctvnews.ca/politics/article/former-pms-chretien-harper-credit-trump-with-strengthening-canadian-unity/",
+   "img": "live/img/ca-beb99568a7f0.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/EZC7E4L273DMPTMB3MYNJRODFA.jpg?smart=true&auth=4bc7ba4aedca575151788d62f279e88b87b76f7d8412da0bb68bcfa678dfb78c&width=1200&height=630"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Mon 8:35 p.m.",
+   "iso": "2026-12-01T01:35:24+00:00",
+   "title": "Hakeem Jeffries says Democrats' AI recommendations coming ‘soon’",
+   "summary": "",
+   "outlet": "Politico, The Hill",
+   "n": 2,
+   "url": "https://www.politico.com/live-updates/2026/11/30/congress/dems-ai-report-coming-soon-01185780",
+   "img": ""
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Mon 7:02 p.m.",
+   "iso": "2026-12-01T00:02:08+00:00",
+   "title": "Thomas Noguchi, coroner who probed deaths of Marilyn Monroe, RFK and other stars, dies at 99",
+   "summary": "Dr. Thomas Noguchi, who performed autopsies in the high-profile deaths of Marilyn Monroe, Robert F. Kennedy, Sharon Tate, Natalie Wood and John Belushi during his controversial years as chief medical examiner and coroner for Los Angeles County, has died at 99.",
+   "outlet": "CTV News + PBS NewsHour + CP24 (AP), PBS NewsHour",
+   "n": 2,
+   "url": "https://www.ctvnews.ca/world/article/thomas-noguchi-coroner-who-probed-deaths-of-marilyn-monroe-rfk-and-other-stars-dies-at-99/",
+   "img": "live/img/ca-251ac7e8f8c3.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/PA4IXPSUL7B77FLE6WSV5KZGHY.jpg?smart=true&auth=a2525ad3d8c9021f8a1d12385832af5f5339080f7afdb2e39fb483c281ef7d18&width=1200&height=630"
   },
   {
    "desk": "us",
@@ -3555,19 +3651,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
    "img": "live/img/ca-97aa74f98e4b.jpg",
    "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Mon 5:49 p.m.",
-   "iso": "2026-11-30T22:49:15+00:00",
-   "title": "Kitchener council approves $620K Kitchener Market makeover during fire restoration work",
-   "summary": "The Kitchener Market is set to get a major facelift as the facility continues to recover from a devastating electrical fire.",
-   "outlet": "CTV News (CP), BNN Bloomberg",
-   "n": 2,
-   "url": "https://www.ctvnews.ca/kitchener/article/kitchener-council-approves-620k-kitchener-market-makeover-during-fire-restoration-work/",
-   "img": "live/img/ca-a2cb3f22cbc9.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/XQHORHEBT5B3VLIBTDV57SCVUY.jpeg?smart=true&auth=e078869014325f96ad27fc09f8e606d03160d9d5b525c6506433a55fc47a1df8&width=1200&height=630"
   },
   {
    "desk": "politics",
@@ -3601,7 +3684,7 @@
    "t": "Mon 8:15 p.m.",
    "iso": "2026-12-01T01:15:50+00:00",
    "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea",
-   "summary": "WASHINGTON (AP) — The U.S. military said it blew up a boat accused of smuggling drugs in the Caribbean Sea on Monday, killing six people as the Trump administration wages",
+   "summary": "The military did not provide evidence that the vessel was ferrying drugs.",
    "outlet": "Toronto Star + PBS NewsHour + The Canadian Press (via Winnipeg Free Press)",
    "n": 1,
    "url": "https://www.thestar.com/news/world/united-states/us-military-kills-6-in-strike-on-alleged-drug-boat-in-caribbean-sea/article_69337393-14df-5fc8-a0dd-d934f2462346.html",
@@ -3615,7 +3698,7 @@
    "iso": "2026-12-01T01:08:01+00:00",
    "title": "Judge in author Galloway's defamation trial won't hear contempt case before ruling",
    "summary": "Judge addresses delays in Galloway defamation case",
-   "outlet": "Narcity + Toronto Star + Times Colonist + The Canadian Press (via Winnipeg Free Press) + 1 more",
+   "outlet": "Narcity + Toronto Star + Times Colonist + The Canadian Press (via Winnipeg Free Press) + 2 more",
    "n": 1,
    "url": "https://www.narcity.com/judge-addresses-delays-in-galloway-defamation-case",
    "img": "live/img/ca-a04ded806d09.jpg",
@@ -3633,19 +3716,6 @@
    "url": "https://www.ctvnews.ca/climate-and-environment/article/hippo-kills-russian-tourist-at-south-african-lodge/",
    "img": "live/img/ca-d31341652a24.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/MULOJL6UEJE5DLI4SN42KXEVOI.jpg?smart=true&auth=92be1068d8407bf5d5b8f7ebc567d68889d4267b7d7d5e939294ac5698d9c33f&width=1200&height=630"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Mon 7:59 p.m.",
-   "iso": "2026-12-01T00:59:41+00:00",
-   "title": "Here's how to claim a Trump Account for your child",
-   "summary": "Billionaire Michael Dell urged parents to claim the accounts, which are each seeded with $250 that he and his wife donated.",
-   "outlet": "CBS News",
-   "n": 1,
-   "url": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/",
-   "img": "live/img/ca-2ed6aa32dedc.jpg",
-   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/30/ddb3b388-2e7d-4d40-85e2-35cb6b1f76b9/thumbnail/1200x630/5cfd32068670746f78276f0ac7b5024c/gettyimages-2258693647.jpg"
   },
   {
    "desk": "business",
@@ -3708,7 +3778,7 @@
    "summary": "VICTORIA — Former B.C. Liberal finance minister Gary Collins will chair a panel that will review the finances left behind by the previous NDP government, newly appointed Conservative Finance Minister Peter Milobar said.",
    "outlet": "Times Colonist + Toronto Star + CKOM / PAnow + CTV News (CP)",
    "n": 1,
-   "url": "https://www.timescolonist.com/the-mix/former-bc-finance-minister-gary-collins-to-lead-panel-to-review-books-milobar-13076615",
+   "url": "https://www.timescolonist.com/national-news/former-bc-finance-minister-gary-collins-to-lead-panel-to-review-books-milobar-13076739",
    "img": "live/img/ca-c82b3376355e.jpg",
    "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/74f980f28cb8ce59245940762d7fbcfd45f5bbce9412e1aba5f3f91359b73f11.jpg;w=1200;h=800;mode=crop"
   },
@@ -3789,6 +3859,19 @@
    "img_src": "https://globalnews.ca/wp-content/uploads/2026/08/3fd13f72756f16a20576510dba608dfaae2cf904ca8b1d452267407c736820a2.jpg?quality=65&strip=all&w=720&h=379&crop=1"
   },
   {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Mon 6:09 p.m.",
+   "iso": "2026-11-30T23:09:20+00:00",
+   "title": "Hungary's new government tables legislation to ratify EU trade deal with Canada",
+   "summary": "The new Hungarian government has tabled legislation to ratify a continental trade deal with Canada.",
+   "outlet": "CTV News + Toronto Star + Lethbridge Herald + CP24 + 1 more (CP)",
+   "n": 1,
+   "url": "https://www.ctvnews.ca/politics/article/hungarys-new-government-tables-legislation-to-ratify-eu-trade-deal-with-canada/",
+   "img": "live/img/ca-5cb4ac6d8502.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/GLIYPHSLECRY7DWXIPCDBG2MTU.jpg?smart=true&auth=1f2ff02e836c899f0ddaf0f551b1bb40681f756a57d2dcf808c9eec6f7a98383&width=1200&height=630"
+  },
+  {
    "desk": "politics",
    "pic": "parliament",
    "t": "Mon 4:55 p.m.",
@@ -3802,19 +3885,6 @@
    "img_src": "https://i.cbc.ca/ais/1.7294920,1788967681961/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C284%2C5712%2C3213%29%3BResize%3D620"
   },
   {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Mon 4:45 p.m.",
-   "iso": "2026-11-30T21:45:41+00:00",
-   "title": "Sask. MLA cleared in private jet probe, returns federal journalism funds",
-   "summary": "Sask. Party backbencher Kevin Weedmark says he followed ethics rules and repaid four months of federal funding for his newspaper after the conflict commissioner declined an inquiry.",
-   "outlet": "CKOM / PAnow",
-   "n": 1,
-   "url": "http://www.ckom.com/2026/11/30/sask-mla-cleared-in-private-jet-probe-returns-federal-journalism-funds/",
-   "img": "live/img/ca-b42b2d54adf6.jpg",
-   "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/648/files/2026/11/weedmark-cp-113026.jpg"
-  },
-  {
    "desk": "business",
    "pic": "chart",
    "t": "Mon 4:30 p.m.",
@@ -3826,6 +3896,19 @@
    "url": "https://www.cp24.com/news/money/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/",
    "img": "live/img/ca-a1cfae37717c.jpg",
    "img_src": "https://www.cp24.com/resizer/v2/INUFX4UIBI6DJ6SBLFJG3TKUUQ.jpg?smart=true&auth=a33d67467205cc68a35607bf52f4507f6f25e998efa5b8d02a7c50944cb3a67a&width=1200&height=630"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Mon 4:01 p.m.",
+   "iso": "2026-11-30T21:01:23+00:00",
+   "title": "Career college lays off dozens of staff amid OSAP pause, CEO says",
+   "summary": "TORONTO — An Ontario career college has had to lay off one-third of its workforce and has reached a critical point in its future viability, as a government freeze on financial assistance has left many of its students unable to pay tuition, its CEO said Monday.",
+   "outlet": "CP24 + Toronto Star + CityNews Ottawa + CityNews (CP)",
+   "n": 1,
+   "url": "https://www.cp24.com/local/toronto/2026/11/30/career-college-lays-off-dozens-of-staff-amid-osap-pause-ceo-says/",
+   "img": "live/img/ca-39242f33137b.jpg",
+   "img_src": "https://www.cp24.com/resizer/v2/ATPJK7NZUJZEQCORRGCZUXCG4Y.jpg?smart=true&auth=e8fbc32ff6356f5cc0e0263f23047d35524354d363460b2b36dea50623feccca&width=1200&height=630"
   }
  ],
  "reads": [
@@ -3955,19 +4038,19 @@
    "o": "CTV News",
    "ca": true,
    "h": [
-    "Thousands of complaints force Air Canada to implement new language policy",
+    "Former PMs Chretien, Harper credit Trump with strengthening Canadian unity",
     "U.S. Federal Reserve to stop processing Canadian cheques next month, Ottawa warns",
-    "‘Thank you, Canada’: American anthem singer to get ‘O Canada’ do-over at NHL game",
     "Driver pleads guilty to killing NHL player Gaudreau and his brother in crash",
-    "‘She was screaming’: Alberta MLA jumps into action during shopping centre theft",
+    "Thousands of complaints force Air Canada to implement new language policy",
+    "‘Thank you, Canada’: American anthem singer to get ‘O Canada’ do-over at NHL game",
     "Tourist killed in South Africa after hippo attack"
    ],
    "u": [
-    "https://www.ctvnews.ca/business/article/air-canada-reaches-agreement-to-resolve-thousands-of-complaints-over-english-only-video/",
+    "https://www.ctvnews.ca/politics/article/former-pms-chretien-harper-credit-trump-with-strengthening-canadian-unity/",
     "https://www.ctvnews.ca/canada/article/canadians-will-be-unable-to-process-cheques-through-the-us-federal-reserves-next-month/",
-    "https://www.ctvnews.ca/toronto/article/anthem-singer-set-to-perform-national-anthem-in-do-over-performance/",
     "https://www.ctvnews.ca/sports/article/driver-pleads-guilty-to-killing-nhl-player-gaudreau-and-his-brother-in-crash/",
-    "https://www.ctvnews.ca/edmonton/article/she-was-screaming-edmonton-mla-jumps-in-during-theft-at-northgate-centre/",
+    "https://www.ctvnews.ca/business/article/air-canada-reaches-agreement-to-resolve-thousands-of-complaints-over-english-only-video/",
+    "https://www.ctvnews.ca/toronto/article/anthem-singer-set-to-perform-national-anthem-in-do-over-performance/",
     "https://www.ctvnews.ca/climate-and-environment/article/hippo-kills-russian-tourist-at-south-african-lodge/"
    ]
   },
@@ -4122,6 +4205,26 @@
    ]
   },
   {
+   "o": "CBS News",
+   "ca": false,
+   "h": [
+    "Judge temporarily halts Fort Hood gunman's firing squad execution",
+    "Iran threatens to inflict \"greatest economic crisis\" of century",
+    "Man was dragged \"like a dog\" during ICE arrest, witness says",
+    "House panel issues JFK files report, recommends Congress rebuke CIA",
+    "Senate Democrats to elect leaders as Van Hollen takes on Schumer",
+    "Nvidia's Jensen Huang to appear before House committees"
+   ],
+   "u": [
+    "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/",
+    "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+    "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/",
+    "https://www.cbsnews.com/news/jfk-files-report-house-task-force-congress-cia/",
+    "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
+    "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+   ]
+  },
+  {
    "o": "ABC News",
    "ca": false,
    "h": [
@@ -4200,7 +4303,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "62"
+    "watching": "54"
    },
    {
     "net": "LiveNOW from FOX",
@@ -4209,7 +4312,7 @@
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA",
     "img": "https://i.ytimg.com/vi/6aEKgJxPryA/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "454",
+    "watching": "414",
     "rolling": true
    }
   ],
@@ -4272,6 +4375,15 @@
  "blogs_auto": [
   {
    "net": "Politico",
+   "story": "Hakeem Jeffries says Democrats' AI recommendations coming ‘soon’",
+   "title": "Hakeem Jeffries says Democrats' AI recommendations coming ‘soon’",
+   "url": "https://www.politico.com/live-updates/2026/11/30/congress/dems-ai-report-coming-soon-01185780",
+   "updated": "2026-12-01T01:35:24+00:00",
+   "ended": false,
+   "img": ""
+  },
+  {
+   "net": "Politico",
    "story": "Oklahoma two-step",
    "title": "Oklahoma two-step",
    "url": "https://www.politico.com/live-updates/2026/11/30/congress/oklahoma-two-step-01185603",
@@ -4284,7 +4396,7 @@
    "story": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
    "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-   "updated": "2026-12-01T01:20:00+00:00",
+   "updated": "2026-12-01T01:40:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1901907951_RC2FYOA60EX0_RTRMADP_3_IRAN-CRISIS-HORMUZ-1796087464.jpg?resize=1920%2C1440"
   },
@@ -4312,110 +4424,86 @@
  "canangle_live": {},
  "bds": [
   {
-   "id": "bd-auto-d41cc9f9",
+   "id": "bd-auto-b0cc536e",
    "auto": true,
-   "desk": "United States",
+   "desk": "World",
    "status": "Developing",
-   "at": "2026-12-01T00:45:45+00:00",
+   "at": "2026-12-01T01:08:22+00:00",
    "exact": true,
-   "img": "live/img/auto-d41cc9f9-14a7c093d1.jpg",
-   "credit": "via BBC News",
+   "img": "live/img/auto-b0cc536e-fff5b7a735.jpg",
+   "credit": "via BNN Bloomberg",
    "pic": "globe",
-   "h": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
-   "lede": "Former Army Maj. Nidal Hasan, who is set to die by firing squad this week for killing 13 people during a 2009 attack at Fort Hood, was expected in court Monday as he tries halting what would be the U.S. military’s first execution in decades.",
-   "newl": "Now carried by 7 independent newsrooms.",
+   "h": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+   "lede": "Nvidia's new compliance chief will report to CEO Jensen Huang and the board, raising governance concerns ahead of U.S. congressional hearings.",
+   "newl": "Now carried by 6 independent newsrooms.",
    "rows": [
     [
-     "ABC News",
-     "Hasan, a former Army major, is scheduled to die by firing squad on Dec. 3.",
+     "CBS News",
+     "The reinstalled CEO is set to appear before the House Foreign Affairs Committee and the House China Committee.",
      [
       1
      ]
     ],
     [
-     "CBS News",
-     "The man who killed 13 people and wounded 31 others in a shooting at the Army post in Fort Hood, Texas, in 2009 was set to die by firing squad Thursday, Dec. 3.",
+     "PBS NewsHour",
+     "On Tuesday, Senate Democrats are set to choose their leaders. Ahead of the vote, Geoff Bennett spoke with Sen. Chris Van Hollen about his leadership bid and the expected congressional testimony of Nvidia CEO Jensen Huang.",
      [
       2
      ]
     ],
     [
-     "BBC News",
-     "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
-     [
-      3
-     ]
-    ],
-    [
-     "Al Jazeera",
-     "Hasan plans to file a habeas corpus petition, citing 'unlawful command influence' in the approval of his execution.",
+     "CP24",
+     "Nvidia's new compliance chief will report to CEO Jensen Huang and the board, raising governance concerns ahead of U.S. congressional hearings.",
      [
       4
      ]
     ],
     [
-     "CTV News",
-     "Former Army Maj. Nidal Hasan, who is set to die by firing squad this week for killing 13 people during a 2009 attack at Fort Hood, was expected in court Monday as he tries halting what would be the U.S. military’s first execution in decades.",
+     "ABC News",
+     "The Economist’s Shashank Joshi examines Nvidia CEO Jensen Huang’s meeting with lawmakers as bipartisan criticism grows over his return.",
      [
-      5
-     ]
-    ],
-    [
-     "CBC News",
-     "A federal judge in Kansas on Monday temporarily halted this week's scheduled execution of Nidal Hasan, the former U.S. army major convicted of ‌killing 13 people in a 2009 shooting rampage at Fort Hood, Texas.",
-     [
-      7
+      6
      ]
     ]
    ],
    "src": [
     [
-     "ABC News",
-     "Federal judge blocks execution of Fort Hood shooter Nidal Hasan",
-     "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586"
-    ],
-    [
      "CBS News",
-     "Judge temporarily halts Fort Hood gunman's firing squad execution",
-     "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/"
+     "Nvidia's Jensen Huang to appear before House committees",
+     "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
     ],
     [
-     "BBC News",
-     "US judge pauses planned firing squad execution of Fort Hood attacker",
-     "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+     "PBS NewsHour",
+     "Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
+     "https://www.pbs.org/newshour/show/van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead-democrats"
     ],
     [
-     "Al Jazeera",
-     "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
-     "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss"
-    ],
-    [
-     "CTV News",
-     "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
-     "https://www.ctvnews.ca/world/article/fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/"
+     "The Hill",
+     "AI safety group urges lawmakers to press Huang on Nvidia chip diversions",
+     "https://thehill.com/policy/technology/6249674-ari-urges-lawmakers-nvidias-huang/"
     ],
     [
      "CP24",
-     "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
-     "https://www.cp24.com/news/world/2026/11/30/fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/"
+     "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+     "https://www.cp24.com/news/money/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
     ],
     [
-     "CBC News",
-     "U.S. judge temporarily halts firing squad execution of Fort Hood shooter Nidal Hasan",
-     "https://www.cbc.ca/news/world/nidal-hasan-execution-temporarily-halted-9.7442492"
+     "BNN Bloomberg",
+     "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+     "https://www.bnnbloomberg.ca/business/company-news/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
     ],
     [
-     "Global News",
-     "Fort Hood shooter Nidal Hasan’s firing squad execution paused by judge",
-     "https://globalnews.ca/news/12172340/fort-hood-nidal-hasan-firing-squad-execution-delayed/"
+     "ABC News",
+     "WATCH: Jensen Huang heads to Capitol Hill amid scrutiny over security concerns",
+     "https://abcnews.com/video/138542894/"
     ],
     [
-     "NBC News",
-     "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter",
-     "https://www.nbcnews.com/video/trump-admin-appeals-judge-s-ruling-to-pause-the-execution-of-fort-hood-shooter-274387525554"
+     "Politico",
+     "Top Intel Democrat accuses GOP chair of cutting panel out of Huang interview",
+     "https://www.politico.com/live-updates/2026/11/30/congress/intel-democrat-huang-interview-01185165"
     ]
    ],
-   "lead": 6
+   "lead": 5
   }
  ],
  "geo": {
@@ -5153,7 +5241,6 @@
   "J3FV4iY8p5w",
   "L6qtnHZxwEw",
   "NuEr0Q_AS6U",
-  "c9v26lW7-j4",
   "ldElU-Q5Qyo",
   "t_HBrWb84eY"
  ]
