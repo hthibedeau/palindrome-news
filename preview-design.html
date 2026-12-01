@@ -9683,6 +9683,104 @@ aside.latest.wl .label { display: grid !important; grid-template-columns: 1fr au
 })();
 </script>
 <!-- wire-look:end -->
+<!-- leadfill:start -->
+<!-- Lead story with no blank spots (Hannah, Dec 1, 2026):
+     - the photo sits beside the headline at the top, not a screen further down;
+     - no empty band between the byline and "How this developed";
+     - a video already in "Watch this story" is not shown again in "Video on this story";
+       if nothing new is left there, that row goes;
+     - when "Watch this story" has only a few clips, they share the full width;
+     - "What each newsroom reports" spans the full width when nothing sits beside it.
+     Applies to every breaking lead automatically. -->
+<style>
+@media (min-width: 900px) {
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) {
+    grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr) !important;
+    grid-template-rows: auto auto auto auto minmax(0, 1fr) auto auto auto auto auto auto auto !important;
+    column-gap: 34px !important;
+  }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .cr-tags   { grid-column: 1 !important; grid-row: 1 !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > h2         { grid-column: 1 !important; grid-row: 2 !important; font-size: clamp(32px, 3.3vw, 48px) !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .ab-sub    { grid-column: 1 !important; grid-row: 3 !important; max-width: none !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .cr-byline { grid-column: 1 !important; grid-row: 4 !important; border-bottom: 0 !important; padding-bottom: 0 !important; margin: 0 0 14px !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .cr-live   { grid-column: 1 !important; grid-row: 5 !important; align-self: start; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .bart {
+    grid-column: 2 !important; grid-row: 1 / 6 !important; align-self: start !important;
+    aspect-ratio: 4 / 3 !important; min-height: 0 !important; height: auto !important; margin: 0 !important;
+  }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .bart-cap  { grid-column: 2 !important; grid-row: 6 !important; margin: 8px 0 0 !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .cmb-tl    { grid-column: 1 / -1 !important; grid-row: 7 !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .ab-watch  { grid-column: 1 / -1 !important; grid-row: 8 !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .ab-vids   { grid-column: 1 / -1 !important; grid-row: 9 !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .ab-lcov   { grid-column: 1 / -1 !important; grid-row: 10 !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .ab-reps   { grid-column: 1 !important; grid-row: 11 !important; margin: 24px 0 0 !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .ab-side   { grid-column: 2 !important; grid-row: 11 !important; margin: 24px 0 0 !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart) > .ab-side.lf-empty { display: none !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart):has(> .ab-side.lf-empty) > .ab-reps { grid-column: 1 / -1 !important; }
+  #autoBreaking.solo > .ab-story:not(.ab-second):has(> .bart):has(> .ab-side.lf-empty) > .ab-reps > ol { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+}
+/* Byline and "How this developed" each drew a line, leaving an empty band between them. */
+#autoBreaking .ab-story:has(> .cmb-tl) > .cr-byline { border-bottom: 0 !important; padding-bottom: 0 !important; }
+#autoBreaking .ab-story > .cmb-tl { margin-top: 6px !important; }
+/* A clip already in "Watch this story" isn't repeated in "Video on this story". */
+#autoBreaking .ab-vids li.lf-dup, #autoBreaking .ab-vids.lf-gone { display: none !important; }
+/* A few clips share the full width instead of leaving the right side empty. */
+@media (min-width: 700px) {
+  #autoBreaking .ab-story:not(.ab-second) .ab-watch .vids.lf-few { grid-auto-columns: minmax(0, 1fr) !important; overflow-x: visible; }
+  #autoBreaking .ab-story:not(.ab-second) .ab-watch .vids.lf-few .vid h3,
+  #autoBreaking .ab-story:not(.ab-second) .ab-watch .vids.lf-few .vid h3 a { font-size: 17px !important; }
+}
+</style>
+<script>
+(function () {
+  var pending = false;
+  function tidy() {
+    pending = false;
+    var box = document.getElementById('autoBreaking');
+    if (!box) return;
+    box.querySelectorAll('.ab-story').forEach(function (st) {
+      var watch = st.querySelector(':scope > .ab-watch');
+      var seen = {};
+      if (watch) watch.querySelectorAll('a[href]').forEach(function (a) { seen[a.href.split('#')[0]] = 1; });
+      var vids = st.querySelector(':scope > .ab-vids');
+      if (vids) {
+        var left = 0;
+        vids.querySelectorAll('li').forEach(function (li) {
+          var a = li.querySelector('a[href]');
+          var dup = !!(a && seen[a.href.split('#')[0]]);
+          if (li.classList.contains('lf-dup') !== dup) li.classList.toggle('lf-dup', dup);
+          if (!dup) left++;
+        });
+        var gone = left === 0;
+        if (vids.classList.contains('lf-gone') !== gone) vids.classList.toggle('lf-gone', gone);
+      }
+      if (watch) {
+        var row = watch.querySelector('.vids');
+        if (row) {
+          var few = row.children.length > 0 && row.children.length <= 3;
+          if (row.classList.contains('lf-few') !== few) row.classList.toggle('lf-few', few);
+        }
+      }
+      var side = st.querySelector(':scope > .ab-side');
+      if (side) {
+        var empty = !side.querySelector('*') || side.getBoundingClientRect().height < 2 && !side.textContent.trim();
+        if (side.classList.contains('lf-empty') !== empty) side.classList.toggle('lf-empty', empty);
+      }
+    });
+  }
+  function soon() { if (!pending) { pending = true; requestAnimationFrame(tidy); } }
+  function start() {
+    tidy();
+    var box = document.getElementById('autoBreaking');
+    if (box) new MutationObserver(function (m) {
+      for (var i = 0; i < m.length; i++) if (m[i].type === 'childList') { soon(); return; }
+    }).observe(box, { childList: true, subtree: true });
+    [500, 1500, 4000, 8000].forEach(function (t) { setTimeout(tidy, t); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+<!-- leadfill:end -->
 <!-- dz:start -->
 <!-- DESIGN PREVIEW LAYER (Hannah, Sun Nov 1, 2026: "Should we try them and if i dont like it go back to what we have now?")
      Chris T's design review of Nov 1, 2026, minus three points Hannah's own rules rule out:
