@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-02T10:34:52.327661+00:00",
- "checkedLabel": "Wed 5:34 a.m.",
+ "checked": "2026-12-02T10:44:53.158753+00:00",
+ "checkedLabel": "Wed 5:44 a.m.",
  "stories": [
   {
    "key": "top",
@@ -49,6 +49,15 @@
   }
  ],
  "wire": [
+  [
+   "Wed 5:30 a.m.",
+   "World",
+   "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/europe/pope-condemns-israeli-settler-attacks-on-west-bank-churches-as-racist-and-anti-christian/article_596a606c-89b5-54c7-8fee-dc310737fe2c.html",
+   "2026-12-02T10:30:02+00:00",
+   2
+  ],
   [
    "Wed 5:23 a.m.",
    "Canada",
@@ -245,7 +254,7 @@
    "NBC News",
    "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
    "2026-12-02T09:20:57+00:00",
-   3
+   4
   ],
   [
    "Wed 4:18 a.m.",
@@ -264,15 +273,6 @@
    "https://www.thestar.com/news/world/europe/a-russian-strike-on-kharkiv-bus-station-kills-6-and-wounds-12/article_860c0ed5-0555-5c6b-ab3a-66b472cac1f1.html",
    "2026-12-02T09:13:18+00:00",
    4
-  ],
-  [
-   "Wed 4:08 a.m.",
-   "World",
-   "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
-   "2026-12-02T09:08:20+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -305,20 +305,28 @@
  "leads": [
   {
    "score": 17,
+   "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+   "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+   "outlets": 12,
+   "why": [
+    "CBC News front #1"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 17,
    "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
    "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
-   "outlets": 26,
+   "outlets": 27,
    "why": [],
    "theme": ""
   },
   {
-   "score": 16,
-   "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-   "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-   "outlets": 11,
-   "why": [
-    "CBC News front #1"
-   ],
+   "score": 15,
+   "title": "Federation of Students Outraged After Some MUN Students Hit with Hefty Tuition Hike for Winter Semester",
+   "url": "https://vocm.com/2026/12/02/mun-not/",
+   "outlets": 13,
+   "why": [],
    "theme": ""
   },
   {
@@ -331,14 +339,6 @@
     "National Newswatch #10",
     "CBC News front #3"
    ],
-   "theme": ""
-  },
-  {
-   "score": 14,
-   "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
-   "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
-   "outlets": 12,
-   "why": [],
    "theme": ""
   },
   {
@@ -364,8 +364,8 @@
   },
   {
    "score": 12,
-   "title": "Man Tries to Hide After Police Respond to East End Theft",
-   "url": "https://vocm.com/2026/12/02/man-tries-to-hide-after-police-respond-to-east-end-theft/",
+   "title": "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
+   "url": "https://www.timescolonist.com/the-mix/christopher-nolan-hugh-jackman-and-others-honor-oscar-winner-michael-caine-after-his-death-at-93-13080596",
    "outlets": 10,
    "why": [],
    "theme": ""
@@ -388,9 +388,9 @@
   },
   {
    "score": 11,
-   "title": "China extends Canadians’ visa-free travel until late 2028",
-   "url": "https://globalnews.ca/news/12174404/canada-visa-free-travel-china-extended/",
-   "outlets": 11,
+   "title": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian",
+   "url": "https://www.thestar.com/news/world/europe/pope-condemns-israeli-settler-attacks-on-west-bank-churches-as-racist-and-anti-christian/article_596a606c-89b5-54c7-8fee-dc310737fe2c.html",
+   "outlets": 9,
    "why": [],
    "theme": ""
   }
@@ -1012,9 +1012,9 @@
      "buffett"
     ],
     "score": 17,
-    "outlets": 7,
-    "carriers": 22,
-    "tag": "Breaking",
+    "outlets": 8,
+    "carriers": 23,
+    "tag": "Developing",
     "title": "Even as trading and markets moved faster, Warren Buffett made patience profitable and cool",
     "url": "https://www.thestar.com/news/world/united-states/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/article_4956c1b8-de38-50cc-996f-9930a91011fc.html",
     "outlet": "Toronto Star",
@@ -1036,10 +1036,11 @@
      "alt": "Even as trading and markets moved faster, Warren Buffett made patience profitable and cool",
      "outlet": "Toronto Star",
      "url": "https://www.thestar.com/news/world/united-states/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/article_4956c1b8-de38-50cc-996f-9930a91011fc.html",
-     "since": "2026-12-02T10:08:11.293007+00:00"
+     "since": "2026-12-02T10:47:53.373746+00:00"
     },
     "photo_seen": [
-     "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/da/9daaef26-4cad-5b7d-b77d-b9f5a2c8fcc9/6aae0c4b84690.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+     "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/da/9daaef26-4cad-5b7d-b77d-b9f5a2c8fcc9/6aae0c4b84690.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
+     "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/img-0229.jpeg"
     ],
     "photos": [
      {
@@ -1059,23 +1060,23 @@
       "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
      },
      {
+      "src": "live/img/auto-482104fc-5802e61877.jpg",
+      "orig": "https://images.euronews.com/articles/stories/10/01/64/76/1200x675_cmsv2_5baf9779-5847-5832-8902-59ff0f562b05-10016476.jpg",
+      "caption": "Warren Buffett beat the US stock market for decades: Five things to remember. — via Euronews",
+      "alt": "Warren Buffett beat the US stock market for decades: Five things to remember",
+      "outlet": "Euronews",
+      "url": "https://www.euronews.com/2026/12/02/warren-buffett-beat-the-us-stock-market-for-decades-5-things-to-remember"
+     },
+     {
       "src": "live/img/auto-482104fc-42a71e7f6f.jpg",
       "orig": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577203.jpg?v=3.1",
       "caption": "From: Japanese investors mourn Buffett, but see stock bets enduring. — via The Japan Times",
       "alt": "Japanese investors mourn Buffett, but see stock bets enduring",
       "outlet": "The Japan Times",
       "url": "https://www.japantimes.co.jp/business/2026/12/02/japan-investors-mourn-buffett/"
-     },
-     {
-      "src": "live/img/auto-482104fc-9755aaa500.jpg",
-      "orig": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/3c2412fb-3276-4921-b71e-13bd9e9e71ef/thumbnail/1200x630/14c0d9e52b1e7986194707edc7aa50c6/howard-buffett-h3-28-272096.png",
-      "caption": "From: Warren Buffett wasn't worried when Howard Buffett dropped out of college | 60 Minutes Archive. — via CBS News",
-      "alt": "Warren Buffett wasn't worried when Howard Buffett dropped out of college | 60 Minutes Archive",
-      "outlet": "CBS News",
-      "url": "https://www.cbsnews.com/video/warren-buffett-wasnt-worried-howard-buffett-dropped-out-of-college-60-minutes-archive/"
      }
     ],
-    "independent": 7,
+    "independent": 8,
     "reports": [
      {
       "t": "Wed 4:38 a.m.",
@@ -1100,6 +1101,14 @@
       "title": "Japanese investors mourn Buffett, but see stock bets enduring",
       "url": "https://www.japantimes.co.jp/business/2026/12/02/japan-investors-mourn-buffett/",
       "desc": "Warren Buffett’s investments in Japan’s five largest trading houses helped draw global attention to companies long overlooked by overseas investors."
+     },
+     {
+      "t": "Wed 12:37 a.m.",
+      "iso": "2026-12-02T05:37:44+00:00",
+      "outlet": "Euronews",
+      "title": "Warren Buffett beat the US stock market for decades: Five things to remember",
+      "url": "https://www.euronews.com/2026/12/02/warren-buffett-beat-the-us-stock-market-for-decades-5-things-to-remember",
+      "desc": "Even as markets moved faster, Warren Buffett made patience both profitable and cool. The ‘Oracle of Omaha’, who died aged 96, drew crowds with his candour and offered advice that went well beyond investing."
      },
      {
       "t": "Wed 12:01 a.m.",
@@ -1139,7 +1148,7 @@
       "outlet": "CTV News",
       "title": "Warren Buffett, billionaire investor and philanthropist, dead at 96",
       "url": "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/",
-      "desc": "Berkshire Hathaway said on Tuesday legendary investor and former CEO Warren Buffett has passed away at the age of 96."
+      "desc": ""
      },
      {
       "t": "Tue 7:44 p.m.",
@@ -1180,14 +1189,6 @@
       "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
       "url": "https://vancouver.citynews.ca/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/",
       "desc": ""
-     },
-     {
-      "t": "Tue 6:24 p.m.",
-      "iso": "2026-12-01T23:24:53+00:00",
-      "outlet": "CityNews Ottawa",
-      "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
-      "url": "https://ottawa.citynews.ca/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/",
-      "desc": ""
      }
     ],
     "sources": [
@@ -1207,11 +1208,6 @@
        },
        {
         "outlet": "CityNews Vancouver",
-        "src": "The Associated Press",
-        "byline": "[] \"Josh Funk, The Associated Press\" Meredith Bond"
-       },
-       {
-        "outlet": "CityNews Ottawa",
         "src": "The Associated Press",
         "byline": "[] \"Josh Funk, The Associated Press\" Meredith Bond"
        },
@@ -1260,10 +1256,6 @@
        {
         "outlet": "CityNews Vancouver",
         "url": "https://vancouver.citynews.ca/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/"
-       },
-       {
-        "outlet": "CityNews Ottawa",
-        "url": "https://ottawa.citynews.ca/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/"
        },
        {
         "outlet": "Global News",
@@ -1334,6 +1326,23 @@
       "copies": []
      },
      {
+      "t": "Wed 12:37 a.m.",
+      "primary": false,
+      "outlet": "Euronews",
+      "title": "Warren Buffett beat the US stock market for decades: Five things to remember",
+      "url": "https://www.euronews.com/2026/12/02/warren-buffett-beat-the-us-stock-market-for-decades-5-things-to-remember",
+      "desc": "Even as markets moved faster, Warren Buffett made patience both profitable and cool. The ‘Oracle of Omaha’, who died aged 96, drew crowds with his candour and offered advice that went well beyond investing.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Euronews",
+        "src": "Euronews",
+        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Katanich\", \"givenName\": \"Doloresz\", \"name\": \"Doloresz Katanich\", , \"worksFor\": { \""
+       }
+      ],
+      "copies": []
+     },
+     {
       "t": "Tue 11:23 p.m.",
       "primary": false,
       "outlet": "CBS News",
@@ -1373,7 +1382,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: leading 8 front pages (CTV News, Global News, National Post, CP24, BNN Bloomberg, NBC News).",
-    "weight": 52
+    "weight": 50
    }
   ],
   "considered": [
@@ -1382,9 +1391,9 @@
     "url": "https://www.thestar.com/news/world/united-states/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/article_4956c1b8-de38-50cc-996f-9930a91011fc.html",
     "rank": 1,
     "live": "",
-    "weight": 52,
+    "weight": 50,
     "score": 17,
-    "independent": 7,
+    "independent": 8,
     "most_read": 13,
     "canada": "none",
     "theme": "",
@@ -1401,14 +1410,54 @@
      "BBC News"
     ],
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
-    "carriers": 22,
+    "carriers": 23,
     "judgment": "national",
     "why_judged": "National: leading 8 front pages (CTV News, Global News, National Post, CP24, BNN Bloomberg, NBC News)."
    },
    {
+    "title": "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
+    "url": "https://www.timescolonist.com/the-mix/christopher-nolan-hugh-jackman-and-others-honor-oscar-winner-michael-caine-after-his-death-at-93-13080596",
+    "rank": 2,
+    "live": "",
+    "weight": 38.0,
+    "score": 12,
+    "independent": 7,
+    "most_read": 0,
+    "canada": "tie",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "Global News"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 10,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (4 cities)."
+   },
+   {
+    "title": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian",
+    "url": "https://www.thestar.com/news/world/europe/pope-condemns-israeli-settler-attacks-on-west-bank-churches-as-racist-and-anti-christian/article_596a606c-89b5-54c7-8fee-dc310737fe2c.html",
+    "rank": 3,
+    "live": "",
+    "weight": 31.5,
+    "score": 11,
+    "independent": 4,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 5,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
     "title": "Schumer is re-elected Democratic leader, defeating an insurgent challenge from Van Hollen",
     "url": "https://www.cp24.com/news/world/2026/12/01/schumer-is-re-elected-us-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen/",
-    "rank": 2,
+    "rank": 4,
     "live": "",
     "weight": 40.5,
     "score": 12,
@@ -1421,40 +1470,39 @@
     "fronts_who": [
      "CBS News"
     ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "rule": "Breaking U.S. election story (with its Canadian angle)",
     "carriers": 7,
     "judgment": "national",
     "why_judged": "National: affects many people; carried across the country (national desks)."
    },
    {
-    "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-    "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
-    "rank": 3,
+    "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
+    "url": "https://abcnews.com/International/wireStory/china-north-korea-draw-closer-xi-kim-agree-138591813",
+    "rank": 5,
     "live": "",
-    "weight": 23.5,
-    "score": 9,
-    "independent": 6,
+    "weight": 34.5,
+    "score": 17,
+    "independent": 3,
     "most_read": 0,
-    "canada": "tie",
+    "canada": "none",
     "theme": "",
     "top": false,
-    "fronts": 2,
+    "fronts": 1,
     "fronts_who": [
-     "CTV News",
-     "Global News"
+     "BBC News"
     ],
-    "rule": "From abroad, tied to Canada",
-    "carriers": 9,
+    "rule": "No Canadian tie",
+    "carriers": 7,
     "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (4 cities)."
+    "why_judged": "National: affects many people; carried across the country (national desks)."
    },
    {
     "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
     "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
-    "rank": 4,
+    "rank": 6,
     "live": "",
-    "weight": 31.0,
-    "score": 14,
+    "weight": 32.0,
+    "score": 15,
     "independent": 3,
     "most_read": 0,
     "canada": "none",
@@ -1470,9 +1518,30 @@
     "why_judged": "National: affects some people; carried across the country (national desks)."
    },
    {
+    "title": "U.S. House passes bill to compel the release of more Epstein records",
+    "url": "https://www.cp24.com/news/world/2026/12/02/house-passes-bill-to-compel-the-release-of-more-epstein-records/",
+    "rank": 7,
+    "live": "",
+    "weight": 26.0,
+    "score": 8,
+    "independent": 6,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "ABC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 8,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
     "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
     "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-    "rank": 5,
+    "rank": 8,
     "live": "",
     "weight": 7.5,
     "score": 0,
@@ -1493,7 +1562,7 @@
    {
     "title": "Families of kids killed in massacres implore Supreme Court to uphold gun bans",
     "url": "https://abcnews.com/Politics/families-children-killed-gun-massacres-implore-supreme-court/story?id=138330899",
-    "rank": 6,
+    "rank": 9,
     "live": "",
     "weight": 25.0,
     "score": 13,
@@ -1512,11 +1581,6 @@
     "why_judged": "Regional: a single incident touching a few people; carried beyond one city."
    },
    {
-    "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-    "score": 16,
-    "why": "not built: only 2 independent report(s) (6 sites)"
-   },
-   {
     "title": "Former chief trade negotiator warns of 'danger spots' in Canada's U.S. strategy",
     "score": 14,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1525,11 +1589,6 @@
     "title": "Poilievre's Conservatives face an uphill battle in crucial Brantford byelection",
     "score": 12,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Man Tries to Hide After Police Respond to East End Theft",
-    "score": 12,
-    "why": "not built: only 2 independent report(s) (3 sites)"
    },
    {
     "title": "Another soldier injured in CFB Wainwright fire released from hospital",
@@ -1542,6 +1601,11 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
+    "title": "Man Tries to Hide After Police Respond to East End Theft",
+    "score": 9,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
     "title": "Canada loses fencing World Cup event over restrictions on Russian, Belarusian athletes",
     "score": 9,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1550,32 +1614,368 @@
     "title": "Canadian Christmas tree farmers adapt to extreme weather to keep trees green",
     "score": 8,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "At least 125,000 files stolen from Global Affairs Canada system in cyberattack",
-    "score": 7,
-    "why": "not built: only 2 independent report(s) (3 sites)"
-   },
-   {
-    "title": "A Russian strike on Kharkiv bus station kills 6 and wounds 12",
-    "score": 7,
-    "why": "not built: only 2 independent report(s) (4 sites)"
-   },
-   {
-    "title": "In the news today: data breach fallout, Ukraine war fatigue, tree farms adapt",
-    "score": 7,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
   "top_n": 1,
   "more": [
    {
+    "key": "auto-8adea73d",
+    "words": [
+     "oscar-winning",
+     "michael",
+     "caine",
+     "oscar"
+    ],
+    "score": 12,
+    "outlets": 7,
+    "carriers": 10,
+    "tag": "Breaking",
+    "title": "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
+    "url": "https://www.timescolonist.com/the-mix/christopher-nolan-hugh-jackman-and-others-honor-oscar-winner-michael-caine-after-his-death-at-93-13080596",
+    "outlet": "Times Colonist",
+    "t": "Wed 5:25 a.m.",
+    "iso": "2026-12-02T10:25:21+00:00",
+    "summary": "The death of Michael Caine at 93 prompted tributes from fellow actors, arts organizations and the Muppets. The Oscar-winning British actor, whose career spanned nearly eight decades, died Tuesday at his London home, his family said.",
+    "first": {
+     "outlet": "CityNews Halifax",
+     "url": "https://halifax.citynews.ca/2026/12/01/michael-caine-obit/",
+     "t": "Tue 12:08 p.m.",
+     "title": "Iconic actor Michael Caine dead at 93",
+     "iso": "2026-12-01T17:08:56+00:00"
+    },
+    "newest": "2026-12-02T10:25:21+00:00",
+    "photo": {
+     "src": "live/img/auto-8adea73d-f152891df1.jpg",
+     "orig": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/85e402c05f7c508082a939d2bafb123ca8f76130f1e8e484c5feec6afc87e08f.jpg;w=1200;h=800;mode=crop",
+     "caption": "From: Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93. — via Times Colonist",
+     "alt": "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
+     "outlet": "Times Colonist",
+     "url": "https://www.timescolonist.com/the-mix/christopher-nolan-hugh-jackman-and-others-honor-oscar-winner-michael-caine-after-his-death-at-93-13080596",
+     "since": "2026-12-02T10:47:58.851452+00:00"
+    },
+    "photo_seen": [
+     "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/85e402c05f7c508082a939d2bafb123ca8f76130f1e8e484c5feec6afc87e08f.jpg;w=1200;h=800;mode=crop"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-8adea73d-f152891df1.jpg",
+      "orig": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/85e402c05f7c508082a939d2bafb123ca8f76130f1e8e484c5feec6afc87e08f.jpg;w=1200;h=800;mode=crop",
+      "caption": "From: Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93. — via Times Colonist",
+      "alt": "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
+      "outlet": "Times Colonist",
+      "url": "https://www.timescolonist.com/the-mix/christopher-nolan-hugh-jackman-and-others-honor-oscar-winner-michael-caine-after-his-death-at-93-13080596"
+     },
+     {
+      "src": "live/img/auto-8adea73d-e8de493a8f.jpg",
+      "orig": "https://assets2.cbsnewsstatic.com/hub/i/r/2024/02/07/8d729e0d-d459-4456-8f51-995a34168a88/thumbnail/1200x630/dc70baf714533b71b3601351324dc68d/gettyimages-171891404.jpg",
+      "caption": "From: Michael Caine, 2-time Oscar-winning actor, dies at age 93. — via CBS News",
+      "alt": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/"
+     },
+     {
+      "src": "live/img/auto-8adea73d-d5aaedba64.jpg",
+      "orig": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/michaelcaineobit-1024x674.jpg",
+      "caption": "From: Remembering cinema icon Michael Caine and his extraordinary career. — via PBS NewsHour",
+      "alt": "Remembering cinema icon Michael Caine and his extraordinary career",
+      "outlet": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career"
+     }
+    ],
+    "independent": 7,
+    "reports": [
+     {
+      "t": "Wed 5:25 a.m.",
+      "iso": "2026-12-02T10:25:21+00:00",
+      "outlet": "Times Colonist",
+      "title": "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
+      "url": "https://www.timescolonist.com/the-mix/christopher-nolan-hugh-jackman-and-others-honor-oscar-winner-michael-caine-after-his-death-at-93-13080596",
+      "desc": "The death of Michael Caine at 93 prompted tributes from fellow actors, arts organizations and the Muppets. The Oscar-winning British actor, whose career spanned nearly eight decades, died Tuesday at his London home, his family said."
+     },
+     {
+      "t": "Tue 10:00 p.m.",
+      "iso": "2026-12-02T03:00:16.978000+00:00",
+      "outlet": "CBC News",
+      "title": "Oscar-winning actor Michael Caine dead at 93",
+      "url": "https://www.cbc.ca/player/play/video/9.7444350",
+      "desc": "Legendary British actor Michael Caine — known for his roles in Alfie, Hannah and Her Sisters, The Italian Job and the Batman franchise — has died at the age of 93."
+     },
+     {
+      "t": "Tue 7:54 p.m.",
+      "iso": "2026-12-02T00:54:12+00:00",
+      "outlet": "CBS News",
+      "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
+      "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
+      "desc": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy."
+     },
+     {
+      "t": "Tue 6:20 p.m.",
+      "iso": "2026-12-01T23:20:13+00:00",
+      "outlet": "PBS NewsHour",
+      "title": "Remembering cinema icon Michael Caine and his extraordinary career",
+      "url": "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career",
+      "desc": "Sir Michael Caine, an icon of British and American cinema, passed away on Tuesday at the age of 93. Jeffrey Brown looks back at his extraordinary life and legacy."
+     },
+     {
+      "t": "Tue 12:23 p.m.",
+      "iso": "2026-12-01T17:23:06+00:00",
+      "outlet": "The Hill",
+      "title": "Sir Michael Caine, star of ‘Hannah and Her Sisters,’ ‘Alfie,’ dies at 93",
+      "url": "https://thehill.com/blogs/in-the-know/6251523-sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
+      "desc": ""
+     },
+     {
+      "t": "Tue 12:22 p.m.",
+      "iso": "2026-12-01T17:22:46+00:00",
+      "outlet": "NBC News",
+      "title": "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
+      "desc": "The British-born star amassed more than 130 movie credits and won two Oscars, for “Hannah and Her Sisters” and “The Cider House Rules.”"
+     },
+     {
+      "t": "Tue 12:08 p.m.",
+      "iso": "2026-12-01T17:08:56+00:00",
+      "outlet": "CityNews Winnipeg",
+      "title": "Iconic actor Michael Caine dead at 93",
+      "url": "https://winnipeg.citynews.ca/2026/12/01/michael-caine-obit/",
+      "desc": "Legendary actor Michael has died at the age of 93, TMZ reports."
+     },
+     {
+      "t": "Tue 12:08 p.m.",
+      "iso": "2026-12-01T17:08:56+00:00",
+      "outlet": "CityNews Vancouver",
+      "title": "Iconic actor Michael Caine dead at 93",
+      "url": "https://vancouver.citynews.ca/2026/12/01/michael-caine-obit/",
+      "desc": ""
+     },
+     {
+      "t": "Tue 12:08 p.m.",
+      "iso": "2026-12-01T17:08:56+00:00",
+      "outlet": "CityNews Ottawa",
+      "title": "Iconic actor Michael Caine dead at 93",
+      "url": "https://ottawa.citynews.ca/2026/12/01/michael-caine-obit/",
+      "desc": ""
+     },
+     {
+      "t": "Tue 12:08 p.m.",
+      "iso": "2026-12-01T17:08:56+00:00",
+      "outlet": "CityNews Halifax",
+      "title": "Iconic actor Michael Caine dead at 93",
+      "url": "https://halifax.citynews.ca/2026/12/01/michael-caine-obit/",
+      "desc": ""
+     }
+    ],
+    "sources": [
+     {
+      "t": "Wed 5:25 a.m.",
+      "primary": false,
+      "outlet": "Times Colonist",
+      "title": "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
+      "url": "https://www.timescolonist.com/the-mix/christopher-nolan-hugh-jackman-and-others-honor-oscar-winner-michael-caine-after-his-death-at-93-13080596",
+      "desc": "The death of Michael Caine at 93 prompted tributes from fellow actors, arts organizations and the Muppets. The Oscar-winning British actor, whose career spanned nearly eight decades, died Tuesday at his London home, his family said.",
+      "wire": "The Canadian Press",
+      "by": [
+       {
+        "outlet": "Times Colonist",
+        "src": "The Canadian Press",
+        "byline": "\"The Canadian Press\" \r\n             \r\nT"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 10:00 p.m.",
+      "primary": false,
+      "outlet": "CBC News",
+      "title": "Oscar-winning actor Michael Caine dead at 93",
+      "url": "https://www.cbc.ca/player/play/video/9.7444350",
+      "desc": "Legendary British actor Michael Caine — known for his roles in Alfie, Hannah and Her Sisters, The Italian Job and the Batman franchise — has died at the age of 93.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CBC News",
+        "src": "CBC",
+        "byline": "{\"profile\":{\"title\":\"\",\"name\":\"\",\"biography\":\"\",\"sourceId\":\"\",,\"links\":null,\"photoURL\":\"\"},\"recentContent\":{}} \"\" "
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 7:54 p.m.",
+      "primary": false,
+      "outlet": "CBS News",
+      "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
+      "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
+      "desc": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CBS News",
+        "src": "CBS News",
+        "byline": "own staff: correspondent"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 6:20 p.m.",
+      "primary": false,
+      "outlet": "PBS NewsHour",
+      "title": "Remembering cinema icon Michael Caine and his extraordinary career",
+      "url": "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career",
+      "desc": "Sir Michael Caine, an icon of British and American cinema, passed away on Tuesday at the age of 93. Jeffrey Brown looks back at his extraordinary life and legacy.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "PBS NewsHour",
+        "src": "PBS NewsHour",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Courtney Norris\"},{\"@type\":\"Person\",\"name\":\"Jeffrey Brown\"}] By — Courtney Norris Courtney No"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 12:23 p.m.",
+      "primary": false,
+      "outlet": "The Hill",
+      "title": "Sir Michael Caine, star of ‘Hannah and Her Sisters,’ ‘Alfie,’ dies at 93",
+      "url": "https://thehill.com/blogs/in-the-know/6251523-sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "The Hill",
+        "src": "The Hill",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 12:22 p.m.",
+      "primary": false,
+      "outlet": "NBC News",
+      "title": "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
+      "desc": "The British-born star amassed more than 130 movie credits and won two Oscars, for “Hannah and Her Sisters” and “The Cider House Rules.”",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "NBC News",
+        "src": "NBC News",
+        "byline": "own staff: Reporter"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 12:08 p.m.",
+      "primary": false,
+      "outlet": "CityNews Winnipeg",
+      "title": "Iconic actor Michael Caine dead at 93",
+      "url": "https://winnipeg.citynews.ca/2026/12/01/michael-caine-obit/",
+      "desc": "Legendary actor Michael has died at the age of 93, TMZ reports.",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "CityNews Winnipeg",
+        "src": "The Associated Press",
+        "byline": "[] \"Bob Thomas, The Associated Press\" Patricia D'Cunha"
+       },
+       {
+        "outlet": "CityNews Vancouver",
+        "src": "The Associated Press",
+        "byline": "[] \"Bob Thomas, The Associated Press\" Patricia D'Cunha"
+       },
+       {
+        "outlet": "CityNews Ottawa",
+        "src": "The Associated Press",
+        "byline": "[] \"Bob Thomas, The Associated Press\" Patricia D'Cunha"
+       },
+       {
+        "outlet": "CityNews Halifax",
+        "src": "The Associated Press",
+        "byline": "[] \"Bob Thomas, The Associated Press\" Patricia D'Cunha"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CityNews Vancouver",
+        "url": "https://vancouver.citynews.ca/2026/12/01/michael-caine-obit/"
+       },
+       {
+        "outlet": "CityNews Ottawa",
+        "url": "https://ottawa.citynews.ca/2026/12/01/michael-caine-obit/"
+       },
+       {
+        "outlet": "CityNews Halifax",
+        "url": "https://halifax.citynews.ca/2026/12/01/michael-caine-obit/"
+       }
+      ]
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "ca_angle": {
+     "specific": 2,
+     "official": 0
+    },
+    "canada": "tie",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 1,
+    "fronts_ca": 1,
+    "fronts_who": [
+     "Global News"
+    ],
+    "judgment": "national",
+    "judgment_why": "National: affects some people; carried across the country (4 cities).",
+    "weight": 38.0,
+    "videos": [
+     {
+      "net": "Global News",
+      "url": "https://www.youtube.com/watch?v=wX4K6TiRSeM",
+      "title": "Oscar-winning actor Michael Caine dead at 93",
+      "img": "https://i.ytimg.com/vi/wX4K6TiRSeM/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CBC News",
+      "url": "https://www.youtube.com/watch?v=v_OM0ggLZPg",
+      "title": "Actor Michael Caine dies at 93",
+      "img": "https://i.ytimg.com/vi/v_OM0ggLZPg/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CP24",
+      "url": "https://www.youtube.com/watch?v=RdKf-vSW1bs",
+      "title": "Sir Michael Caine dead at 93 | Actor had a 'towering' career, film critic says",
+      "img": "https://i.ytimg.com/vi/RdKf-vSW1bs/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "NBC News",
+      "url": "https://www.youtube.com/watch?v=zSDPu_tIvxM",
+      "title": "Beloved actor Michael Caine dies at 93",
+      "img": "https://i.ytimg.com/vi/zSDPu_tIvxM/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     }
+    ]
+   },
+   {
     "key": "auto-3c518a2c",
     "words": [
      "schumer",
-     "senate",
      "hollen",
+     "senate",
      "chuck",
      "van"
     ],
@@ -1604,7 +2004,7 @@
      "alt": "Senate Minority Leader Chuck Schumer, D-N.Y., at the U.S. Capitol on Tuesday, Dec. 1, 2026, in Washington. (AP Photo/John McDonnell",
      "outlet": "CP24",
      "url": "https://www.cp24.com/news/world/2026/12/01/schumer-is-re-elected-us-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen/",
-     "since": "2026-12-02T10:37:02.681481+00:00"
+     "since": "2026-12-02T10:47:59.390820+00:00"
     },
     "photo_seen": [
      "https://www.cp24.com/resizer/v2/DLQXZQAMAAF4R46ZRZJXRZPZRA.jpg?smart=true&auth=8fd6551ce3511b385d144a42b491c0a712a1e6510090cbafce16724989673a81&width=1200&height=630"
@@ -1857,337 +2257,18 @@
       "up": ""
      },
      {
-      "net": "CNN",
-      "url": "https://www.youtube.com/watch?v=A-btTPK5ZNo",
-      "title": "Schumer defeats Van Hollen in Senate majority leader vote",
-      "img": "https://i.ytimg.com/vi/A-btTPK5ZNo/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
       "net": "Associated Press",
       "url": "https://www.youtube.com/watch?v=kDw44jMPP4Q",
       "title": "Schumer stands with Van Hollen in 'unity' after he is reelected Senate majority leader",
       "img": "https://i.ytimg.com/vi/kDw44jMPP4Q/hqdefault.jpg",
       "rec": false,
       "up": ""
-     }
-    ]
-   },
-   {
-    "key": "auto-8adea73d",
-    "words": [
-     "oscar-winning",
-     "michael",
-     "caine",
-     "oscar"
-    ],
-    "score": 9,
-    "outlets": 6,
-    "carriers": 9,
-    "tag": "Developing",
-    "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-    "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
-    "outlet": "CBS News",
-    "t": "Tue 7:54 p.m.",
-    "iso": "2026-12-02T00:54:12+00:00",
-    "summary": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
-    "first": {
-     "outlet": "CityNews Halifax",
-     "url": "https://halifax.citynews.ca/2026/12/01/michael-caine-obit/",
-     "t": "Tue 12:08 p.m.",
-     "title": "Iconic actor Michael Caine dead at 93",
-     "iso": "2026-12-01T17:08:56+00:00"
-    },
-    "newest": "2026-12-02T03:00:16.978000+00:00",
-    "photo": {
-     "src": "live/img/auto-8adea73d-e8de493a8f.jpg",
-     "orig": "https://assets2.cbsnewsstatic.com/hub/i/r/2024/02/07/8d729e0d-d459-4456-8f51-995a34168a88/thumbnail/1200x630/dc70baf714533b71b3601351324dc68d/gettyimages-171891404.jpg",
-     "caption": "From: Michael Caine, 2-time Oscar-winning actor, dies at age 93. — via CBS News",
-     "alt": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-     "outlet": "CBS News",
-     "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
-     "since": "2026-12-02T10:37:05.770791+00:00"
-    },
-    "photo_seen": [
-     "https://assets2.cbsnewsstatic.com/hub/i/r/2024/02/07/8d729e0d-d459-4456-8f51-995a34168a88/thumbnail/1200x630/dc70baf714533b71b3601351324dc68d/gettyimages-171891404.jpg"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-8adea73d-e8de493a8f.jpg",
-      "orig": "https://assets2.cbsnewsstatic.com/hub/i/r/2024/02/07/8d729e0d-d459-4456-8f51-995a34168a88/thumbnail/1200x630/dc70baf714533b71b3601351324dc68d/gettyimages-171891404.jpg",
-      "caption": "From: Michael Caine, 2-time Oscar-winning actor, dies at age 93. — via CBS News",
-      "alt": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-      "outlet": "CBS News",
-      "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/"
      },
      {
-      "src": "live/img/auto-8adea73d-d5aaedba64.jpg",
-      "orig": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/michaelcaineobit-1024x674.jpg",
-      "caption": "From: Remembering cinema icon Michael Caine and his extraordinary career. — via PBS NewsHour",
-      "alt": "Remembering cinema icon Michael Caine and his extraordinary career",
-      "outlet": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career"
-     }
-    ],
-    "independent": 6,
-    "reports": [
-     {
-      "t": "Tue 10:00 p.m.",
-      "iso": "2026-12-02T03:00:16.978000+00:00",
-      "outlet": "CBC News",
-      "title": "Oscar-winning actor Michael Caine dead at 93",
-      "url": "https://www.cbc.ca/player/play/video/9.7444350",
-      "desc": "Legendary British actor Michael Caine — known for his roles in Alfie, Hannah and Her Sisters, The Italian Job and the Batman franchise — has died at the age of 93."
-     },
-     {
-      "t": "Tue 7:54 p.m.",
-      "iso": "2026-12-02T00:54:12+00:00",
-      "outlet": "CBS News",
-      "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-      "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
-      "desc": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy."
-     },
-     {
-      "t": "Tue 6:20 p.m.",
-      "iso": "2026-12-01T23:20:13+00:00",
-      "outlet": "PBS NewsHour",
-      "title": "Remembering cinema icon Michael Caine and his extraordinary career",
-      "url": "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career",
-      "desc": "Sir Michael Caine, an icon of British and American cinema, passed away on Tuesday at the age of 93. Jeffrey Brown looks back at his extraordinary life and legacy."
-     },
-     {
-      "t": "Tue 12:23 p.m.",
-      "iso": "2026-12-01T17:23:06+00:00",
-      "outlet": "The Hill",
-      "title": "Sir Michael Caine, star of ‘Hannah and Her Sisters,’ ‘Alfie,’ dies at 93",
-      "url": "https://thehill.com/blogs/in-the-know/6251523-sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
-      "desc": ""
-     },
-     {
-      "t": "Tue 12:22 p.m.",
-      "iso": "2026-12-01T17:22:46+00:00",
-      "outlet": "NBC News",
-      "title": "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
-      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
-      "desc": "The British-born star amassed more than 130 movie credits and won two Oscars, for “Hannah and Her Sisters” and “The Cider House Rules.”"
-     },
-     {
-      "t": "Tue 12:08 p.m.",
-      "iso": "2026-12-01T17:08:56+00:00",
-      "outlet": "CityNews Winnipeg",
-      "title": "Iconic actor Michael Caine dead at 93",
-      "url": "https://winnipeg.citynews.ca/2026/12/01/michael-caine-obit/",
-      "desc": "Legendary actor Michael has died at the age of 93, TMZ reports."
-     },
-     {
-      "t": "Tue 12:08 p.m.",
-      "iso": "2026-12-01T17:08:56+00:00",
-      "outlet": "CityNews Vancouver",
-      "title": "Iconic actor Michael Caine dead at 93",
-      "url": "https://vancouver.citynews.ca/2026/12/01/michael-caine-obit/",
-      "desc": ""
-     },
-     {
-      "t": "Tue 12:08 p.m.",
-      "iso": "2026-12-01T17:08:56+00:00",
-      "outlet": "CityNews Ottawa",
-      "title": "Iconic actor Michael Caine dead at 93",
-      "url": "https://ottawa.citynews.ca/2026/12/01/michael-caine-obit/",
-      "desc": "Sir Michael Caine, who rose from the squalor of Cockney London to become a prolific, Oscar-winning actor, has died at 93."
-     },
-     {
-      "t": "Tue 12:08 p.m.",
-      "iso": "2026-12-01T17:08:56+00:00",
-      "outlet": "CityNews Halifax",
-      "title": "Iconic actor Michael Caine dead at 93",
-      "url": "https://halifax.citynews.ca/2026/12/01/michael-caine-obit/",
-      "desc": ""
-     }
-    ],
-    "sources": [
-     {
-      "t": "Tue 10:00 p.m.",
-      "primary": false,
-      "outlet": "CBC News",
-      "title": "Oscar-winning actor Michael Caine dead at 93",
-      "url": "https://www.cbc.ca/player/play/video/9.7444350",
-      "desc": "Legendary British actor Michael Caine — known for his roles in Alfie, Hannah and Her Sisters, The Italian Job and the Batman franchise — has died at the age of 93.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "CBC News",
-        "src": "CBC",
-        "byline": "{\"profile\":{\"title\":\"\",\"name\":\"\",\"biography\":\"\",\"sourceId\":\"\",,\"links\":null,\"photoURL\":\"\"},\"recentContent\":{}} \"\" "
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Tue 7:54 p.m.",
-      "primary": false,
-      "outlet": "CBS News",
-      "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-      "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
-      "desc": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "CBS News",
-        "src": "CBS News",
-        "byline": "own staff: correspondent"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Tue 6:20 p.m.",
-      "primary": false,
-      "outlet": "PBS NewsHour",
-      "title": "Remembering cinema icon Michael Caine and his extraordinary career",
-      "url": "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career",
-      "desc": "Sir Michael Caine, an icon of British and American cinema, passed away on Tuesday at the age of 93. Jeffrey Brown looks back at his extraordinary life and legacy.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "PBS NewsHour",
-        "src": "PBS NewsHour",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"Courtney Norris\"},{\"@type\":\"Person\",\"name\":\"Jeffrey Brown\"}] By — Courtney Norris Courtney No"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Tue 12:23 p.m.",
-      "primary": false,
-      "outlet": "The Hill",
-      "title": "Sir Michael Caine, star of ‘Hannah and Her Sisters,’ ‘Alfie,’ dies at 93",
-      "url": "https://thehill.com/blogs/in-the-know/6251523-sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
-      "desc": "",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "The Hill",
-        "src": "The Hill",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Tue 12:22 p.m.",
-      "primary": false,
-      "outlet": "NBC News",
-      "title": "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
-      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
-      "desc": "The British-born star amassed more than 130 movie credits and won two Oscars, for “Hannah and Her Sisters” and “The Cider House Rules.”",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "NBC News",
-        "src": "NBC News",
-        "byline": "own staff: Reporter"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Tue 12:08 p.m.",
-      "primary": false,
-      "outlet": "CityNews Winnipeg",
-      "title": "Iconic actor Michael Caine dead at 93",
-      "url": "https://winnipeg.citynews.ca/2026/12/01/michael-caine-obit/",
-      "desc": "Legendary actor Michael has died at the age of 93, TMZ reports.",
-      "wire": "The Associated Press",
-      "by": [
-       {
-        "outlet": "CityNews Winnipeg",
-        "src": "The Associated Press",
-        "byline": "[] \"Bob Thomas, The Associated Press\" Patricia D'Cunha"
-       },
-       {
-        "outlet": "CityNews Vancouver",
-        "src": "The Associated Press",
-        "byline": "[] \"Bob Thomas, The Associated Press\" Patricia D'Cunha"
-       },
-       {
-        "outlet": "CityNews Ottawa",
-        "src": "The Associated Press",
-        "byline": "[] \"Bob Thomas, The Associated Press\" Patricia D'Cunha"
-       },
-       {
-        "outlet": "CityNews Halifax",
-        "src": "The Associated Press",
-        "byline": "[] \"Bob Thomas, The Associated Press\" Patricia D'Cunha"
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CityNews Vancouver",
-        "url": "https://vancouver.citynews.ca/2026/12/01/michael-caine-obit/"
-       },
-       {
-        "outlet": "CityNews Ottawa",
-        "url": "https://ottawa.citynews.ca/2026/12/01/michael-caine-obit/"
-       },
-       {
-        "outlet": "CityNews Halifax",
-        "url": "https://halifax.citynews.ca/2026/12/01/michael-caine-obit/"
-       }
-      ]
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "ca_angle": {
-     "specific": 2,
-     "official": 0
-    },
-    "canada": "tie",
-    "canus": false,
-    "incoherent": false,
-    "popular": 0,
-    "us_election": false,
-    "fronts": 2,
-    "fronts_ca": 2,
-    "fronts_who": [
-     "CTV News",
-     "Global News"
-    ],
-    "judgment": "national",
-    "judgment_why": "National: affects some people; carried across the country (4 cities).",
-    "weight": 23.5,
-    "videos": [
-     {
-      "net": "Sky News",
-      "url": "https://www.youtube.com/watch?v=ehkMzl3h5eg",
-      "title": "Tributes pour in after Sir Michael Caine dies aged 93 | Mornings with Ridge and Frost",
-      "img": "https://i.ytimg.com/vi/ehkMzl3h5eg/hqdefault.jpg",
-      "rec": true,
-      "up": ""
-     },
-     {
-      "net": "Scripps News",
-      "url": "https://www.youtube.com/watch?v=NbbxsHcCgIU",
-      "title": "Headlines: Michael Caine dies at 93, and more details on the FAA's tech troubles",
-      "img": "https://i.ytimg.com/vi/NbbxsHcCgIU/hqdefault.jpg",
-      "rec": true,
-      "up": ""
-     },
-     {
-      "net": "CP24",
-      "url": "https://www.youtube.com/watch?v=RdKf-vSW1bs",
-      "title": "Sir Michael Caine dead at 93 | Actor had a 'towering' career, film critic says",
-      "img": "https://i.ytimg.com/vi/RdKf-vSW1bs/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "CBC News",
-      "url": "https://www.youtube.com/watch?v=v_OM0ggLZPg",
-      "title": "Actor Michael Caine dies at 93",
-      "img": "https://i.ytimg.com/vi/v_OM0ggLZPg/hqdefault.jpg",
+      "net": "Al Jazeera",
+      "url": "https://www.youtube.com/watch?v=60qFGzZwPZ8",
+      "title": "Left-wing insurgency in US Senate fails to remove old guard as Schumer defeats Van Hollen",
+      "img": "https://i.ytimg.com/vi/60qFGzZwPZ8/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
@@ -2196,12 +2277,24 @@
   ],
   "passed_over": [
    {
+    "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
+    "url": "https://abcnews.com/International/wireStory/china-north-korea-draw-closer-xi-kim-agree-138591813"
+   },
+   {
     "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
     "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322"
    },
    {
     "title": "Families of kids killed in massacres implore Supreme Court to uphold gun bans",
     "url": "https://abcnews.com/Politics/families-children-killed-gun-massacres-implore-supreme-court/story?id=138330899"
+   },
+   {
+    "title": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian",
+    "url": "https://www.thestar.com/news/world/europe/pope-condemns-israeli-settler-attacks-on-west-bank-churches-as-racist-and-anti-christian/article_596a606c-89b5-54c7-8fee-dc310737fe2c.html"
+   },
+   {
+    "title": "U.S. House passes bill to compel the release of more Epstein records",
+    "url": "https://www.cp24.com/news/world/2026/12/02/house-passes-bill-to-compel-the-release-of-more-epstein-records/"
    },
    {
     "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
@@ -2298,7 +2391,7 @@
    "id": "8CM3DDa52so",
    "r": "ca",
    "o": "Global News",
-   "t": "BC fencing tournament relocated due to ban on Russian athletes",
+   "t": "World Cup strips Canada of hosting fencing event over Russia entry ban",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=8CM3DDa52so",
@@ -2331,7 +2424,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=X6NI9NLHNm4",
    "img": "https://i.ytimg.com/vi/X6NI9NLHNm4/hqdefault.jpg",
-   "up": "2026-12-02",
+   "up": "2026-12-01",
    "added": "2026-12-02T04:48:59.862234+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -2375,6 +2468,34 @@
    "img": "https://i.ytimg.com/vi/qTR5QTfGx4o/hqdefault.jpg",
    "up": "2026-12-02",
    "added": "2026-12-02T10:24:53.285614+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "oK94A_EAw54",
+   "r": "ca",
+   "o": "CityNews",
+   "t": "Should Alberta return back to time changes?",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=oK94A_EAw54",
+   "img": "https://i.ytimg.com/vi/oK94A_EAw54/hqdefault.jpg",
+   "up": "2026-12-02",
+   "added": "2026-12-02T10:44:53.158753+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "JP16CzEwIIs",
+   "r": "ca",
+   "o": "CityNews",
+   "t": "Edmonton may review law enforcement system with police, peace officers",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=JP16CzEwIIs",
+   "img": "https://i.ytimg.com/vi/JP16CzEwIIs/hqdefault.jpg",
+   "up": "2026-12-01",
+   "added": "2026-12-02T10:44:53.158753+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2438,7 +2559,7 @@
    "id": "IRcyBk0IV1U",
    "r": "us",
    "o": "CNN",
-   "t": "11-hour closed-door Nvidia CEO interview ends; Lawmakers report what was said",
+   "t": "Huang’s devices were left alone with alleged spy: Lawmakers report",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=IRcyBk0IV1U",
@@ -2578,7 +2699,7 @@
    "id": "v9JVUiV68TQ",
    "r": "us",
    "o": "Associated Press",
-   "t": "Xi Jinping welcomes Kim Jong Un to Beijing for first state visit",
+   "t": "Xi welcomes Kim Jong Un to Beijing for first state visit, vows closer ties",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=v9JVUiV68TQ",
@@ -3051,13 +3172,6 @@
  ],
  "eds": [
   [
-   "Toronto Star",
-   "Opinion",
-   "The Trump administration wants a get-out-of-jail free card. Canada must make sure it's not available",
-   "https://www.thestar.com/opinion/contributors/the-trump-administration-wants-a-get-out-of-jail-free-card-canada-must-make-sure-it-s-not-available/article_2c18559f-6928-4534-b576-2e73b7583971.html",
-   "2026-12-02T10:00:00+00:00"
-  ],
-  [
    "Toronto Sun",
    "Editorial",
    "‘Free’ dental care another money pit",
@@ -3165,9 +3279,9 @@
   "edition": "Wednesday morning, December 2",
   "lines": [
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
-   "American investor and philanthropist Warren Buffett has passed away, The Canadian Press reports.",
+   "Even in the age of algorithms, short attention spans and TikTok teases, Warren Buffett continued to profit with his patient bargain-hunting approach while offering folksy advice, The Associated Press reports.",
    "B.C. Supreme Court rules no need for Surrey School District byelection, Vancouver Sun reports.",
-   "Chuck Schumer elected Senate majority leader, staving off challenge from Van Hollen, ABC News reports.",
+   "Legendary actor Michael has died at the age of 93, TMZ reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -3576,6 +3690,18 @@
    "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
    "outlet": "ABC News",
    "t": "Wed 4:40 a.m.",
+   "hot": false
+  },
+  {
+   "city": "Jerusalem",
+   "tz": "Asia/Jerusalem",
+   "world": true,
+   "w": "Attacks",
+   "label": "Pope condemns Israeli settler attacks on West Bank…",
+   "u": "https://www.thestar.com/news/world/europe/pope-condemns-israeli-settler-attacks-on-west-bank-churches-as-racist-and-anti-christian/article_596a606c-89b5-54c7-8fee-dc310737fe2c.html",
+   "title": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian",
+   "outlet": "Toronto Star",
+   "t": "Wed 5:30 a.m.",
    "hot": true
   },
   {
@@ -3589,22 +3715,23 @@
    "outlet": "Narcity",
    "t": "Wed 4:19 a.m.",
    "hot": false
-  },
-  {
-   "city": "Jerusalem",
-   "tz": "Asia/Jerusalem",
-   "world": true,
-   "w": "Attacks",
-   "label": "Israeli forces launch West Bank settlements operation…",
-   "u": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
-   "title": "Israeli forces launch West Bank settlements operation after church attacks",
-   "outlet": "Al Jazeera",
-   "t": "Wed 1:28 a.m.",
-   "hot": false
   }
  ],
  "bigweek": [],
  "desks": [
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 5:30 a.m.",
+   "iso": "2026-12-02T10:30:02+00:00",
+   "title": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian",
+   "summary": "Pope Leo XIV also demanded that Palestinians be guaranteed the freedom to worship and live in peace.",
+   "outlet": "Toronto Star + CP24 (AP), Euronews, Middle East Eye, Al Jazeera, The Japan Times (AFP), Toronto Star, PBS NewsHour",
+   "n": 7,
+   "url": "https://www.thestar.com/news/world/europe/pope-condemns-israeli-settler-attacks-on-west-bank-churches-as-racist-and-anti-christian/article_596a606c-89b5-54c7-8fee-dc310737fe2c.html",
+   "img": "live/img/ca-29c1be5e7f60.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/dd/6dda8d43-197e-57ab-acbf-c11f9a33c409/6b0ff4552d1b5.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+  },
   {
    "desk": "politics",
    "pic": "parliament",
@@ -3644,43 +3771,69 @@
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0fca81c79df-1796196993_ef863b-1796200353.jpg?resize=1200%2C630&quality=80"
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Wed 4:20 a.m.",
-   "iso": "2026-12-02T09:20:57+00:00",
-   "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
-   "summary": "In the Los Angeles region, crews used helicopters, boats and ladders to rescue people trapped by raging floods that left at least one person missing.",
-   "outlet": "NBC News + CTV News + CP24 + CBC News (CP), VOCM, BBC News, Toronto Star, The Hill",
-   "n": 5,
-   "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
-   "img": "live/img/ca-ddf7cd5d7d86.jpg",
-   "img_src": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261201-california-storm-mn-1552-db7bd5.jpg"
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 5:36 a.m.",
+   "iso": "2026-12-02T10:36:37+00:00",
+   "title": "Federation of Students Outraged After Some MUN Students Hit with Hefty Tuition Hike for Winter Semester",
+   "summary": "The Canadian Federation of Students is calling on Memorial University to maintain current tuition rates after ...",
+   "outlet": "VOCM, CTV News + CP24 + CBC News + NBC News (CP), BBC News, CTV News + CP24, Toronto Star, The Hill",
+   "n": 6,
+   "url": "https://vocm.com/2026/12/02/mun-not/",
+   "img": "live/img/ca-0f0ae4dba369.jpg",
+   "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2025/06/mun-memorial-university-generic-3.png"
   },
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Wed 2:07 a.m.",
-   "iso": "2026-12-02T07:07:21+00:00",
-   "title": "U.S. House passes bill to compel the release of more Epstein records",
-   "summary": "It’s the second time in just over a year that U.S. lawmakers maneuvered around House Speaker Mike Johnson and force a vote on the Epstein files.",
-   "outlet": "CTV News + PBS NewsHour + CP24 (AP), The Japan Times, Al Jazeera, The Hill",
-   "n": 4,
-   "url": "https://www.ctvnews.ca/world/article/house-passes-bill-to-compel-the-release-of-more-epstein-records/",
-   "img": "live/img/ca-9573dd49cff9.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/S74RAWTY4765RZ3WX7A3MAUND4.jpg?smart=true&auth=3036cef79f7eeb7168ab001b305d781c30c5544651e283c47d078ce580502ace&width=1200&height=630"
+   "t": "Wed 2:25 a.m.",
+   "iso": "2026-12-02T07:25:56+00:00",
+   "title": "US House of Representatives passes bill to compel the release of more Epstein records",
+   "summary": "Epstein, a well-connected financier, killed himself in a Manhattan jail while awaiting trial in 2019 on charges he sexually abused and trafficked underage girls.",
+   "outlet": "Euronews, PBS NewsHour + CTV News + CP24 (AP), The Japan Times, Al Jazeera, Middle East Eye, The Hill",
+   "n": 6,
+   "url": "https://www.euronews.com/2026/12/02/us-house-of-representatives-passes-bill-to-compel-the-release-of-more-epstein-records",
+   "img": "live/img/ca-1c90a0daf87a.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/01/65/67/1200x675_cmsv2_e62df07d-5e42-5738-adfb-29ade3c2f0a8-10016567.jpg"
   },
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Wed 1:28 a.m.",
-   "iso": "2026-12-02T06:28:31+00:00",
-   "title": "Israeli forces launch West Bank settlements operation after church attacks",
-   "summary": "The operation targeting 'flashpoints of violence' comes a day after Israeli settlers attacked two Christian churches.",
-   "outlet": "Al Jazeera, The Japan Times (AFP), PBS NewsHour, CP24 (AP)",
+   "t": "Wed 5:25 a.m.",
+   "iso": "2026-12-02T10:25:21+00:00",
+   "title": "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
+   "summary": "The death of Michael Caine at 93 prompted tributes from fellow actors, arts organizations and the Muppets. The Oscar-winning British actor, whose career spanned nearly eight decades, died Tuesday at his London home, his family said.",
+   "outlet": "Times Colonist (CP), PBS NewsHour, CBC News, The Hill",
    "n": 4,
-   "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
-   "img": "live/img/ca-98e575018871.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T091145Z_1288687140_RC2TYOAS7X2E_RTRMADP_3_ISRAEL-PALESTINIANS-SETTLERS-CHURCH-ATTACK-1796190827.jpg?resize=1920%2C1440"
+   "url": "https://www.timescolonist.com/the-mix/christopher-nolan-hugh-jackman-and-others-honor-oscar-winner-michael-caine-after-his-death-at-93-13080596",
+   "img": "live/img/ca-f152891df175.jpg",
+   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/85e402c05f7c508082a939d2bafb123ca8f76130f1e8e484c5feec6afc87e08f.jpg;w=1200;h=800;mode=crop"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 4:55 a.m.",
+   "iso": "2026-12-02T09:55:22+00:00",
+   "title": "'Russia is attacking Europe': Estonian Foreign Minister calls for wider border closures",
+   "summary": "Estonia’s Foreign Minister Margus Tsahkna tells Euronews that maintaining open European borders with Russia is effectively an invitation for aggression.",
+   "outlet": "Euronews, Al Jazeera, Toronto Star (AP), Fox News",
+   "n": 4,
+   "url": "https://www.euronews.com/2026/12/02/russia-is-attacking-europe-estonian-foreign-minister-calls-for-wider-border-closures",
+   "img": "live/img/ca-90045bfaf173.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/01/67/72/1200x675_cmsv2_52cb83c4-2797-58a2-858b-6facb297fc62-10016772.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 3:00 a.m.",
+   "iso": "2026-12-02T08:00:00+00:00",
+   "title": "United Nations accuses Israel of committing war crimes in Lebanon",
+   "summary": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
+   "outlet": "CBS News, Middle East Eye, CP24, BBC News",
+   "n": 4,
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+   "img": "live/img/ca-3abd77bf5b89.jpg",
+   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/9b9ece4b-337a-44f3-ad69-2d3b59a49291/thumbnail/1200x630/3828a09cdaf1bcbcbb357c3fe4c7591f/gettyimages-2305852710.jpg"
   },
   {
    "desk": "politics",
@@ -3694,32 +3847,6 @@
    "url": "https://www.ctvnews.ca/regina/article/got-goosebumps-brier-tankard-arrives-in-saskatoon-in-historic-fashion/",
    "img": "live/img/ca-f267111500e0.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/OPJQYWSCYNCRRBQH2QHPXP5EAY.jpg?smart=true&auth=35ff25b8db46876dcf085f7cce6dd172f484c941cc6bebbe9a2893da75015179&width=1200&height=630"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Wed 5:28 a.m.",
-   "iso": "2026-12-02T10:28:56+00:00",
-   "title": "Russian attacks kill 10, injure 107, across Ukraine over past day, as massive daytime attack hit Kyiv",
-   "summary": "Russian forces launched 77 drones, including 52 jet-powered ones, Gerbera drones, and Parodiya decoys, at Ukraine overnight on Dec. 2, the Air Force said.",
-   "outlet": "Kyiv Independent, BBC News, CP24 + Toronto Star (AP)",
-   "n": 3,
-   "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-107-across-ukraine-over-past-day-as-massive-daytime-attack-hit-kyiv/",
-   "img": "live/img/ca-e585af869cab.jpg",
-   "img_src": "https://assets.kyivindependent.com/content/images/2026/12/021226-Kharkiv-strike-_20261202-090413.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Wed 5:12 a.m.",
-   "iso": "2026-12-02T10:12:47+00:00",
-   "title": "Transportation Secretary Duffy to testify on nationwide ground stop",
-   "summary": "His testimony follows FAA Administrator Bedford's explanation of the cause.",
-   "outlet": "ABC News, The Hill, CP24 (AP)",
-   "n": 3,
-   "url": "https://abcnews.com/Politics/transportation-secretary-duffy-testify-ground-stop-50b-funding/story?id=138536973",
-   "img": "live/img/ca-1918b9916b16.jpg",
-   "img_src": "https://i.abcnewsfe.com/a/5772ecd7-e26d-43d9-87b5-77aa6f04d52a/USA-AVIATION-DUFFY_1796180647576_hpMain_16x9.jpg?w=1600"
   },
   {
    "desk": "us",
@@ -3746,19 +3873,6 @@
    "url": "https://www.timescolonist.com/world-news/a-russian-strike-on-kharkiv-bus-station-kills-6-and-wounds-12-13082746",
    "img": "live/img/ca-c6e13df16ab3.jpg",
    "img_src": "https://www.vmcdn.ca/f/files/shared/site_images/world_news_2017.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Wed 3:09 a.m.",
-   "iso": "2026-12-02T08:09:12+00:00",
-   "title": "Poland urges NATO to consider destroying Russian missiles and drones before they land in Europe",
-   "summary": "BRUSSELS (AP) — Poland on Wednesday urged its NATO allies to consider ways to destroy Russian missiles and drones before they land in Europe after three Russian missiles struck Polish",
-   "outlet": "Toronto Star (AP), Kyiv Independent, Fox News",
-   "n": 3,
-   "url": "https://www.thestar.com/news/world/europe/poland-urges-nato-to-consider-destroying-russian-missiles-and-drones-before-they-land-in-europe/article_8373ddfc-8e9e-54a0-b341-b1e91434b721.html",
-   "img": "live/img/ca-3d427880ec08.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/f4/4f47d401-c974-5eb8-b0a8-0a4875c9f71d/6b0fd384e3e50.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "us",
@@ -3800,17 +3914,17 @@
    "img_src": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/PSPP-2-1-1-1024x554.png"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Wed 4:02 a.m.",
-   "iso": "2026-12-02T09:02:58+00:00",
-   "title": "India passes bill to expand Parliament and reserve a third of seats for women",
-   "summary": "Opposition parties say that redrawn boundaries could tilt the balance in favor of Prime Minister Narendra Modi’s ruling Bharatiya Janata Party.",
-   "outlet": "NBC News + CP24 + CTV News (CP), CBC News",
+   "desk": "business",
+   "pic": "chart",
+   "t": "Wed 4:44 a.m.",
+   "iso": "2026-12-02T09:44:00+00:00",
+   "title": "Honda plans to export India-made electric SUV to Asia and Europe",
+   "summary": "The Honda 0 Alpha, the carmaker’s first EV in India, is on track to be exported next year.",
+   "outlet": "The Japan Times, Al Jazeera",
    "n": 2,
-   "url": "https://www.nbcnews.com/world/india/india-passes-bill-expand-parliament-reserve-third-seats-women-rcna612321",
-   "img": "live/img/ca-6158a6fc8f8f.jpg",
-   "img_src": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261202-modi-rs-a59986.jpg"
+   "url": "https://www.japantimes.co.jp/business/2026/12/02/honda-india-suv-export/",
+   "img": "live/img/ca-7041d2e291d2.jpg",
+   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577243.JPG?v=3.1"
   },
   {
    "desk": "us",
@@ -3824,19 +3938,6 @@
    "url": "https://www.thestar.com/news/world/united-states/a-failed-case-against-ice-protesters-puts-trump-s-top-chicago-prosecutor-under-scrutiny/article_a2b8d147-8cb4-58f9-b633-bdbe70ce739c.html",
    "img": "live/img/ca-da500567f262.jpg",
    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/d0/cd06fb80-206d-5e8d-8572-9a2d869c5161/6a29a62124164.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Tue 11:44 p.m.",
-   "iso": "2026-12-02T04:44:15+00:00",
-   "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
-   "summary": "Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
-   "outlet": "Al Jazeera, ABC News",
-   "n": 2,
-   "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
-   "img": "live/img/ca-91ac8e88ec4c.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1882300413_RC2GYOA4LJOM_RTRMADP_3_IRAN-CRISIS-HORMUZ-1-1796186006.jpg?resize=1920%2C1440"
   },
   {
    "desk": "business",
@@ -3865,6 +3966,18 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/B544SI7CCBBYHAGITDBC6JB2MY.jpg?smart=true&auth=59c02dbea06619ec21837c57ecd7d1753795d7278dd271ec68d7b824ce53e2f8&width=1200&height=630"
   },
   {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Wed 5:38 a.m.",
+   "iso": "2026-12-02T10:38:20+00:00",
+   "title": "Italian antitrust clears Intesa Sanpaolo's takeover of Monte dei Paschi with strict conditions",
+   "summary": "",
+   "outlet": "Euronews",
+   "n": 1,
+   "url": "https://www.euronews.com/2026/12/02/italian-antitrust-clears-intesa-sanpaolos-takeover-of-monte-dei-paschi-with-strict-conditi",
+   "img": ""
+  },
+  {
    "desk": "us",
    "pic": "podium",
    "t": "Wed 5:00 a.m.",
@@ -3875,6 +3988,19 @@
    "n": 1,
    "url": "https://www.politico.com/news/2026/12/02/house-democrat-260-has-a-warning-for-his-party-01187948",
    "img": ""
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Wed 4:32 a.m.",
+   "iso": "2026-12-02T09:32:21+00:00",
+   "title": "China and ASEAN deepen economic ties as upgraded free trade agreement takes effect",
+   "summary": "Southeast Asia is deepening trade ties with China while pursuing new agreements with Europe. The upgraded pact aims to make trade easier across a market of nearly 2.1 billion people, although the US remains ASEAN’s largest single-country export market for goods.",
+   "outlet": "Euronews",
+   "n": 1,
+   "url": "https://www.euronews.com/2026/12/02/china-and-asean-deepen-economic-ties-as-upgraded-free-trade-agreement-takes-effect",
+   "img": "live/img/ca-1c41b9108e10.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/01/56/26/1200x675_cmsv2_cfcce73c-6fa1-5722-bf6d-eb12508b4532-10015626.jpg"
   },
   {
    "desk": "politics",
@@ -3928,30 +4054,17 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/WBLKRFWWMA2BK3M5GHKJIVJ3CE.jpg?smart=true&auth=bf3c2cdb1539a128a71e811bebe27dcb3d2ecaa5b81aaee1128169ef5cabb6e1&width=1200&height=630"
   },
   {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Wed 1:02 a.m.",
-   "iso": "2026-12-02T06:02:06+00:00",
-   "title": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
-   "summary": "Iran's currency has hit an all-time low while people struggle to cope with the rising cost of basic goods.",
-   "outlet": "Al Jazeera",
+   "desk": "us",
+   "pic": "podium",
+   "t": "Wed 12:01 a.m.",
+   "iso": "2026-12-02T05:01:31+00:00",
+   "title": "Family and friends mourn the Somali American Uber driver who was allegedly killed by a passenger",
+   "summary": "MINNEAPOLIS (AP) — Mourners will gather Wednesday in Minneapolis for the funeral prayer for a Somali American Uber driver who authorities say was strangled by a passenger who then ran",
+   "outlet": "Toronto Star (AP)",
    "n": 1,
-   "url": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered?traffic_source=rss",
-   "img": "live/img/ca-2c3edef59346.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0ed13d-1796133181.jpg?resize=1920%2C1440"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Wed 12:57 a.m.",
-   "iso": "2026-12-02T05:57:00+00:00",
-   "title": "The impossible quest to bring budget flights to long-haul routes",
-   "summary": "Airlines have tried for decades, charging passengers for everything from inflight meals to blankets, but the model has proven to be unsustainable.",
-   "outlet": "The Japan Times",
-   "n": 1,
-   "url": "https://www.japantimes.co.jp/business/2026/12/02/companies/budget-flights-long-haul-routes/",
-   "img": "live/img/ca-a2f9030f3134.jpg",
-   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577156.jpg?v=3.1"
+   "url": "https://www.thestar.com/news/world/united-states/family-and-friends-mourn-the-somali-american-uber-driver-who-was-allegedly-killed-by-a-passenger/article_9155f873-9498-57bb-8e23-1e39a75ad364.html",
+   "img": "live/img/ca-4f58916c0722.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/a0/3a0f2b7b-d3b4-5268-ac63-27c1a984d13c/6b0fa6fd2bca9.image.jpg?crop=1610%2C845%2C0%2C117&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "politics",
@@ -4121,19 +4234,19 @@
    "ca": true,
    "h": [
     "W5 Investigates: ‘You are responsible.’ TD sends collection agency after senior credit card fraud victim",
-    "Warren Buffett, billionaire investor and philanthropist, dead at 96",
     "Dental care eating up growing share of federal spending: budget watchdog",
-    "Pantone reveals its Colour of the Year for 2027",
-    "Michael Caine’s career brought him to Canada, where he left lasting impressions",
-    "Canadian Christmas tree farmers adapt to extreme weather to keep trees green"
+    "Florida carries out 21st execution in a record-setting year for the state",
+    "DRIPA drama: Why repealing B.C.’s most misunderstood legislation is likely to disappoint",
+    "Warren Buffett, billionaire investor and philanthropist, dead at 96",
+    "Pantone reveals its Colour of the Year for 2027"
    ],
    "u": [
     "https://www.ctvnews.ca/business/article/w5-investigates-you-are-responsible-td-sends-collection-agency-after-senior-credit-card-fraud-victim/",
-    "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/",
     "https://www.ctvnews.ca/health/article/budget-watchdog-says-federal-government-lacks-adequate-checks-to-prevent-rising-dental-costs/",
-    "https://www.ctvnews.ca/lifestyle/article/pantones-2027-colour-of-the-year-was-everywhere-this-summer-will-it-live-on/",
-    "https://www.ctvnews.ca/entertainment/article/michael-caines-career-brought-him-to-canada-where-he-left-lasting-impressions/",
-    "https://www.ctvnews.ca/climate-and-environment/article/canadian-christmas-tree-farmers-adapt-to-extreme-weather-to-keep-trees-green/"
+    "https://www.ctvnews.ca/world/article/florida-carries-out-21st-execution-in-a-record-setting-year-for-the-state/",
+    "https://www.ctvnews.ca/vancouver/article/dripa-drama-why-repealing-bcs-most-misunderstood-legislation-is-likely-to-disappoint/",
+    "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/",
+    "https://www.ctvnews.ca/lifestyle/article/pantones-2027-colour-of-the-year-was-everywhere-this-summer-will-it-live-on/"
    ]
   },
   {
@@ -4354,7 +4467,7 @@
     "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans",
     "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
     "U.S. faces likely population loss for first time in nation's history",
-    "MLB locks out its players in salary cap fight that risks 2027 season",
+    "Even Trump voters say they are feeling it: the economic toll of ICE raids",
     "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security"
    ],
    "u": [
@@ -4362,7 +4475,7 @@
     "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
     "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
     "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
-    "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
+    "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
     "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
    ]
   }
@@ -4376,7 +4489,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "50"
+    "watching": "48"
    },
    {
     "net": "LiveNOW from FOX",
@@ -4385,7 +4498,7 @@
     "url": "https://www.youtube.com/watch?v=kejM28TkVQU",
     "img": "https://i.ytimg.com/vi/kejM28TkVQU/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "360",
+    "watching": "393",
     "rolling": true
    },
    {
@@ -4395,7 +4508,7 @@
     "url": "https://www.youtube.com/watch?v=A8Rw3MYAEGk",
     "img": "https://i.ytimg.com/vi/A8Rw3MYAEGk/hqdefault.jpg",
     "story": "NHS Grampian scandal",
-    "watching": "268"
+    "watching": "218"
    }
   ],
   "upcoming": [
@@ -4474,6 +4587,13 @@
       "iso": "2026-12-02T08:10:37+00:00"
      },
      {
+      "outlet": "Euronews",
+      "title": "Nvidia's Jensen Huang accused of 'willful blindness' after 12-hour US Congress hearing",
+      "url": "https://www.euronews.com/2026/12/02/nvidias-jensen-huang-accused-of-willful-blindness-after-12-hour-us-congress-hearing",
+      "t": "Tue 11:30 p.m.",
+      "iso": "2026-12-02T04:30:41+00:00"
+     },
+     {
       "outlet": "CTV News",
       "title": "Nvidia’s Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated",
       "url": "https://www.ctvnews.ca/world/article/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated/",
@@ -4550,13 +4670,31 @@
  "pm": [],
  "blogs_auto": [
   {
+   "net": "Middle East Eye",
+   "story": "Gaza's government instructs emergency teams not to leave posts 'under ",
+   "title": "Gaza's government instructs emergency teams not to leave posts 'under any circumstances'",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-government-instructs-emergency-teams-not-leave-posts-under-any",
+   "updated": "2026-12-02T10:30:50+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/Untitled.jpg"
+  },
+  {
    "net": "CBS News",
    "story": "Trump says U.S. doesn't need a deal with Iran to end the war",
    "title": "Trump says U.S. doesn't need a deal with Iran to end the war",
    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-   "updated": "2026-12-02T10:06:26+00:00",
+   "updated": "2026-12-02T10:47:01+00:00",
    "ended": false,
    "img": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/bd27f94e-02f7-45e3-ac57-27346fd1ef84/thumbnail/1200x630/0f96f2179e190a94e057c9ca9012c5f9/growlers.jpg"
+  },
+  {
+   "net": "Middle East Eye",
+   "story": "20,000 tents sheltering displaced Palestinians flooded in heavy rains ",
+   "title": "20,000 tents sheltering displaced Palestinians flooded in heavy rains across Gaza",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/20000-tents-sheltering-displaced-palestinians-flooded-heavy-rains-across",
+   "updated": "2026-12-02T09:51:54+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/Untitled.jpg"
   },
   {
    "net": "CBS News",
@@ -4572,7 +4710,7 @@
    "story": "Gaza storm live: Enclave facing worsening humanitarian situation",
    "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-   "updated": "2026-12-02T10:26:56+00:00",
+   "updated": "2026-12-02T10:40:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AA-20261202-43239437-43239397-PALESTINIANS_STRUGGLE_TO_KEEP_WARM_IN_GAZA-1796205896.jpg?resize=1920%2C1440"
   }
@@ -4598,7 +4736,7 @@
  },
  "canangle": {
   "auto-8adea73d": {
-   "story": "Oscar-winning actor Michael Caine dead at 93",
+   "story": "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
    "us": false,
    "specific": 2,
    "stories": [
@@ -4627,6 +4765,117 @@
  },
  "canangle_live": {},
  "bds": [
+  {
+   "id": "bd-auto-8adea73d",
+   "auto": true,
+   "desk": "World",
+   "status": "Developing",
+   "at": "2026-12-02T10:25:21+00:00",
+   "exact": true,
+   "img": "live/img/auto-8adea73d-f152891df1.jpg",
+   "credit": "via Times Colonist",
+   "pic": "globe",
+   "h": "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
+   "lede": "The death of Michael Caine at 93 prompted tributes from fellow actors, arts organizations and the Muppets. The Oscar-winning British actor, whose career spanned nearly eight decades, died Tuesday at his London home, his family said.",
+   "newl": "Now carried by 7 independent newsrooms.",
+   "rows": [
+    [
+     "Times Colonist",
+     "The death of Michael Caine at 93 prompted tributes from fellow actors, arts organizations and the Muppets. The Oscar-winning British actor, whose career spanned nearly eight decades, died Tuesday at his London home, his family said.",
+     [
+      1
+     ]
+    ],
+    [
+     "CBC News",
+     "Legendary British actor Michael Caine — known for his roles in Alfie, Hannah and Her Sisters, The Italian Job and the Batman franchise — has died at the age of 93.",
+     [
+      2
+     ]
+    ],
+    [
+     "CBS News",
+     "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
+     [
+      3
+     ]
+    ],
+    [
+     "PBS NewsHour",
+     "Sir Michael Caine, an icon of British and American cinema, passed away on Tuesday at the age of 93. Jeffrey Brown looks back at his extraordinary life and legacy.",
+     [
+      4
+     ]
+    ],
+    [
+     "NBC News",
+     "The British-born star amassed more than 130 movie credits and won two Oscars, for “Hannah and Her Sisters” and “The Cider House Rules.”",
+     [
+      6
+     ]
+    ],
+    [
+     "CityNews Winnipeg",
+     "Legendary actor Michael has died at the age of 93, TMZ reports.",
+     [
+      7
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "Times Colonist",
+     "Christopher Nolan, Hugh Jackman and others honor Oscar winner Michael Caine after his death at 93",
+     "https://www.timescolonist.com/the-mix/christopher-nolan-hugh-jackman-and-others-honor-oscar-winner-michael-caine-after-his-death-at-93-13080596"
+    ],
+    [
+     "CBC News",
+     "Oscar-winning actor Michael Caine dead at 93",
+     "https://www.cbc.ca/player/play/video/9.7444350"
+    ],
+    [
+     "CBS News",
+     "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
+     "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/"
+    ],
+    [
+     "PBS NewsHour",
+     "Remembering cinema icon Michael Caine and his extraordinary career",
+     "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career"
+    ],
+    [
+     "The Hill",
+     "Sir Michael Caine, star of ‘Hannah and Her Sisters,’ ‘Alfie,’ dies at 93",
+     "https://thehill.com/blogs/in-the-know/6251523-sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/"
+    ],
+    [
+     "NBC News",
+     "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
+     "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657"
+    ],
+    [
+     "CityNews Winnipeg",
+     "Iconic actor Michael Caine dead at 93",
+     "https://winnipeg.citynews.ca/2026/12/01/michael-caine-obit/"
+    ],
+    [
+     "CityNews Vancouver",
+     "Iconic actor Michael Caine dead at 93",
+     "https://vancouver.citynews.ca/2026/12/01/michael-caine-obit/"
+    ],
+    [
+     "CityNews Ottawa",
+     "Iconic actor Michael Caine dead at 93",
+     "https://ottawa.citynews.ca/2026/12/01/michael-caine-obit/"
+    ],
+    [
+     "CityNews Halifax",
+     "Iconic actor Michael Caine dead at 93",
+     "https://halifax.citynews.ca/2026/12/01/michael-caine-obit/"
+    ]
+   ],
+   "lead": 1
+  },
   {
    "id": "bd-auto-3c518a2c",
    "auto": true,
@@ -4717,110 +4966,98 @@
    "lead": 6
   },
   {
-   "id": "bd-auto-8adea73d",
+   "id": "bd-auto-3bff91bd",
    "auto": true,
    "desk": "World",
-   "status": "Ongoing",
-   "at": "2026-12-02T03:00:16.978000+00:00",
+   "status": "Developing",
+   "at": "2026-12-02T07:25:56+00:00",
    "exact": true,
-   "img": "live/img/auto-8adea73d-e8de493a8f.jpg",
-   "credit": "via CBS News",
+   "img": "live/img/auto-3bff91bd-492c0c6984.jpg",
+   "credit": "via CP24",
    "pic": "globe",
-   "h": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-   "lede": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
+   "h": "U.S. House passes bill to compel the release of more Epstein records",
+   "lede": "It’s the second time in just over a year that U.S. lawmakers maneuvered around House Speaker Mike Johnson and force a vote on the Epstein files.",
    "newl": "Now carried by 6 independent newsrooms.",
    "rows": [
     [
-     "CBC News",
-     "Legendary British actor Michael Caine — known for his roles in Alfie, Hannah and Her Sisters, The Italian Job and the Batman franchise — has died at the age of 93.",
+     "Euronews",
+     "Epstein, a well-connected financier, killed himself in a Manhattan jail while awaiting trial in 2019 on charges he sexually abused and trafficked underage girls.",
      [
       1
      ]
     ],
     [
-     "CBS News",
-     "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
+     "CTV News",
+     "It’s the second time in just over a year that U.S. lawmakers maneuvered around House Speaker Mike Johnson and force a vote on the Epstein files.",
      [
       2
      ]
     ],
     [
-     "PBS NewsHour",
-     "Sir Michael Caine, an icon of British and American cinema, passed away on Tuesday at the age of 93. Jeffrey Brown looks back at his extraordinary life and legacy.",
+     "The Japan Times",
+     "U.S. President Donald Trump’s reluctance to release the Jeffrey Epstein files complicated matters for his party in the midterm elections.",
      [
-      3
+      4
      ]
     ],
     [
-     "NBC News",
-     "The British-born star amassed more than 130 movie credits and won two Oscars, for “Hannah and Her Sisters” and “The Cider House Rules.”",
+     "Al Jazeera",
+     "The bill would allow state attorneys general and victims to sue the federal government for the release of more records.",
      [
       5
      ]
     ],
     [
-     "CityNews Winnipeg",
-     "Legendary actor Michael has died at the age of 93, TMZ reports.",
+     "PBS NewsHour",
+     "It's the second time in just over a year that lawmakers have been able to maneuver around Speaker Mike Johnson’s control of the House floor and force a vote on the release of the Epstein files.",
      [
-      6
-     ]
-    ],
-    [
-     "CityNews Ottawa",
-     "Sir Michael Caine, who rose from the squalor of Cockney London to become a prolific, Oscar-winning actor, has died at 93.",
-     [
-      8
+      7
      ]
     ]
    ],
    "src": [
     [
-     "CBC News",
-     "Oscar-winning actor Michael Caine dead at 93",
-     "https://www.cbc.ca/player/play/video/9.7444350"
+     "Euronews",
+     "US House of Representatives passes bill to compel the release of more Epstein records",
+     "https://www.euronews.com/2026/12/02/us-house-of-representatives-passes-bill-to-compel-the-release-of-more-epstein-records"
     ],
     [
-     "CBS News",
-     "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-     "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/"
+     "CTV News",
+     "U.S. House passes bill to compel the release of more Epstein records",
+     "https://www.ctvnews.ca/world/article/house-passes-bill-to-compel-the-release-of-more-epstein-records/"
+    ],
+    [
+     "CP24",
+     "U.S. House passes bill to compel the release of more Epstein records",
+     "https://www.cp24.com/news/world/2026/12/02/house-passes-bill-to-compel-the-release-of-more-epstein-records/"
+    ],
+    [
+     "The Japan Times",
+     "New Epstein disclosure bill passes House in rebuke to DOJ",
+     "https://www.japantimes.co.jp/news/2026/12/02/world/politics/epstein-disclosure-house-doj/"
+    ],
+    [
+     "Al Jazeera",
+     "US House passes bill to force further Epstein file releases",
+     "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases?traffic_source=rss"
+    ],
+    [
+     "Middle East Eye",
+     "US House overwhelmingly passes bill to release more Epstein files",
+     "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-overwhelmingly-passes-bill-release-more-epstein-files"
     ],
     [
      "PBS NewsHour",
-     "Remembering cinema icon Michael Caine and his extraordinary career",
-     "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career"
+     "House overwhelmingly passes bill to compel the release of more Epstein records",
+     "https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records"
     ],
     [
      "The Hill",
-     "Sir Michael Caine, star of ‘Hannah and Her Sisters,’ ‘Alfie,’ dies at 93",
-     "https://thehill.com/blogs/in-the-know/6251523-sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/"
-    ],
-    [
-     "NBC News",
-     "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
-     "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657"
-    ],
-    [
-     "CityNews Winnipeg",
-     "Iconic actor Michael Caine dead at 93",
-     "https://winnipeg.citynews.ca/2026/12/01/michael-caine-obit/"
-    ],
-    [
-     "CityNews Vancouver",
-     "Iconic actor Michael Caine dead at 93",
-     "https://vancouver.citynews.ca/2026/12/01/michael-caine-obit/"
-    ],
-    [
-     "CityNews Ottawa",
-     "Iconic actor Michael Caine dead at 93",
-     "https://ottawa.citynews.ca/2026/12/01/michael-caine-obit/"
-    ],
-    [
-     "CityNews Halifax",
-     "Iconic actor Michael Caine dead at 93",
-     "https://halifax.citynews.ca/2026/12/01/michael-caine-obit/"
+     "House passes Epstein legislation in overwhelming vote",
+     "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/"
     ]
    ],
-   "lead": 2
+   "lead": 3
   }
  ],
  "geo": {
