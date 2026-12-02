@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-02T09:15:52.350396+00:00",
- "checkedLabel": "Wed 4:15 a.m.",
+ "checked": "2026-12-02T09:20:40.328379+00:00",
+ "checkedLabel": "Wed 4:20 a.m.",
  "stories": [
   {
    "key": "top",
@@ -50,13 +50,22 @@
  ],
  "wire": [
   [
+   "Wed 4:18 a.m.",
+   "Latest",
+   "In the news today: data breach fallout, Ukraine war fatigue, tree farms adapt",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/canada/2026/12/02/in-the-news-today-data-breach-fallout-ukraine-war-fatigue-tree-farms-adapt",
+   "2026-12-02T09:18:50+00:00",
+   2
+  ],
+  [
    "Wed 4:13 a.m.",
    "World",
    "A Russian strike on Kharkiv bus station kills 6 and wounds 12",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/world/2026/12/02/a-russian-strike-on-kharkiv-bus-station-kills-6-and-wounds-12",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/europe/a-russian-strike-on-kharkiv-bus-station-kills-6-and-wounds-12/article_860c0ed5-0555-5c6b-ab3a-66b472cac1f1.html",
    "2026-12-02T09:13:18+00:00",
-   1
+   2
   ],
   [
    "Wed 4:08 a.m.",
@@ -155,7 +164,7 @@
    "Al Jazeera",
    "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
    "2026-12-02T08:49:38+00:00",
-   3
+   2
   ],
   [
    "Wed 3:43 a.m.",
@@ -264,15 +273,6 @@
    "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
    "2026-12-02T07:54:45+00:00",
    2
-  ],
-  [
-   "Wed 2:42 a.m.",
-   "World",
-   "Gaza storm live: Enclave facing worsening humanitarian situation",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-   "2026-12-02T07:42:12+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -307,7 +307,7 @@
    "score": 17,
    "title": "A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny",
    "url": "https://www.thestar.com/news/world/united-states/a-failed-case-against-ice-protesters-puts-trump-s-top-chicago-prosecutor-under-scrutiny/article_a2b8d147-8cb4-58f9-b633-bdbe70ce739c.html",
-   "outlets": 28,
+   "outlets": 27,
    "why": [],
    "theme": ""
   },
@@ -322,14 +322,6 @@
    "theme": ""
   },
   {
-   "score": 15,
-   "title": "Deadly floods across southern California and northern Mexico",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
-   "outlets": 13,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 14,
    "title": "Ottawa weighs outside appointments to Wainwright fire inquiry: sources",
    "url": "https://www.theglobeandmail.com/politics/article-ottawa-weighs-outside-appointments-to-wainwright-fire-inquiry-sources/",
@@ -337,6 +329,14 @@
    "why": [
     "National Newswatch #20"
    ],
+   "theme": ""
+  },
+  {
+   "score": 14,
+   "title": "Deadly floods across southern California and northern Mexico",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
+   "outlets": 12,
+   "why": [],
    "theme": ""
   },
   {
@@ -350,14 +350,6 @@
    "theme": ""
   },
   {
-   "score": 12,
-   "title": "Tributes flow for Michael Caine, dead at 93",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss",
-   "outlets": 12,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 11,
    "title": "Former chief trade negotiator warns of 'danger spots' in Canada's U.S. strategy",
    "url": "https://www.cbc.ca/news/politics/steve-verheul-chat-9.7444091",
@@ -366,6 +358,14 @@
     "National Newswatch #3",
     "CBC News front #3"
    ],
+   "theme": ""
+  },
+  {
+   "score": 11,
+   "title": "Tributes flow for Michael Caine, dead at 93",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss",
+   "outlets": 11,
+   "why": [],
    "theme": ""
   },
   {
@@ -1008,9 +1008,9 @@
      "hathaway’s",
      "berkshire",
      "hathaway",
-     "archive",
+     "buffett",
      "minutes",
-     "buffett"
+     "archive"
     ],
     "score": 17,
     "outlets": 8,
@@ -1452,10 +1452,8 @@
     "canada": "none",
     "theme": "",
     "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "BBC News"
-    ],
+    "fronts": 0,
+    "fronts_who": [],
     "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
     "carriers": 6,
     "judgment": "national",
@@ -1466,47 +1464,29 @@
     "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
     "rank": 3,
     "live": "",
-    "weight": 35.0,
-    "score": 12,
-    "independent": 9,
+    "weight": 32.5,
+    "score": 11,
+    "independent": 8,
     "most_read": 0,
     "canada": "tie",
     "theme": "",
     "top": false,
-    "fronts": 3,
+    "fronts": 4,
     "fronts_who": [
      "CTV News",
      "Global News",
+     "BBC News",
      "NPR"
     ],
     "rule": "From abroad, tied to Canada",
-    "carriers": 12,
+    "carriers": 11,
     "judgment": "national",
     "why_judged": "National: affects some people; carried across the country (4 cities)."
    },
    {
-    "title": "Powerful Winter Storm Triggers Flooding and Evacuations Across Southern California",
-    "url": "https://vocm.com/2026/12/02/powerful-winter-storm-triggers-flooding-and-evacuations-across-southern-california/",
-    "rank": 4,
-    "live": "",
-    "weight": 31.5,
-    "score": 15,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "No Canadian tie",
-    "carriers": 5,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (national desks)."
-   },
-   {
     "title": "U.S. House passes bill to compel the release of more Epstein records",
     "url": "https://www.cp24.com/news/world/2026/12/02/house-passes-bill-to-compel-the-release-of-more-epstein-records/",
-    "rank": 5,
+    "rank": 4,
     "live": "",
     "weight": 31.0,
     "score": 10,
@@ -1528,7 +1508,7 @@
    {
     "title": "Justices conflicted over Alaska bush pilot losing his plane over a six-pack",
     "url": "https://abcnews.com/Politics/alaska-pilot-asks-supreme-court-return-airplane-seized/story?id=138330796",
-    "rank": 6,
+    "rank": 5,
     "live": "",
     "weight": 14.0,
     "score": 12,
@@ -1547,7 +1527,7 @@
    {
     "title": "Palestinian Americans in West Bank describe violence and threats from Israeli settlers",
     "url": "https://www.pbs.org/newshour/show/palestinian-americans-in-west-bank-describe-violence-and-threats-from-israeli-settlers",
-    "rank": 7,
+    "rank": 6,
     "live": "",
     "weight": 8.5,
     "score": 8,
@@ -1566,7 +1546,7 @@
    {
     "title": "At least 125,000 files stolen from Global Affairs Canada system in cyerbattack",
     "url": "https://www.cbc.ca/player/play/video/9.7444345",
-    "rank": 8,
+    "rank": 7,
     "live": "",
     "weight": 5.5,
     "score": 0,
@@ -1586,6 +1566,11 @@
     "title": "Ottawa weighs outside appointments to Wainwright fire inquiry: sources",
     "score": 14,
     "why": "not built: only 1 independent report(s) (12 sites)"
+   },
+   {
+    "title": "Deadly floods across southern California and northern Mexico",
+    "score": 14,
+    "why": "not built: only 2 independent report(s) (4 sites)"
    },
    {
     "title": "Former chief trade negotiator warns of 'danger spots' in Canada's U.S. strategy",
@@ -1618,12 +1603,12 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "How traditional seal hunts are helping fight the mental health crisis in northern Quebec",
+    "title": "Home invasions have Toronto on edge. Why are they so hard to solve?",
     "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "When it comes to keeping kids active, Canada gets a D+, new global report card finds",
+    "title": "How traditional seal hunts are helping fight the mental health crisis in northern Quebec",
     "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
@@ -1636,12 +1621,12 @@
     "words": [
      "oscar-winning",
      "michael",
-     "caine",
-     "oscar"
+     "oscar",
+     "caine"
     ],
-    "score": 12,
-    "outlets": 9,
-    "carriers": 12,
+    "score": 11,
+    "outlets": 8,
+    "carriers": 11,
     "tag": "Developing",
     "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
     "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
@@ -1664,7 +1649,7 @@
      "alt": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
      "outlet": "CBS News",
      "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
-     "since": "2026-12-02T09:17:54.516632+00:00"
+     "since": "2026-12-02T09:23:17.926375+00:00"
     },
     "photo_seen": [
      "https://assets2.cbsnewsstatic.com/hub/i/r/2024/02/07/8d729e0d-d459-4456-8f51-995a34168a88/thumbnail/1200x630/dc70baf714533b71b3601351324dc68d/gettyimages-171891404.jpg"
@@ -1679,14 +1664,6 @@
       "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/"
      },
      {
-      "src": "live/img/auto-8adea73d-149cdf9a71.jpg",
-      "orig": "https://images.euronews.com/articles/stories/10/01/61/57/1200x675_cmsv2_21c8b44c-763d-5c4d-8669-36c9adb23a61-10016157.jpg",
-      "caption": "Michael Caine, one of Britain's best loved actors, dies aged 93. — via Euronews",
-      "alt": "Michael Caine, one of Britain's best loved actors, dies aged 93",
-      "outlet": "Euronews",
-      "url": "https://www.euronews.com/2026/12/01/michael-caine-one-of-britains-best-loved-actors-dies-aged-93"
-     },
-     {
       "src": "live/img/auto-8adea73d-d5aaedba64.jpg",
       "orig": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/michaelcaineobit-1024x674.jpg",
       "caption": "From: Remembering cinema icon Michael Caine and his extraordinary career. — via PBS NewsHour",
@@ -1695,7 +1672,7 @@
       "url": "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career"
      }
     ],
-    "independent": 9,
+    "independent": 8,
     "reports": [
      {
       "t": "Tue 11:15 p.m.",
@@ -1730,20 +1707,12 @@
       "desc": "Sir Michael Caine, an icon of British and American cinema, passed away on Tuesday at the age of 93. Jeffrey Brown looks back at his extraordinary life and legacy."
      },
      {
-      "t": "Tue 1:55 p.m.",
-      "iso": "2026-12-01T18:55:17+00:00",
-      "outlet": "VOCM",
-      "title": "British Film Icon Michael Caine Dead at 93",
-      "url": "https://vocm.com/2026/12/01/318538/",
-      "desc": "One of the best-known actors of all time has passed away. Sir Michael Caine, the Oscar-winning British actor f..."
-     },
-     {
       "t": "Tue 12:24 p.m.",
       "iso": "2026-12-01T17:24:11+00:00",
       "outlet": "Euronews",
       "title": "Michael Caine, one of Britain's best loved actors, dies aged 93",
       "url": "https://www.euronews.com/2026/12/01/michael-caine-one-of-britains-best-loved-actors-dies-aged-93",
-      "desc": "Sir Michael Caine, one of Britain's most beloved actors, has died aged 93."
+      "desc": ""
      },
      {
       "t": "Tue 12:23 p.m.",
@@ -1767,7 +1736,7 @@
       "outlet": "CityNews Winnipeg",
       "title": "Iconic actor Michael Caine dead at 93",
       "url": "https://winnipeg.citynews.ca/2026/12/01/michael-caine-obit/",
-      "desc": ""
+      "desc": "Legendary actor Michael has died at the age of 93, TMZ reports."
      },
      {
       "t": "Tue 12:08 p.m.",
@@ -1864,35 +1833,18 @@
       "copies": []
      },
      {
-      "t": "Tue 1:55 p.m.",
-      "primary": false,
-      "outlet": "VOCM",
-      "title": "British Film Icon Michael Caine Dead at 93",
-      "url": "https://vocm.com/2026/12/01/318538/",
-      "desc": "One of the best-known actors of all time has passed away. Sir Michael Caine, the Oscar-winning British actor f...",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "VOCM",
-        "src": "VOCM",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"Beth Fagan\"}] \"Beth Fagan\" Beth Fagan "
-       }
-      ],
-      "copies": []
-     },
-     {
       "t": "Tue 12:24 p.m.",
       "primary": false,
       "outlet": "Euronews",
       "title": "Michael Caine, one of Britain's best loved actors, dies aged 93",
       "url": "https://www.euronews.com/2026/12/01/michael-caine-one-of-britains-best-loved-actors-dies-aged-93",
-      "desc": "Sir Michael Caine, one of Britain's most beloved actors, has died aged 93.",
+      "desc": "",
       "wire": "",
       "by": [
        {
         "outlet": "Euronews",
         "src": "Euronews",
-        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Salako\", \"givenName\": \"Tokunbo\", \"name\": \"Tokunbo Salako\", , \"worksFor\": { \"@id\": "
+        "byline": ""
        }
       ],
       "copies": []
@@ -1989,16 +1941,17 @@
     "incoherent": false,
     "popular": 0,
     "us_election": false,
-    "fronts": 3,
+    "fronts": 4,
     "fronts_ca": 2,
     "fronts_who": [
      "CTV News",
      "Global News",
+     "BBC News",
      "NPR"
     ],
     "judgment": "national",
     "judgment_why": "National: affects some people; carried across the country (4 cities).",
-    "weight": 35.0,
+    "weight": 32.5,
     "videos": [
      {
       "net": "Scripps News",
@@ -2009,18 +1962,18 @@
       "up": ""
      },
      {
-      "net": "CP24",
-      "url": "https://www.youtube.com/watch?v=RdKf-vSW1bs",
-      "title": "Sir Michael Caine dead at 93 | Actor had a 'towering' career, film critic says",
-      "img": "https://i.ytimg.com/vi/RdKf-vSW1bs/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
       "net": "CBC News",
       "url": "https://www.youtube.com/watch?v=v_OM0ggLZPg",
       "title": "Actor Michael Caine dies at 93",
       "img": "https://i.ytimg.com/vi/v_OM0ggLZPg/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CP24",
+      "url": "https://www.youtube.com/watch?v=RdKf-vSW1bs",
+      "title": "Sir Michael Caine dead at 93 | Looking back at the legendary actors life and legacy",
+      "img": "https://i.ytimg.com/vi/RdKf-vSW1bs/hqdefault.jpg",
       "rec": false,
       "up": ""
      },
@@ -2117,10 +2070,6 @@
    {
     "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
     "url": "https://www.thestar.com/news/world/asia/china-and-north-korea-draw-closer-as-xi-says-he-and-kim-agree-to-deepen-cooperation/article_6589db7f-a177-58a1-8190-94b3ee8df28a.html"
-   },
-   {
-    "title": "Powerful Winter Storm Triggers Flooding and Evacuations Across Southern California",
-    "url": "https://vocm.com/2026/12/02/powerful-winter-storm-triggers-flooding-and-evacuations-across-southern-california/"
    },
    {
     "title": "Justices conflicted over Alaska bush pilot losing his plane over a six-pack",
@@ -2225,7 +2174,7 @@
    "id": "EKHyVzVF3o4",
    "r": "ca",
    "o": "Global News",
-   "t": "Trial begins for son accused of fatally shooting father in BC",
+   "t": "BC man pleads not guilty to first-degree murder in 2023 shooting of father",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=EKHyVzVF3o4",
@@ -2239,7 +2188,7 @@
    "id": "8CM3DDa52so",
    "r": "ca",
    "o": "Global News",
-   "t": "World Cup Fencing tournament relocated from Richmond over Russian athlete ban",
+   "t": "BC fencing tournament relocated due to ban on Russian athletes",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=8CM3DDa52so",
@@ -2295,7 +2244,7 @@
    "id": "ZWE8ypRTfIk",
    "r": "ca",
    "o": "CP24",
-   "t": "Driver clocked at 197 km/h while impaired on Hwy. 407: OPP",
+   "t": "Brampton man clocked going 197 km/h while impaired during a driving stop",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ZWE8ypRTfIk",
@@ -2393,7 +2342,7 @@
    "id": "IRcyBk0IV1U",
    "r": "us",
    "o": "CNN",
-   "t": "GOP rep. breaks with Trump's support for Huang to lead Nvidia",
+   "t": "11-hour closed-door Nvidia CEO interview ends; Lawmakers report what was said",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=IRcyBk0IV1U",
@@ -2418,20 +2367,6 @@
    "geo": "unknown"
   },
   {
-   "id": "Cv2d0QVTu0M",
-   "r": "us",
-   "o": "CBS News",
-   "t": "Footage shows rescue efforts and floodwaters as storm hits Southern California",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=Cv2d0QVTu0M",
-   "img": "https://i.ytimg.com/vi/Cv2d0QVTu0M/hqdefault.jpg",
-   "up": "2026-12-02",
-   "added": "2026-12-02T04:59:00.156899+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "uaJcIMsoBZQ",
    "r": "us",
    "o": "CNN",
@@ -2442,20 +2377,6 @@
    "img": "https://i.ytimg.com/vi/uaJcIMsoBZQ/hqdefault.jpg",
    "up": "2026-12-02",
    "added": "2026-12-02T04:59:00.156899+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "AwJE0ZqZr-Q",
-   "r": "us",
-   "o": "CBS News",
-   "t": "A look at Warren Buffett's legacy as he dies at age 96",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=AwJE0ZqZr-Q",
-   "img": "https://i.ytimg.com/vi/AwJE0ZqZr-Q/hqdefault.jpg",
-   "up": "2026-12-02",
-   "added": "2026-12-02T05:08:59.441662+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2603,7 +2524,7 @@
    "id": "xqaURKdzbu8",
    "r": "us",
    "o": "Fox News",
-   "t": "We can NOT lose this state again: DeSantis",
+   "t": "'DO NOT FLEE': DeSantis' URGENT message to Texas",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=xqaURKdzbu8",
@@ -2743,7 +2664,7 @@
    "id": "4RNvLn9eD1o",
    "r": "world",
    "o": "Sky News",
-   "t": "'There were no victims in the documentary': Former BBC news director criticises Channel 4",
+   "t": "Former BBC news director calls for release of 'buried' Huw Edwards report",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=4RNvLn9eD1o",
@@ -3260,7 +3181,7 @@
   ],
   "list": [
    {
-    "h": "Warren Buffett, legendary investor, dead at 96 Berkshire Hathaway announced Buffett's death in a statement on its website, saying he passed away peacefully and was remembered as a \"steady presence.\" U.S. News 9 hours 4 min read",
+    "h": "Warren Buffett, legendary investor, dead at 96 Berkshire Hathaway announced Buffett's death in a statement on its website, saying he passed away peacefully and was remembered as a \"steady presence.\" U.S. News 10 hours 4 min read",
     "u": "https://globalnews.ca/news/12174487/warren-buffett-death/",
     "o": [
      [
@@ -3433,12 +3354,12 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "In court",
-   "label": "Woman Facing Charges Following Labrador Health Centre…",
-   "u": "https://vocm.com/2026/12/01/318501/",
-   "title": "Woman Facing Charges Following Labrador Health Centre Disturbance",
-   "outlet": "VOCM",
-   "t": "Tue 1:10 p.m.",
+   "w": "Labour",
+   "label": "PAL pilots approve strike as option if contract talks stay…",
+   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/pal-pilots-approve-strike-as-option-if-contract-talks-stay-stalled-union-9.7443456?cmp=rss",
+   "title": "PAL pilots approve strike as option if contract talks stay stalled: union",
+   "outlet": "CBC News",
+   "t": "Tue 2:48 p.m.",
    "hot": false
   },
   {
@@ -3597,24 +3518,12 @@
    "t": "Wed 3:53 a.m.",
    "iso": "2026-12-02T08:53:13+00:00",
    "title": "Israel dismantles six West Bank settler outposts after wave of attacks, military says",
-   "summary": "",
+   "summary": "Settler outposts are communities consisting of a few individuals or families living in trailers or prefabricated homes without official Israeli government approval.",
    "outlet": "Euronews, Al Jazeera, The Japan Times (AFP), PBS NewsHour, CP24 (AP)",
    "n": 5,
    "url": "https://www.euronews.com/2026/12/02/israel-dismantles-six-west-bank-settler-outposts-after-wave-of-attacks-military-says",
-   "img": ""
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Wed 3:11 a.m.",
-   "iso": "2026-12-02T08:11:13+00:00",
-   "title": "Powerful Winter Storm Triggers Flooding and Evacuations Across Southern California",
-   "summary": "A powerful storm battered Southern California on Tuesday, December 1, triggering flash flooding, emergency evacuations, water rescues and widespread c...",
-   "outlet": "VOCM, CTV News + CP24 + CBC News (CP), BBC News, Toronto Star, The Hill",
-   "n": 5,
-   "url": "https://vocm.com/2026/12/02/powerful-winter-storm-triggers-flooding-and-evacuations-across-southern-california/",
-   "img": "live/img/ca-6c5d65ecf304.jpg",
-   "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/4023/files/2026/12/6648886-1200x675.jpg"
+   "img": "live/img/ca-81066bfe082b.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/01/66/90/1200x675_cmsv2_47524788-7357-5522-b1ac-eeac6042d000-10016690.jpg"
   },
   {
    "desk": "politics",
@@ -3684,6 +3593,19 @@
   {
    "desk": "us",
    "pic": "podium",
+   "t": "Tue 10:28 p.m.",
+   "iso": "2026-12-02T03:28:21.202000+00:00",
+   "title": "Huge storm causes flooding, mudslides in Southern California, leaving 1 person presumed dead",
+   "summary": "A monster storm swamped Southern California with torrential rains Tuesday, stranding drivers in submerged cars in the Los Angeles region as floodwaters and debris rushed onto roads and into a home, sweeping away one person who was missing and presumed dead.",
+   "outlet": "CBC News + Toronto Star + CTV News + CP24 (AP), BBC News, The Hill",
+   "n": 3,
+   "url": "https://www.cbc.ca/news/world/southern-california-storm-floods-9.7443616",
+   "img": "live/img/ca-eadb599d6ccf.jpg",
+   "img_src": "https://i.cbc.ca/ais/8d126d46-e79e-4579-a880-f276475d8d49,1796151215478/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5668%2C3188%29%3BResize%3D620"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
    "t": "Tue 8:33 p.m.",
    "iso": "2026-12-02T01:33:53+00:00",
    "title": "Tennessee agrees to move killer Christa Pike out of isolation after survived execution",
@@ -3695,17 +3617,17 @@
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2025/10/2adda0da-christa-pike-execution-date.jpg"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Tue 6:20 p.m.",
-   "iso": "2026-12-01T23:20:13+00:00",
-   "title": "Remembering cinema icon Michael Caine and his extraordinary career",
-   "summary": "Sir Michael Caine, an icon of British and American cinema, passed away on Tuesday at the age of 93. Jeffrey Brown looks back at his extraordinary life and legacy.",
-   "outlet": "PBS NewsHour, CBC News, The Hill",
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Tue 5:24 p.m.",
+   "iso": "2026-12-01T22:24:18+00:00",
+   "title": "New session begins at National Assembly after weeks of delays caused by oath to King legal debate",
+   "summary": "The new session at the National Assembly started on Tuesday after weeks of delays caused by the oath to the King legal debate. It’s the first session under the new Parti Québécois government. “We are all eager to play our part in promoting the ideas we have committed ourselves to in politics and to provide […]",
+   "outlet": "CityNews Montreal, The Hill, CTV News (CP)",
    "n": 3,
-   "url": "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career",
-   "img": "live/img/ca-d5aaedba647c.jpg",
-   "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/michaelcaineobit-1024x674.jpg"
+   "url": "https://montreal.citynews.ca/2026/12/01/new-session-national-assembly-oath-king-debate/",
+   "img": "live/img/ca-f7898d563ea6.jpg",
+   "img_src": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/PSPP-2-1-1-1024x554.png"
   },
   {
    "desk": "world",
@@ -3732,6 +3654,19 @@
    "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
    "img": "live/img/ca-a27188e0e6c5.jpg",
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577226.JPG?v=3.1"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 2:40 a.m.",
+   "iso": "2026-12-02T07:40:46+00:00",
+   "title": "At least 224 migrants dead as boat carrying 300 capsizes off Mauritania, officials say",
+   "summary": "More than 29,000 people, the majority from Senegal and the Gambia, have reached Spain’s Canary Islands this year alone, according to Spanish authorities. #EuropeNews",
+   "outlet": "Euronews + CP24 (AP), BBC News",
+   "n": 2,
+   "url": "https://www.euronews.com/2026/12/02/at-least-150-migrants-dead-as-boat-carrying-300-capsizes-off-mauritania-officials-say",
+   "img": "live/img/ca-b84eeee39cf4.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/01/62/97/1200x675_cmsv2_73eed13f-adc2-5d77-913d-e6699b754c12-10016297.jpg"
   },
   {
    "desk": "business",
@@ -3812,19 +3747,6 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/IAZF33ZWF5AZHC6WYEYE7X6DGA.jpeg?smart=true&auth=11ea52f59855a97eb7bbd4d5234e3557113cd9dbf209b926a983e113cd4d374f&width=1200&height=630"
   },
   {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Tue 2:48 p.m.",
-   "iso": "2026-12-01T19:48:40+00:00",
-   "title": "PAL pilots approve strike as option if contract talks stay stalled: union",
-   "summary": "According to their union, PAL Airlines pilots don't want to strike but will if they don't see progress at the bargaining table on their new contract.",
-   "outlet": "CBC News, VOCM",
-   "n": 2,
-   "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/pal-pilots-approve-strike-as-option-if-contract-talks-stay-stalled-union-9.7443456?cmp=rss",
-   "img": "live/img/ca-05974c0aab36.jpg",
-   "img_src": "https://i.cbc.ca/ais/f3f10c59-b8b7-450f-9548-95e6725038ae,1790105161289/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
-  },
-  {
    "desk": "politics",
    "pic": "parliament",
    "t": "Wed 4:02 a.m.",
@@ -3881,11 +3803,12 @@
    "t": "Tue 7:30 p.m.",
    "iso": "2026-12-02T00:30:00+00:00",
    "title": "Liberal MPs warned to vote for Building Canada Strong Act or get kicked out of caucus: sources",
-   "summary": "",
+   "summary": "In an email to the Star, party whip Mark Gerretsen’s spokesperson denied MPs were threatened to support the Building Canada Strong Act.",
    "outlet": "Toronto Star",
    "n": 1,
    "url": "https://www.thestar.com/politics/political-opinion/liberal-mps-warned-to-vote-for-building-canada-stronger-act-or-get-kicked-out-of-caucus/article_738c7ff0-d060-4f49-81b0-a5c902237a0d.html",
-   "img": ""
+   "img": "live/img/ca-8243f8247a68.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/39/139cec2f-0e9d-4b6f-97f9-027ff430be11/6b0f47cda4c8a.image.png?crop=1440%2C756%2C0%2C162&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -3914,19 +3837,6 @@
    "img_src": "https://yukon-news.com/wp-content/uploads/sites/7/2026/12/261005-YKN-Legislature.jpg?w=1024"
   },
   {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Tue 4:50 p.m.",
-   "iso": "2026-12-01T21:50:32+00:00",
-   "title": "‘Some data compromised’ in AI-enabled cyberattack on Canadian networks: Carney",
-   "summary": "Federal AI minister says safety is top priority, agencies aware of uptick in cyberattacks",
-   "outlet": "Yukon News",
-   "n": 1,
-   "url": "https://yukon-news.com/2026/12/01/some-data-compromised-in-ai-enabled-cyberattack-on-canadian-networks-carney/",
-   "img": "live/img/ca-fdd2cae6e91f.jpg",
-   "img_src": "https://yukon-news.com/wp-content/uploads/sites/7/2026/12/260929-BPD-LNG-Canada-Mark-Carney-6.jpg?w=1024"
-  },
-  {
    "desk": "business",
    "pic": "chart",
    "t": "Tue 4:26 p.m.",
@@ -3938,6 +3848,19 @@
    "url": "https://www.cp24.com/news/money/2026/12/01/sptsx-composite-up-in-late-morning-trading-us-stock-markets-also-higher/",
    "img": "live/img/ca-b4d9fa51ad83.jpg",
    "img_src": "https://www.cp24.com/resizer/v2/RVSEENNNUKVUI2Q63U7NT4UD74.jpg?smart=true&auth=ea79280054790f1fcd4c671b9c55a129e6b118a5f51c3be1f5c2cd7d76065393&width=1200&height=630"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Tue 4:24 p.m.",
+   "iso": "2026-12-01T21:24:03+00:00",
+   "title": "Nvidia and other AI stocks recover more of their losses as Wall Street’s winning streak hits 3 days",
+   "summary": "The recovery for tech and AI stocks rolled into another day Tuesday as they clawed back more of their brutal sell-off. The S&P 500 rose 0.8 per cent.",
+   "outlet": "CP24 + BNN Bloomberg",
+   "n": 1,
+   "url": "https://www.cp24.com/news/money/2026/12/01/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street/",
+   "img": "live/img/ca-28e393b5a5db.jpg",
+   "img_src": "https://www.cp24.com/resizer/v2/YXX56DP35ZCULI2OP4U7RDYR5I.jpg?smart=true&auth=2f974b96a16cbe1c6313a103676b89861d269fee124a10484ef10df98d12d2d4&width=1200&height=630"
   }
  ],
  "reads": [
@@ -4089,8 +4012,8 @@
    "h": [
     "Add Global News to Home Screen Close",
     "Stelco’s laid-off workers are back on the job, Joly says",
-    "Warren Buffett, legendary investor, dead at 96",
     "Canadian senator seeks to decriminalize some HIV non-disclosure cases",
+    "Warren Buffett, legendary investor, dead at 96",
     "China extends Canadians’ visa-free travel until late 2028",
     "Oscar-winning actor Michael Caine dies at 93"
    ],
@@ -4279,16 +4202,16 @@
    "h": [
     "US billionaire investor Warren Buffett dies aged 96",
     "Warren Buffett: Not your average billionaire",
-    "North Korea and China pledged closer ties in Kim's first state visit",
-    "California officials vote to strip John Wayne's name from airport",
-    "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-    "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack"
+    "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+    "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+    "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+    "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine"
    ],
    "u": [
     "https://www.bbc.com/news/live/cq62p4jm5nmrt",
     "",
-    "https://www.bbc.com/news/articles/c6j9myvpx1xvo",
-    "https://www.bbc.com/news/articles/cqe85ngn8g7mo",
+    "https://www.bbc.com/news/videos/ck8dvy601v6zo",
+    "https://www.bbc.com/news/articles/cr89487pl9xyo",
     "",
     ""
    ]
@@ -4323,7 +4246,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "43"
+    "watching": "42"
    },
    {
     "net": "LiveNOW from FOX",
@@ -4332,7 +4255,7 @@
     "url": "https://www.youtube.com/watch?v=kejM28TkVQU",
     "img": "https://i.ytimg.com/vi/kejM28TkVQU/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "324",
+    "watching": "328",
     "rolling": true
    },
    {
@@ -4342,7 +4265,7 @@
     "url": "https://www.youtube.com/watch?v=ehkMzl3h5eg",
     "img": "https://i.ytimg.com/vi/ehkMzl3h5eg/hqdefault.jpg",
     "story": "Tributes pour in after Sir Michael Caine dies aged 93",
-    "watching": "462",
+    "watching": "466",
     "reports": [
      {
       "outlet": "CBS News",
@@ -4503,10 +4426,6 @@
     "url": "https://www.youtube.com/watch?v=LENEVcqOZLw"
    },
    {
-    "net": "NBC News",
-    "url": "https://www.youtube.com/watch?v=HcrlHjeZl34"
-   },
-   {
     "net": "ABC News",
     "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8"
    },
@@ -4533,6 +4452,10 @@
    {
     "net": "LiveNOW from FOX",
     "url": "https://www.youtube.com/watch?v=C96oohpWBGw"
+   },
+   {
+    "net": "FRANCE 24 English",
+    "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg"
    }
   ]
  },
@@ -4552,7 +4475,7 @@
    "story": "Gaza storm live: Enclave facing worsening humanitarian situation",
    "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-   "updated": "2026-12-02T09:11:52+00:00",
+   "updated": "2026-12-02T09:20:27+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T071413Z_938194742_RC2HZOAHMNO5_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796196445.jpg?resize=1920%2C1440"
   }
@@ -4601,7 +4524,7 @@
    "pic": "globe",
    "h": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
    "lede": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
-   "newl": "Now carried by 9 independent newsrooms.",
+   "newl": "Now carried by 8 independent newsrooms.",
    "rows": [
     [
      "Al Jazeera",
@@ -4632,17 +4555,17 @@
      ]
     ],
     [
-     "VOCM",
-     "One of the best-known actors of all time has passed away. Sir Michael Caine, the Oscar-winning British actor f...",
+     "NBC News",
+     "The British-born star amassed more than 130 movie credits and won two Oscars, for “Hannah and Her Sisters” and “The Cider House Rules.”",
      [
-      5
+      7
      ]
     ],
     [
-     "Euronews",
-     "Sir Michael Caine, one of Britain's most beloved actors, has died aged 93.",
+     "CityNews Winnipeg",
+     "Legendary actor Michael has died at the age of 93, TMZ reports.",
      [
-      6
+      8
      ]
     ]
    ],
@@ -4666,11 +4589,6 @@
      "PBS NewsHour",
      "Remembering cinema icon Michael Caine and his extraordinary career",
      "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career"
-    ],
-    [
-     "VOCM",
-     "British Film Icon Michael Caine Dead at 93",
-     "https://vocm.com/2026/12/01/318538/"
     ],
     [
      "Euronews",
@@ -4882,8 +4800,8 @@
    "at": "2026-12-01T09:08:53.206936+00:00"
   },
   "4yU_RBjlbPY": {
-   "v": "blocked",
-   "at": "2026-12-02T03:17:16.663953+00:00"
+   "v": "unknown",
+   "at": "2026-12-02T09:20:40.328379+00:00"
   },
   "6CLDvqUhGQA": {
    "v": "unknown",
@@ -5539,8 +5457,7 @@
   }
  },
  "geo_blocked": [
-  "-NabWfv-VdA",
-  "4yU_RBjlbPY"
+  "-NabWfv-VdA"
  ],
  "noembed": [
   "A_p82aTTRbE",
