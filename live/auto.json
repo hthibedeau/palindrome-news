@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-02T10:04:52.417618+00:00",
- "checkedLabel": "Wed 5:04 a.m.",
+ "checked": "2026-12-02T10:14:52.773365+00:00",
+ "checkedLabel": "Wed 5:14 a.m.",
  "stories": [
   {
    "key": "top",
@@ -49,6 +49,15 @@
   }
  ],
  "wire": [
+  [
+   "Wed 5:06 a.m.",
+   "U.S.",
+   "Trump says U.S. doesn't need a deal with Iran to end the war",
+   "CBS News",
+   "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+   "2026-12-02T10:06:26+00:00",
+   1
+  ],
   [
    "Wed 5:00 a.m.",
    "World",
@@ -122,15 +131,6 @@
    1
   ],
   [
-   "Wed 4:58 a.m.",
-   "U.S.",
-   "Trump says U.S. doesn't need a deal with Iran to end the war",
-   "CBS News",
-   "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-   "2026-12-02T09:58:16+00:00",
-   1
-  ],
-  [
    "Wed 4:41 a.m.",
    "World",
    "What happens to Warren Buffett’s $160bn fortune after his death?",
@@ -155,7 +155,7 @@
    "BBC News",
    "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
    "2026-12-02T09:37:40+00:00",
-   1
+   2
   ],
   [
    "Wed 4:25 a.m.",
@@ -182,7 +182,7 @@
    "NBC News",
    "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
    "2026-12-02T09:20:57+00:00",
-   3
+   4
   ],
   [
    "Wed 4:18 a.m.",
@@ -317,7 +317,15 @@
    "score": 17,
    "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
    "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
-   "outlets": 26,
+   "outlets": 27,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 15,
+   "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
+   "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
+   "outlets": 13,
    "why": [],
    "theme": ""
   },
@@ -334,11 +342,13 @@
    "theme": ""
   },
   {
-   "score": 14,
-   "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
-   "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
-   "outlets": 12,
-   "why": [],
+   "score": 13,
+   "title": "The Quebec Supreme Court ruling was the tip of the intolerance iceberg",
+   "url": "https://www.ctvnews.ca/politics/article/tom-mulcair-the-quebec-supreme-court-ruling-was-the-tip-of-the-intolerance-iceberg/",
+   "outlets": 9,
+   "why": [
+    "National Newswatch #16"
+   ],
    "theme": ""
   },
   {
@@ -354,6 +364,14 @@
   },
   {
    "score": 12,
+   "title": "Man Tries to Hide After Police Respond to East End Theft",
+   "url": "https://vocm.com/2026/12/02/man-tries-to-hide-after-police-respond-to-east-end-theft/",
+   "outlets": 10,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 12,
    "title": "A triumphant Chuck Schumer dives into Iran funding brawl",
    "url": "https://www.politico.com/news/2026/12/02/chuck-schumer-iran-war-funding-01188178",
    "outlets": 10,
@@ -361,36 +379,18 @@
    "theme": ""
   },
   {
-   "score": 12,
-   "title": "Another soldier injured in CFB Wainwright fire released from hospital",
-   "url": "https://www.ckom.com/2026/12/01/another-soldier-injured-in-cfb-wainwright-fire-released-from-hospital/",
-   "outlets": 12,
+   "score": 11,
+   "title": "20,000 tents sheltering displaced Palestinians flooded in heavy rains across Gaza",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/20000-tents-sheltering-displaced-palestinians-flooded-heavy-rains-across",
+   "outlets": 9,
    "why": [],
    "theme": ""
   },
   {
    "score": 11,
-   "title": "China extends Canadians’ visa-free travel until late 2028",
-   "url": "https://globalnews.ca/news/12174404/canada-visa-free-travel-china-extended/",
+   "title": "Another soldier injured in CFB Wainwright fire released from hospital",
+   "url": "https://www.ckom.com/2026/12/01/another-soldier-injured-in-cfb-wainwright-fire-released-from-hospital/",
    "outlets": 11,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 10,
-   "title": "The Quebec Supreme Court ruling was the tip of the intolerance iceberg",
-   "url": "https://www.ctvnews.ca/politics/article/tom-mulcair-the-quebec-supreme-court-ruling-was-the-tip-of-the-intolerance-iceberg/",
-   "outlets": 8,
-   "why": [
-    "National Newswatch #16"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 10,
-   "title": "Oscar-winning actor Michael Caine dead at 93",
-   "url": "https://www.cbc.ca/player/play/video/9.7444350",
-   "outlets": 10,
    "why": [],
    "theme": ""
   }
@@ -606,8 +606,8 @@
    "region": "Ontario",
    "title": "Ontario auditor general has no plans right now to conduct OSAP audit",
    "summary": "Ontario's auditor general said she has no plans at the moment to conduct an audit into student financial aid usage at career colleges, in part because the government has hired outside auditors to conduct one.",
-   "outlet": "CBC News + CP24 (CP), Global News, CP24",
-   "n": 3,
+   "outlet": "CBC News + CP24 (CP), Global News",
+   "n": 2,
    "url": "https://www.cbc.ca/news/canada/toronto/ont-osap-9.7444267",
    "img": "live/img/ca-68d81191e7c1.jpg",
    "img_src": "https://i.cbc.ca/ais/3fc4197e-5d7c-4357-af05-00c80b97a49e,1796172052255/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620"
@@ -1013,7 +1013,7 @@
     ],
     "score": 17,
     "outlets": 8,
-    "carriers": 22,
+    "carriers": 23,
     "tag": "Breaking",
     "title": "Even as trading and markets moved faster, Warren Buffett made patience profitable and cool",
     "url": "https://www.thestar.com/news/world/united-states/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/article_4956c1b8-de38-50cc-996f-9930a91011fc.html",
@@ -1028,7 +1028,7 @@
      "title": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96",
      "iso": "2026-12-01T23:14:00+00:00"
     },
-    "newest": "2026-12-02T09:37:40+00:00",
+    "newest": "2026-12-02T09:38:19+00:00",
     "photo": {
      "src": "live/img/auto-482104fc-bf549f3efa.jpg",
      "orig": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/da/9daaef26-4cad-5b7d-b77d-b9f5a2c8fcc9/6aae0c4b84690.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
@@ -1051,12 +1051,20 @@
       "url": "https://www.thestar.com/news/world/united-states/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/article_4956c1b8-de38-50cc-996f-9930a91011fc.html"
      },
      {
-      "src": "live/img/auto-482104fc-c7e260b503.jpg",
-      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/481d/live/735a1ab0-ee08-11f1-99b6-a35a62fa4264.jpg",
+      "src": "live/img/auto-482104fc-6025f48221.jpg",
+      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9846/live/40ef9b60-ee38-11f1-99b6-a35a62fa4264.jpg",
       "caption": "Warren Buffett holds his hand over his heart, and wears a black pullover, during the singing of the national anthem at the start of a 5km race sponsored by Brooks Sports Inc., a Berkshire-owned company. — via BBC News",
       "alt": "Warren Buffett holds his hand over his heart, and wears a black pullover, during the singing of the national anthem at the start of a 5km race sponsored by Broo",
       "outlet": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "src": "live/img/auto-482104fc-5802e61877.jpg",
+      "orig": "https://images.euronews.com/articles/stories/10/01/64/76/1200x675_cmsv2_5baf9779-5847-5832-8902-59ff0f562b05-10016476.jpg",
+      "caption": "Warren Buffett beat the US stock market for decades: Five things to remember. — via Euronews",
+      "alt": "Warren Buffett beat the US stock market for decades: Five things to remember",
+      "outlet": "Euronews",
+      "url": "https://www.euronews.com/2026/12/02/warren-buffett-beat-the-us-stock-market-for-decades-5-things-to-remember"
      },
      {
       "src": "live/img/auto-482104fc-42a71e7f6f.jpg",
@@ -1065,18 +1073,18 @@
       "alt": "Japanese investors mourn Buffett, but see stock bets enduring",
       "outlet": "The Japan Times",
       "url": "https://www.japantimes.co.jp/business/2026/12/02/japan-investors-mourn-buffett/"
-     },
-     {
-      "src": "live/img/auto-482104fc-9755aaa500.jpg",
-      "orig": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/3c2412fb-3276-4921-b71e-13bd9e9e71ef/thumbnail/1200x630/14c0d9e52b1e7986194707edc7aa50c6/howard-buffett-h3-28-272096.png",
-      "caption": "From: Warren Buffett wasn't worried when Howard Buffett dropped out of college | 60 Minutes Archive. — via CBS News",
-      "alt": "Warren Buffett wasn't worried when Howard Buffett dropped out of college | 60 Minutes Archive",
-      "outlet": "CBS News",
-      "url": "https://www.cbsnews.com/video/warren-buffett-wasnt-worried-howard-buffett-dropped-out-of-college-60-minutes-archive/"
      }
     ],
     "independent": 8,
     "reports": [
+     {
+      "t": "Wed 4:38 a.m.",
+      "iso": "2026-12-02T09:38:19+00:00",
+      "outlet": "VOCM",
+      "title": "Billionaire Investor and Philanthropist Warren Buffett Dead at 96",
+      "url": "https://vocm.com/2026/12/02/billionaire-investor-and-philanthropist-warren-buffett-dead-at-96/",
+      "desc": "American investor and philanthropist Warren Buffett has passed away. He was 96. The former CEO of Berkshire Ha..."
+     },
      {
       "t": "Wed 4:37 a.m.",
       "iso": "2026-12-02T09:37:40+00:00",
@@ -1099,7 +1107,7 @@
       "outlet": "Euronews",
       "title": "Warren Buffett beat the US stock market for decades: Five things to remember",
       "url": "https://www.euronews.com/2026/12/02/warren-buffett-beat-the-us-stock-market-for-decades-5-things-to-remember",
-      "desc": ""
+      "desc": "Even as markets moved faster, Warren Buffett made patience both profitable and cool. The ‘Oracle of Omaha’, who died aged 96, drew crowds with his candour and offered advice that went well beyond investing."
      },
      {
       "t": "Wed 12:01 a.m.",
@@ -1139,7 +1147,7 @@
       "outlet": "CTV News",
       "title": "Warren Buffett, billionaire investor and philanthropist, dead at 96",
       "url": "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/",
-      "desc": "Berkshire Hathaway said on Tuesday legendary investor and former CEO Warren Buffett has passed away at the age of 96."
+      "desc": ""
      },
      {
       "t": "Tue 7:44 p.m.",
@@ -1180,17 +1188,108 @@
       "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
       "url": "https://vancouver.citynews.ca/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/",
       "desc": ""
-     },
-     {
-      "t": "Tue 6:24 p.m.",
-      "iso": "2026-12-01T23:24:53+00:00",
-      "outlet": "CityNews Ottawa",
-      "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
-      "url": "https://ottawa.citynews.ca/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/",
-      "desc": ""
      }
     ],
     "sources": [
+     {
+      "t": "Tue 6:24 p.m.",
+      "primary": false,
+      "outlet": "CityNews Winnipeg",
+      "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
+      "url": "https://winnipeg.citynews.ca/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/",
+      "desc": "Warren Buffett, the low-key billionaire behind Berkshire Hathaway died Tuesday, according to the company. He was 96.",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "CityNews Winnipeg",
+        "src": "The Associated Press",
+        "byline": "[] \"Josh Funk, The Associated Press\" Meredith Bond"
+       },
+       {
+        "outlet": "CityNews Vancouver",
+        "src": "The Associated Press",
+        "byline": "[] \"Josh Funk, The Associated Press\" Meredith Bond"
+       },
+       {
+        "outlet": "Global News",
+        "src": "Corus",
+        "byline": "{\"@type\":\"Person\",\"name\":\"Sean Previl\",} Name Sean Webb Hugh G. Rection Waingro Scavenger Scavenger Anonymous @Sean Webb"
+       },
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "ters\" \"Michele Brunoro\" \"Ian Holliday\" \"The Canadian Press\" \"Alesia Fieldberg\""
+       },
+       {
+        "outlet": "CP24",
+        "src": "Reuters",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"Reuters Staff\","
+       },
+       {
+        "outlet": "BNN Bloomberg",
+        "src": "Reuters",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"Reuters Staff\","
+       },
+       {
+        "outlet": "Toronto Sun",
+        "src": "The Canadian Press",
+        "byline": "ain of newspapers and the Toronto Star, Canadian Press and Metro News befo"
+       },
+       {
+        "outlet": "CBC News",
+        "src": "The Associated Press",
+        "byline": "\"photoURL\":\"\"},\"recentContent\":{}} \"The Associated Press\" \"The Associated Pr"
+       },
+       {
+        "outlet": "Toronto Star",
+        "src": "The Associated Press",
+        "byline": "\"Josh Funk And Stan Choe The Associated Press\" \"Josh Funk And Sta"
+       },
+       {
+        "outlet": "VOCM",
+        "src": "VOCM",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Sara Strickland\"}] \"Sara Strickland\" Sara Strickland "
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CityNews Vancouver",
+        "url": "https://vancouver.citynews.ca/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/"
+       },
+       {
+        "outlet": "Global News",
+        "url": "https://globalnews.ca/news/12174487/warren-buffett-death/"
+       },
+       {
+        "outlet": "CTV News",
+        "url": "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/"
+       },
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/money/2026/12/01/warren-buffett-dead-at-96-berkshire-hathaway-says/"
+       },
+       {
+        "outlet": "BNN Bloomberg",
+        "url": "https://www.bnnbloomberg.ca/business/2026/12/01/warren-buffett-dead-at-96-berkshire-hathaway-says/"
+       },
+       {
+        "outlet": "Toronto Sun",
+        "url": "https://torontosun.com/news/world/warren-buffett-dead-at-96"
+       },
+       {
+        "outlet": "CBC News",
+        "url": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093"
+       },
+       {
+        "outlet": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/article_4956c1b8-de38-50cc-996f-9930a91011fc.html"
+       },
+       {
+        "outlet": "VOCM",
+        "url": "https://vocm.com/2026/12/02/billionaire-investor-and-philanthropist-warren-buffett-dead-at-96/"
+       }
+      ]
+     },
      {
       "t": "Wed 4:37 a.m.",
       "primary": false,
@@ -1231,115 +1330,16 @@
       "outlet": "Euronews",
       "title": "Warren Buffett beat the US stock market for decades: Five things to remember",
       "url": "https://www.euronews.com/2026/12/02/warren-buffett-beat-the-us-stock-market-for-decades-5-things-to-remember",
-      "desc": "",
+      "desc": "Even as markets moved faster, Warren Buffett made patience both profitable and cool. The ‘Oracle of Omaha’, who died aged 96, drew crowds with his candour and offered advice that went well beyond investing.",
       "wire": "",
       "by": [
        {
         "outlet": "Euronews",
         "src": "Euronews",
-        "byline": ""
+        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Katanich\", \"givenName\": \"Doloresz\", \"name\": \"Doloresz Katanich\", , \"worksFor\": { \""
        }
       ],
       "copies": []
-     },
-     {
-      "t": "Tue 6:24 p.m.",
-      "primary": false,
-      "outlet": "CityNews Winnipeg",
-      "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
-      "url": "https://winnipeg.citynews.ca/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/",
-      "desc": "Warren Buffett, the low-key billionaire behind Berkshire Hathaway died Tuesday, according to the company. He was 96.",
-      "wire": "The Associated Press",
-      "by": [
-       {
-        "outlet": "CityNews Winnipeg",
-        "src": "The Associated Press",
-        "byline": "[] \"Josh Funk, The Associated Press\" Meredith Bond"
-       },
-       {
-        "outlet": "CityNews Vancouver",
-        "src": "The Associated Press",
-        "byline": "[] \"Josh Funk, The Associated Press\" Meredith Bond"
-       },
-       {
-        "outlet": "CityNews Ottawa",
-        "src": "The Associated Press",
-        "byline": "[] \"Josh Funk, The Associated Press\" Meredith Bond"
-       },
-       {
-        "outlet": "Global News",
-        "src": "Corus",
-        "byline": "{\"@type\":\"Person\",\"name\":\"Sean Previl\",} Name Sean Webb Hugh G. Rection Waingro Scavenger Scavenger Anonymous @Sean Webb"
-       },
-       {
-        "outlet": "CTV News",
-        "src": "The Canadian Press",
-        "byline": "ters\" \"Michele Brunoro\" \"Ian Holliday\" \"The Canadian Press\" \"Alesia Fieldberg\""
-       },
-       {
-        "outlet": "CP24",
-        "src": "Reuters",
-        "byline": "\"@type\": \"Person\",\n      \"name\": \"Reuters Staff\","
-       },
-       {
-        "outlet": "BNN Bloomberg",
-        "src": "Reuters",
-        "byline": "\"@type\": \"Person\",\n      \"name\": \"Reuters Staff\","
-       },
-       {
-        "outlet": "Toronto Sun",
-        "src": "The Canadian Press",
-        "byline": "ain of newspapers and the Toronto Star, Canadian Press and Metro News befo"
-       },
-       {
-        "outlet": "CBC News",
-        "src": "The Associated Press",
-        "byline": "\"photoURL\":\"\"},\"recentContent\":{}} \"The Associated Press\" \"The Associated Pr"
-       },
-       {
-        "outlet": "Toronto Star",
-        "src": "The Associated Press",
-        "byline": "\"Josh Funk And Stan Choe The Associated Press\" \"Josh Funk And Sta"
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CityNews Vancouver",
-        "url": "https://vancouver.citynews.ca/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/"
-       },
-       {
-        "outlet": "CityNews Ottawa",
-        "url": "https://ottawa.citynews.ca/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/"
-       },
-       {
-        "outlet": "Global News",
-        "url": "https://globalnews.ca/news/12174487/warren-buffett-death/"
-       },
-       {
-        "outlet": "CTV News",
-        "url": "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/"
-       },
-       {
-        "outlet": "CP24",
-        "url": "https://www.cp24.com/news/money/2026/12/01/warren-buffett-dead-at-96-berkshire-hathaway-says/"
-       },
-       {
-        "outlet": "BNN Bloomberg",
-        "url": "https://www.bnnbloomberg.ca/business/2026/12/01/warren-buffett-dead-at-96-berkshire-hathaway-says/"
-       },
-       {
-        "outlet": "Toronto Sun",
-        "url": "https://torontosun.com/news/world/warren-buffett-dead-at-96"
-       },
-       {
-        "outlet": "CBC News",
-        "url": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093"
-       },
-       {
-        "outlet": "Toronto Star",
-        "url": "https://www.thestar.com/news/world/united-states/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/article_4956c1b8-de38-50cc-996f-9930a91011fc.html"
-       }
-      ]
      },
      {
       "t": "Tue 11:23 p.m.",
@@ -1367,24 +1367,21 @@
     "incoherent": false,
     "popular": 12,
     "us_election": false,
-    "fronts": 12,
-    "fronts_ca": 7,
+    "fronts": 9,
+    "fronts_ca": 6,
     "fronts_who": [
      "CTV News",
      "Global News",
-     "Toronto Star",
      "National Post",
      "The Globe and Mail",
      "CP24",
      "BNN Bloomberg",
      "NBC News",
      "CBS News",
-     "ABC News",
-     "BBC News",
-     "NPR"
+     "BBC News"
     ],
     "judgment": "national",
-    "judgment_why": "National: leading 12 front pages (CTV News, Global News, Toronto Star, National Post, The Globe and Mail, CP24).",
+    "judgment_why": "National: leading 9 front pages (CTV News, Global News, National Post, The Globe and Mail, CP24, BNN Bloomberg).",
     "weight": 53
    }
   ],
@@ -1401,25 +1398,22 @@
     "canada": "none",
     "theme": "",
     "top": true,
-    "fronts": 12,
+    "fronts": 9,
     "fronts_who": [
      "CTV News",
      "Global News",
-     "Toronto Star",
      "National Post",
      "The Globe and Mail",
      "CP24",
      "BNN Bloomberg",
      "NBC News",
      "CBS News",
-     "ABC News",
-     "BBC News",
-     "NPR"
+     "BBC News"
     ],
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
-    "carriers": 22,
+    "carriers": 23,
     "judgment": "national",
-    "why_judged": "National: leading 12 front pages (CTV News, Global News, Toronto Star, National Post, The Globe and Mail, CP24)."
+    "why_judged": "National: leading 9 front pages (CTV News, Global News, National Post, The Globe and Mail, CP24, BNN Bloomberg)."
    },
    {
     "title": "Schumer is re-elected Democratic leader, defeating an insurgent challenge from Van Hollen",
@@ -1433,10 +1427,9 @@
     "canada": "tie",
     "theme": "",
     "top": false,
-    "fronts": 2,
+    "fronts": 1,
     "fronts_who": [
-     "CBS News",
-     "NPR"
+     "CBS News"
     ],
     "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
     "carriers": 7,
@@ -1465,9 +1458,30 @@
     "why_judged": "National: affects many people; carried across the country (national desks)."
    },
    {
+    "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
+    "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
+    "rank": 4,
+    "live": "",
+    "weight": 35.0,
+    "score": 15,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "NBC News"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 6,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
     "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
     "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
-    "rank": 4,
+    "rank": 5,
     "live": "",
     "weight": 26.0,
     "score": 10,
@@ -1476,12 +1490,11 @@
     "canada": "tie",
     "theme": "",
     "top": false,
-    "fronts": 4,
+    "fronts": 3,
     "fronts_who": [
      "CTV News",
      "Global News",
-     "BBC News",
-     "NPR"
+     "BBC News"
     ],
     "rule": "From abroad, tied to Canada",
     "carriers": 10,
@@ -1491,32 +1504,31 @@
    {
     "title": "U.S. House passes bill to compel the release of more Epstein records",
     "url": "https://www.cp24.com/news/world/2026/12/02/house-passes-bill-to-compel-the-release-of-more-epstein-records/",
-    "rank": 5,
+    "rank": 6,
     "live": "",
-    "weight": 29.0,
-    "score": 8,
-    "independent": 6,
+    "weight": 31.5,
+    "score": 9,
+    "independent": 7,
     "most_read": 0,
     "canada": "none",
     "theme": "",
     "top": false,
-    "fronts": 2,
+    "fronts": 1,
     "fronts_who": [
-     "ABC News",
-     "NPR"
+     "ABC News"
     ],
     "rule": "No Canadian tie",
-    "carriers": 8,
+    "carriers": 9,
     "judgment": "national",
     "why_judged": "National: affects some people; carried across the country (national desks)."
    },
    {
-    "title": "Justices conflicted over Alaska bush pilot losing his plane over a six-pack",
-    "url": "https://abcnews.com/Politics/alaska-pilot-asks-supreme-court-return-airplane-seized/story?id=138330796",
-    "rank": 6,
+    "title": "Palestinian Americans in West Bank describe violence and threats from Israeli settlers",
+    "url": "https://www.pbs.org/newshour/show/palestinian-americans-in-west-bank-describe-violence-and-threats-from-israeli-settlers",
+    "rank": 7,
     "live": "",
-    "weight": 12.0,
-    "score": 10,
+    "weight": 17.0,
+    "score": 11,
     "independent": 4,
     "most_read": 0,
     "canada": "none",
@@ -1530,13 +1542,13 @@
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
-    "title": "Palestinian Americans in West Bank describe violence and threats from Israeli settlers",
-    "url": "https://www.pbs.org/newshour/show/palestinian-americans-in-west-bank-describe-violence-and-threats-from-israeli-settlers",
-    "rank": 7,
+    "title": "Justices conflicted over Alaska bush pilot losing his plane over a six-pack",
+    "url": "https://abcnews.com/Politics/alaska-pilot-asks-supreme-court-return-airplane-seized/story?id=138330796",
+    "rank": 8,
     "live": "",
-    "weight": 8.5,
-    "score": 8,
-    "independent": 3,
+    "weight": 15.0,
+    "score": 13,
+    "independent": 4,
     "most_read": 0,
     "canada": "none",
     "theme": "",
@@ -1544,14 +1556,14 @@
     "fronts": 0,
     "fronts_who": [],
     "rule": "No Canadian tie",
-    "carriers": 3,
+    "carriers": 4,
     "judgment": "regional",
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
     "title": "At least 125,000 files stolen from Global Affairs Canada system in cyerbattack",
     "url": "https://www.cbc.ca/player/play/video/9.7444345",
-    "rank": 8,
+    "rank": 9,
     "live": "",
     "weight": 5.5,
     "score": 0,
@@ -1573,44 +1585,24 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
-    "score": 14,
-    "why": "not built: only 2 independent report(s) (5 sites)"
-   },
-   {
     "title": "Poilievre's Conservatives face an uphill battle in crucial Brantford byelection",
     "score": 12,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Another soldier injured in CFB Wainwright fire released from hospital",
+    "title": "Man Tries to Hide After Police Respond to East End Theft",
     "score": 12,
-    "why": "not built: only 1 independent report(s) (12 sites)"
-   },
-   {
-    "title": "China extends Canadians’ visa-free travel until late 2028",
-    "score": 11,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Canada loses fencing World Cup event over restrictions on Russian, Belarusian athletes",
-    "score": 9,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "In the news today: data breach fallout, Ukraine war fatigue, tree farms adapt",
-    "score": 8,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "At least 125,000 files stolen from Global Affairs Canada system in cyberattack",
-    "score": 7,
     "why": "not built: only 2 independent report(s) (3 sites)"
    },
    {
-    "title": "Russian missile strike on Kharkiv bus station kills 6, injures 13",
-    "score": 7,
-    "why": "not built: only 2 independent report(s) (4 sites)"
+    "title": "Another soldier injured in CFB Wainwright fire released from hospital",
+    "score": 11,
+    "why": "not built: only 1 independent report(s) (11 sites)"
+   },
+   {
+    "title": "China extends Canadians’ visa-free travel until late 2028",
+    "score": 10,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
@@ -1650,7 +1642,7 @@
      "alt": "Senate Minority Leader Chuck Schumer, D-N.Y., at the U.S. Capitol on Tuesday, Dec. 1, 2026, in Washington. (AP Photo/John McDonnell",
      "outlet": "CP24",
      "url": "https://www.cp24.com/news/world/2026/12/01/schumer-is-re-elected-us-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen/",
-     "since": "2026-12-02T10:08:13.491455+00:00"
+     "since": "2026-12-02T10:17:36.331447+00:00"
     },
     "photo_seen": [
      "https://www.cp24.com/resizer/v2/DLQXZQAMAAF4R46ZRZJXRZPZRA.jpg?smart=true&auth=8fd6551ce3511b385d144a42b491c0a712a1e6510090cbafce16724989673a81&width=1200&height=630"
@@ -1877,11 +1869,10 @@
     "incoherent": false,
     "popular": 0,
     "us_election": true,
-    "fronts": 2,
+    "fronts": 1,
     "fronts_ca": 0,
     "fronts_who": [
-     "CBS News",
-     "NPR"
+     "CBS News"
     ],
     "judgment": "national",
     "judgment_why": "National: affects many people; carried across the country (national desks).",
@@ -1954,7 +1945,7 @@
      "alt": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
      "outlet": "CBS News",
      "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
-     "since": "2026-12-02T10:08:17.315156+00:00"
+     "since": "2026-12-02T10:17:41.227241+00:00"
     },
     "photo_seen": [
      "https://assets2.cbsnewsstatic.com/hub/i/r/2024/02/07/8d729e0d-d459-4456-8f51-995a34168a88/thumbnail/1200x630/dc70baf714533b71b3601351324dc68d/gettyimages-171891404.jpg"
@@ -1967,6 +1958,14 @@
       "alt": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
       "outlet": "CBS News",
       "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/"
+     },
+     {
+      "src": "live/img/auto-8adea73d-149cdf9a71.jpg",
+      "orig": "https://images.euronews.com/articles/stories/10/01/61/57/1200x675_cmsv2_21c8b44c-763d-5c4d-8669-36c9adb23a61-10016157.jpg",
+      "caption": "Michael Caine, one of Britain's best loved actors, dies aged 93. — via Euronews",
+      "alt": "Michael Caine, one of Britain's best loved actors, dies aged 93",
+      "outlet": "Euronews",
+      "url": "https://www.euronews.com/2026/12/01/michael-caine-one-of-britains-best-loved-actors-dies-aged-93"
      },
      {
       "src": "live/img/auto-8adea73d-d5aaedba64.jpg",
@@ -2009,7 +2008,7 @@
       "outlet": "Euronews",
       "title": "Michael Caine, one of Britain's best loved actors, dies aged 93",
       "url": "https://www.euronews.com/2026/12/01/michael-caine-one-of-britains-best-loved-actors-dies-aged-93",
-      "desc": ""
+      "desc": "Sir Michael Caine, one of Britain's most beloved actors, has died aged 93."
      },
      {
       "t": "Tue 12:23 p.m.",
@@ -2118,13 +2117,13 @@
       "outlet": "Euronews",
       "title": "Michael Caine, one of Britain's best loved actors, dies aged 93",
       "url": "https://www.euronews.com/2026/12/01/michael-caine-one-of-britains-best-loved-actors-dies-aged-93",
-      "desc": "",
+      "desc": "Sir Michael Caine, one of Britain's most beloved actors, has died aged 93.",
       "wire": "",
       "by": [
        {
         "outlet": "Euronews",
         "src": "Euronews",
-        "byline": ""
+        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Salako\", \"givenName\": \"Tokunbo\", \"name\": \"Tokunbo Salako\", , \"worksFor\": { \"@id\": "
        }
       ],
       "copies": []
@@ -2221,13 +2220,12 @@
     "incoherent": false,
     "popular": 0,
     "us_election": false,
-    "fronts": 4,
+    "fronts": 3,
     "fronts_ca": 2,
     "fronts_who": [
      "CTV News",
      "Global News",
-     "BBC News",
-     "NPR"
+     "BBC News"
     ],
     "judgment": "national",
     "judgment_why": "National: affects some people; carried across the country (4 cities).",
@@ -2250,18 +2248,18 @@
       "up": ""
      },
      {
-      "net": "Global News",
-      "url": "https://www.youtube.com/watch?v=wX4K6TiRSeM",
-      "title": "Legendary actor Michael Caine dies at 93",
-      "img": "https://i.ytimg.com/vi/wX4K6TiRSeM/hqdefault.jpg",
+      "net": "CBC News",
+      "url": "https://www.youtube.com/watch?v=v_OM0ggLZPg",
+      "title": "Actor Michael Caine dies at 93",
+      "img": "https://i.ytimg.com/vi/v_OM0ggLZPg/hqdefault.jpg",
       "rec": false,
       "up": ""
      },
      {
-      "net": "CP24",
-      "url": "https://www.youtube.com/watch?v=RdKf-vSW1bs",
-      "title": "Sir Michael Caine dead at 93 | Actor had a 'towering' career, film critic says",
-      "img": "https://i.ytimg.com/vi/RdKf-vSW1bs/hqdefault.jpg",
+      "net": "Global News",
+      "url": "https://www.youtube.com/watch?v=wX4K6TiRSeM",
+      "title": "Legendary actor Michael Caine dies at 93",
+      "img": "https://i.ytimg.com/vi/wX4K6TiRSeM/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
@@ -2350,6 +2348,10 @@
    {
     "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
     "url": "https://abcnews.com/International/wireStory/china-north-korea-draw-closer-xi-kim-agree-138591813"
+   },
+   {
+    "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
+    "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322"
    },
    {
     "title": "Justices conflicted over Alaska bush pilot losing his plane over a six-pack",
@@ -2454,7 +2456,7 @@
    "id": "EKHyVzVF3o4",
    "r": "ca",
    "o": "Global News",
-   "t": "Trial begins for son accused of fatally shooting father in BC",
+   "t": "BC man pleads not guilty to first-degree murder in 2023 shooting of father",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=EKHyVzVF3o4",
@@ -2468,41 +2470,13 @@
    "id": "8CM3DDa52so",
    "r": "ca",
    "o": "Global News",
-   "t": "World Cup Fencing tournament relocated from Richmond over Russian athlete ban",
+   "t": "World Cup strips Canada of hosting fencing event over Russia entry ban",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=8CM3DDa52so",
    "img": "https://i.ytimg.com/vi/8CM3DDa52so/hqdefault.jpg",
    "up": "2026-12-01",
    "added": "2026-12-02T04:03:29.218291+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "jYP6PyIXPKE",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "Legendary investor Warren Buffett dead at 96 | CTV National News for Dec. 1, 2026",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=jYP6PyIXPKE",
-   "img": "https://i.ytimg.com/vi/jYP6PyIXPKE/hqdefault.jpg",
-   "up": "2026-12-02",
-   "added": "2026-12-02T04:43:29.179024+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "4Fa4gFfputw",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "What’s next for Berkshire Hathaway after the death of the ‘Oracle of Omaha?’",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=4Fa4gFfputw",
-   "img": "https://i.ytimg.com/vi/4Fa4gFfputw/hqdefault.jpg",
-   "up": "2026-12-02",
-   "added": "2026-12-02T04:43:29.179024+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2762,7 +2736,7 @@
    "id": "v9JVUiV68TQ",
    "r": "us",
    "o": "Associated Press",
-   "t": "Xi welcomes Kim Jong Un to Beijing for first state visit, vows closer ties",
+   "t": "Xi Jinping welcomes Kim Jong Un to Beijing for first state visit",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=v9JVUiV68TQ",
@@ -2958,7 +2932,7 @@
    "id": "zvZVETvEgIE",
    "r": "world",
    "o": "Sky News",
-   "t": "Warren Buffett beat the market for 60 years. His secret was surprisingly simple",
+   "t": "How did Warren Buffett become so successful | Analysis from Wilfred Frost",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=zvZVETvEgIE",
@@ -2969,16 +2943,16 @@
    "geo": "unknown"
   },
   {
-   "id": "89xKknQxY0E",
+   "id": "fidTkWNF7tk",
    "r": "world",
    "o": "Sky News",
-   "t": "Will Andy Burnham water down his plans?",
+   "t": "'Russia's Starlink' satellite system targeted by UK sanctions",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=89xKknQxY0E",
-   "img": "https://i.ytimg.com/vi/89xKknQxY0E/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=fidTkWNF7tk",
+   "img": "https://i.ytimg.com/vi/fidTkWNF7tk/hqdefault.jpg",
    "up": "2026-12-02",
-   "added": "2026-12-02T10:00:39.689501+00:00",
+   "added": "2026-12-02T10:14:52.773365+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -3018,11 +2992,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Lutnick to testify on Nvidia scandal after Senate GOP's subpoena threat",
-   "u": "https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/howard-lutnick-commerce-hearing.png",
-   "w": "Wed 2:53 a.m.",
-   "iso": "2026-12-02T07:53:09+00:00"
+   "h": "Red-state AGs plot new legal strategy to challenge Democratic Congress after Texas flips blue",
+   "u": "https://www.foxnews.com/politics/red-state-ags-plot-new-legal-strategy-challenge-democratic-congress-texas-flips-blue",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/jb-mccuskey-at-court.png",
+   "w": "Wed 5:00 a.m.",
+   "iso": "2026-12-02T10:00:29+00:00"
   },
   {
    "o": "NPR",
@@ -3235,6 +3209,13 @@
  ],
  "eds": [
   [
+   "Toronto Star",
+   "Opinion",
+   "The Trump administration wants a get-out-of-jail free card. Canada must make sure it's not available",
+   "https://www.thestar.com/opinion/contributors/the-trump-administration-wants-a-get-out-of-jail-free-card-canada-must-make-sure-it-s-not-available/article_2c18559f-6928-4534-b576-2e73b7583971.html",
+   "2026-12-02T10:00:00+00:00"
+  ],
+  [
    "Toronto Sun",
    "Editorial",
    "‘Free’ dental care another money pit",
@@ -3264,10 +3245,10 @@
   ],
   [
    "Fox News",
-   "Column · Wendell Vinson",
-   "What ‘God with us’ means when the world feels like it’s falling apart",
-   "https://www.foxnews.com/opinion/wendell-vinson-god-with-us-means-when-world-feels-like-its-falling-apart",
-   "2026-12-01T16:00:39+00:00"
+   "Column · Dan Alban",
+   "Congress is trying to make getting tax help harder and more expensive",
+   "https://www.foxnews.com/opinion/dan-alban-congress-trying-make-getting-tax-help-harder-expensive",
+   "2026-12-02T10:00:42+00:00"
   ],
   [
    "The Wall Street Journal (subscribers)",
@@ -3343,8 +3324,8 @@
   "lines": [
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "Even in the age of algorithms, short attention spans and TikTok teases, Warren Buffett continued to profit with his patient bargain-hunting approach while offering folksy advice, The Associated Press reports.",
-   "Chuck Schumer elected Senate majority leader, staving off challenge from Van Hollen, ABC News reports.",
    "Supreme Court seems divided over whether Alaska can seize pilot’s plane over alcohol violation, The Hill reports.",
+   "Chuck Schumer elected Senate majority leader, staving off challenge from Van Hollen, ABC News reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -3735,13 +3716,13 @@
    "city": "Washington",
    "tz": "America/New_York",
    "world": false,
-   "w": "Nvidia",
-   "label": "Lutnick to testify on Nvidia scandal after Senate GOP's…",
-   "u": "https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat",
-   "title": "Lutnick to testify on Nvidia scandal after Senate GOP's subpoena threat",
+   "w": "In court",
+   "label": "Supreme Court takes on make-or-break gun test",
+   "u": "https://www.foxnews.com/politics/supreme-court-takes-make-or-break-gun-test-pitting-common-use-against-unusually-dangerous-ar-15s",
+   "title": "Supreme Court takes on make-or-break gun test, pitting ‘common use’ against ‘unusually dangerous’ for AR-15s",
    "outlet": "Fox News",
-   "t": "Wed 2:53 a.m.",
-   "hot": false
+   "t": "Wed 5:00 a.m.",
+   "hot": true
   },
   {
    "city": "Seoul",
@@ -3756,6 +3737,18 @@
    "hot": true
   },
   {
+   "city": "Jerusalem",
+   "tz": "Asia/Jerusalem",
+   "world": true,
+   "w": "Drone strikes",
+   "label": "20,000 tents sheltering displaced Palestinians flooded in…",
+   "u": "https://www.middleeasteye.net/live-blog/live-blog-update/20000-tents-sheltering-displaced-palestinians-flooded-heavy-rains-across",
+   "title": "20,000 tents sheltering displaced Palestinians flooded in heavy rains across Gaza",
+   "outlet": "Middle East Eye",
+   "t": "Wed 4:51 a.m.",
+   "hot": true
+  },
+  {
    "city": "Kyiv",
    "tz": "Europe/Kyiv",
    "world": true,
@@ -3766,22 +3759,23 @@
    "outlet": "Narcity",
    "t": "Wed 4:19 a.m.",
    "hot": true
-  },
-  {
-   "city": "Jerusalem",
-   "tz": "Asia/Jerusalem",
-   "world": true,
-   "w": "Attacks",
-   "label": "Israel dismantles six West Bank settler outposts after…",
-   "u": "https://www.euronews.com/2026/12/02/israel-dismantles-six-west-bank-settler-outposts-after-wave-of-attacks-military-says",
-   "title": "Israel dismantles six West Bank settler outposts after wave of attacks, military says",
-   "outlet": "Euronews",
-   "t": "Wed 3:53 a.m.",
-   "hot": false
   }
  ],
  "bigweek": [],
  "desks": [
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Wed 5:00 a.m.",
+   "iso": "2026-12-02T10:00:24+00:00",
+   "title": "Supreme Court takes on make-or-break gun test, pitting ‘common use’ against ‘unusually dangerous’ for AR-15s",
+   "summary": "The Supreme Court hears a major Second Amendment fight over AR-15 bans in Cook County and Connecticut, testing the 2022 Bruen ruling's reach on common use.",
+   "outlet": "Fox News, CP24 + Toronto Star (AP), Vancouver Sun, PBS NewsHour, ABC News, The Hill, CBC News",
+   "n": 7,
+   "url": "https://www.foxnews.com/politics/supreme-court-takes-make-or-break-gun-test-pitting-common-use-against-unusually-dangerous-ar-15s",
+   "img": "live/img/ca-29b8970e4aba.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ar-15-gun-photo.jpg"
+  },
   {
    "desk": "politics",
    "pic": "parliament",
@@ -3801,8 +3795,8 @@
    "iso": "2026-12-02T09:41:06+00:00",
    "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
    "summary": "Warren Buffett has died at 96, leaving a fortune to be distributed by his three children to family foundations by 2034.",
-   "outlet": "Al Jazeera, BBC News, The Japan Times, Fox News, Toronto Star + ABC News (AP), CBS News",
-   "n": 6,
+   "outlet": "Al Jazeera, VOCM, BBC News, The Japan Times, Fox News, Toronto Star + ABC News, CBS News",
+   "n": 7,
    "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
    "img": "live/img/ca-9276d0c1e540.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0fca81c79df-1796196993_ef863b-1796200353.jpg?resize=1200%2C630&quality=80"
@@ -3814,37 +3808,37 @@
    "iso": "2026-12-02T07:25:56+00:00",
    "title": "US House of Representatives passes bill to compel the release of more Epstein records",
    "summary": "Epstein, a well-connected financier, killed himself in a Manhattan jail while awaiting trial in 2019 on charges he sexually abused and trafficked underage girls.",
-   "outlet": "Euronews, PBS NewsHour + CTV News + CP24 (AP), The Japan Times, Al Jazeera, ABC News, The Hill",
-   "n": 6,
+   "outlet": "Euronews, PBS NewsHour + CTV News + CP24 (AP), The Japan Times, Al Jazeera, ABC News, Middle East Eye, The Hill",
+   "n": 7,
    "url": "https://www.euronews.com/2026/12/02/us-house-of-representatives-passes-bill-to-compel-the-release-of-more-epstein-records",
    "img": "live/img/ca-1c90a0daf87a.jpg",
    "img_src": "https://images.euronews.com/articles/stories/10/01/65/67/1200x675_cmsv2_e62df07d-5e42-5738-adfb-29ade3c2f0a8-10016567.jpg"
   },
   {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Wed 12:10 a.m.",
-   "iso": "2026-12-02T05:10:32+00:00",
-   "title": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown",
-   "summary": "WASHINGTON (AP) — The Supreme Court is hearing a major gun case on Wednesday, considering whether laws called assault weapons bans violate the Second Amendment.",
-   "outlet": "Toronto Star + CP24 (AP), Vancouver Sun, PBS NewsHour, ABC News, The Hill, CBC News",
-   "n": 6,
-   "url": "https://www.thestar.com/news/world/united-states/supreme-court-weighs-assault-weapons-bans-in-a-major-second-amendment-showdown/article_a1965289-d847-590d-accb-974046ece5a1.html",
-   "img": "live/img/ca-ad7bcb8f3c23.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/01/2017314d-fd1f-5585-8e40-bc07b864c090/6b0fa95598522.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
    "desk": "world",
    "pic": "globe",
-   "t": "Wed 3:53 a.m.",
-   "iso": "2026-12-02T08:53:13+00:00",
-   "title": "Israel dismantles six West Bank settler outposts after wave of attacks, military says",
-   "summary": "Settler outposts are communities consisting of a few individuals or families living in trailers or prefabricated homes without official Israeli government approval.",
-   "outlet": "Euronews, Al Jazeera, The Japan Times (AFP), PBS NewsHour, CP24 (AP)",
+   "t": "Wed 4:51 a.m.",
+   "iso": "2026-12-02T09:51:54+00:00",
+   "title": "20,000 tents sheltering displaced Palestinians flooded in heavy rains across Gaza",
+   "summary": "",
+   "outlet": "Middle East Eye, Euronews, Al Jazeera, The Japan Times (AFP), CP24 + Toronto Star (AP), PBS NewsHour",
+   "n": 6,
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/20000-tents-sheltering-displaced-palestinians-flooded-heavy-rains-across",
+   "img": "live/img/ca-69d18cc25dee.jpg",
+   "img_src": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261201__D97M2TJ__v1__HighRes__UsTrumpAzerbaijan.jpg"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Wed 4:20 a.m.",
+   "iso": "2026-12-02T09:20:57+00:00",
+   "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
+   "summary": "In the Los Angeles region, crews used helicopters, boats and ladders to rescue people trapped by raging floods that left at least one person missing.",
+   "outlet": "NBC News + CTV News + CP24 + CBC News (CP), VOCM, BBC News, Toronto Star, The Hill",
    "n": 5,
-   "url": "https://www.euronews.com/2026/12/02/israel-dismantles-six-west-bank-settler-outposts-after-wave-of-attacks-military-says",
-   "img": "live/img/ca-81066bfe082b.jpg",
-   "img_src": "https://images.euronews.com/articles/stories/10/01/66/90/1200x675_cmsv2_47524788-7357-5522-b1ac-eeac6042d000-10016690.jpg"
+   "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
+   "img": "live/img/ca-ddf7cd5d7d86.jpg",
+   "img_src": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261201-california-storm-mn-1552-db7bd5.jpg"
   },
   {
    "desk": "world",
@@ -3860,17 +3854,17 @@
    "img_src": "https://images.euronews.com/articles/stories/10/01/67/72/1200x675_cmsv2_52cb83c4-2797-58a2-858b-6facb297fc62-10016772.jpg"
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Wed 4:20 a.m.",
-   "iso": "2026-12-02T09:20:57+00:00",
-   "title": "Massive storm in Southern California unleashes mudslides, widespread flooding",
-   "summary": "In the Los Angeles region, crews used helicopters, boats and ladders to rescue people trapped by raging floods that left at least one person missing.",
-   "outlet": "NBC News + CTV News + CP24 + CBC News (CP), BBC News, Toronto Star, The Hill",
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 3:00 a.m.",
+   "iso": "2026-12-02T08:00:00+00:00",
+   "title": "United Nations accuses Israel of committing war crimes in Lebanon",
+   "summary": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
+   "outlet": "CBS News, Middle East Eye, CP24, BBC News",
    "n": 4,
-   "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
-   "img": "live/img/ca-ddf7cd5d7d86.jpg",
-   "img_src": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261201-california-storm-mn-1552-db7bd5.jpg"
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+   "img": "live/img/ca-3abd77bf5b89.jpg",
+   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/9b9ece4b-337a-44f3-ad69-2d3b59a49291/thumbnail/1200x630/3828a09cdaf1bcbcbb357c3fe4c7591f/gettyimages-2305852710.jpg"
   },
   {
    "desk": "politics",
@@ -3886,30 +3880,30 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/OPJQYWSCYNCRRBQH2QHPXP5EAY.jpg?smart=true&auth=35ff25b8db46876dcf085f7cce6dd172f484c941cc6bebbe9a2893da75015179&width=1200&height=630"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Wed 4:50 a.m.",
-   "iso": "2026-12-02T09:50:29+00:00",
-   "title": "Russian missile strike on Kharkiv bus station kills 6, injures 13",
-   "summary": "Kharkiv Mayor Ihor Terekhov said that Russia struck the city's Osnovyanskyi District with a Banderol missile.",
-   "outlet": "Kyiv Independent, Toronto Star + The Canadian Press (via Winnipeg Free Press) + Times Colonist, The Hill",
+   "desk": "us",
+   "pic": "podium",
+   "t": "Wed 5:00 a.m.",
+   "iso": "2026-12-02T10:00:29+00:00",
+   "title": "Red-state AGs plot new legal strategy to challenge Democratic Congress after Texas flips blue",
+   "summary": "West Virginia AG McCuskey says Republican attorneys general will lead fights against the Biden EPA and PBMs as a Democratic Congress takes power.",
+   "outlet": "Fox News, PBS NewsHour (AP), The Hill",
    "n": 3,
-   "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/",
-   "img": "live/img/ca-5b010e93d26a.jpg",
-   "img_src": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-02_10-46-07_20261202-094632.jpg"
+   "url": "https://www.foxnews.com/politics/red-state-ags-plot-new-legal-strategy-challenge-democratic-congress-texas-flips-blue",
+   "img": "live/img/ca-2c255e336f1f.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/jb-mccuskey-at-court.png"
   },
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Wed 3:00 a.m.",
-   "iso": "2026-12-02T08:00:00+00:00",
-   "title": "United Nations accuses Israel of committing war crimes in Lebanon",
-   "summary": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
-   "outlet": "CBS News, CP24, BBC News",
+   "t": "Wed 4:55 a.m.",
+   "iso": "2026-12-02T09:55:19+00:00",
+   "title": "A Russian strike on Kharkiv bus station kills 6 and wounds 12",
+   "summary": "KYIV, Ukraine (AP) — At least six people were killed and 12 injured in a Russian strike on a bus station in the northeastern Ukrainian city of Kharkiv Wednesday morning, local authorities said.",
+   "outlet": "Times Colonist + Toronto Star + The Canadian Press (via Winnipeg Free Press), Kyiv Independent, The Hill",
    "n": 3,
-   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-   "img": "live/img/ca-3abd77bf5b89.jpg",
-   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/9b9ece4b-337a-44f3-ad69-2d3b59a49291/thumbnail/1200x630/3828a09cdaf1bcbcbb357c3fe4c7591f/gettyimages-2305852710.jpg"
+   "url": "https://www.timescolonist.com/world-news/a-russian-strike-on-kharkiv-bus-station-kills-6-and-wounds-12-13082746",
+   "img": "live/img/ca-c6e13df16ab3.jpg",
+   "img_src": "https://www.vmcdn.ca/f/files/shared/site_images/world_news_2017.jpg"
   },
   {
    "desk": "us",
@@ -3992,37 +3986,11 @@
   {
    "desk": "business",
    "pic": "chart",
-   "t": "Tue 11:44 p.m.",
-   "iso": "2026-12-02T04:44:15+00:00",
-   "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
-   "summary": "Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
-   "outlet": "Al Jazeera, ABC News",
-   "n": 2,
-   "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
-   "img": "live/img/ca-91ac8e88ec4c.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1882300413_RC2GYOA4LJOM_RTRMADP_3_IRAN-CRISIS-HORMUZ-1-1796186006.jpg?resize=1920%2C1440"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Tue 9:10 p.m.",
-   "iso": "2026-12-02T02:10:35+00:00",
-   "title": "Trump and Hegseth’s comments could help the Fort Hood shooter avoid execution",
-   "summary": "A ruling that paused former Army Maj. Nidal Hasan’s execution just days before he was set to die for the 2009 Fort Hood attack could set off a yearslong court battle that may turn on comments made by President Donald Trump and members of his administration, some legal experts said Tuesday.",
-   "outlet": "CTV News + Toronto Star + CP24 (AP), Fox News",
-   "n": 2,
-   "url": "https://www.ctvnews.ca/world/article/trump-and-hegseths-comments-could-help-the-fort-hood-shooter-avoid-execution/",
-   "img": "live/img/ca-a6bd8b872a34.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/M62QWHLU5NGTSF54KODKQEDN24.jpg?smart=true&auth=d3916e4e438fbd97a23b06639e57485c9a48accde67f1d826700b2272bbbc557&width=1200&height=630"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
    "t": "Tue 8:49 p.m.",
    "iso": "2026-12-02T01:49:35+00:00",
    "title": "Dental care eating up growing share of federal spending: budget watchdog",
    "summary": "Federal spending on dental programs has ballooned more than eight-fold in the past decade, hitting more than $6.1 billion in 2025-26, according to the parliamentary budget officer.",
-   "outlet": "CTV News + Toronto Star + CP24 + BNN Bloomberg, Telegraph-Journal",
+   "outlet": "CTV News + CP24 + BNN Bloomberg, Telegraph-Journal",
    "n": 2,
    "url": "https://www.ctvnews.ca/health/article/budget-watchdog-says-federal-government-lacks-adequate-checks-to-prevent-rising-dental-costs/",
    "img": "live/img/ca-9f1f1f0c8ed2.jpg",
@@ -4118,17 +4086,17 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/WBLKRFWWMA2BK3M5GHKJIVJ3CE.jpg?smart=true&auth=bf3c2cdb1539a128a71e811bebe27dcb3d2ecaa5b81aaee1128169ef5cabb6e1&width=1200&height=630"
   },
   {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Tue 7:30 p.m.",
-   "iso": "2026-12-02T00:30:00+00:00",
-   "title": "Liberal MPs warned to vote for Building Canada Strong Act or get kicked out of caucus: sources",
-   "summary": "In an email to the Star, party whip Mark Gerretsen’s spokesperson denied MPs were threatened to support the Building Canada Strong Act.",
-   "outlet": "Toronto Star",
+   "desk": "business",
+   "pic": "chart",
+   "t": "Wed 1:12 a.m.",
+   "iso": "2026-12-02T06:12:54+00:00",
+   "title": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch",
+   "summary": "Europe's stock market has trailed Wall Street since ChatGPT's launch, but shares in the companies building the chips, power, cables and data centres behind AI have soared.",
+   "outlet": "Euronews (AP)",
    "n": 1,
-   "url": "https://www.thestar.com/politics/political-opinion/liberal-mps-warned-to-vote-for-building-canada-stronger-act-or-get-kicked-out-of-caucus/article_738c7ff0-d060-4f49-81b0-a5c902237a0d.html",
-   "img": "live/img/ca-8243f8247a68.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/39/139cec2f-0e9d-4b6f-97f9-027ff430be11/6b0f47cda4c8a.image.png?crop=1440%2C756%2C0%2C162&resize=1200%2C630&order=crop%2Cresize"
+   "url": "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch",
+   "img": "live/img/ca-16132f9e16d6.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/01/62/65/1200x675_cmsv2_762f62be-d8c0-5ffa-9a84-922edbe6fb31-10016265.jpg"
   },
   {
    "desk": "business",
@@ -4142,6 +4110,19 @@
    "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/us-tariffs-hit-canadas-forestry-sector-as-wood-manufacturing-falls-under-5/",
    "img": "live/img/ca-c6c0f5868ae3.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/OOAJICVVBVCTPLSQDPCA3QSSQ4.png?smart=true&auth=92e7eaa343e09b6afc622c5971fc0a459e56c8c7b33259bfad817011fec0f8de&width=1200&height=630"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Tue 6:00 p.m.",
+   "iso": "2026-12-01T23:00:00+00:00",
+   "title": "Yukon Legislature wraps fall sitting with mix of contentious, welcomed bills",
+   "summary": "Ten bills passed into law, including contentious rental changes, welcomed firefighter cancer coverage and early capital spending",
+   "outlet": "Yukon News",
+   "n": 1,
+   "url": "https://yukon-news.com/2026/12/01/yukon-legislature-wraps-fall-sitting-with-mix-of-contentious-welcomed-bills/",
+   "img": "live/img/ca-67aa675920ba.jpg",
+   "img_src": "https://yukon-news.com/wp-content/uploads/sites/7/2026/12/261005-YKN-Legislature.jpg?w=1024"
   },
   {
    "desk": "business",
@@ -4338,19 +4319,19 @@
    "ca": true,
    "h": [
     "Toronto Star News - Breaking News Stories",
-    "It’s time for provinces to ‘do their part’ on home invasions, Carney government says",
+    "Auditor general finds insufficient rationale for Ford government’s Yonge subway route as costs more than double",
     "Althia Raj: Liberal MPs warned to vote for Building Canada Strong Act or get kicked out of caucus: sources",
-    "Ontario tourist who abducted Las Vegas flamingo avoids jail. ‘He didn’t want to hurt Peachy’",
-    "The inside story of a violent Toronto home invasion spree — and how these repeat criminals gave away their identities",
-    "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96"
+    "An Ontario migrant worker was illegally fired. The employer has been ordered to pay up",
+    "Expanding LNG exports could triple natural gas prices at home, new report warns",
+    "Gregor Chisholm: MLB owners locking out players over salary cap, but only after their pre-deadline spending spree"
    ],
    "u": [
     "",
-    "https://www.thestar.com/politics/federal/it-s-time-for-provinces-to-do-their-part-on-home-invasions-carney-government-says/article_6afab6c2-f932-4644-8199-96f70b5accbc.html",
+    "https://www.thestar.com/news/investigations/auditor-general-finds-insufficient-rationale-for-ford-government-s-yonge-subway-route-as-costs-more-than-double/article_28f80ae1-9a92-4d1e-bbde-94f138e6de0e.html",
     "https://www.thestar.com/politics/political-opinion/liberal-mps-warned-to-vote-for-building-canada-stronger-act-or-get-kicked-out-of-caucus/article_738c7ff0-d060-4f49-81b0-a5c902237a0d.html",
-    "https://www.thestar.com/news/canada/ontario-tourist-who-stole-las-vegas-flamingo-after-drinking-30-to-40-beers-gets-no-jail-time/article_1996ee27-d1e3-4b56-8c54-7670336c0bb6.html",
-    "https://www.thestar.com/news/investigations/the-inside-story-of-a-violent-toronto-home-invasion-spree-and-how-these-repeat-criminals-gave-away-their-identities/article_23c3d71d-8422-45c9-b98d-9f6672aaba4b.html",
-    "https://www.thestar.com/news/world/united-states/warren-buffett-berkshire-hathaway-s-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/article_e05a1438-d780-54e7-b747-96790f4d8920.html"
+    "https://www.thestar.com/news/ontario/an-ontario-migrant-worker-was-illegally-fired-the-employer-has-been-ordered-to-pay-up/article_c99d3f92-6ef2-4749-b331-6f4c1651eeac.html",
+    "https://www.thestar.com/business/expanding-lng-exports-could-triple-natural-gas-prices-at-home-new-report-warns/article_4141b179-4c0d-4c89-9c71-9b709419d76a.html",
+    "https://www.thestar.com/sports/blue-jays/mlb-owners-locking-out-players-over-salary-cap-but-only-after-their-pre-deadline-spending-spree/article_95e58c92-6248-40d8-8ce0-75c8ea569a3c.html"
    ]
   },
   {
@@ -4487,20 +4468,20 @@
    "o": "ABC News",
    "ca": false,
    "h": [
-    "House overwhelmingly passes 2nd Epstein files transparency bill",
+    "Transportation Secretary Duffy to testify on nationwide ground stop",
     "Good Morning America First Look",
+    "Families of kids killed in massacres implore Supreme Court to uphold gun bans",
     "Man charged with threatening to kill FBI agents, blow up mosque",
-    "China tested space weapon in October: Sources",
-    "Warren Buffett, legendary investor and philanthropist, dies at 96",
-    "MLB announces lockout amid dispute over salary cap"
+    "Maryland woman accused of faking cancer faces felony theft charges",
+    "House overwhelmingly passes 2nd Epstein files transparency bill"
    ],
    "u": [
-    "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138",
+    "https://abcnews.com/Politics/transportation-secretary-duffy-testify-ground-stop-50b-funding/story?id=138536973",
     "",
+    "https://abcnews.com/Politics/families-children-killed-gun-massacres-implore-supreme-court/story?id=138330899",
     "https://abcnews.com/US/new-york-man-charged-threatening-kill-fbi-agents/story?id=138579513",
-    "https://abcnews.com/International/china-tested-space-weapon-october-sources/story?id=138582735",
-    "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
-    "https://abcnews.com/GMA/Culture/mlb-lockout-salary-cap-dispute-halt-baseball/story?id=138561073"
+    "https://abcnews.com/US/maryland-woman-accused-faking-cancer-faces-felony-theft/story?id=138579508",
+    "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
    ]
   },
   {
@@ -4528,19 +4509,19 @@
    "ca": false,
    "h": [
     "NPR - Breaking News, Analysis, Music, Arts & Podcasts",
-    "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
-    "Senate Democrats pick Chuck Schumer to serve as majority leader",
-    "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
-    "Michael Caine has died at 93. The British star beguiled audiences for decades",
-    "Legendary investor Warren Buffett dies"
+    "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans",
+    "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+    "U.S. faces likely population loss for first time in nation's history",
+    "MLB locks out its players in salary cap fight that risks 2027 season",
+    "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security"
    ],
    "u": [
     "",
-    "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
-    "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
-    "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
-    "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
-    "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
+    "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+    "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
+    "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+    "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
+    "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
    ]
   }
  ],
@@ -4553,7 +4534,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "42"
+    "watching": "44"
    },
    {
     "net": "LiveNOW from FOX",
@@ -4562,7 +4543,7 @@
     "url": "https://www.youtube.com/watch?v=kejM28TkVQU",
     "img": "https://i.ytimg.com/vi/kejM28TkVQU/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "342",
+    "watching": "326",
     "rolling": true
    },
    {
@@ -4572,7 +4553,7 @@
     "url": "https://www.youtube.com/watch?v=A8Rw3MYAEGk",
     "img": "https://i.ytimg.com/vi/A8Rw3MYAEGk/hqdefault.jpg",
     "story": "NHS Grampian scandal",
-    "watching": "295"
+    "watching": "291"
    }
   ],
   "upcoming": [
@@ -4741,6 +4722,15 @@
    "img": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/bd27f94e-02f7-45e3-ac57-27346fd1ef84/thumbnail/1200x630/0f96f2179e190a94e057c9ca9012c5f9/growlers.jpg"
   },
   {
+   "net": "Middle East Eye",
+   "story": "20,000 tents sheltering displaced Palestinians flooded in heavy rains ",
+   "title": "20,000 tents sheltering displaced Palestinians flooded in heavy rains across Gaza",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/20000-tents-sheltering-displaced-palestinians-flooded-heavy-rains-across",
+   "updated": "2026-12-02T09:51:54+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261201__D97M2TJ__v1__HighRes__UsTrumpAzerbaijan.jpg"
+  },
+  {
    "net": "CBS News",
    "story": "United Nations accuses Israel of committing war crimes in Lebanon",
    "title": "United Nations accuses Israel of committing war crimes in Lebanon",
@@ -4754,9 +4744,27 @@
    "story": "Gaza storm live: Enclave facing worsening humanitarian situation",
    "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-   "updated": "2026-12-02T10:05:00+00:00",
+   "updated": "2026-12-02T10:16:02+00:00",
    "ended": false,
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T083936Z_1030000060_RC2IZOAVY3FN_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796200886.jpg?resize=1920%2C1440"
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AA-20261202-43239437-43239397-PALESTINIANS_STRUGGLE_TO_KEEP_WARM_IN_GAZA-1796205896.jpg?resize=1920%2C1440"
+  },
+  {
+   "net": "Middle East Eye",
+   "story": "Morning update",
+   "title": "Morning update",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-687",
+   "updated": "2026-12-02T07:38:49+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261201__D97M2TJ__v1__HighRes__UsTrumpAzerbaijan.jpg"
+  },
+  {
+   "net": "Middle East Eye",
+   "story": "IRGC Navy says two oil tankers ablaze after hitting naval mines in Hor",
+   "title": "IRGC Navy says two oil tankers ablaze after hitting naval mines in Hormuz Strait",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz",
+   "updated": "2026-12-02T07:24:30+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261201__D97M2TJ__v1__HighRes__UsTrumpAzerbaijan.jpg"
   }
  ],
  "related": {
@@ -4934,6 +4942,13 @@
      ]
     ],
     [
+     "Euronews",
+     "Sir Michael Caine, one of Britain's most beloved actors, has died aged 93.",
+     [
+      4
+     ]
+    ],
+    [
      "NBC News",
      "The British-born star amassed more than 130 movie credits and won two Oscars, for “Hannah and Her Sisters” and “The Cider House Rules.”",
      [
@@ -5014,7 +5029,7 @@
    "pic": "globe",
    "h": "U.S. House passes bill to compel the release of more Epstein records",
    "lede": "It’s the second time in just over a year that U.S. lawmakers maneuvered around House Speaker Mike Johnson and force a vote on the Epstein files.",
-   "newl": "Now carried by 6 independent newsrooms.",
+   "newl": "Now carried by 7 independent newsrooms.",
    "rows": [
     [
      "Euronews",
@@ -5055,7 +5070,7 @@
      "PBS NewsHour",
      "It's the second time in just over a year that lawmakers have been able to maneuver around Speaker Mike Johnson’s control of the House floor and force a vote on the release of the Epstein files.",
      [
-      7
+      8
      ]
     ]
    ],
@@ -5089,6 +5104,11 @@
      "ABC News",
      "House overwhelmingly passes 2nd Epstein files transparency bill",
      "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
+    ],
+    [
+     "Middle East Eye",
+     "US House overwhelmingly passes bill to release more Epstein files",
+     "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-overwhelmingly-passes-bill-release-more-epstein-files"
     ],
     [
      "PBS NewsHour",
@@ -5254,8 +5274,8 @@
    "at": "2026-12-01T09:08:53.206936+00:00"
   },
   "A_p82aTTRbE": {
-   "v": "unplayable",
-   "at": "2026-12-02T10:04:52.417618+00:00"
+   "v": "ok",
+   "at": "2026-12-02T10:14:52.773365+00:00"
   },
   "AjJr_wCVx70": {
    "v": "unknown",
@@ -5831,13 +5851,15 @@
   }
  },
  "geo_blocked": [
-  "-NabWfv-VdA",
-  "A_p82aTTRbE"
+  "-NabWfv-VdA"
  ],
  "noembed": [
+  "A_p82aTTRbE",
   "J3FV4iY8p5w",
   "L6qtnHZxwEw",
+  "NuEr0Q_AS6U",
   "ldElU-Q5Qyo",
+  "nfy6JJILPJI",
   "t_HBrWb84eY"
  ]
 }
