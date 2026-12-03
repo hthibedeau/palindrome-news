@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-03T09:16:42.389950+00:00",
- "checkedLabel": "Thu 4:16 a.m.",
+ "checked": "2026-12-03T09:26:42.856707+00:00",
+ "checkedLabel": "Thu 4:26 a.m.",
  "stories": [
   {
    "key": "top",
@@ -44,6 +44,15 @@
  ],
  "wire": [
   [
+   "Thu 4:16 a.m.",
+   "Latest",
+   "In the news today: cyber scams surge, Bill C-39 vote, food bills climb, Beatles math",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/canada/2026/12/03/in-the-news-today-cyber-scams-surge-bill-c-39-vote-food-bills-climb-beatles-math",
+   "2026-12-03T09:16:09+00:00",
+   4
+  ],
+  [
    "Thu 4:08 a.m.",
    "U.S.",
    "Trump says U.S. doesn't need a deal with Iran to end the war",
@@ -77,7 +86,7 @@
    "Toronto Star",
    "https://www.thestar.com/news/canada/carney-s-climate-plan-coming-in-video-address-today-is-more-of-a-framework-source/article_cb22b1b7-d677-54b0-8a15-07f8fc03bb4b.html",
    "2026-12-03T09:00:13+00:00",
-   3
+   4
   ],
   [
    "Thu 4:00 a.m.",
@@ -99,12 +108,12 @@
   ],
   [
    "Thu 4:00 a.m.",
-   "Latest",
+   "Politics",
    "Controversial Liberal economic bill aimed at speeding up major projects up for vote",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/canada/2026/12/03/controversial-liberal-economic-bill-aimed-at-speeding-up-major-projects-up-for-vote",
+   "Toronto Star",
+   "https://www.thestar.com/politics/federal/controversial-liberal-economic-bill-aimed-at-speeding-up-major-projects-up-for-vote/article_13845d27-d3d1-5514-94ea-7534563e2948.html",
    "2026-12-03T09:00:09+00:00",
-   3
+   4
   ],
   [
    "Thu 4:00 a.m.",
@@ -141,15 +150,6 @@
    "https://www.cbc.ca/news/politics/hack-arms-exports-canada-russia-ukraine-9.7445468?cmp=rss",
    "2026-12-03T09:00:00+00:00",
    1
-  ],
-  [
-   "Thu 3:57 a.m.",
-   "World",
-   "Iran's Supreme Court upholds death sentence for 22-year-old rapper Mehnam Navab Safavi",
-   "Euronews",
-   "https://www.euronews.com/2026/12/03/irans-supreme-court-upholds-death-sentence-for-22-year-old-rapper-mehnam-navab-safavi",
-   "2026-12-03T08:57:43+00:00",
-   2
   ],
   [
    "Thu 3:55 a.m.",
@@ -226,7 +226,7 @@
   [
    "Thu 3:09 a.m.",
    "World",
-   "Jailed Lebanese Sunni cleric may soon walk free",
+   "Jailed Lebanese Sunni scholar may soon walk free",
    "Al Jazeera",
    "https://www.aljazeera.com/news/2026/12/3/ahmed-al-assir-lebanons-most-notorious-prisoner-to-be-released?traffic_source=rss",
    "2026-12-03T08:09:44+00:00",
@@ -298,26 +298,16 @@
  ],
  "leads": [
   {
-   "score": 19,
+   "score": 20,
    "title": "A deal to soften Trump's tariffs could come soon, says Carney's diplomat in Washington",
    "url": "https://www.cbc.ca/news/politics/trump-tariff-deal-canada-progress-9.7445269",
    "outlets": 9,
    "why": [
-    "National Newswatch #4",
-    "National Newswatch #11",
-    "CBC News front #4"
+    "National Newswatch #3",
+    "National Newswatch #10",
+    "CBC News front #5"
    ],
    "theme": "Canada and the U.S."
-  },
-  {
-   "score": 18,
-   "title": "The Quebec Supreme Court ruling was the tip of the intolerance iceberg",
-   "url": "https://www.ctvnews.ca/politics/article/tom-mulcair-the-quebec-supreme-court-ruling-was-the-tip-of-the-intolerance-iceberg/",
-   "outlets": 14,
-   "why": [
-    "National Newswatch #17"
-   ],
-   "theme": ""
   },
   {
    "score": 17,
@@ -328,10 +318,20 @@
    "theme": ""
   },
   {
-   "score": 12,
+   "score": 15,
+   "title": "The Quebec Supreme Court ruling was the tip of the intolerance iceberg",
+   "url": "https://www.ctvnews.ca/politics/article/tom-mulcair-the-quebec-supreme-court-ruling-was-the-tip-of-the-intolerance-iceberg/",
+   "outlets": 11,
+   "why": [
+    "National Newswatch #16"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 11,
    "title": "ECHR rules Russia responsible for disappearance of 10 Ukrainian children from Crimea",
    "url": "https://www.euronews.com/2026/12/03/echr-rules-russia-responsible-for-disappearance-of-10-ukrainian-children-from-crimea",
-   "outlets": 10,
+   "outlets": 9,
    "why": [],
    "theme": ""
   },
@@ -342,7 +342,27 @@
    "outlets": 1,
    "why": [
     "National Newswatch #1",
-    "CBC News front #3"
+    "CBC News front #2"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 10,
+   "title": "Federal government to end funding for Own the Podium next year",
+   "url": "https://www.ctvnews.ca/sports/article/federal-government-to-end-funding-for-own-the-podium-next-year/",
+   "outlets": 8,
+   "why": [
+    "National Newswatch #20"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 9,
+   "title": "Liberals stand at 45% ballot support, followed by Conservatives at 30%, as Mark Carney leads preferred prime minister tracking as worry about inflation on the rise.",
+   "url": "https://niknanos.substack.com/p/liberals-stand-at-45-ballot-support",
+   "outlets": 6,
+   "why": [
+    "National Newswatch #4"
    ],
    "theme": ""
   },
@@ -367,24 +387,6 @@
    "title": "Rob Reiner's son Nick plans to sue psychiatrist in death of parents he is charged with killing",
    "url": "https://www.ctvnews.ca/world/article/rob-reiners-son-nick-plans-to-sue-psychiatrist-in-death-of-parents-he-is-charged-with-killing/",
    "outlets": 9,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 8,
-   "title": "Liberals stand at 45% ballot support, followed by Conservatives at 30%, as Mark Carney leads preferred prime minister tracking as worry about inflation on the rise.",
-   "url": "https://niknanos.substack.com/p/liberals-stand-at-45-ballot-support",
-   "outlets": 5,
-   "why": [
-    "National Newswatch #5"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 8,
-   "title": "Own the Podium funding to end in 2027 after 20 years, feds say",
-   "url": "https://globalnews.ca/news/12176310/own-the-podium-funding-ends-federal-government/",
-   "outlets": 8,
    "why": [],
    "theme": ""
   }
@@ -998,8 +1000,8 @@
     "key": "auto-b3b81b49",
     "words": [
      "lawmakers",
-     "jensen",
      "senate",
+     "jensen",
      "nvidia",
      "huang",
      "alice"
@@ -1377,9 +1379,9 @@
     "words": [
      "russian"
     ],
-    "score": 12,
+    "score": 11,
     "outlets": 4,
-    "carriers": 6,
+    "carriers": 5,
     "tag": "Breaking",
     "title": "A third straight day of Russian daylight strikes kills 4 in Kyiv",
     "url": "https://www.thestar.com/news/world/europe/a-third-straight-day-of-russian-daylight-strikes-kills-4-in-kyiv/article_8ba2a9ed-e598-5e73-98de-ab4aa72a3703.html",
@@ -1417,12 +1419,12 @@
       "url": "https://www.thestar.com/news/world/europe/a-third-straight-day-of-russian-daylight-strikes-kills-4-in-kyiv/article_8ba2a9ed-e598-5e73-98de-ab4aa72a3703.html"
      },
      {
-      "src": "live/img/auto-c2c1b5f9-a69b240f01.jpg",
-      "orig": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261202-EU-Russia-Vessel-vsb-1724-1f7fdb.jpg",
-      "caption": "From: EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet. — via NBC News",
-      "alt": "EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet",
-      "outlet": "NBC News",
-      "url": "https://www.nbcnews.com/world/europe/eu-naval-force-boards-vessel-indian-ocean-tightening-net-russian-shado-rcna612496"
+      "src": "live/img/auto-c2c1b5f9-fce3aadc50.jpg",
+      "orig": "https://images.euronews.com/articles/stories/10/01/81/96/1200x675_cmsv2_3c20bae1-179a-55fa-b792-6e8bba416d75-10018196.jpg",
+      "caption": "Europe mulls rolling out the unwelcome mat for Russian visitors. — via Euronews",
+      "alt": "Europe mulls rolling out the unwelcome mat for Russian visitors",
+      "outlet": "Euronews",
+      "url": "https://www.euronews.com/2026/12/03/europe-mulls-rolling-out-the-unwelcome-mat-for-russian-visitors"
      }
     ],
     "independent": 4,
@@ -1449,7 +1451,7 @@
       "outlet": "Euronews",
       "title": "Europe mulls rolling out the unwelcome mat for Russian visitors",
       "url": "https://www.euronews.com/2026/12/03/europe-mulls-rolling-out-the-unwelcome-mat-for-russian-visitors",
-      "desc": ""
+      "desc": "Good morning. Angela Skujins writing your Thursday newsletter. On today’s agenda: Europe weighs tightening the screws on Russian nationals, Marco Rubio signals a tougher NATO stance on missile incursions, and EU countries grapple with how far to take their Made in Europe ambitions. #EuropeToday"
      },
      {
       "t": "Wed 10:44 p.m.",
@@ -1466,31 +1468,18 @@
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
       "desc": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\"."
-     },
-     {
-      "t": "Wed 5:37 p.m.",
-      "iso": "2026-12-02T22:37:21+00:00",
-      "outlet": "NBC News",
-      "title": "EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet",
-      "url": "https://www.nbcnews.com/world/europe/eu-naval-force-boards-vessel-indian-ocean-tightening-net-russian-shado-rcna612496",
-      "desc": "The Soufia 1, an oil tanker, was carrying only ballast, and a Spanish frigate left it after the inspection and it was allowed to continue on its voyage, authorities said."
      }
     ],
     "sources": [
      {
-      "t": "Wed 5:37 p.m.",
+      "t": "Thu 3:55 a.m.",
       "primary": false,
-      "outlet": "NBC News",
-      "title": "EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet",
-      "url": "https://www.nbcnews.com/world/europe/eu-naval-force-boards-vessel-indian-ocean-tightening-net-russian-shado-rcna612496",
-      "desc": "The Soufia 1, an oil tanker, was carrying only ballast, and a Spanish frigate left it after the inspection and it was allowed to continue on its voyage, authorities said.",
+      "outlet": "Toronto Star",
+      "title": "A third straight day of Russian daylight strikes kills 4 in Kyiv",
+      "url": "https://www.thestar.com/news/world/europe/a-third-straight-day-of-russian-daylight-strikes-kills-4-in-kyiv/article_8ba2a9ed-e598-5e73-98de-ab4aa72a3703.html",
+      "desc": "KYIV, Ukraine (AP) — A third straight day of daytime Russian aerial attacks on Ukraine killed four people in Kyiv on Thursday, after strikes by Moscow’s forces the previous day",
       "wire": "The Associated Press",
       "by": [
-       {
-        "outlet": "NBC News",
-        "src": "The Associated Press",
-        "byline": "hema.org/\",\"@type\":\"Person\",\"name\":\"The Associated Press\",,\"jobTitle\":null,\""
-       },
        {
         "outlet": "Toronto Star",
         "src": "The Associated Press",
@@ -1504,10 +1493,6 @@
       ],
       "copies": [
        {
-        "outlet": "Toronto Star",
-        "url": "https://www.thestar.com/news/world/europe/a-third-straight-day-of-russian-daylight-strikes-kills-4-in-kyiv/article_8ba2a9ed-e598-5e73-98de-ab4aa72a3703.html"
-       },
-       {
         "outlet": "The Canadian Press (via Winnipeg Free Press)",
         "url": "https://www.winnipegfreepress.com/business/2026/12/03/a-third-straight-day-of-russian-daylight-strikes-kills-4-in-kyiv"
        }
@@ -1519,13 +1504,13 @@
       "outlet": "Euronews",
       "title": "Europe mulls rolling out the unwelcome mat for Russian visitors",
       "url": "https://www.euronews.com/2026/12/03/europe-mulls-rolling-out-the-unwelcome-mat-for-russian-visitors",
-      "desc": "",
+      "desc": "Good morning. Angela Skujins writing your Thursday newsletter. On today’s agenda: Europe weighs tightening the screws on Russian nationals, Marco Rubio signals a tougher NATO stance on missile incursions, and EU countries grapple with how far to take their Made in Europe ambitions. #EuropeToday",
       "wire": "",
       "by": [
        {
         "outlet": "Euronews",
         "src": "Euronews",
-        "byline": ""
+        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Skujins\", \"givenName\": \"Angela\", \"name\": \"Angela Skujins\", , \"worksFor\": { \"@id\": "
        }
       ],
       "copies": []
@@ -1580,7 +1565,360 @@
     ],
     "judgment": "national",
     "judgment_why": "National: affects many people; carried beyond one city.",
-    "weight": 33.0
+    "weight": 31.5
+   },
+   {
+    "key": "auto-ae1058a3",
+    "words": [
+     "amendment",
+     "supreme",
+     "second",
+     "hood",
+     "army",
+     "ar-"
+    ],
+    "score": 15,
+    "outlets": 8,
+    "carriers": 10,
+    "tag": "Breaking",
+    "title": "U.S. Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
+    "url": "https://www.cp24.com/news/world/2026/12/02/us-supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment/",
+    "outlet": "CP24",
+    "t": "Wed 7:30 p.m.",
+    "iso": "2026-12-03T00:30:16+00:00",
+    "summary": "The U.S. Supreme Court seemed split Wednesday on whether laws called assault weapons bans violate the Second Amendment as the justices weighed one of the country’s most contentious issues in firearms law.",
+    "first": {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/regulation/court-battles/6252445-supreme-court-assault-weapons-ban-challenge/",
+     "t": "Wed 1:19 p.m.",
+     "title": "Roberts, Barrett emerge as swing votes as Supreme Court wrestles over AR-15 bans",
+     "iso": "2026-12-02T18:19:58+00:00"
+    },
+    "newest": "2026-12-03T08:57:43+00:00",
+    "photo": {
+     "src": "live/img/auto-ae1058a3-59cf6a922a.jpg",
+     "orig": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/fe07aa79-58c6-4aed-84d5-85ccbd07eb41/thumbnail/1200x630/e9e733322e692161f7ef442278495ba4/cbsn-fusion-supreme-court-appears-split-on-ar-15-bans-thumbnail.jpg",
+     "caption": "From: Supreme Court appears split on AR-15 bans. — via CBS News",
+     "alt": "Supreme Court appears split on AR-15 bans",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/video/supreme-court-appears-split-on-ar-15-bans/",
+     "since": "2026-12-03T09:28:38.976775+00:00"
+    },
+    "photo_seen": [
+     "https://www.cp24.com/resizer/v2/QMOLUGQMVUB2F45G5BXHLNX6ZE.jpg?smart=true&auth=9a444d5ce18188bf63be7080fb0fd2d2b6667376aa9ca52d8931bf826fbe1396&width=1200&height=630"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-ae1058a3-59cf6a922a.jpg",
+      "orig": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/fe07aa79-58c6-4aed-84d5-85ccbd07eb41/thumbnail/1200x630/e9e733322e692161f7ef442278495ba4/cbsn-fusion-supreme-court-appears-split-on-ar-15-bans-thumbnail.jpg",
+      "caption": "From: Supreme Court appears split on AR-15 bans. — via CBS News",
+      "alt": "Supreme Court appears split on AR-15 bans",
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/video/supreme-court-appears-split-on-ar-15-bans/"
+     },
+     {
+      "src": "live/img/auto-ae1058a3-18c6e2d25b.jpg",
+      "orig": "https://www.cp24.com/resizer/v2/QMOLUGQMVUB2F45G5BXHLNX6ZE.jpg?smart=true&auth=9a444d5ce18188bf63be7080fb0fd2d2b6667376aa9ca52d8931bf826fbe1396&width=1200&height=630",
+      "caption": "Sheila Gutman, survivor of a mass shooting at the Highland Park Independence Day parade, sands in her home in Highland Park, Ill., Tuesday, Nov. 24, 2026. (AP Photo/Nam Y. Huh). — via CP24",
+      "alt": "Sheila Gutman, survivor of a mass shooting at the Highland Park Independence Day parade, sands in her home in Highland Park, Ill., Tuesday, Nov. 24, 2026. (AP P",
+      "outlet": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/02/us-supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment/"
+     }
+    ],
+    "independent": 8,
+    "reports": [
+     {
+      "t": "Thu 3:57 a.m.",
+      "iso": "2026-12-03T08:57:43+00:00",
+      "outlet": "Euronews",
+      "title": "Iran's Supreme Court upholds death sentence for 22-year-old rapper Mehnam Navab Safavi",
+      "url": "https://www.euronews.com/2026/12/03/irans-supreme-court-upholds-death-sentence-for-22-year-old-rapper-mehnam-navab-safavi",
+      "desc": "Mehnam Navab Safavi had previously been sentenced to death on the charge of \"enmity against God\"."
+     },
+     {
+      "t": "Wed 8:50 p.m.",
+      "iso": "2026-12-03T01:50:02+00:00",
+      "outlet": "CBS News",
+      "title": "Supreme Court appears split on AR-15 bans",
+      "url": "https://www.cbsnews.com/video/supreme-court-appears-split-on-ar-15-bans/",
+      "desc": "The Supreme Court appeared split on Wednesday as it weighed arguments on the constitutionality of bans against AR-15-style rifles. CBS News legal contributor Jessica Levinson explains."
+     },
+     {
+      "t": "Wed 7:30 p.m.",
+      "iso": "2026-12-03T00:30:16+00:00",
+      "outlet": "CTV News",
+      "title": "U.S. Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
+      "url": "https://www.ctvnews.ca/world/article/us-supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment/",
+      "desc": "The U.S. Supreme Court seemed split Wednesday on whether laws called assault weapons bans violate the Second Amendment as the justices weighed one of the country’s most contentious issues in firearms law."
+     },
+     {
+      "t": "Wed 7:30 p.m.",
+      "iso": "2026-12-03T00:30:16+00:00",
+      "outlet": "CP24",
+      "title": "U.S. Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
+      "url": "https://www.cp24.com/news/world/2026/12/02/us-supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment/",
+      "desc": ""
+     },
+     {
+      "t": "Wed 6:40 p.m.",
+      "iso": "2026-12-02T23:40:16+00:00",
+      "outlet": "PBS NewsHour",
+      "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+      "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
+      "desc": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style semiautomatic weapons. Over two hours of arguments, the justices appeared divided over the government's authority to restrict access to those firearms. Geoff Bennett discussed the case and arguments with News Hour…"
+     },
+     {
+      "t": "Wed 6:01 p.m.",
+      "iso": "2026-12-02T23:01:50+00:00",
+      "outlet": "BBC News",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "desc": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional."
+     },
+     {
+      "t": "Wed 5:44 p.m.",
+      "iso": "2026-12-02T22:44:22+00:00",
+      "outlet": "Toronto Star",
+      "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+      "url": "https://www.thestar.com/news/world/united-states/fort-hood-gunman-nidal-hasan-s-execution-by-firing-squad-can-proceed-us-appeals-court-rules/article_528fdef9-03e3-54df-8b44-9d3f45912048.html",
+      "desc": "The firing squad execution for former Army Maj. Nidal Hasan was rescheduled to Saturday at Fort Hood in Texas, the base where in 2009 he killed 13 people and wounded"
+     },
+     {
+      "t": "Wed 5:41 p.m.",
+      "iso": "2026-12-02T22:41:09+00:00",
+      "outlet": "NBC News",
+      "title": "Fort Hood gunman appeals to Supreme Court after Army delays execution to Saturday",
+      "url": "https://www.nbcnews.com/politics/national-security/federal-appeals-court-rules-firing-squad-execution-nidal-hasan-back-rcna610968",
+      "desc": "The military rescheduled the execution by firing squad of Nidal Hasan, a former Army major, after a federal appeals court ruled earlier Wednesday that it can proceed."
+     },
+     {
+      "t": "Wed 3:36 p.m.",
+      "iso": "2026-12-02T20:36:34+00:00",
+      "outlet": "ABC News",
+      "title": "Supreme Court appears likely to strike bans on AR-15 assault-style guns",
+      "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992",
+      "desc": ""
+     },
+     {
+      "t": "Wed 1:19 p.m.",
+      "iso": "2026-12-02T18:19:58+00:00",
+      "outlet": "The Hill",
+      "title": "Roberts, Barrett emerge as swing votes as Supreme Court wrestles over AR-15 bans",
+      "url": "https://thehill.com/regulation/court-battles/6252445-supreme-court-assault-weapons-ban-challenge/",
+      "desc": ""
+     }
+    ],
+    "sources": [
+     {
+      "t": "Thu 3:57 a.m.",
+      "primary": false,
+      "outlet": "Euronews",
+      "title": "Iran's Supreme Court upholds death sentence for 22-year-old rapper Mehnam Navab Safavi",
+      "url": "https://www.euronews.com/2026/12/03/irans-supreme-court-upholds-death-sentence-for-22-year-old-rapper-mehnam-navab-safavi",
+      "desc": "Mehnam Navab Safavi had previously been sentenced to death on the charge of \"enmity against God\".",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Euronews",
+        "src": "Euronews",
+        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Mirmohammadsadeghi\", \"givenName\": \"Farhad\", \"name\": \"Farhad Mirmohammadsadeghi\", ,"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 8:50 p.m.",
+      "primary": false,
+      "outlet": "CBS News",
+      "title": "Supreme Court appears split on AR-15 bans",
+      "url": "https://www.cbsnews.com/video/supreme-court-appears-split-on-ar-15-bans/",
+      "desc": "The Supreme Court appeared split on Wednesday as it weighed arguments on the constitutionality of bans against AR-15-style rifles. CBS News legal contributor Jessica Levinson explains.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CBS News",
+        "src": "CBS News",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 5:44 p.m.",
+      "primary": false,
+      "outlet": "Toronto Star",
+      "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+      "url": "https://www.thestar.com/news/world/united-states/fort-hood-gunman-nidal-hasan-s-execution-by-firing-squad-can-proceed-us-appeals-court-rules/article_528fdef9-03e3-54df-8b44-9d3f45912048.html",
+      "desc": "The firing squad execution for former Army Maj. Nidal Hasan was rescheduled to Saturday at Fort Hood in Texas, the base where in 2009 he killed 13 people and wounded",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "Toronto Star",
+        "src": "The Associated Press",
+        "byline": "lins, Anna Wilder And Hallie Golden The Associated Press\" \"Jeffrey Collins,"
+       },
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "Carter\" \"Kalin Mitchell\" \"Jeff Keele\" \"The Canadian Press\" \"Jacob Carr\" \"Fruz"
+       },
+       {
+        "outlet": "CP24",
+        "src": "The Associated Press",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CTV News",
+        "url": "https://www.ctvnews.ca/world/article/us-supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment/"
+       },
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/02/us-supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment/"
+       }
+      ]
+     },
+     {
+      "t": "Wed 6:40 p.m.",
+      "primary": false,
+      "outlet": "PBS NewsHour",
+      "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+      "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
+      "desc": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style semiautomatic weapons. Over two hours of arguments, the justices appeared divided over the government's authority to restrict access to those firearms. Geoff Bennett discussed the case and arguments with News Hour…",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "PBS NewsHour",
+        "src": "PBS NewsHour",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Geoff Bennett\"},{\"@type\":\"Person\",\"name\":\"Ali Schmitz\"}] By — Geoff Bennett Geoff Bennett By "
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 6:01 p.m.",
+      "primary": false,
+      "outlet": "BBC News",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "desc": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "BBC News",
+        "src": "BBC News",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Anthony Zurcher\"},{\"@type\":\"Person\",\"name\":\"Grace Eliza Goodwin\"}] https://www.facebook.com/b"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 5:41 p.m.",
+      "primary": false,
+      "outlet": "NBC News",
+      "title": "Fort Hood gunman appeals to Supreme Court after Army delays execution to Saturday",
+      "url": "https://www.nbcnews.com/politics/national-security/federal-appeals-court-rules-firing-squad-execution-nidal-hasan-back-rcna610968",
+      "desc": "The military rescheduled the execution by firing squad of Nidal Hasan, a former Army major, after a federal appeals court ruled earlier Wednesday that it can proceed.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "NBC News",
+        "src": "NBC News",
+        "byline": "own staff: Reporter"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 3:36 p.m.",
+      "primary": false,
+      "outlet": "ABC News",
+      "title": "Supreme Court appears likely to strike bans on AR-15 assault-style guns",
+      "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992",
+      "desc": "The court heard more than two hours of arguments on Wednesday.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "ABC News",
+        "src": "ABC News",
+        "byline": "[{\"name\":\"Devin Dwyer\",,\"@type\":\"Person\"}] \"Devin Dwyer\" [{\"name\":\"Devin Dwyer\",,\"@type\":\"Person\"}] \"ABC News\" \"Devin Dw"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 1:19 p.m.",
+      "primary": false,
+      "outlet": "The Hill",
+      "title": "Roberts, Barrett emerge as swing votes as Supreme Court wrestles over AR-15 bans",
+      "url": "https://thehill.com/regulation/court-battles/6252445-supreme-court-assault-weapons-ban-challenge/",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "The Hill",
+        "src": "The Hill",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "ca_angle": {
+     "specific": 2,
+     "official": 0
+    },
+    "canada": "tie",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 1,
+    "fronts_ca": 0,
+    "fronts_who": [
+     "ABC News"
+    ],
+    "judgment": "regional",
+    "judgment_why": "Regional: a single incident touching a few people; carried across the country (national desks).",
+    "weight": 34.0,
+    "videos": [
+     {
+      "net": "CBS News",
+      "url": "https://www.youtube.com/watch?v=-gakVHLGKrw",
+      "title": "Huang readies for public testimony, Supreme Court weighs AR-15 bans, more | The Takeout",
+      "img": "https://i.ytimg.com/vi/-gakVHLGKrw/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CBS News",
+      "url": "https://www.youtube.com/watch?v=GCxt6qLh-Lw",
+      "title": "Details on Supreme Court arguments over AR-15 bans",
+      "img": "https://i.ytimg.com/vi/GCxt6qLh-Lw/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CBS News",
+      "url": "https://www.youtube.com/watch?v=bgv9j8VmDII",
+      "title": "Supreme Court appears closely split over constitutionality of AR-15 bans",
+      "img": "https://i.ytimg.com/vi/bgv9j8VmDII/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "NBC News",
+      "url": "https://www.youtube.com/watch?v=4vOq6z2iYHw",
+      "title": "Supreme Court majority questions bans on AR-15 rifles",
+      "img": "https://i.ytimg.com/vi/4vOq6z2iYHw/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     }
+    ]
    }
   ],
   "considered": [
@@ -1612,8 +1950,8 @@
     "url": "https://www.thestar.com/news/world/europe/a-third-straight-day-of-russian-daylight-strikes-kills-4-in-kyiv/article_8ba2a9ed-e598-5e73-98de-ab4aa72a3703.html",
     "rank": 2,
     "live": "",
-    "weight": 33.0,
-    "score": 12,
+    "weight": 31.5,
+    "score": 11,
     "independent": 4,
     "most_read": 0,
     "canada": "none",
@@ -1624,30 +1962,27 @@
      "BBC News"
     ],
     "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 6,
+    "carriers": 5,
     "judgment": "national",
     "why_judged": "National: affects many people; carried beyond one city."
    },
    {
-    "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
-    "url": "https://www.timescolonist.com/world-news/fort-hood-gunman-asks-supreme-court-to-delay-his-execution-that-army-says-will-happen-saturday-13087032",
+    "title": "U.S. Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
+    "url": "https://www.cp24.com/news/world/2026/12/02/us-supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment/",
     "rank": 3,
     "live": "",
-    "weight": 30.0,
-    "score": 18,
-    "independent": 4,
+    "weight": 34.0,
+    "score": 15,
+    "independent": 8,
     "most_read": 0,
-    "canada": "none",
+    "canada": "tie",
     "theme": "",
-    "top": false,
-    "fronts": 4,
+    "top": true,
+    "fronts": 1,
     "fronts_who": [
-     "CTV News",
-     "NBC News",
-     "CBS News",
      "ABC News"
     ],
-    "rule": "No Canadian tie",
+    "rule": "From abroad, tied to Canada",
     "carriers": 10,
     "judgment": "regional",
     "why_judged": "Regional: a single incident touching a few people; carried across the country (national desks)."
@@ -1672,9 +2007,33 @@
     "why_judged": "National: affects many people; carried beyond one city."
    },
    {
+    "title": "Fort Hood shooter files emergency SCOTUS appeal, asking for stay of execution",
+    "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379",
+    "rank": 5,
+    "live": "",
+    "weight": 27.0,
+    "score": 8,
+    "independent": 4,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 4,
+    "fronts_who": [
+     "CTV News",
+     "NBC News",
+     "CBS News",
+     "ABC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 8,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
     "title": "Carney's climate plan coming in video address today is more of a framework: source",
     "url": "https://www.thestar.com/news/canada/carney-s-climate-plan-coming-in-video-address-today-is-more-of-a-framework-source/article_cb22b1b7-d677-54b0-8a15-07f8fc03bb4b.html",
-    "rank": 5,
+    "rank": 6,
     "live": "",
     "weight": 23.5,
     "score": 0,
@@ -1692,23 +2051,33 @@
    },
    {
     "title": "Poilievre set to give keynote address, meet with American lawmakers in Washington",
-    "score": 19,
+    "score": 20,
     "why": "not built: only 1 independent report(s) (5 sites)"
    },
    {
-    "title": "Canada’s U.S. ambassador ‘actually quite positive’ about state of the relationship amid ongoing trade war",
-    "score": 19,
-    "why": "not built: only 1 independent report(s) (2 sites)"
+    "title": "Goodale hopeful Canada-U.S. trade deal possible within a year",
+    "score": 20,
+    "why": "not built: only 2 independent report(s) (2 sites)"
    },
    {
-    "title": "Goodale hopeful Canada-U.S. trade deal possible within a year",
-    "score": 19,
-    "why": "not built: only 1 independent report(s) (1 sites)"
+    "title": "Canada’s U.S. ambassador ‘actually quite positive’ about state of the relationship amid ongoing trade war",
+    "score": 20,
+    "why": "not built: only 1 independent report(s) (2 sites)"
    },
    {
     "title": "Interim trade deal with U.S. could be announced at G20, but nothing finalized yet: sources",
     "score": 10,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Federal government to end funding for Own the Podium next year",
+    "score": 10,
+    "why": "not built: only 1 independent report(s) (8 sites)"
+   },
+   {
+    "title": "Liberals stand at 45% ballot support, followed by Conservatives at 30%, as Mark Carney leads preferred prime minister tracking as worry about inflation on the rise.",
+    "score": 9,
+    "why": "not built: only 1 independent report(s) (3 sites)"
    },
    {
     "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
@@ -1719,16 +2088,6 @@
     "title": "Rob Reiner's son Nick plans to sue psychiatrist in death of parents he is charged with killing",
     "score": 9,
     "why": "not built: only 1 independent report(s) (9 sites)"
-   },
-   {
-    "title": "Liberals stand at 45% ballot support, followed by Conservatives at 30%, as Mark Carney leads preferred prime minister tracking as worry about inflation on the rise.",
-    "score": 8,
-    "why": "not built: only 1 independent report(s) (3 sites)"
-   },
-   {
-    "title": "Own the Podium funding to end in 2027 after 20 years, feds say",
-    "score": 8,
-    "why": "not built: only 1 independent report(s) (8 sites)"
    },
    {
     "title": "The tide that never turned: Canada’s economic mood continues to hover near its annual average.",
@@ -1754,15 +2113,10 @@
     "title": "Arms export hack may have been aimed at mapping Canada's defence industry: experts",
     "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "More than 80,000 teens in Canada may be problem gamblers, new research reveals",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
-  "top_n": 2,
+  "top_n": 3,
   "more": [
    {
     "key": "scoop-afba8243",
@@ -1843,12 +2197,12 @@
   ],
   "passed_over": [
    {
-    "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
-    "url": "https://www.timescolonist.com/world-news/fort-hood-gunman-asks-supreme-court-to-delay-his-execution-that-army-says-will-happen-saturday-13087032"
-   },
-   {
     "title": "U.S. Senate passes bill allowing lawsuits for Epstein files. Now it goes to Trump’s desk",
     "url": "https://www.cp24.com/news/world/2026/12/02/us-senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-and-sends-it-to-trump/"
+   },
+   {
+    "title": "Fort Hood shooter files emergency SCOTUS appeal, asking for stay of execution",
+    "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379"
    }
   ]
  },
@@ -1932,7 +2286,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=0jQdAZ2KIpo",
    "img": "https://i.ytimg.com/vi/0jQdAZ2KIpo/hqdefault.jpg",
-   "up": "2026-12-03",
+   "up": "2026-12-02",
    "added": "2026-12-03T08:19:02.623203+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -1983,7 +2337,7 @@
    "id": "B3aUbtjAS5g",
    "r": "ca",
    "o": "CP24",
-   "t": "Never buy these secondhand items as holiday gifts",
+   "t": "What to buy and what to avoid when shopping secondhand for the holidays",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=B3aUbtjAS5g",
@@ -2129,20 +2483,6 @@
    "u": "https://www.youtube.com/watch?v=_Uoxc5Tj2Wc",
    "img": "https://i.ytimg.com/vi/_Uoxc5Tj2Wc/hqdefault.jpg",
    "up": "2026-12-03",
-   "added": "2026-12-03T08:19:02.623203+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "yfyQLl_Mw8E",
-   "r": "us",
-   "o": "ABC News",
-   "t": "ABC News Live Prime: December 2, 2026",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=yfyQLl_Mw8E",
-   "img": "https://i.ytimg.com/vi/yfyQLl_Mw8E/hqdefault.jpg",
-   "up": "2026-12-02",
    "added": "2026-12-03T08:19:02.623203+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -2330,6 +2670,20 @@
    "geo": "unknown"
   },
   {
+   "id": "l9SVvs_93R4",
+   "r": "us",
+   "o": "ABC News",
+   "t": "Man accused of killing All-American gymnast girlfriend stands trial",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=l9SVvs_93R4",
+   "img": "https://i.ytimg.com/vi/l9SVvs_93R4/hqdefault.jpg",
+   "up": "2026-12-03",
+   "added": "2026-12-03T09:26:42.856707+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "BHfwnei5AHg",
    "r": "world",
    "o": "BBC News",
@@ -2375,25 +2729,11 @@
    "id": "wTQLPhiVldk",
    "r": "world",
    "o": "Sky News",
-   "t": "Government launches £500,000 CCTV trial in nurseries after abuse cases",
+   "t": "Government to test CCTV in nurseries following child abuse review",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=wTQLPhiVldk",
    "img": "https://i.ytimg.com/vi/wTQLPhiVldk/hqdefault.jpg",
-   "up": "2026-12-03",
-   "added": "2026-12-03T08:19:02.623203+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "GGu5HQ9dMAw",
-   "r": "world",
-   "o": "Al Jazeera",
-   "t": "Israel coalition talks: Naftali Bennett rules out working with the Joint List",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=GGu5HQ9dMAw",
-   "img": "https://i.ytimg.com/vi/GGu5HQ9dMAw/hqdefault.jpg",
    "up": "2026-12-03",
    "added": "2026-12-03T08:19:02.623203+00:00",
    "pic": "globe",
@@ -2438,6 +2778,20 @@
    "img": "https://i.ytimg.com/vi/cnUgAQwCb8c/hqdefault.jpg",
    "up": "2026-12-03",
    "added": "2026-12-03T09:06:42.420813+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "bkTudjmLx08",
+   "r": "world",
+   "o": "Al Jazeera",
+   "t": "Breaking: Bennett's party splits as Eisenkot seeks to form Israel coalition",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=bkTudjmLx08",
+   "img": "https://i.ytimg.com/vi/bkTudjmLx08/hqdefault.jpg",
+   "up": "2026-12-03",
+   "added": "2026-12-03T09:26:42.856707+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -2694,13 +3048,6 @@
  ],
  "eds": [
   [
-   "Toronto Star",
-   "Opinion",
-   "Sports Correction for Dec. 2",
-   "https://www.thestar.com/opinion/corrections/sports-correction-for-dec-2/article_c016e1c7-ef97-4d82-85b6-7e314b95a0c1.html",
-   "2026-12-02T21:01:00+00:00"
-  ],
-  [
    "Toronto Sun",
    "Editorial",
    "Punishing the victim displays CBC bias",
@@ -2781,6 +3128,13 @@
     "url": "https://globalnews.ca/news/12175985/canada-us-relations-donald-trump-tariffs-mark-wiseman/"
    },
    {
+    "t": "Wed 4:00 p.m.",
+    "iso": "2026-12-02T21:00:00+00:00",
+    "outlet": "Toronto Star",
+    "title": "Canada’s top trade negotiator says G20 offers opening for interim U.S. trade deal",
+    "url": "https://www.thestar.com/politics/federal/canada-s-trade-negotiator-sees-opportunity-to-reignite-u-s-trade-talks-at-g20-meeting/article_831de9c8-e42c-4044-8a19-138d934d782a.html"
+   },
+   {
     "t": "Wed 3:53 p.m.",
     "iso": "2026-12-02T20:53:11+00:00",
     "outlet": "CP24",
@@ -2817,9 +3171,9 @@
   "lines": [
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "Conservative Leader Pierre Poilievre is in Washington today, marking his first trip to the United States capital since the bilateral relationship was upended by President Donald Trump’s tariffs, The Canadian Press reports.",
-   "The firing squad execution for former Army Maj, The Associated Press reports.",
    "Nvidia CEO Jensen Huang is planning to tell senators Thursday that the firm didn’t knowingly sell advanced AI chips to any companies that diverted them to China, while vowing to \"get to the bottom of\" the scandal, CBS News reports.",
-   "A third straight day of daytime Russian aerial attacks on Ukraine killed four people in Kyiv on Thursday, after strikes by Moscow’s forces the previous day, The Associated Press reports.",
+   "U.S. Supreme Court seems split on whether assault weapons bans violate the Second Amendment, The Canadian Press reports.",
+   "Russia launched glide bombs on Zaporizhzhia on Dec. 2, striking a residential building in an attack that killed four people and injured 14 others across the city, officials reported.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -3156,12 +3510,12 @@
    "city": "Ottawa",
    "tz": "America/Toronto",
    "world": false,
-   "w": "American",
-   "label": "Poilievre set to give keynote address",
-   "u": "https://www.thestar.com/news/canada/poilievre-set-to-give-keynote-address-meet-with-american-lawmakers-in-washington/article_cb38afab-19b9-5824-ab37-8f6fef35fbab.html",
-   "title": "Poilievre set to give keynote address, meet with American lawmakers in Washington",
-   "outlet": "Toronto Star",
-   "t": "Thu 2:30 a.m.",
+   "w": "The vote",
+   "label": "Liberal MPs privately lobby Carney government for…",
+   "u": "https://www.ctvnews.ca/politics/article/liberal-mps-privately-pushing-for-amendments-to-c-39-as-vote-looms/",
+   "title": "Liberal MPs privately lobby Carney government for amendments to C-39 before final vote",
+   "outlet": "CTV News",
+   "t": "Wed 10:23 p.m.",
    "hot": false
   },
   {
@@ -3283,25 +3637,11 @@
    "t": "Thu 4:05 a.m.",
    "iso": "2026-12-03T09:05:38+00:00",
    "title": "ECHR rules Russia responsible for disappearance of 10 Ukrainian children from Crimea",
-   "summary": "The European Court of Human Rights found that Russian authorities hid data on the children, arranged adoption after a change of citizenship, and moved at least four of them to Russia.",
-   "outlet": "Euronews + CBC News + Toronto Star + The Canadian Press (via Winnipeg Free Press), Euronews, Kyiv Independent, CTV News + CP24, BBC News",
+   "summary": "",
+   "outlet": "Euronews, CBC News + Toronto Star + The Canadian Press (via Winnipeg Free Press), Kyiv Independent, CTV News + CP24, BBC News",
    "n": 5,
    "url": "https://www.euronews.com/2026/12/03/echr-rules-russia-responsible-for-disappearance-of-10-ukrainian-children-from-crimea",
-   "img": "live/img/ca-a799cf747440.jpg",
-   "img_src": "https://images.euronews.com/articles/stories/10/01/67/70/1200x675_cmsv2_96034d5d-9f4c-59e3-9d69-c7feefb1ccde-10016770.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Thu 3:57 a.m.",
-   "iso": "2026-12-03T08:57:43+00:00",
-   "title": "Iran's Supreme Court upholds death sentence for 22-year-old rapper Mehnam Navab Safavi",
-   "summary": "Mehnam Navab Safavi had previously been sentenced to death on the charge of \"enmity against God\".",
-   "outlet": "Euronews, Global News + CTV News + CP24 + CBC News + 1 more (AP), CBS News, The Hill, PBS NewsHour",
-   "n": 5,
-   "url": "https://www.euronews.com/2026/12/03/irans-supreme-court-upholds-death-sentence-for-22-year-old-rapper-mehnam-navab-safavi",
-   "img": "live/img/ca-209fa3646023.jpg",
-   "img_src": "https://images.euronews.com/articles/stories/10/01/80/28/1200x675_cmsv2_b278bde0-396f-5b05-a0e1-3f94c56c4f86-10018028.jpg"
+   "img": ""
   },
   {
    "desk": "politics",
@@ -3310,7 +3650,7 @@
    "iso": "2026-12-03T07:30:09+00:00",
    "title": "Poilievre set to give keynote address, meet with American lawmakers in Washington",
    "summary": "WASHINGTON - Conservative Leader Pierre Poilievre is in Washington today, marking his first trip to the United States capital since the bilateral relationship was upended by President Donald Trump's tariffs",
-   "outlet": "Toronto Star + Times Colonist + Medicine Hat News + Lethbridge Herald + 1 more (CP), CKOM / PAnow, Global News, CP24 + BNN Bloomberg, Politico",
+   "outlet": "Toronto Star + Times Colonist + Medicine Hat News + Lethbridge Herald + 1 more (CP), CKOM / PAnow, Global News, Toronto Star, CP24 + BNN Bloomberg",
    "n": 5,
    "url": "https://www.thestar.com/news/canada/poilievre-set-to-give-keynote-address-meet-with-american-lawmakers-in-washington/article_cb38afab-19b9-5824-ab37-8f6fef35fbab.html",
    "img": "live/img/ca-48cdccaaf57d.jpg",
@@ -3380,17 +3720,56 @@
    "img": ""
   },
   {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Thu 3:18 a.m.",
+   "iso": "2026-12-03T08:18:39+00:00",
+   "title": "Nvidia’s Top Lawyer Questioned by Congress Over AI Chip Exports to China",
+   "summary": "Nvidia is facing further congressional scrutiny over its export control practices and concerns about advanced artificial intelligence chips reaching C...",
+   "outlet": "VOCM, CBS News, Toronto Star (CP)",
+   "n": 3,
+   "url": "https://vocm.com/2026/12/03/nvidias-top-lawyer-questioned-by-congress-over-ai-chip-exports-to-china/",
+   "img": "live/img/ca-6e0c1b858d0f.jpg",
+   "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/4023/files/2026/11/593911920-1200x675.jpg"
+  },
+  {
    "desk": "world",
    "pic": "globe",
    "t": "Thu 1:56 a.m.",
    "iso": "2026-12-03T06:56:00+00:00",
    "title": "Japan proposes reform of ICC’s Prosecutors’ Office",
    "summary": "Japan is the largest contributor to the ICC, accounting for about 15% of its budget, and said the proposal was not made at the request of the U.S.",
-   "outlet": "The Japan Times, The Hill, Toronto Star",
+   "outlet": "The Japan Times, The Hill, Toronto Star (AP)",
    "n": 3,
    "url": "https://www.japantimes.co.jp/news/2026/12/03/japan/crime-legal/japan-state-minister-nakasone-speech-icc/",
    "img": "live/img/ca-e1582f380e22.jpg",
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577372.jpg?v=3.1"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Thu 1:36 a.m.",
+   "iso": "2026-12-03T06:36:40+00:00",
+   "title": "Fort Hood shooter files emergency SCOTUS appeal, asking for stay of execution",
+   "summary": "The execution of Fort Hood mass shooter Nidal Hasan has been scheduled for Saturday, the acting secretary of the Army announced.",
+   "outlet": "ABC News, PBS NewsHour + Global News + CTV News + CP24 + 1 more (AP), The Hill",
+   "n": 3,
+   "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379",
+   "img": "live/img/ca-dbdb02600d68.jpg",
+   "img_src": "https://i.abcnewsfe.com/a/29651114-3d90-4380-bc60-0d9a6d4820b2/hasan-ap-er-261008_1791492476826_hpMain_16x9.jpg?w=1600"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Wed 10:23 p.m.",
+   "iso": "2026-12-03T03:23:16+00:00",
+   "title": "Liberal MPs privately lobby Carney government for amendments to C-39 before final vote",
+   "summary": "Carney has called the legislation, dubbed the Building Canada Strong Act, his government’s most consequential bill and 'the most important economic legislation that we have.'",
+   "outlet": "CTV News + CBC News + CP24 + BNN Bloomberg, Prime Minister of Canada, Toronto Star",
+   "n": 3,
+   "url": "https://www.ctvnews.ca/politics/article/liberal-mps-privately-pushing-for-amendments-to-c-39-as-vote-looms/",
+   "img": "live/img/ca-6a13970eaaed.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/GDQP5QX5JFFNTMXQYZ73VVFW64.jpg?smart=true&auth=d54e3c65a58e75bd96ed5251a24badd0c06a2ab4ea7cf716f63d8d0d6ce5571c&width=1200&height=630"
   },
   {
    "desk": "us",
@@ -3445,19 +3824,6 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/QRVQ3MQW4F5AMJQXRCCN5DEEZI.jpg?smart=true&auth=41a10d610aff10bc50bbf1b6fe98e4c7a8634e56f9b3601ac7b6e8476756e359&width=1200&height=630"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Wed 4:14 p.m.",
-   "iso": "2026-12-02T21:14:03+00:00",
-   "title": "L3Harris refuses to turn over logs from November ground stop issue, U.S. says",
-   "summary": "U.S. Transportation Secretary Sean Duffy said L3Harris Technologies refused to provide logs from a telecom outage that cancelled more than 18,000 flights.",
-   "outlet": "CP24 + BNN Bloomberg, The Hill, CP24 (AP)",
-   "n": 3,
-   "url": "https://www.cp24.com/news/world/2026/12/02/l3harris-refuses-to-turn-over-logs-from-november-ground-stop-issue-us-says/",
-   "img": "live/img/ca-d413d5610369.jpg",
-   "img_src": "https://www.cp24.com/resizer/v2/AN4F6IQGAE2YQX2UPCF2YV32UI.jpg?smart=true&auth=99beb172c7f63aebc14fc2c43b52d73a4d8d956bfbe5aeab10f0ebe9bc93bde1&width=1200&height=630"
-  },
-  {
    "desk": "us",
    "pic": "podium",
    "t": "Thu 4:08 a.m.",
@@ -3469,19 +3835,6 @@
    "url": "https://www.nbcnews.com/news/us-news/trump-ice-hiring-surge-came-steep-cuts-officer-training-watchdog-rcna612558",
    "img": "live/img/ca-9adfbcf66c3c.jpg",
    "img_src": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-10/261002-ice-officers-sjr-1212-025ceb.jpg"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Thu 3:18 a.m.",
-   "iso": "2026-12-03T08:18:39+00:00",
-   "title": "Nvidia’s Top Lawyer Questioned by Congress Over AI Chip Exports to China",
-   "summary": "Nvidia is facing further congressional scrutiny over its export control practices and concerns about advanced artificial intelligence chips reaching C...",
-   "outlet": "VOCM, CBS News",
-   "n": 2,
-   "url": "https://vocm.com/2026/12/03/nvidias-top-lawyer-questioned-by-congress-over-ai-chip-exports-to-china/",
-   "img": "live/img/ca-6e0c1b858d0f.jpg",
-   "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/4023/files/2026/11/593911920-1200x675.jpg"
   },
   {
    "desk": "us",
@@ -3508,19 +3861,6 @@
    "url": "https://www.thestar.com/news/world/united-states/about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-new-gallup-poll-finds/article_b5eae2a0-ac9b-59fc-87c4-b759797e1fda.html",
    "img": "live/img/ca-a78dbae0075a.jpg",
    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/04/804ffbd5-b229-57c0-be60-2d752bd5dcc6/6b10f886c4bff.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Wed 10:23 p.m.",
-   "iso": "2026-12-03T03:23:16+00:00",
-   "title": "Liberal MPs privately lobby Carney government for amendments to C-39 before final vote",
-   "summary": "Carney has called the legislation, dubbed the Building Canada Strong Act, his government’s most consequential bill and 'the most important economic legislation that we have.'",
-   "outlet": "CTV News + CBC News + CP24 + BNN Bloomberg, Prime Minister of Canada",
-   "n": 2,
-   "url": "https://www.ctvnews.ca/politics/article/liberal-mps-privately-pushing-for-amendments-to-c-39-as-vote-looms/",
-   "img": "live/img/ca-6a13970eaaed.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/GDQP5QX5JFFNTMXQYZ73VVFW64.jpg?smart=true&auth=d54e3c65a58e75bd96ed5251a24badd0c06a2ab4ea7cf716f63d8d0d6ce5571c&width=1200&height=630"
   },
   {
    "desk": "politics",
@@ -3590,14 +3930,14 @@
    "desk": "business",
    "pic": "chart",
    "t": "Thu 4:00 a.m.",
-   "iso": "2026-12-03T09:00:27+00:00",
+   "iso": "2026-12-03T09:00:09+00:00",
    "title": "Controversial Liberal economic bill aimed at speeding up major projects up for vote",
-   "summary": "Controversial major projects bill up for vote",
-   "outlet": "Narcity + The Canadian Press (via Winnipeg Free Press) + Medicine Hat News",
+   "summary": "OTTAWA - A controversial piece of legislation Prime Minister Mark Carney has called the most important economic bill on the government's agenda is up for a final vote in the",
+   "outlet": "Toronto Star + Times Colonist + The Canadian Press (via Winnipeg Free Press) + Medicine Hat News",
    "n": 1,
-   "url": "https://www.narcity.com/controversial-major-projects-bill-up-for-vote",
-   "img": "live/img/ca-420a098f03c1.jpg",
-   "img_src": "https://www.narcity.com/media-library/controversial-major-projects-bill-up-for-vote.jpg?id=68820790&width=1200&height=600&coordinates=0%2C148%2C0%2C149"
+   "url": "https://www.thestar.com/politics/federal/controversial-liberal-economic-bill-aimed-at-speeding-up-major-projects-up-for-vote/article_13845d27-d3d1-5514-94ea-7534563e2948.html",
+   "img": "live/img/ca-1693302a47e9.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/3f/e3fec0ba-9ee2-5abe-acc5-e5bc841a8a30/6b1130c147306.image.jpg?crop=1400%2C735%2C0%2C130&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -3612,13 +3952,26 @@
    "img": ""
   },
   {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 9:36 p.m.",
+   "iso": "2026-12-03T02:36:53+00:00",
+   "title": "'We are not doomed': CSE chief says there's no reason to panic over cyberattacks",
+   "summary": "The head of Canada’s Communications Security Establishment says cyberattacks and digital disruptions are becoming a regular part of life but there’s no reason to panic.",
+   "outlet": "CTV News + CityNews Vancouver + CityNews Ottawa + CityNews Halifax + 2 more (CP)",
+   "n": 1,
+   "url": "https://www.ctvnews.ca/sci-tech/article/we-are-not-doomed-cse-chief-says-theres-no-reason-to-panic-over-cyberattacks/",
+   "img": "live/img/ca-4543c9dc816f.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/5N2F6HEIN6TIHE3UPDJAFXD4OE.jpg?smart=true&auth=3febc622670431bef68ffe1e4d5ed5c363e6aaef31f011a76e07233ac822176d&width=1200&height=630"
+  },
+  {
    "desk": "business",
    "pic": "chart",
    "t": "Wed 4:42 p.m.",
    "iso": "2026-12-02T21:42:14+00:00",
    "title": "Province to designate first special economic zone on southwestern Ontario highway",
    "summary": "The provincial government has proposed to designate its first so-called special economic zone for a highway expansion in southwestern Ontario and plans to temporarily suspend a slew of laws in order to build it faster, the transportation minister said Wednesday.",
-   "outlet": "CP24 + CityNews Ottawa + CityNews",
+   "outlet": "CP24 + Toronto Star + CityNews Ottawa + CityNews (CP)",
    "n": 1,
    "url": "https://www.cp24.com/politics/queens-park/2026/12/02/province-to-designate-first-special-economic-zone-on-southwestern-ontario-highway/",
    "img": "live/img/ca-e14c91cd4add.jpg",
@@ -3779,26 +4132,6 @@
     "",
     "",
     ""
-   ]
-  },
-  {
-   "o": "Toronto Star",
-   "ca": true,
-   "h": [
-    "Toronto Star News - Breaking News Stories",
-    "Emails reveal CSIS scramble to issue statement after FBI chief condemned CBC’s 9/11 guidance",
-    "Mark Carney insists Liberals are united as vote on controversial Bill C-39 looms",
-    "Althia Raj: Liberal MPs warned to vote for Building Canada Strong Act or get kicked out of caucus: sources",
-    "Organizers of pro-Palestinian conference where 84 arrested decry police actions, assert support for Hamas, others",
-    "Auditor general finds insufficient rationale for Ford government’s Yonge subway route as costs more than double"
-   ],
-   "u": [
-    "",
-    "https://www.thestar.com/politics/federal/emails-show-csis-debated-silence-on-9-11-as-fbi-director-kash-patel-issued-warning-over-cbc-s-language/article_9a9723ea-dd68-46e4-852c-bd66dc48eccd.html",
-    "https://www.thestar.com/politics/federal/mark-carney-insists-liberals-are-united-as-vote-on-controversial-bill-c-39-looms/article_504bdd3c-a419-46df-9133-254271c8e0d5.html",
-    "https://www.thestar.com/politics/political-opinion/liberal-mps-warned-to-vote-for-building-canada-stronger-act-or-get-kicked-out-of-caucus/article_738c7ff0-d060-4f49-81b0-a5c902237a0d.html",
-    "https://www.thestar.com/news/gta/organizers-of-pro-palestinian-conference-where-84-arrested-decry-police-actions-assert-support-for-hamas-others/article_2a74c44c-9606-457e-a511-7e08ee543ef7.html",
-    "https://www.thestar.com/news/investigations/auditor-general-finds-insufficient-rationale-for-ford-government-s-yonge-subway-route-as-costs-more-than-double/article_28f80ae1-9a92-4d1e-bbde-94f138e6de0e.html"
    ]
   },
   {
@@ -4001,7 +4334,7 @@
     "url": "https://www.youtube.com/watch?v=ccOQM65HoqU",
     "img": "https://i.ytimg.com/vi/ccOQM65HoqU/hqdefault.jpg",
     "story": "World Meteorological Organization briefing on the El Niño",
-    "watching": "8",
+    "watching": "18",
     "also": [
      {
       "net": "DW News",
@@ -4016,7 +4349,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "33"
+    "watching": "29"
    },
    {
     "net": "LiveNOW from FOX",
@@ -4035,7 +4368,7 @@
     "url": "https://www.youtube.com/watch?v=W9iEXSEAeHo",
     "img": "https://i.ytimg.com/vi/W9iEXSEAeHo/hqdefault.jpg",
     "story": "Millions urged to get flu vaccine as hospital cases surge 80%",
-    "watching": "679"
+    "watching": "670"
    }
   ],
   "upcoming": [
@@ -4052,6 +4385,10 @@
      {
       "net": "PBS NewsHour",
       "url": "https://www.youtube.com/watch?v=WB6H2CXILKw"
+     },
+     {
+      "net": "CNN",
+      "url": "https://www.youtube.com/watch?v=s8jwYhmjGI4"
      },
      {
       "net": "Fox News",
@@ -4177,6 +4514,10 @@
     "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8"
    },
    {
+    "net": "CNN",
+    "url": "https://www.youtube.com/watch?v=yD2DZt0lq24"
+   },
+   {
     "net": "Bloomberg",
     "url": "https://www.youtube.com/watch?v=QB5BNdBFujE"
    },
@@ -4195,10 +4536,6 @@
    {
     "net": "LiveNOW from FOX",
     "url": "https://www.youtube.com/watch?v=C96oohpWBGw"
-   },
-   {
-    "net": "FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg"
    }
   ]
  },
@@ -4238,6 +4575,44 @@
     }
    ],
    "views": []
+  },
+  "auto-ae1058a3": {
+   "ties": [
+    "hood",
+    "army"
+   ],
+   "stories": [
+    {
+     "t": "Thu 1:36 a.m.",
+     "iso": "2026-12-03T06:36:40+00:00",
+     "outlet": "ABC News",
+     "title": "Fort Hood shooter files emergency SCOTUS appeal, asking for stay of execution",
+     "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379",
+     "tie": "Hood"
+    },
+    {
+     "t": "Thu 12:13 a.m.",
+     "iso": "2026-12-03T05:13:52+00:00",
+     "outlet": "CBS News",
+     "title": "Fort Hood shooter to be executed Saturday, Army says",
+     "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
+     "tie": "Hood"
+    }
+   ],
+   "views": [
+    {
+     "outlet": "Fox News",
+     "kind": "Opinion",
+     "title": "Supreme Court must protect America’s most popular rifle from the gun-grab machine",
+     "url": "https://www.foxnews.com/opinion/supreme-court-must-protect-americas-most-popular-rifle-gun-grab-machine"
+    },
+    {
+     "outlet": "Washington Examiner",
+     "kind": "Opinion",
+     "title": "Democrats want to turn the Supreme Court into a Democratic Party organ",
+     "url": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4820486/democrats-supreme-court-packing-assault-weapons-bans/"
+    }
+   ]
   }
  },
  "canangle": {},
