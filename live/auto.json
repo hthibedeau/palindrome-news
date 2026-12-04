@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-04T06:36:45.584213+00:00",
- "checkedLabel": "Fri 1:36 a.m.",
+ "checked": "2026-12-04T06:46:45.297219+00:00",
+ "checkedLabel": "Fri 1:46 a.m.",
  "stories": [
   {
    "key": "top",
@@ -85,6 +85,24 @@
   }
  ],
  "wire": [
+  [
+   "Fri 1:43 a.m.",
+   "Latest",
+   "Judge extends block on arch, siding with veterans and Kennedy family",
+   "CBS News",
+   "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+   "2026-12-04T06:43:17+00:00",
+   1
+  ],
+  [
+   "Fri 1:36 a.m.",
+   "U.S.",
+   "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/united-states/second-federal-judge-blocks-trump-s-proposed-arch-adding-another-barrier-to-the-contentious-project/article_df72f10a-002e-514a-80cf-6af426feb300.html",
+   "2026-12-04T06:36:30+00:00",
+   2
+  ],
   [
    "Fri 1:14 a.m.",
    "World",
@@ -195,21 +213,12 @@
   ],
   [
    "Fri 12:04 a.m.",
-   "World",
-   "AP News in Brief at 12:04 a.m. EST",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/world/2026/12/04/ap-news-in-brief-at-1204-a-m-est-520",
-   "2026-12-04T05:04:29+00:00",
-   1
-  ],
-  [
-   "Fri 12:04 a.m.",
    "U.S.",
    "Ex-Trump adviser John Bolton to be sentenced for sending classified material to relatives",
    "Toronto Star",
    "https://www.thestar.com/news/world/united-states/ex-trump-adviser-john-bolton-to-be-sentenced-for-sending-classified-material-to-relatives/article_a7fddbaf-232b-52b1-8b86-1e31c7c6bbd4.html",
    "2026-12-04T05:04:25+00:00",
-   2
+   1
   ],
   [
    "Fri 12:03 a.m.",
@@ -300,15 +309,6 @@
    "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
    "2026-12-04T03:50:26+00:00",
    1
-  ],
-  [
-   "Thu 10:39 p.m.",
-   "World",
-   "US 'concerned' by reported plans to fund BBC with streaming service fee",
-   "BBC News",
-   "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-   "2026-12-04T03:39:36+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -352,8 +352,8 @@
   },
   {
    "score": 17,
-   "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-   "url": "https://www.thestar.com/news/world/united-states/trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruising-nvidia-headlines/article_b5a831b6-3e35-5eef-ae9d-18b9ea55c48a.html",
+   "title": "Judge extends block on arch, siding with veterans and Kennedy family",
+   "url": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
    "outlets": 17,
    "why": [],
    "theme": ""
@@ -1055,9 +1055,9 @@
     "words": [
      "republicans",
      "capitol",
-     "senate",
-     "jensen",
      "nvidia",
+     "jensen",
+     "senate",
      "huang"
     ],
     "score": 17,
@@ -1458,18 +1458,19 @@
     "incoherent": false,
     "popular": 0,
     "us_election": false,
-    "fronts": 6,
+    "fronts": 7,
     "fronts_ca": 3,
     "fronts_who": [
      "CTV News",
      "The Globe and Mail",
      "BNN Bloomberg",
      "NBC News",
+     "CBS News",
      "ABC News",
      "BBC News"
     ],
     "judgment": "national",
-    "judgment_why": "National: leading 6 front pages (CTV News, The Globe and Mail, BNN Bloomberg, NBC News, ABC News, BBC News).",
+    "judgment_why": "National: leading 7 front pages (CTV News, The Globe and Mail, BNN Bloomberg, NBC News, CBS News, ABC News).",
     "weight": 44
    }
   ],
@@ -1486,19 +1487,20 @@
     "canada": "none",
     "theme": "",
     "top": true,
-    "fronts": 6,
+    "fronts": 7,
     "fronts_who": [
      "CTV News",
      "The Globe and Mail",
      "BNN Bloomberg",
      "NBC News",
+     "CBS News",
      "ABC News",
      "BBC News"
     ],
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
     "carriers": 15,
     "judgment": "national",
-    "why_judged": "National: leading 6 front pages (CTV News, The Globe and Mail, BNN Bloomberg, NBC News, ABC News, BBC News)."
+    "why_judged": "National: leading 7 front pages (CTV News, The Globe and Mail, BNN Bloomberg, NBC News, CBS News, ABC News)."
    },
    {
     "title": "Mississippi lawmakers approve new state Supreme Court voting districts",
@@ -1697,7 +1699,7 @@
      "alt": "Mississippi lawmakers approve new state Supreme Court voting districts",
      "outlet": "ABC News",
      "url": "https://abcnews.com/Politics/wireStory/mississippi-lawmakers-approve-new-state-supreme-court-voting-138649279",
-     "since": "2026-12-04T06:39:21.072734+00:00"
+     "since": "2026-12-04T06:48:20.320266+00:00"
     },
     "photo_seen": [
      "https://i.abcnewsfe.com/a/29776f9f-3cff-4562-a763-d61d7ea8671c/wirestory_789bb55bedca8c666c68b2746dd821a4_16x9.jpg?w=1600"
@@ -1871,7 +1873,7 @@
      "alt": "Wiikwemkoong First Nation advances $220-million Indigenous-led development in downtown Edmonton",
      "outlet": "Narcity",
      "url": "https://www.narcity.com/edmonton/wiikwemkoong-first-nation-advances-220-million-indigenous-led-development-in-dow",
-     "since": "2026-12-04T06:39:21.952328+00:00"
+     "since": "2026-12-04T06:48:21.181854+00:00"
     },
     "photo_seen": [
      "https://www.narcity.com/media-library/wiikwemkoong-first-nation-advances-220-million-indigenous-led-development-in-downtown-edmonton.jpg?id=68826110&width=1200&height=600&coordinates=0%2C420%2C0%2C420"
@@ -2467,20 +2469,6 @@
    "geo": "unknown"
   },
   {
-   "id": "8kGCzDi3AXQ",
-   "r": "us",
-   "o": "Bloomberg",
-   "t": "Jensen Huang Grilled by US Senate Over Chips, Infidelity",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=8kGCzDi3AXQ",
-   "img": "https://i.ytimg.com/vi/8kGCzDi3AXQ/hqdefault.jpg",
-   "up": "2026-12-04",
-   "added": "2026-12-04T06:20:52.558743+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "HQ5MTpKhTwM",
    "r": "us",
    "o": "Bloomberg",
@@ -2491,6 +2479,20 @@
    "img": "https://i.ytimg.com/vi/HQ5MTpKhTwM/hqdefault.jpg",
    "up": "2026-12-04",
    "added": "2026-12-04T06:26:45.566468+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "ZlblTBWcYa0",
+   "r": "us",
+   "o": "Bloomberg",
+   "t": "Oil Falls on Expectations of Supply Glut Rest",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=ZlblTBWcYa0",
+   "img": "https://i.ytimg.com/vi/ZlblTBWcYa0/hqdefault.jpg",
+   "up": "2026-12-04",
+   "added": "2026-12-04T06:46:45.297219+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2512,7 +2514,7 @@
    "id": "PhUX9OtRctI",
    "r": "world",
    "o": "Sky News",
-   "t": "Jensen Huang grilled over alleged Chinese spy links and Nvidia chip exports",
+   "t": "Did Huang’s relationship with Trump compromise national security?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=PhUX9OtRctI",
@@ -2568,7 +2570,7 @@
    "id": "_GTVltG6K4U",
    "r": "world",
    "o": "BBC News",
-   "t": "Why Trump Is Going After Cuba's Doctors | The Global Story",
+   "t": "The $5 Billion Program Keeping Cuba Afloat | The Global Story",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=_GTVltG6K4U",
@@ -2582,7 +2584,7 @@
    "id": "lDBTVfXekUo",
    "r": "world",
    "o": "Sky News",
-   "t": "Ed Conway follows the flow of Chinese cars from Singapore to Southampton",
+   "t": "What happens when China makes everything?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=lDBTVfXekUo",
@@ -2638,11 +2640,11 @@
  "ledes": [
   {
    "o": "CBS News",
-   "h": "Democrat Jake Johnson flips Minnesota House seat in major upset",
-   "u": "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/",
-   "img": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/13/682aadba-ee9d-4cfd-b105-8ca612ea2a1d/thumbnail/1200x630/9300dc9e266f438476a46b11b8a41c5e/jake-johnson-mn-house-d1-2026.jpg",
-   "w": "Thu 9:16 p.m.",
-   "iso": "2026-12-04T02:16:18+00:00"
+   "h": "Judge extends block on arch, siding with veterans and Kennedy family",
+   "u": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+   "img": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/05/c696b995-2ef3-4585-86f6-b4f0b38663a1/thumbnail/1200x630g2/8d84ab5b83c9da43c226190fefb974b1/screenshot-2026-11-05-at-1-22-21-pm.png",
+   "w": "Fri 1:43 a.m.",
+   "iso": "2026-12-04T06:43:17+00:00"
   },
   {
    "o": "ABC News",
@@ -2678,11 +2680,11 @@
   },
   {
    "o": "NPR",
-   "h": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-   "u": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x576+0+54/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F08%2F8e%2F9e93b4914865a7028a06138e0993%2Fgettyimages-2299615542-1.jpg",
-   "w": "Thu 4:55 p.m.",
-   "iso": "2026-12-03T21:55:01+00:00"
+   "h": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+   "u": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4652x2617+0+242/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F91%2F4d1f6abe4220b06d0eb30cb14ec5%2Fap26338101535871.jpg",
+   "w": "Fri 1:32 a.m.",
+   "iso": "2026-12-04T06:32:22+00:00"
   },
   {
    "o": "The Hill",
@@ -3196,7 +3198,7 @@
     ]
    },
    {
-    "h": "Tech giants warn that advanced encryption is needed ASAP Tech giants warn that advanced encryption is needed ASAP An extraordinary late-night warning from some of the world's most powerful tech companies has triggered a lot of concern and questions. Consumer 5 hours 1 min read",
+    "h": "Tech giants warn that advanced encryption is needed ASAP Tech giants warn that advanced encryption is needed ASAP An extraordinary late-night warning from some of the world's most powerful tech companies has triggered a lot of concern and questions. Consumer 6 hours 1 min read",
     "u": "https://globalnews.ca/video/12178413/tech-giants-warn-that-advanced-encryption-is-needed-asap/",
     "o": [
      [
@@ -3425,12 +3427,12 @@
    "city": "Washington",
    "tz": "America/New_York",
    "world": false,
-   "w": "Jobs",
-   "label": "Trump heads to Arizona to highlight jobs tied to AI boom…",
-   "u": "https://www.thestar.com/news/world/united-states/trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruising-nvidia-headlines/article_b5a831b6-3e35-5eef-ae9d-18b9ea55c48a.html",
-   "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-   "outlet": "Toronto Star",
-   "t": "Fri 12:03 a.m.",
+   "w": "Huang",
+   "label": "Democrats and Republicans grill Nvidia CEO Jensen Huang in…",
+   "u": "https://www.nbcnews.com/nightly-news/video/democrats-and-republicans-grill-nvidia-ceo-jensen-huang-in-senate-hearing-274636357751",
+   "title": "Democrats and Republicans grill Nvidia CEO Jensen Huang in Senate hearing",
+   "outlet": "NBC News",
+   "t": "Thu 11:58 p.m.",
    "hot": false
   },
   {
@@ -3511,6 +3513,19 @@
    "img": ""
   },
   {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Fri 1:43 a.m.",
+   "iso": "2026-12-04T06:43:17+00:00",
+   "title": "Judge extends block on arch, siding with veterans and Kennedy family",
+   "summary": "A federal judge extended her block on a 250-foot triumphal arch backed by President Trump late Thursday, siding with nearby city and state governments, Vietnam War veterans and Kennedy family members.",
+   "outlet": "CBS News, Times Colonist + CTV News + CP24 + BNN Bloomberg + 1 more, The Hill, The Japan Times, ABC News",
+   "n": 5,
+   "url": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+   "img": "live/img/ca-bfdf1e64d779.jpg",
+   "img_src": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/05/c696b995-2ef3-4585-86f6-b4f0b38663a1/thumbnail/1200x630g2/8d84ab5b83c9da43c226190fefb974b1/screenshot-2026-11-05-at-1-22-21-pm.png"
+  },
+  {
    "desk": "us",
    "pic": "podium",
    "t": "Thu 9:16 p.m.",
@@ -3522,19 +3537,6 @@
    "url": "https://www.ctvnews.ca/world/article/democrat-wins-minnesota-us-house-district-following-recount-flipping-gop-held-seat/",
    "img": "live/img/ca-b79f878da0fd.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/RO2JRB2GLK7QND7XTNZIBO2FIM.jpg?smart=true&auth=762a905194b7980095ea2293e64ce641fe44d24788135ca20aab663fd16f7383&width=1200&height=630"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Fri 12:03 a.m.",
-   "iso": "2026-12-04T05:03:24+00:00",
-   "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-   "summary": "PHOENIX (AP) — President Donald Trump plans to visit a computer chip factory in Arizona on Friday to highlight Taiwan Semiconductor Manufacturing Company’s ambitious U.S. expansion plans as he stakes",
-   "outlet": "Toronto Star + Times Colonist + CTV News + CP24 + 1 more (AP), The Hill, The Japan Times, ABC News",
-   "n": 4,
-   "url": "https://www.thestar.com/news/world/united-states/trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruising-nvidia-headlines/article_b5a831b6-3e35-5eef-ae9d-18b9ea55c48a.html",
-   "img": "live/img/ca-3b41931c0d0e.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/e3/4e36294f-4af3-596d-b3b6-36957420b524/6b124b2b908e2.image.jpg?crop=1622%2C852%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "world",
@@ -3656,6 +3658,19 @@
   {
    "desk": "us",
    "pic": "podium",
+   "t": "Fri 1:36 a.m.",
+   "iso": "2026-12-04T06:36:30+00:00",
+   "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+   "summary": "WASHINGTON (AP) — A second federal judge late Thursday blocked President Donald Trump’s proposed memorial arch, putting up an additional legal barrier against one of the administration’s most contentious projects",
+   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press), Al Jazeera",
+   "n": 2,
+   "url": "https://www.thestar.com/news/world/united-states/second-federal-judge-blocks-trump-s-proposed-arch-adding-another-barrier-to-the-contentious-project/article_df72f10a-002e-514a-80cf-6af426feb300.html",
+   "img": "live/img/ca-8c7f5dcd50ab.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/94/894072c7-bb21-57c3-977d-4f2d0cc2dd6d/6b126040ee15e.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
    "t": "Fri 12:52 a.m.",
    "iso": "2026-12-04T05:52:43+00:00",
    "title": "Ohio lawmakers pass bill allowing Ten Commandments in schools, 'Charlie Kirk Day'",
@@ -3665,19 +3680,6 @@
    "url": "https://www.foxnews.com/politics/ohio-lawmakers-pass-bill-allowing-ten-commandments-schools-charlie-kirk-day",
    "img": "live/img/ca-247b91de0feb.jpg",
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2025/06/ten-commandments.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Fri 12:15 a.m.",
-   "iso": "2026-12-04T05:15:04+00:00",
-   "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
-   "summary": "HONG KONG (AP) — A Hong Kong jury found the ex-husband and former in-laws of Hong Kong socialite Abby Choi guilty of murder Friday, nearly four years after the discovery of parts of her dismembered body at a house shocked the city known for its saf",
-   "outlet": "Times Colonist + Toronto Star (AP), BBC News",
-   "n": 2,
-   "url": "https://www.timescolonist.com/world-news/ex-husband-and-former-in-laws-of-hong-kong-socialite-abby-choi-found-guilty-of-murder-13092371",
-   "img": "live/img/ca-11df2d49f45d.jpg",
-   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/4db31f35a47dd5463cc0d5b352e3bfe51e6a060e2c04fb45350e3fe66aeb5a28.jpg;w=1200;h=800;mode=crop"
   },
   {
    "desk": "politics",
@@ -3695,15 +3697,15 @@
   {
    "desk": "us",
    "pic": "podium",
-   "t": "Fri 12:04 a.m.",
-   "iso": "2026-12-04T05:04:25+00:00",
-   "title": "Ex-Trump adviser John Bolton to be sentenced for sending classified material to relatives",
-   "summary": "GREENBELT, Md. (AP) — Former Trump administration national security adviser John Bolton is scheduled to be sentenced Friday for illegally sending classified information to relatives, a crime that prosecutors decried",
-   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press), Al Jazeera",
+   "t": "Thu 9:41 p.m.",
+   "iso": "2026-12-04T02:41:00+00:00",
+   "title": "Judge orders ICE to release Princeton Ph.D. student with pending asylum claim",
+   "summary": "Eva Yi Xie, whose family fled from China to the U.S. 10 years ago and who has claimed asylum, was arrested by ICE after presenting research at a conference last month.",
+   "outlet": "NBC News, CBS News",
    "n": 2,
-   "url": "https://www.thestar.com/news/world/united-states/ex-trump-adviser-john-bolton-to-be-sentenced-for-sending-classified-material-to-relatives/article_a7fddbaf-232b-52b1-8b86-1e31c7c6bbd4.html",
-   "img": "live/img/ca-f7d84b29dda1.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/b3/bb33f159-7331-572b-a914-a97910d1ec54/68f15a7b780f4.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+   "url": "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749",
+   "img": "live/img/ca-770cf4fd4f6a.jpg",
+   "img_src": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261203-princeton-university-vsb-2109-a98ec2.jpg"
   },
   {
    "desk": "business",
@@ -3740,7 +3742,7 @@
    "summary": "The SHA is conducting a second review of Willowview Recovery Centre amid new allegations of misconduct and unsafe conditions, while Saskatchewan’s provincial auditor plans an audit.",
    "outlet": "CKOM / PAnow, CTV News (CP)",
    "n": 2,
-   "url": "https://www.ckom.com/2026/12/03/sha-launches-second-willowview-review-amid-new-allegations/",
+   "url": "http://www.ckom.com/2026/12/03/sha-launches-second-willowview-review-amid-new-allegations/",
    "img": "live/img/ca-69298545d8d6.jpg",
    "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/648/files/2026/12/miller.jpeg"
   },
@@ -4006,6 +4008,26 @@
    ]
   },
   {
+   "o": "Toronto Star",
+   "ca": true,
+   "h": [
+    "Toronto Star News - Breaking News Stories",
+    "How long will you wait for an ambulance in Toronto? Use our map to search your neighbourhood",
+    "He broke his femur and spent hours in agony waiting for help. Inside Toronto’s ambulance crisis",
+    "Watch: Inside the investigation into Toronto ambulance waits",
+    "Canadian banks, government need to take encryption warning seriously: ‘We cannot afford to wait and see’",
+    "Adam Radwanski: AI firms are sounding the alarm over lax cybersecurity. Here’s how Canada could lead the way"
+   ],
+   "u": [
+    "",
+    "https://www.thestar.com/news/investigations/how-long-will-you-wait-for-an-ambulance-in-toronto-use-our-map-to-search-your-neighbourhood/article_3f81a371-3e3f-4361-b3a3-0e8ae5b2b0e8.html",
+    "https://www.thestar.com/news/investigations/hours-in-agony-help-delayed-again-and-again-inside-the-ambulance-crisis-unfolding-on-toronto-streets/article_e24a85e8-e061-4db7-ad89-7dd13d554d7b.html",
+    "https://www.thestar.com/news/investigations/watch-inside-the-investigation-into-toronto-ambulance-waits/article_a14eaab1-0ad4-4e0d-94c6-32152f052335.html",
+    "https://www.thestar.com/business/canadian-banks-government-need-to-take-encryption-warning-seriously-we-cannot-afford-to-wait-and-see/article_4e76a667-54d6-4b6f-989f-2e8d845a95f0.html",
+    "https://www.thestar.com/business/how-the-cyberattack-on-canada-is-giving-mark-carney-a-chance-to-show-global-leadership/article_66d4de95-06c2-4731-bddd-e2a4eb74367d.html"
+   ]
+  },
+  {
    "o": "National Post",
    "ca": true,
    "h": [
@@ -4116,6 +4138,26 @@
    ]
   },
   {
+   "o": "CBS News",
+   "ca": false,
+   "h": [
+    "5 major takeaways from Jensen Huang's Senate testimony today",
+    "Trump issues more than 60 pardons and commutations",
+    "Reporter for state-run Channel One Russia arrested by HSI, FBI",
+    "Nvidia chip smuggling cases \"died inside Commerce,\" source says",
+    "Iran claims more tankers hit sea mines in Strait of Hormuz",
+    "Senate Banking Committee authorizes subpoena to Howard Lutnick"
+   ],
+   "u": [
+    "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+    "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+    "https://www.cbsnews.com/news/reporter-russia-channel-one-immigration-arrest/",
+    "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/",
+    "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+    "https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/"
+   ]
+  },
+  {
    "o": "ABC News",
    "ca": false,
    "h": [
@@ -4165,7 +4207,7 @@
     "url": "https://www.youtube.com/watch?v=QZFDZ1fJeU8",
     "img": "https://i.ytimg.com/vi/QZFDZ1fJeU8/hqdefault.jpg",
     "story": "Jensen Huang faces bruising questions over affairs, chip smu",
-    "watching": "16",
+    "watching": "18",
     "also": [
      {
       "net": "LiveNOW from FOX",
@@ -4238,7 +4280,7 @@
     "url": "https://www.youtube.com/watch?v=pKetijqCor0",
     "img": "https://i.ytimg.com/vi/pKetijqCor0/hqdefault.jpg",
     "story": "Philippines Vice President Sara Duterte testifies at her impeachment t",
-    "watching": "368",
+    "watching": "371",
     "also": [
      {
       "net": "Reuters",
@@ -4269,7 +4311,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "40"
+    "watching": "41"
    }
   ],
   "upcoming": [],
@@ -4303,16 +4345,16 @@
     "url": "https://www.youtube.com/watch?v=53SxFKpbKDE"
    },
    {
+    "net": "DW News",
+    "url": "https://www.youtube.com/watch?v=LuKwFajn37U"
+   },
+   {
     "net": "Al Jazeera",
     "url": "https://www.youtube.com/watch?v=gCNeDWCI0vo"
    },
    {
     "net": "LiveNOW from FOX",
     "url": "https://www.youtube.com/watch?v=C96oohpWBGw"
-   },
-   {
-    "net": "FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg"
    }
   ]
  },
@@ -4323,48 +4365,15 @@
    "ties": [
     "huang",
     "senate",
-    "jensen",
-    "nvidia"
+    "jensen"
    ],
    "stories": [
-    {
-     "t": "Thu 4:27 p.m.",
-     "iso": "2026-12-03T21:27:54+00:00",
-     "outlet": "CP24",
-     "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
-     "url": "https://www.cp24.com/news/money/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/",
-     "tie": "Nvidia"
-    },
     {
      "t": "Thu 1:03 p.m.",
      "iso": "2026-12-03T18:03:59+00:00",
      "outlet": "Politico",
      "title": "Huang says he first learned mistress was a possible spy via news story",
      "url": "https://www.politico.com/live-updates/2026/12/03/congress/huang-affair-spy-nyt-report-nvidia-01191773",
-     "tie": "Huang"
-    },
-    {
-     "t": "Thu 11:03 a.m.",
-     "iso": "2026-12-03T16:03:29+00:00",
-     "outlet": "The Hill",
-     "title": "Khanna: Nvidia making US policy on China",
-     "url": "https://thehill.com/homenews/house/6256477-ro-khanna-jensen-huang-nvidia-us-policy-china-criticism/",
-     "tie": "Nvidia"
-    },
-    {
-     "t": "Thu 8:05 a.m.",
-     "iso": "2026-12-03T13:05:41+00:00",
-     "outlet": "The Hill",
-     "title": "Huang to tell senators he ‘did not see clearly’ Nvidia’s role in geopolitics",
-     "url": "https://thehill.com/policy/technology/6256046-jensen-huang-senate-banking-committee-testimony/",
-     "tie": "Huang"
-    },
-    {
-     "t": "Wed 11:04 a.m.",
-     "iso": "2026-12-02T16:04:19+00:00",
-     "outlet": "Politico",
-     "title": "Huang to appear at Nvidia’s GTC conference",
-     "url": "https://www.politico.com/live-updates/2026/12/02/congress/huang-to-appear-at-nvidias-gtc-conference-01188363",
      "tie": "Huang"
     }
    ],
@@ -4399,46 +4408,19 @@
   }
  },
  "canangle_live": {
-  "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/": {
-   "story": "Democrat Jake Johnson flips Minnesota House seat in major upset",
-   "us": true,
-   "specific": 0,
+  "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/": {
+   "story": "Judge extends block on arch, siding with veterans and Kennedy family",
+   "us": false,
+   "specific": 1,
    "stories": [
     {
-     "t": "Thu 6:45 p.m.",
-     "iso": "2026-12-03T23:45:00+00:00",
-     "outlet": "Toronto Star",
-     "title": "Mark Carney says tariff-free trade with the U.S. isn't coming back, even with a deal in sight",
-     "url": "https://www.thestar.com/politics/mark-carney-says-tariff-free-trade-with-the-u-s-isn-t-coming-back-even-with-a-deal-in-sight/article_673963a1-e859-48ca-828b-00d4bb3028c9.html",
-     "ca": true,
-     "tie": "Canada and the U.S."
-    },
-    {
-     "t": "Thu 5:54 p.m.",
-     "iso": "2026-12-03T22:54:23+00:00",
+     "t": "Thu 10:39 a.m.",
+     "iso": "2026-12-03T15:39:53+00:00",
      "outlet": "CBC News",
-     "title": "Carney says he sees a potential 'landing zone' for a trade deal with Trump",
-     "url": "https://www.cbc.ca/news/politics/trump-carney-tariff-landing-zone-9.7447297?cmp=rss",
+     "title": "Violent Santa to Kennedy assassination: 2 new movies showcase Winnipeg's versatility as filming location",
+     "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-movies-violent-night-2-1963-9.7445240?cmp=rss",
      "ca": true,
-     "tie": "Canada and the U.S."
-    },
-    {
-     "t": "Wed 4:21 p.m.",
-     "iso": "2026-12-02T21:21:09+00:00",
-     "outlet": "Global News",
-     "title": "‘Less change’ in Canada-U.S. relations under Trump than many think: envoy",
-     "url": "https://globalnews.ca/news/12175985/canada-us-relations-donald-trump-tariffs-mark-wiseman/",
-     "ca": true,
-     "tie": "Canada and the U.S."
-    },
-    {
-     "t": "Wed 3:39 p.m.",
-     "iso": "2026-12-02T20:39:27+00:00",
-     "outlet": "Politico",
-     "title": "Canada may one day thank Trump, envoy says",
-     "url": "https://www.politico.com/news/2026/12/02/canada-may-one-day-thank-trump-envoy-says-01189415",
-     "ca": false,
-     "tie": "Canada and the U.S."
+     "tie": ""
     }
    ],
    "official": [],
@@ -5226,7 +5208,6 @@
   "L6qtnHZxwEw",
   "NuEr0Q_AS6U",
   "ldElU-Q5Qyo",
-  "nfy6JJILPJI",
   "t_HBrWb84eY"
  ]
 }
