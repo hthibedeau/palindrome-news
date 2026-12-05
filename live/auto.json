@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-05T04:28:27.857370+00:00",
- "checkedLabel": "Fri 11:28 p.m.",
+ "checked": "2026-12-05T04:33:15.561161+00:00",
+ "checkedLabel": "Fri 11:33 p.m.",
  "stories": [
   {
    "key": "top",
@@ -49,6 +49,15 @@
   }
  ],
  "wire": [
+  [
+   "Fri 11:28 p.m.",
+   "U.S.",
+   "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/united-states/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article_384006e1-1667-5704-a7e5-da9c19b36b46.html",
+   "2026-12-05T04:28:49+00:00",
+   4
+  ],
   [
    "Fri 11:16 p.m.",
    "U.S.",
@@ -164,7 +173,7 @@
    "CTV News",
    "https://www.ctvnews.ca/world/article/trump-grants-posthumous-pardon-to-celebrated-singer-billie-holiday-for-a-federal-drug-conviction/",
    "2026-12-05T03:18:34+00:00",
-   3
+   4
   ],
   [
    "Fri 10:18 p.m.",
@@ -264,15 +273,6 @@
    "https://www.nbcnews.com/nightly-news/video/fort-hood-mass-shooter-s-execution-set-for-saturday-274697797756",
    "2026-12-05T02:45:09+00:00",
    1
-  ],
-  [
-   "Fri 9:40 p.m.",
-   "Latest",
-   "Female pedestrian dead after being struck in Mississauga crash",
-   "Toronto Star",
-   "https://www.thestar.com/news/gta/female-pedestrian-dead-after-being-struck-in-mississauga-crash/article_045a1b4a-2d2c-461b-b80a-b7e8ed68bee3.html",
-   "2026-12-05T02:40:00+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -357,17 +357,17 @@
    "theme": ""
   },
   {
-   "score": 10,
-   "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-   "url": "https://www.timescolonist.com/world-news/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood-13095292",
-   "outlets": 8,
+   "score": 9,
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "outlets": 7,
    "why": [],
    "theme": ""
   },
   {
    "score": 9,
-   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+   "url": "https://www.timescolonist.com/world-news/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood-13095292",
    "outlets": 7,
    "why": [],
    "theme": ""
@@ -385,8 +385,8 @@
   },
   {
    "score": 7,
-   "title": "Fog advisory in effect for Toronto and parts of GTA",
-   "url": "https://www.ctvnews.ca/toronto/article/fog-advisory-in-effect-for-toronto-and-parts-of-gta/",
+   "title": "Trump grants posthumous pardon to Billie Holiday",
+   "url": "https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/",
    "outlets": 5,
    "why": [],
    "theme": ""
@@ -2112,8 +2112,8 @@
     "url": "https://www.timescolonist.com/world-news/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood-13095292",
     "rank": 6,
     "live": "",
-    "weight": 19.5,
-    "score": 10,
+    "weight": 18.5,
+    "score": 9,
     "independent": 3,
     "most_read": 0,
     "canada": "tie",
@@ -2131,9 +2131,30 @@
     "why_judged": "Regional: a single incident touching a few people; carried across the country (national desks)."
    },
    {
+    "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+    "url": "https://www.thestar.com/news/world/united-states/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article_384006e1-1667-5704-a7e5-da9c19b36b46.html",
+    "rank": 7,
+    "live": "",
+    "weight": 17.0,
+    "score": 6,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "CBS News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 4,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
     "title": "Canada to unveil new foreign policy next week: sources",
     "url": "https://www.ctvnews.ca/politics/article/canada-to-unveil-new-foreign-policy-next-week-sources/",
-    "rank": 7,
+    "rank": 8,
     "live": "",
     "weight": 9.5,
     "score": 0,
@@ -2165,9 +2186,9 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Fog advisory in effect for Toronto and parts of GTA",
+    "title": "Trump grants posthumous pardon to Billie Holiday",
     "score": 7,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+    "why": "not built: only 2 independent report(s) (5 sites)"
    },
    {
     "title": "Canada to unveil new foreign policy next week: sources",
@@ -2178,11 +2199,6 @@
     "title": "Eurovision Canada: Here's who voters chose to represent the country",
     "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
-    "score": 6,
-    "why": "not built: only 1 independent report(s) (4 sites)"
    },
    {
     "title": "Judge allows Trump to close - but not immediately demolish - Kennedy Center",
@@ -2207,13 +2223,13 @@
     "key": "auto-e45eaf24",
     "words": [
      "supreme",
-     "nidal",
      "hasan",
+     "nidal",
+     "fort",
      "ford",
-     "hood",
-     "fort"
+     "hood"
     ],
-    "score": 10,
+    "score": 9,
     "outlets": 3,
     "carriers": 7,
     "tag": "Developing",
@@ -2238,7 +2254,7 @@
      "alt": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
      "outlet": "Times Colonist",
      "url": "https://www.timescolonist.com/world-news/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood-13095292",
-     "since": "2026-12-05T04:30:18.029473+00:00"
+     "since": "2026-12-05T04:35:46.292280+00:00"
     },
     "photo_seen": [
      "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/64ad4066a0a389a9c49462c73de489e9217eed769b496adde471c61f781b047d.jpg;w=1200;h=800;mode=crop"
@@ -2432,7 +2448,7 @@
     "outled_ca": 1,
     "judgment": "regional",
     "judgment_why": "Regional: a single incident touching a few people; carried across the country (national desks).",
-    "weight": 19.5,
+    "weight": 18.5,
     "videos": [
      {
       "net": "Scripps News",
@@ -2451,18 +2467,18 @@
       "up": ""
      },
      {
-      "net": "ABC News",
-      "url": "https://www.youtube.com/watch?v=sD_zlIvgAQ0",
-      "title": "Court clears way for Fort Hood shooter's execution by firing squad",
-      "img": "https://i.ytimg.com/vi/sD_zlIvgAQ0/hqdefault.jpg",
+      "net": "NBC News",
+      "url": "https://www.youtube.com/watch?v=apppduXx03E",
+      "title": "Firing squad execution of Ft. Hood mass shooter set for Saturday",
+      "img": "https://i.ytimg.com/vi/apppduXx03E/hqdefault.jpg",
       "rec": false,
       "up": ""
      },
      {
-      "net": "ABC News",
-      "url": "https://www.youtube.com/watch?v=QVaBX634EOA",
-      "title": "Fort Hood shooter scheduled to be executed Saturday",
-      "img": "https://i.ytimg.com/vi/QVaBX634EOA/hqdefault.jpg",
+      "net": "NBC News",
+      "url": "https://www.youtube.com/watch?v=ZcyiV7kTXSc",
+      "title": "Supreme Court allows Nidal Hasan's execution to move forward",
+      "img": "https://i.ytimg.com/vi/ZcyiV7kTXSc/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
@@ -2553,6 +2569,10 @@
    {
     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+    "url": "https://www.thestar.com/news/world/united-states/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article_384006e1-1667-5704-a7e5-da9c19b36b46.html"
    }
   ]
  },
@@ -2670,20 +2690,6 @@
    "geo": "unknown"
   },
   {
-   "id": "E5HQn8MR1WM",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "John Ondrasik brings intimate string show to North Bay",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=E5HQn8MR1WM",
-   "img": "https://i.ytimg.com/vi/E5HQn8MR1WM/hqdefault.jpg",
-   "up": "2026-12-04",
-   "added": "2026-12-05T03:48:27.751436+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "N8eTGHmQlfY",
    "r": "ca",
    "o": "CityNews",
@@ -2701,7 +2707,7 @@
    "id": "I9viT2Gji8E",
    "r": "ca",
    "o": "CTV News",
-   "t": "Trump: 'We annihilated 100% of the Iranian Air Force'",
+   "t": "Trump claims U.S. sank 100% of Iran’s navy in major foreign policy speech",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=I9viT2Gji8E",
@@ -2726,20 +2732,6 @@
    "geo": "unknown"
   },
   {
-   "id": "I0B2EIm6UdA",
-   "r": "ca",
-   "o": "Global News",
-   "t": "El Niño in effect, but Canadians shouldn’t write off the snow just yet",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=I0B2EIm6UdA",
-   "img": "https://i.ytimg.com/vi/I0B2EIm6UdA/hqdefault.jpg",
-   "up": "2026-12-04",
-   "added": "2026-12-05T04:08:28.268055+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "SbYWRxF7bbk",
    "r": "ca",
    "o": "Global News",
@@ -2750,6 +2742,34 @@
    "img": "https://i.ytimg.com/vi/SbYWRxF7bbk/hqdefault.jpg",
    "up": "2026-12-04",
    "added": "2026-12-05T04:18:27.359559+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "5v-2eC4ZwHg",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "North Bay Christmas Day meal marks 21 years | CTV News Northern Ontario at 5 p.m. Dec. 4, 2026",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=5v-2eC4ZwHg",
+   "img": "https://i.ytimg.com/vi/5v-2eC4ZwHg/hqdefault.jpg",
+   "up": "2026-12-04",
+   "added": "2026-12-05T04:33:15.561161+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "0TNsvJvfLg4",
+   "r": "ca",
+   "o": "Global News",
+   "t": "Foreign troops put Haiti gangs on defensive",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=0TNsvJvfLg4",
+   "img": "https://i.ytimg.com/vi/0TNsvJvfLg4/hqdefault.jpg",
+   "up": "2026-12-04",
+   "added": "2026-12-05T04:33:15.561161+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2911,7 +2931,7 @@
    "id": "ShIxlfw-dw0",
    "r": "us",
    "o": "CNN",
-   "t": "New Huang transcripts, Nvidia chips train cyberattacks & more | Primetime Roundup",
+   "t": "Huang’s ‘disastrous’ transcripts, blacklisted AI firms & more | Primetime Roundup",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ShIxlfw-dw0",
@@ -2939,7 +2959,7 @@
    "id": "qpoaVf2asMw",
    "r": "us",
    "o": "CNN",
-   "t": "Nvidia investigates CEO over export controls, delays financial report",
+   "t": "Nvidia investigating Huang, delays SEC filing: what we know",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=qpoaVf2asMw",
@@ -2950,24 +2970,10 @@
    "geo": "unknown"
   },
   {
-   "id": "rrPXIWgnoME",
-   "r": "us",
-   "o": "Fox News",
-   "t": "Watters: This is the fastest California has done anything",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=rrPXIWgnoME",
-   "img": "https://i.ytimg.com/vi/rrPXIWgnoME/hqdefault.jpg",
-   "up": "2026-12-04",
-   "added": "2026-12-05T03:21:28.613765+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "GGk4A29jkuU",
    "r": "us",
    "o": "Fox News",
-   "t": "China is WEAPONIZING everything, expert warns",
+   "t": "Pentagon says China tested WEAPON in Earth’s orbit",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=GGk4A29jkuU",
@@ -3002,6 +3008,48 @@
    "img": "https://i.ytimg.com/vi/tG3UnIZ9Wlk/hqdefault.jpg",
    "up": "2026-12-04",
    "added": "2026-12-05T04:28:27.857370+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "60YprmZYmbQ",
+   "r": "us",
+   "o": "Fox News",
+   "t": "BREAKING: Mike Waltz named new press secretary",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=60YprmZYmbQ",
+   "img": "https://i.ytimg.com/vi/60YprmZYmbQ/hqdefault.jpg",
+   "up": "2026-12-04",
+   "added": "2026-12-05T04:33:15.561161+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "QwB6HsVbaJQ",
+   "r": "us",
+   "o": "Associated Press",
+   "t": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=QwB6HsVbaJQ",
+   "img": "https://i.ytimg.com/vi/QwB6HsVbaJQ/hqdefault.jpg",
+   "up": "2026-12-04",
+   "added": "2026-12-05T04:33:15.561161+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "5MTPOJq5ZoA",
+   "r": "us",
+   "o": "Associated Press",
+   "t": "Trump renames a California national forest after John Wayne days after airport removal",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=5MTPOJq5ZoA",
+   "img": "https://i.ytimg.com/vi/5MTPOJq5ZoA/hqdefault.jpg",
+   "up": "2026-12-04",
+   "added": "2026-12-05T04:33:15.561161+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -3279,6 +3327,19 @@
    "auto": true
   },
   {
+   "inst": "AEI",
+   "place": "Washington",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 4, 2026",
+   "d": "2026-12-04",
+   "pic": "chart",
+   "u": "https://www.aei.org/domestic-policy/should-we-regulate-frontier-ai-or-the-sectors-using-it/",
+   "t": "Should We Regulate Frontier AI or the Sectors Using It?",
+   "g": "The AI application genie is already out of the bottle, opening vulnerabilities along with opportunities. Managing risks in all industries in which AI is applied is as important in the regulatory debate as managing the risks of frontier models. Frontier model developers can’t—and shouldn’t—be expected do it alone. The…",
+   "auto": true
+  },
+  {
    "inst": "Heritage Foundation",
    "place": "Washington",
    "kind": "Publication",
@@ -3381,29 +3442,9 @@
    "t": "Ottawa backed down on Bill C-69. Now it must finish the job",
    "g": "Joseph Quesnel argues Ottawa was right not to appeal the Alberta Court of Appeal’s latest opinion on Bill C-69, and that Parliament must now amend the law to respect provincial authority under Section 92A. Doing so would end costly litigation, reduce regulatory duplication and let provinces, industry and Indigenous…",
    "auto": true
-  },
-  {
-   "inst": "Peterson Institute",
-   "place": "Washington",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 3, 2026",
-   "d": "2026-12-03",
-   "pic": "chart",
-   "u": "https://www.piie.com/blogs/realtime-economics/2026/uncle-sam-and-holding-company-why-washingtons-portfolio-needs-fed",
-   "t": "Uncle Sam and the holding company: Why Washington's portfolio needs a Fed-style manager, not a sovereign wealth fund",
-   "g": "Under President Donald Trump, the United States has taken $30.8 billion worth of equity and equity-like positions in 41 companies across several strategic sectors key to national defense and economic security, including critical minerals, semiconductors, and quantum computing. Socialism, in its narrowest sense, is on…",
-   "auto": true
   }
  ],
  "eds": [
-  [
-   "Toronto Star",
-   "Editorial",
-   "Quebec has plunged a legal dagger into the heart of fundamental freedoms",
-   "https://www.thestar.com/opinion/editorials/quebec-has-plunged-a-legal-dagger-into-the-heart-of-fundamental-freedoms/article_c91ce0b8-4713-4c86-a455-287bf99f44ee.html",
-   "2026-12-04T10:00:00+00:00"
-  ],
   [
    "Toronto Sun",
    "Editorial",
@@ -4039,15 +4080,15 @@
   {
    "desk": "us",
    "pic": "podium",
-   "t": "Fri 10:06 p.m.",
-   "iso": "2026-12-05T03:06:31+00:00",
-   "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-   "summary": "FORT HOOD, Texas (AP) — The Supreme Court refused Friday to halt the execution of former Army Maj. Nidal Hasan at Fort Hood, clearing the way for him to die by firing squad this weekend for killing 13 people at the Texas military base in 2009.",
-   "outlet": "Times Colonist + Toronto Star + CBC News + CTV News + 1 more (AP), BBC News, CBS News, Vancouver Sun",
-   "n": 4,
-   "url": "https://www.timescolonist.com/world-news/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood-13095292",
-   "img": "live/img/ca-597b0960987e.jpg",
-   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/64ad4066a0a389a9c49462c73de489e9217eed769b496adde471c61f781b047d.jpg;w=1200;h=800;mode=crop"
+   "t": "Fri 11:28 p.m.",
+   "iso": "2026-12-05T04:28:49+00:00",
+   "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+   "summary": "WASHINGTON (AP) — President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive",
+   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press), CBS News, The Hill",
+   "n": 3,
+   "url": "https://www.thestar.com/news/world/united-states/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article_384006e1-1667-5704-a7e5-da9c19b36b46.html",
+   "img": "live/img/ca-bdb89256f4f4.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=600%2C600"
   },
   {
    "desk": "us",
@@ -4061,6 +4102,19 @@
    "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
    "img": "live/img/ca-381602099ff3.jpg",
    "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/65350653-0e64-4f94-8a60-23a48ee3fca1/thumbnail/1200x630/acc49a49af55a00912a1371b63723b10/ap26338794056252.jpg"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Fri 10:06 p.m.",
+   "iso": "2026-12-05T03:06:31+00:00",
+   "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+   "summary": "FORT HOOD, Texas (AP) — The Supreme Court refused Friday to halt the execution of former Army Maj. Nidal Hasan at Fort Hood, clearing the way for him to die by firing squad this weekend for killing 13 people at the Texas military base in 2009.",
+   "outlet": "Times Colonist + Toronto Star + CBC News + CTV News + 1 more (AP), BBC News, CBS News",
+   "n": 3,
+   "url": "https://www.timescolonist.com/world-news/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood-13095292",
+   "img": "live/img/ca-597b0960987e.jpg",
+   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/64ad4066a0a389a9c49462c73de489e9217eed769b496adde471c61f781b047d.jpg;w=1200;h=800;mode=crop"
   },
   {
    "desk": "world",
@@ -4152,18 +4206,6 @@
    "url": "https://www.thestar.com/news/world/africa/gambians-are-voting-with-marbles-for-the-next-president-with-incumbent-barrow-seeking-a-3rd-term/article_0e8e00fa-dbba-54f7-a766-cecdcf963c11.html",
    "img": "live/img/ca-5f1d7336864f.jpg",
    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/85/d853cb9d-c223-5e51-9420-b5ca2ce6041d/6b138d6d5a04e.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Fri 10:34 p.m.",
-   "iso": "2026-12-05T03:34:35+00:00",
-   "title": "Trump hints at new administration role for UN Ambassador Mike Waltz",
-   "summary": "",
-   "outlet": "The Hill",
-   "n": 1,
-   "url": "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
-   "img": ""
   },
   {
    "desk": "business",
@@ -4714,7 +4756,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "70"
+    "watching": "76"
    },
    {
     "net": "LiveNOW from FOX",
@@ -4723,7 +4765,7 @@
     "url": "https://www.youtube.com/watch?v=wxpj-bCFesw",
     "img": "https://i.ytimg.com/vi/wxpj-bCFesw/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "400",
+    "watching": "404",
     "rolling": true
    }
   ],
