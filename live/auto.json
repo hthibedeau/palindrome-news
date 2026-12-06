@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-06T07:30:17.268509+00:00",
- "checkedLabel": "Sun 2:30 a.m.",
+ "checked": "2026-12-06T07:40:16.427102+00:00",
+ "checkedLabel": "Sun 2:40 a.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,15 @@
   }
  ],
  "wire": [
+  [
+   "Sun 2:26 a.m.",
+   "World",
+   "Israel says it targeted Hamas military chief in overnight Gaza strike",
+   "BBC News",
+   "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "2026-12-06T07:26:23+00:00",
+   3
+  ],
   [
    "Sun 2:14 a.m.",
    "World",
@@ -74,15 +83,6 @@
    "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
    "2026-12-06T06:51:17+00:00",
    1
-  ],
-  [
-   "Sun 1:17 a.m.",
-   "World",
-   "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-   "2026-12-06T06:17:58+00:00",
-   2
   ],
   [
    "Sun 1:10 a.m.",
@@ -137,15 +137,6 @@
    "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
    "2026-12-06T05:38:55+00:00",
    1
-  ],
-  [
-   "Sat 11:37 p.m.",
-   "World",
-   "2 die after a market building collapses in Indonesia’s East Java",
-   "Toronto Star",
-   "https://www.thestar.com/news/world/asia/market-building-collapses-in-indonesia-s-east-java-leaving-3-dead-and-others-feared-trapped/article_0ea6311e-0b0f-5a84-b5ca-c376b164bf20.html",
-   "2026-12-06T04:37:29+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -177,22 +168,12 @@
  ],
  "leads": [
   {
-   "score": 18,
+   "score": 17,
    "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
    "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612",
-   "outlets": 13,
-   "why": [
-    "CBC News front #2"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 15,
-   "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
-   "url": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648",
    "outlets": 12,
    "why": [
-    "CBC News front #3"
+    "CBC News front #2"
    ],
    "theme": ""
   },
@@ -205,11 +186,13 @@
    "theme": ""
   },
   {
-   "score": 13,
-   "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
-   "url": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
+   "score": 14,
+   "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
+   "url": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648",
    "outlets": 11,
-   "why": [],
+   "why": [
+    "CBC News front #3"
+   ],
    "theme": ""
   },
   {
@@ -235,17 +218,9 @@
    "theme": ""
   },
   {
-   "score": 11,
+   "score": 10,
    "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
    "url": "https://www.ctvnews.ca/world/article/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
-   "outlets": 11,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 10,
-   "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
-   "url": "https://www.ctvnews.ca/sci-tech/article/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
    "outlets": 10,
    "why": [],
    "theme": ""
@@ -267,6 +242,22 @@
     "National Newswatch #4",
     "National Newswatch #12"
    ],
+   "theme": ""
+  },
+  {
+   "score": 9,
+   "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+   "url": "https://www.ctvnews.ca/sci-tech/article/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+   "outlets": 9,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 7,
+   "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
+   "url": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
+   "outlets": 5,
+   "why": [],
    "theme": ""
   }
  ],
@@ -618,13 +609,13 @@
      "nidal",
      "hasan",
      "hood",
-     "army",
      "fort",
+     "army",
      "maj"
     ],
-    "score": 18,
-    "outlets": 9,
-    "carriers": 13,
+    "score": 17,
+    "outlets": 8,
+    "carriers": 12,
     "tag": "Breaking",
     "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
     "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612",
@@ -647,7 +638,7 @@
      "alt": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
      "outlet": "CBC News",
      "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612",
-     "since": "2026-12-06T07:32:34.665223+00:00"
+     "since": "2026-12-06T07:41:50.862961+00:00"
     },
     "photo_seen": [
      "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/06/22994441-40ff-4fa9-99e8-8230cf56460a/thumbnail/1200x630/ee9965ea51e789f6f8c5f49a3782e38c/gettyimages-2307779347.jpg",
@@ -698,7 +689,7 @@
       "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/"
      }
     ],
-    "independent": 9,
+    "independent": 8,
     "reports": [
      {
       "t": "Sun 1:51 a.m.",
@@ -706,7 +697,7 @@
       "outlet": "Euronews",
       "title": "US military carries out execution of Fort Hood attacker by firing squad",
       "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
-      "desc": ""
+      "desc": "Nidal Hasan was pronounced dead at 1:17 pm local time on Saturday, the US army said in a press release. President Donald Trump called the execution an \"act of justice.\""
      },
      {
       "t": "Sat 9:51 p.m.",
@@ -757,20 +748,12 @@
       "desc": "Pentagon officials also had discussions about providing a livestream for Defense Secretary Pete Hegseth, though that never materialized, sources told NBC News."
      },
      {
-      "t": "Sat 7:58 p.m.",
-      "iso": "2026-12-06T00:58:00+00:00",
-      "outlet": "Toronto Star",
-      "title": "Fort Hood families and survivors meet Nidal Hasan's execution with anguish and relief",
-      "url": "https://www.thestar.com/news/world/united-states/fort-hood-families-and-survivors-meet-nidal-hasan-s-execution-with-anguish-and-relief/article_21fd2649-4b45-5171-ad38-839dba763dae.html",
-      "desc": "FORT HOOD, Texas (AP) — For some of the dozens of victims' family members and survivors of the 2009 Fort Hood attack, witnessing Saturday's execution of former Army Maj. Nidal"
-     },
-     {
       "t": "Sat 7:55 p.m.",
       "iso": "2026-12-06T00:55:35+00:00",
       "outlet": "ABC News",
       "title": "Nidal Hasan dies by firing squad at Army base where he committed massacre",
       "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233",
-      "desc": ""
+      "desc": "Nidal Hasan died by firing squad Saturday at Fort Hood, the Texas Army base where he killed 13 people and wounded 32 others in 2009."
      },
      {
       "t": "Sat 7:30 p.m.",
@@ -807,21 +790,58 @@
     ],
     "sources": [
      {
-      "t": "Sun 1:51 a.m.",
+      "t": "Sat 4:30 p.m.",
       "primary": false,
-      "outlet": "Euronews",
-      "title": "US military carries out execution of Fort Hood attacker by firing squad",
-      "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
-      "desc": "",
+      "outlet": "Global News",
+      "title": "Fort Hood shooter executed in same place he killed 13 people",
+      "url": "https://globalnews.ca/news/12180700/fort-hood-execution/",
+      "desc": "Former U.S. Army Maj. Nidal Malik Hasan was executed Saturday at Fort Hood in Texas, the same military base where he shot and killed 13 people in 2009.",
       "wire": "",
       "by": [
        {
+        "outlet": "Global News",
+        "src": "Corus",
+        "byline": "{\"@type\":\"Person\",\"name\":\"Rachel Morgan\",} By Rachel Morgan Global News Posted December 5, 2026 4:30 pm Updated December"
+       },
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "\" \"\" \"Alex Arsenych\" \"Jermaine Wilson\" \"The Canadian Press\" \"James Paracy\" \"St"
+       },
+       {
+        "outlet": "CP24",
+        "src": "The Associated Press",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
+       },
+       {
+        "outlet": "CBC News",
+        "src": "The Associated Press",
+        "byline": "\"photoURL\":\"\"},\"recentContent\":{}} \"The Associated Press\" \"The Associated Pr"
+       },
+       {
         "outlet": "Euronews",
-        "src": "Euronews",
-        "byline": ""
+        "src": "The Associated Press",
+        "byline": "] Nathan Rennolds Copyright 2026 The Associated Press. All rights reserve"
        }
       ],
-      "copies": []
+      "copies": [
+       {
+        "outlet": "CTV News",
+        "url": "https://www.ctvnews.ca/world/article/firing-squad-executes-former-us-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people/"
+       },
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/05/firing-squad-executes-former-us-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people/"
+       },
+       {
+        "outlet": "CBC News",
+        "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612"
+       },
+       {
+        "outlet": "Euronews",
+        "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad"
+       }
+      ]
      },
      {
       "t": "Sat 9:51 p.m.",
@@ -890,60 +910,6 @@
        }
       ],
       "copies": []
-     },
-     {
-      "t": "Sat 4:30 p.m.",
-      "primary": false,
-      "outlet": "Global News",
-      "title": "Fort Hood shooter executed in same place he killed 13 people",
-      "url": "https://globalnews.ca/news/12180700/fort-hood-execution/",
-      "desc": "Former U.S. Army Maj. Nidal Malik Hasan was executed Saturday at Fort Hood in Texas, the same military base where he shot and killed 13 people in 2009.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Global News",
-        "src": "Corus",
-        "byline": "{\"@type\":\"Person\",\"name\":\"Rachel Morgan\",} By Rachel Morgan Global News Posted December 5, 2026 4:30 pm Updated December"
-       },
-       {
-        "outlet": "CTV News",
-        "src": "The Canadian Press",
-        "byline": "\" \"\" \"Alex Arsenych\" \"Jermaine Wilson\" \"The Canadian Press\" \"James Paracy\" \"St"
-       },
-       {
-        "outlet": "CP24",
-        "src": "The Associated Press",
-        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
-       },
-       {
-        "outlet": "Toronto Star",
-        "src": "The Associated Press",
-        "byline": "Boone, Jim Vertuno And Anna Wilder The Associated Press\" \"Rebecca Boone, Ji"
-       },
-       {
-        "outlet": "CBC News",
-        "src": "The Associated Press",
-        "byline": "\"photoURL\":\"\"},\"recentContent\":{}} \"The Associated Press\" \"The Associated Pr"
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CTV News",
-        "url": "https://www.ctvnews.ca/world/article/firing-squad-executes-former-us-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people/"
-       },
-       {
-        "outlet": "CP24",
-        "url": "https://www.cp24.com/news/world/2026/12/05/firing-squad-executes-former-us-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people/"
-       },
-       {
-        "outlet": "Toronto Star",
-        "url": "https://www.thestar.com/news/world/united-states/fort-hood-families-and-survivors-meet-nidal-hasan-s-execution-with-anguish-and-relief/article_21fd2649-4b45-5171-ad38-839dba763dae.html"
-       },
-       {
-        "outlet": "CBC News",
-        "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612"
-       }
-      ]
      },
      {
       "t": "Sat 8:08 p.m.",
@@ -1019,7 +985,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: leading 8 front pages (CBC News, CTV News, Global News, The Globe and Mail, CP24, NBC News).",
-    "weight": 52
+    "weight": 50.0
    }
   ],
   "considered": [
@@ -1028,9 +994,9 @@
     "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612",
     "rank": 1,
     "live": "",
-    "weight": 52,
-    "score": 18,
-    "independent": 9,
+    "weight": 50.0,
+    "score": 17,
+    "independent": 8,
     "most_read": 5,
     "canada": "none",
     "theme": "",
@@ -1047,59 +1013,17 @@
      "BBC News"
     ],
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
-    "carriers": 13,
+    "carriers": 12,
     "judgment": "national",
     "why_judged": "National: leading 8 front pages (CBC News, CTV News, Global News, The Globe and Mail, CP24, NBC News)."
    },
    {
-    "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
-    "url": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
+    "title": "Israel says its forces targeted head of Hamas' military wing in Gaza",
+    "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
     "rank": 2,
     "live": "",
-    "weight": 32.5,
-    "score": 13,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "NBC News"
-    ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 5,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (national desks)."
-   },
-   {
-    "title": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death",
-    "url": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death",
-    "rank": 3,
-    "live": "",
-    "weight": 9.0,
-    "score": 7,
-    "independent": 4,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "ABC News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 4,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
-    "title": "Gas workers in Lima uncover two pre-Hispanic tombs with human remains and Chancay figures",
-    "url": "https://www.euronews.com/2026/12/06/gas-workers-in-lima-uncover-two-pre-hispanic-tombs-with-human-remains-and-chancay-figures",
-    "rank": 4,
-    "live": "",
-    "weight": 20.0,
-    "score": 8,
+    "weight": 23.5,
+    "score": 5,
     "independent": 3,
     "most_read": 0,
     "canada": "none",
@@ -1108,7 +1032,47 @@
     "fronts": 0,
     "fronts_who": [],
     "rule": "No Canadian tie",
-    "carriers": 6,
+    "carriers": 3,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried by a few newsrooms."
+   },
+   {
+    "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
+    "url": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
+    "rank": 3,
+    "live": "",
+    "weight": 11.5,
+    "score": 7,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "BBC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried by a few newsrooms."
+   },
+   {
+    "title": "Gas workers in Lima uncover two pre-Hispanic tombs with human remains and Chancay figures",
+    "url": "https://www.euronews.com/2026/12/06/gas-workers-in-lima-uncover-two-pre-hispanic-tombs-with-human-remains-and-chancay-figures",
+    "rank": 4,
+    "live": "",
+    "weight": 15.5,
+    "score": 7,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "No Canadian tie",
+    "carriers": 5,
     "judgment": "regional",
     "why_judged": "Regional: a single incident touching a few people; carried across the country (national desks)."
    },
@@ -1137,8 +1101,8 @@
    },
    {
     "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
-    "score": 15,
-    "why": "not built: only 2 independent report(s) (12 sites)"
+    "score": 14,
+    "why": "not built: only 2 independent report(s) (11 sites)"
    },
    {
     "title": "Carney to be awarded prestigious European prize for advancing continental unity",
@@ -1152,11 +1116,6 @@
    },
    {
     "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
-    "score": 11,
-    "why": "not built: only 1 independent report(s) (11 sites)"
-   },
-   {
-    "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
     "score": 10,
     "why": "not built: only 1 independent report(s) (10 sites)"
    },
@@ -1171,9 +1130,14 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Justin Neely scores 16, Colorado beats Colorado State 75-60",
+    "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
     "score": 9,
-    "why": "not built: only 1 independent report(s) (1 sites)"
+    "why": "not built: only 1 independent report(s) (9 sites)"
+   },
+   {
+    "title": "Trump names Mike Waltz as White House press secretary",
+    "score": 7,
+    "why": "not built: only 2 independent report(s) (3 sites)"
    },
    {
     "title": "Who pulled the trigger in North Carolina firefighter's shooting death?",
@@ -1205,16 +1169,16 @@
   "more": [],
   "passed_over": [
    {
-    "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
-    "url": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana"
+    "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
+    "url": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california"
    },
    {
     "title": "Gas workers in Lima uncover two pre-Hispanic tombs with human remains and Chancay figures",
     "url": "https://www.euronews.com/2026/12/06/gas-workers-in-lima-uncover-two-pre-hispanic-tombs-with-human-remains-and-chancay-figures"
    },
    {
-    "title": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death",
-    "url": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death"
+    "title": "Israel says its forces targeted head of Hamas' military wing in Gaza",
+    "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza"
    }
   ]
  },
@@ -1326,7 +1290,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=b_WLxulKI6Q",
    "img": "https://i.ytimg.com/vi/b_WLxulKI6Q/hqdefault.jpg",
-   "up": "2026-12-06",
+   "up": "2026-12-05",
    "added": "2026-12-06T04:40:32.789171+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -1405,7 +1369,7 @@
    "id": "z2BmgEPnfHQ",
    "r": "ca",
    "o": "APTN News",
-   "t": "Is $30B enough to solve homelessness in Canada?",
+   "t": "Can Canada end homelessness in 10 years?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=z2BmgEPnfHQ",
@@ -1531,7 +1495,7 @@
    "id": "R0nB758pZEU",
    "r": "us",
    "o": "CBS News",
-   "t": "Watch: Fort Hood victim's sister offers condolences to gunman's family after execution",
+   "t": "Fort Hood victim’s sister speaks after gunman’s execution: “He did it to himself”",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=R0nB758pZEU",
@@ -1615,7 +1579,7 @@
    "id": "I5ivR5Kg-U4",
    "r": "us",
    "o": "CNN",
-   "t": "Schumer’s senate win, another Trump impeachment & more | NewsNight this week",
+   "t": "Vance vs Rubio 2028, Huang testimony & more | NewsNight this week",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=I5ivR5Kg-U4",
@@ -1671,7 +1635,7 @@
    "id": "fpCxl8CTNzE",
    "r": "us",
    "o": "Fox News",
-   "t": "McEnany shares advice for Mike Waltz: 'Never lose your cool'",
+   "t": "Kayleigh McEnany: 'I cannot WAIT to watch this'",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=fpCxl8CTNzE",
@@ -1692,34 +1656,6 @@
    "img": "https://i.ytimg.com/vi/YsSoydTX1kY/hqdefault.jpg",
    "up": "2026-12-06",
    "added": "2026-12-06T07:30:17.268509+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "mj8bAWEsiHc",
-   "r": "world",
-   "o": "BBC News",
-   "t": "Why one AI investor fears human extinction 'within years' | BBC News",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=mj8bAWEsiHc",
-   "img": "https://i.ytimg.com/vi/mj8bAWEsiHc/hqdefault.jpg",
-   "up": "2026-12-05",
-   "added": "2026-12-05T17:34:40.882266+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "9XBPzvLOQP8",
-   "r": "world",
-   "o": "BBC News",
-   "t": "Is this Andy Burnham’s first week of wobble? | BBC Newscast",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=9XBPzvLOQP8",
-   "img": "https://i.ytimg.com/vi/9XBPzvLOQP8/hqdefault.jpg",
-   "up": "2026-12-05",
-   "added": "2026-12-05T18:19:51.309653+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2088,6 +2024,13 @@
  ],
  "eds": [
   [
+   "Toronto Star",
+   "Opinion",
+   "Doug Ford claims he respects taxpayers. These three examples show Ontarians are actually paying the price",
+   "https://www.thestar.com/opinion/contributors/doug-ford-claims-he-respects-taxpayers-these-three-examples-show-ontarians-are-actually-paying-the-price/article_723dee26-488d-46ac-a1f3-ca3006ac544e.html",
+   "2026-12-05T12:00:00+00:00"
+  ],
+  [
    "Toronto Sun",
    "Editorial",
    "Canadian universities enabling antisemitism",
@@ -2219,8 +2162,8 @@
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "Pakistan’s government said Saturday that an Australian and two South Africans were among eight hostages killed in an attack on a Canadian owned copper and gold mining camp in the southwestern province of Balochistan, The Associated Press reports.",
    "Firing squad executes former U.S. Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people, The Canadian Press reports.",
-   "CIA Director John Ratcliffe said Saturday that Russia is unlikely to end its war against Ukraine this winter and U.S, The Associated Press reports.",
    "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says, The Canadian Press reports.",
+   "A relative of Sabih confirmed to Al Jazeera that he was killed and said that a funeral procession would be held later, Al Jazeera reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -2322,35 +2265,35 @@
    "auto": true
   },
   {
-   "cat": "pm",
+   "cat": "intl",
    "media": "none",
-   "initials": "MC",
-   "name": "Mark Carney",
-   "role": "Prime Minister of Canada",
+   "initials": "UN",
+   "name": "United Nations",
+   "role": "UN News",
    "date": "Dec 4",
    "platform": "Official statement",
-   "handle": "pm.gc.ca",
-   "hed": "Prime Minister Carney to welcome Prime Minister of India Narendra Modi to Canada",
-   "summary": "In a more uncertain world, Canada is focused on what we can control: building our strength at home and diversifying our partnerships abroad. That is why, today, the Prime Minister, Mark Carney, announced that the Prime Minister of India,…",
-   "href": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi",
+   "handle": "news.un.org",
+   "hed": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+   "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
+   "href": "https://news.un.org/feed/view/en/story/2026/12/1168936",
    "report": false,
-   "iso": "2026-12-04T15:00:00+00:00",
+   "iso": "2026-12-04T12:00:00+00:00",
    "auto": true
   },
   {
-   "cat": "pm",
+   "cat": "intl",
    "media": "none",
-   "initials": "MC",
-   "name": "Mark Carney",
-   "role": "Prime Minister of Canada",
+   "initials": "UN",
+   "name": "United Nations",
+   "role": "UN News",
    "date": "Dec 4",
    "platform": "Official statement",
-   "handle": "pm.gc.ca",
-   "hed": "Statement by Prime Minister Carney to mark the start of Hanukkah",
-   "summary": "“Tonight, Jewish communities across Canada and around the world will gather with their loved ones to light the candles of their hanukkiahs, beginning eight nights of celebration, reflection, and hope. Hanukkah commemorates the courage of…",
-   "href": "https://www.pm.gc.ca/en/news/statements/2026/12/04/statement-prime-minister-carney-mark-start-hanukkah",
+   "handle": "news.un.org",
+   "hed": "Gaza: Suspected meningitis cases quadruple",
+   "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
+   "href": "https://news.un.org/feed/view/en/story/2026/12/1168934",
    "report": false,
-   "iso": "2026-12-04T14:00:00+00:00",
+   "iso": "2026-12-04T12:00:00+00:00",
    "auto": true
   }
  ],
@@ -2616,7 +2559,7 @@
    "city": "Washington",
    "tz": "America/New_York",
    "world": false,
-   "w": "Russia",
+   "w": "Trade",
    "label": "CIA director reveals warning to Cuban regime as Trump…",
    "u": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
    "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
@@ -2637,28 +2580,28 @@
    "hot": false
   },
   {
-   "city": "Kyiv",
-   "tz": "Europe/Kyiv",
+   "city": "Tehran",
+   "tz": "Asia/Tehran",
    "world": true,
-   "w": "Drone strikes",
-   "label": "CIA chief says Russia won't end Ukraine war this winter",
-   "u": "https://www.ctvnews.ca/world/article/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/",
-   "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
-   "outlet": "CTV News",
-   "t": "Sat 9:51 p.m.",
+   "w": "Hormuz",
+   "label": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+   "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+   "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+   "outlet": "Al Jazeera",
+   "t": "Sat 6:34 p.m.",
    "hot": false
   },
   {
-   "city": "London",
-   "tz": "Europe/London",
+   "city": "Jerusalem",
+   "tz": "Asia/Jerusalem",
    "world": true,
-   "w": "Missile strikes",
-   "label": "UK defense secretary backs NATO intercepting Russian…",
-   "u": "https://kyivindependent.com/uk-defense-secretary-backs-nato-intercepting-russian-missiles-over-ukraine-media-reports/",
-   "title": "UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports",
-   "outlet": "Kyiv Independent",
-   "t": "Sat 4:06 p.m.",
-   "hot": false
+   "w": "Attacks",
+   "label": "Israel says its forces targeted head of Hamas' military…",
+   "u": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+   "title": "Israel says its forces targeted head of Hamas' military wing in Gaza",
+   "outlet": "Euronews",
+   "t": "Sun 2:39 a.m.",
+   "hot": true
   }
  ],
  "bigweek": [],
@@ -2669,37 +2612,38 @@
    "t": "Sun 1:51 a.m.",
    "iso": "2026-12-06T06:51:13+00:00",
    "title": "US military carries out execution of Fort Hood attacker by firing squad",
-   "summary": "",
-   "outlet": "Euronews, The Hill, CBS News, CTV News + CP24 + Toronto Star + CBC News (CP), ABC News, The Japan Times (Reuters), BBC News",
-   "n": 7,
-   "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
-   "img": ""
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 2:01 a.m.",
-   "iso": "2026-12-06T07:01:57+00:00",
-   "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
-   "summary": "CIA Director John Ratcliffe says he warned Havana officials in May not to share Nicolás Maduro's fate, claiming Trump won't tolerate adversaries there.",
-   "outlet": "Fox News, Toronto Star + CTV News + CP24 (AP), CBS News, NBC News, Kyiv Independent, CBC News",
+   "summary": "Nidal Hasan was pronounced dead at 1:17 pm local time on Saturday, the US army said in a press release. President Donald Trump called the execution an \"act of justice.\"",
+   "outlet": "Euronews + Global News + CTV News + CP24 + 1 more, The Hill, CBS News, ABC News, The Japan Times (Reuters), BBC News",
    "n": 6,
-   "url": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
-   "img": "live/img/ca-6c57b61d4385.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/john-ratcliffe-cuba-warning.jpg"
+   "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
+   "img": "live/img/ca-8379f848a46d.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/02/23/96/1200x675_cmsv2_6b83294c-6d33-56d5-9c84-07f2debdfbca-10022396.jpg"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sat 10:13 p.m.",
+   "iso": "2026-12-06T03:13:00+00:00",
+   "title": "Trump names Mike Waltz as White House press secretary",
+   "summary": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
+   "outlet": "CBS News, CTV News + CP24 (CP), NBC News, Kyiv Independent, Al Jazeera, The Hill",
+   "n": 6,
+   "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+   "img": "live/img/ca-66ba206d63c5.jpg",
+   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2025/07/15/2bc18afe-c424-47d5-9764-7570e55c431b/thumbnail/1200x630/7367b0463247b5b7a39c6a76ed2c19df/gettyimages-2224574625.jpg"
   },
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 10:02 p.m.",
-   "iso": "2026-12-06T03:02:01+00:00",
-   "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-   "summary": "A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday.",
-   "outlet": "CTV News + Toronto Star + CP24 (CP), Fox News, Al Jazeera, CBC News",
-   "n": 4,
-   "url": "https://www.ctvnews.ca/world/article/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/",
-   "img": "live/img/ca-af2e22af5910.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/5QIRVYC6GHQHSUA7QZKBHW453A.jpg?smart=true&auth=551662bca27cd52da99d78d443c7f311005299176d2af783ff59db0db6f9eb45&width=1200&height=630"
+   "t": "Sun 2:39 a.m.",
+   "iso": "2026-12-06T07:39:22+00:00",
+   "title": "Israel says its forces targeted head of Hamas' military wing in Gaza",
+   "summary": "Nafez Sabih is the fifth Hamas military wing chief to have been targeted since the Gaza war began in October 2023.",
+   "outlet": "Euronews (AP), BBC News, Al Jazeera",
+   "n": 3,
+   "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+   "img": "live/img/ca-334fa8b8c6be.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/02/24/14/1200x675_cmsv2_08b63ea5-5773-5fd7-ab8e-df743714a3ef-10022414.jpg"
   },
   {
    "desk": "politics",
@@ -2721,11 +2665,24 @@
    "iso": "2026-12-06T06:33:26+00:00",
    "title": "Gas workers in Lima uncover two pre-Hispanic tombs with human remains and Chancay figures",
    "summary": "Workers from the distributor Cálidda discover pre-Hispanic remains in Peru: two burials with eight ceramics in Lima's Puente Piedra district.",
-   "outlet": "Euronews, Toronto Star + PBS NewsHour + CTV News + CP24 (AP), NBC News",
+   "outlet": "Euronews, PBS NewsHour + CTV News + CP24 (AP), NBC News",
    "n": 3,
    "url": "https://www.euronews.com/2026/12/06/gas-workers-in-lima-uncover-two-pre-hispanic-tombs-with-human-remains-and-chancay-figures",
    "img": "live/img/ca-552ee247533a.jpg",
    "img_src": "https://images.euronews.com/articles/stories/10/01/49/48/1200x675_cmsv2_2cf4d51a-7f9e-5a4a-a7b3-f5686482cb3e-10014948.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 9:36 p.m.",
+   "iso": "2026-12-06T02:36:11+00:00",
+   "title": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
+   "summary": "Daniel Dae Kim calls out Mayor Zohran Mamdani over the death of Brooklyn chef Jacky Liang, asking if the mayor will be \"the change\" he promised.",
+   "outlet": "Fox News, CBC News, CTV News (CP)",
+   "n": 3,
+   "url": "https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly",
+   "img": "live/img/ca-31e44ea4979e.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/daniel-dae-kim-split-1.jpg"
   },
   {
    "desk": "world",
@@ -2743,15 +2700,15 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sun 1:17 a.m.",
-   "iso": "2026-12-06T06:17:58+00:00",
-   "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
-   "summary": "A relative of Sabih confirmed to Al Jazeera that he was killed and said that a funeral procession would be held later.",
-   "outlet": "Al Jazeera, Toronto Star (AP)",
+   "t": "Sat 10:02 p.m.",
+   "iso": "2026-12-06T03:02:01+00:00",
+   "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+   "summary": "A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday.",
+   "outlet": "CTV News + CP24 (CP), Al Jazeera",
    "n": 2,
-   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-   "img": "live/img/ca-8272d9abcc97.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-05T092617Z_533727480_RC2I1PAQ9BV2_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796538116.jpg?resize=1920%2C1440"
+   "url": "https://www.ctvnews.ca/world/article/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/",
+   "img": "live/img/ca-af2e22af5910.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/5QIRVYC6GHQHSUA7QZKBHW453A.jpg?smart=true&auth=551662bca27cd52da99d78d443c7f311005299176d2af783ff59db0db6f9eb45&width=1200&height=630"
   },
   {
    "desk": "us",
@@ -2828,32 +2785,6 @@
    "url": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906",
    "img": "live/img/ca-d50eb16c94a5.jpg",
    "img_src": "https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3BResize%3D620"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sat 11:37 p.m.",
-   "iso": "2026-12-06T04:37:29+00:00",
-   "title": "2 die after a market building collapses in Indonesia’s East Java",
-   "summary": "MALANG, Indonesia (AP) — A section of a market building in Indonesia's East Java province collapsed early Sunday, killing two people, officials said.",
-   "outlet": "Toronto Star (AP)",
-   "n": 1,
-   "url": "https://www.thestar.com/news/world/asia/market-building-collapses-in-indonesia-s-east-java-leaving-3-dead-and-others-feared-trapped/article_0ea6311e-0b0f-5a84-b5ca-c376b164bf20.html",
-   "img": "live/img/ca-7956fdb1e82e.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/f4/9f4471c0-4329-54da-b28d-5366a7a8243b/6b14e720df2f7.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sat 11:05 p.m.",
-   "iso": "2026-12-06T04:05:50+00:00",
-   "title": "Southern California's famed Roscoe's House of Chicken and Waffles suspends operations",
-   "summary": "LOS ANGELES (AP) — Roscoe's House of Chicken and Waffles, a 51-year-old soul food restaurant chain in Southern California, has suspended operations.",
-   "outlet": "Toronto Star (AP)",
-   "n": 1,
-   "url": "https://www.thestar.com/news/world/united-states/southern-california-s-famed-roscoe-s-house-of-chicken-and-waffles-suspends-operations/article_9aa4c2a0-8d08-5628-a90c-07fce25381a5.html",
-   "img": "live/img/ca-bdb89256f4f4.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=600%2C600"
   },
   {
    "desk": "us",
@@ -2997,6 +2928,19 @@
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "img": "live/img/ca-078bf33e0df2.jpg",
    "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/Poilievre-2-e1796486327243.jpg?quality=65&strip=all&w=720&h=379&crop=1"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Sat 10:56 a.m.",
+   "iso": "2026-12-05T15:56:51+00:00",
+   "title": "London’s unemployment rate drops in November",
+   "summary": "London’s unemployment rate fell slightly in November, while Canada recorded its first monthly employment gain since July.",
+   "outlet": "CTV News (CP)",
+   "n": 1,
+   "url": "https://www.ctvnews.ca/london/article/london-unemployment-rate-drops-in-november/",
+   "img": "live/img/ca-b06823dc346c.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/HHRRTRKDIVGTXBVE5H4TJ5CB3Y.png?smart=true&auth=63ba9f28fe61e76fb41a2ad474f7b072b76628de21583b087c78f3dedbdd5ca2&width=1200&height=630"
   },
   {
    "desk": "politics",
@@ -3397,7 +3341,7 @@
     "url": "https://www.youtube.com/watch?v=zfclEl6Ri_0",
     "img": "https://i.ytimg.com/vi/zfclEl6Ri_0/hqdefault.jpg",
     "story": "The Wrap",
-    "watching": "329"
+    "watching": "303"
    },
    {
     "net": "ABC News (Australia)",
@@ -3406,7 +3350,7 @@
     "url": "https://www.youtube.com/watch?v=h-fmk37K3Is",
     "img": "https://i.ytimg.com/vi/h-fmk37K3Is/hqdefault.jpg",
     "story": "Bondi: We Are One",
-    "watching": "227"
+    "watching": "258"
    }
   ],
   "upcoming": [
@@ -3664,8 +3608,8 @@
    "at": "2026-12-06T06:10:57.804197+00:00"
   },
   "A_p82aTTRbE": {
-   "v": "unplayable",
-   "at": "2026-12-06T07:30:17.268509+00:00"
+   "v": "ok",
+   "at": "2026-12-06T07:40:16.427102+00:00"
   },
   "AjJr_wCVx70": {
    "v": "unknown",
@@ -4241,10 +4185,14 @@
   }
  },
  "geo_blocked": [
-  "-NabWfv-VdA",
-  "A_p82aTTRbE"
+  "-NabWfv-VdA"
  ],
  "noembed": [
-  "ldElU-Q5Qyo"
+  "A_p82aTTRbE",
+  "J3FV4iY8p5w",
+  "L6qtnHZxwEw",
+  "NuEr0Q_AS6U",
+  "ldElU-Q5Qyo",
+  "t_HBrWb84eY"
  ]
 }
