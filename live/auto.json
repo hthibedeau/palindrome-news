@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-06T19:04:48.728973+00:00",
- "checkedLabel": "Sun 2:04 p.m.",
+ "checked": "2026-12-06T19:14:48.559538+00:00",
+ "checkedLabel": "Sun 2:14 p.m.",
  "stories": [
   {
    "key": "top",
@@ -47,10 +47,19 @@
   [
    "Sun 2:03 p.m.",
    "Latest",
-   "Transcript: Hugging Face CEO Clement Delangue on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+   "Face the Nation: Delangue, GOP lawmaker panel",
    "CBS News",
-   "https://www.cbsnews.com/news/clement-delangue-hugging-face-ceo-face-the-nation-transcript-12-06-2026/",
-   "2026-12-06T19:03:37+00:00",
+   "https://www.cbsnews.com/video/face-the-nation-delangue-gop-lawmaker-panel/",
+   "2026-12-06T19:03:57+00:00",
+   2
+  ],
+  [
+   "Sun 2:02 p.m.",
+   "Canada",
+   "Canadian cheese recalled over potential health risk",
+   "CTV News",
+   "https://www.ctvnews.ca/canada/article/fleurs-dail-cheese-recalled-over-listeria-risk/",
+   "2026-12-06T19:02:04+00:00",
    2
   ],
   [
@@ -60,7 +69,7 @@
    "Toronto Sun",
    "https://torontosun.com/news/world/militants-took-23-hostages-in-barrick-mine-attack-pakistan-officials",
    "2026-12-06T19:00:14+00:00",
-   2
+   3
   ],
   [
    "Sun 1:59 p.m.",
@@ -114,7 +123,7 @@
    "Toronto Star",
    "https://www.thestar.com/news/canada/polytechnique-marks-37th-anniversary-of-massacre-amid-concerns-over-rising-misogyny/article_5d6d4429-8077-5205-b65d-60d7d1be2708.html",
    "2026-12-06T18:49:26+00:00",
-   5
+   11
   ],
   [
    "Sun 1:48 p.m.",
@@ -218,15 +227,6 @@
   [
    "Sun 1:10 p.m.",
    "Latest",
-   "Fleurs d’ail cheese recalled over Listeria risk",
-   "CTV News",
-   "https://www.ctvnews.ca/canada/article/fleurs-dail-cheese-recalled-over-listeria-risk/",
-   "2026-12-06T18:10:42+00:00",
-   2
-  ],
-  [
-   "Sun 1:10 p.m.",
-   "Latest",
    "VIDEO: Pope Leo joins Jennifer Hudson for ‘Respect’ at Vatican",
    "CKOM / PAnow",
    "https://www.ckom.com/2026/12/06/video-pope-leo-joins-jennifer-hudson-for-respect-at-vatican/",
@@ -325,10 +325,28 @@
    "theme": ""
   },
   {
+   "score": 13,
+   "title": "Polytechnique marks 37th anniversary of massacre amid concerns over rising misogyny",
+   "url": "https://www.narcity.com/montreal/honouring-the-women-of-polytechnique",
+   "outlets": 11,
+   "why": [],
+   "theme": ""
+  },
+  {
    "score": 12,
+   "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
+   "url": "https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976",
+   "outlets": 7,
+   "why": [
+    "CBC News front #2"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 11,
    "title": "Liberals Hold Nine-Point Lead, But Declining Concern About Trump Could Reshape Canada’s Political Landscape",
    "url": "https://abacusdata.ca/liberals-hold-nine-point-lead-but-declining-concern-about-trump-could-reshape-canadas-political-landscape/",
-   "outlets": 10,
+   "outlets": 9,
    "why": [],
    "theme": ""
   },
@@ -359,16 +377,6 @@
    "theme": ""
   },
   {
-   "score": 10,
-   "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
-   "url": "https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976",
-   "outlets": 5,
-   "why": [
-    "CBC News front #2"
-   ],
-   "theme": ""
-  },
-  {
    "score": 8,
    "title": "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
    "url": "https://www.cbc.ca/player/play/video/9.7448756",
@@ -385,19 +393,21 @@
    "outlets": 6,
    "why": [],
    "theme": ""
-  },
-  {
-   "score": 7,
-   "title": "Canada’s Conservative leader says his future is not on the line. He’s campaigning like it is.",
-   "url": "https://www.politico.com/news/2026/12/06/pierre-poilievre-campaign-ontario-01194093",
-   "outlets": 1,
-   "why": [
-    "National Newswatch #1"
-   ],
-   "theme": ""
   }
  ],
  "canada": [
+  {
+   "t": "Sun 2:03 p.m.",
+   "iso": "2026-12-06T19:03:06.199000+00:00",
+   "region": "B.C.",
+   "title": "Burnaby man sentenced in $100K Lululemon theft investigation in B.C.",
+   "summary": "A man has been sentenced in connection with an organized theft operation targeting Lululemon stores across Metro Vancouver that led police to recover nearly $100,000 in stolen merchandise from a Burnaby home.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/british-columbia/lululemon-theft-ring-sentencing-9.7449880",
+   "img": "live/img/ca-ac5be8f7c33f.jpg",
+   "img_src": "https://i.cbc.ca/ais/1.7569028,1750722617000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C351%2C5000%2C2812%29%3BResize%3D620"
+  },
   {
    "t": "Sun 2:02 p.m.",
    "iso": "2026-12-06T19:02:04+00:00",
@@ -416,8 +426,8 @@
    "region": "Quebec",
    "title": "Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre",
    "summary": "A gunman opened fire at Polytechnique Montréal school in 1989, killing 14 young women at the start of their professional lives. Thirty-seven years later, dozens of people gathered at the university to remember them. In written statements, Prime Minister Mark Carney and Montreal Mayor Soraya Martinez Ferrada reflected on systemic violence against women.",
-   "outlet": "CBC News",
-   "n": 1,
+   "outlet": "CBC News, CityNews (CP)",
+   "n": 2,
    "url": "https://www.cbc.ca/news/canada/montreal/polytechnique-commemoration-ceremony-2026-9.7450161",
    "img": "live/img/ca-357ddcf60e82.jpg",
    "img_src": "https://i.cbc.ca/ais/a4adacab-7e60-42b9-859b-ad657c436804,1796583036415/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3BResize%3D620"
@@ -832,10 +842,11 @@
      "alt": "Senate Minority Leader Chuck Schumer, D-N.Y., addresses the media after he was voted in as the upcoming Senate Majority leader at the U.S. Capitol on Tuesday, D",
      "outlet": "CP24",
      "url": "https://www.cp24.com/news/world/2026/12/06/us-senate-democratic-leader-chuck-schumer-wont-run-in-2028/",
-     "since": "2026-12-06T18:42:06.252303+00:00"
+     "since": "2026-12-06T19:17:35.585420+00:00"
     },
     "photo_seen": [
-     "https://www.cp24.com/resizer/v2/CIZQIDOUJZTPPLMKC5VOHCHEDE.jpg?smart=true&auth=3a0f261ed3da460c6f0970d0c5a913e91cf55a6d28f74899261747c240b54511&width=1200&height=630"
+     "https://www.cp24.com/resizer/v2/CIZQIDOUJZTPPLMKC5VOHCHEDE.jpg?smart=true&auth=3a0f261ed3da460c6f0970d0c5a913e91cf55a6d28f74899261747c240b54511&width=1200&height=630",
+     "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/chuck-schumer-news-conference-fox-news_.jpg"
     ],
     "photos": [
      {
@@ -903,7 +914,7 @@
       "outlet": "BBC News",
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "desc": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\"."
+      "desc": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
      },
      {
       "t": "Sun 12:18 p.m.",
@@ -1020,7 +1031,7 @@
       "outlet": "BBC News",
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "desc": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+      "desc": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
       "wire": "",
       "by": [
        {
@@ -1143,14 +1154,6 @@
     "weight": 44.5,
     "videos": [
      {
-      "net": "CBS News",
-      "url": "https://www.youtube.com/watch?v=USe2OccL_HI",
-      "title": "Sen. Chuck Schumer won't run for reelection in 2028",
-      "img": "https://i.ytimg.com/vi/USe2OccL_HI/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
       "net": "ABC News",
       "url": "https://www.youtube.com/watch?v=5k8UFnNB1Dk",
       "title": "Senate Minority Leader Chuck Schumer announces he won't seek reelection in 2028",
@@ -1206,7 +1209,7 @@
      "alt": "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
      "outlet": "CBC News",
      "url": "https://www.cbc.ca/player/play/video/9.7448756",
-     "since": "2026-12-06T19:07:00.903878+00:00"
+     "since": "2026-12-06T19:17:37.954068+00:00"
     },
     "photo_seen": [
      "https://i.cbc.ca/ais/8f313610-0ab1-41c9-bb96-388d63b31661,1796417258555/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
@@ -1252,7 +1255,7 @@
        {
         "outlet": "Global News",
         "src": "Corus",
-        "byline": "{\"@type\":\"Person\",\"name\":\"Sean Previl\",} Name Anonymous Jordan Clowney Anonymous By Sean Previl Global News Posted Decem"
+        "byline": "{\"@type\":\"Person\",\"name\":\"Sean Previl\",} Name Peter Terry Anonymous Jordan Clowney Anonymous By Sean Previl Global News "
        }
       ],
       "copies": []
@@ -1380,8 +1383,18 @@
     "why": "not built: only 2 independent report(s) (2 sites)"
    },
    {
-    "title": "Liberals Hold Nine-Point Lead, But Declining Concern About Trump Could Reshape Canada’s Political Landscape",
+    "title": "Polytechnique marks 37th anniversary of massacre amid concerns over rising misogyny",
+    "score": 13,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
     "score": 12,
+    "why": "not built: only 2 independent report(s) (7 sites)"
+   },
+   {
+    "title": "Liberals Hold Nine-Point Lead, But Declining Concern About Trump Could Reshape Canada’s Political Landscape",
+    "score": 11,
     "why": "not built: only 2 independent report(s) (4 sites)"
    },
    {
@@ -1395,11 +1408,6 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
-    "score": 10,
-    "why": "not built: only 2 independent report(s) (5 sites)"
-   },
-   {
     "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
     "score": 8,
     "why": "not built: only 1 independent report(s) (6 sites)"
@@ -1410,9 +1418,9 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Polytechnique marks 37th anniversary of massacre amid concerns over rising misogyny",
+    "title": "I’m a Conservative. I Want Poilievre Gone - We deserve a leader who can win",
     "score": 7,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+    "why": "not built: only 1 independent report(s) (1 sites)"
    },
    {
     "title": "Quebec voters head to the polls in 3 federal byelections Monday. Here’s what’s at stake",
@@ -1420,24 +1428,19 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "American choir's rendition of 500-year-old Indian song in Swiss church racks up 4M views on YouTube",
-    "score": 6,
-    "why": "not built: only 1 independent report(s) (4 sites)"
-   },
-   {
     "title": "London-Middlesex Conservative MP Lianne Rood ‘rumoured’ to be eyeing Sarnia-Lambton-Bkejwanong, Ont., for next election, say riding’s MP Gladu and a riding association member",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Toronto conservation authority urges water safety amid rainy forecast",
+    "title": "67-year-old N.B. man ran seven marathons in seven days on seven continents",
     "score": 5,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+    "why": "not built: only 1 independent report(s) (3 sites)"
    },
    {
-    "title": "Multiple tornados reported as storm system pushes across South",
+    "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran",
     "score": 5,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+    "why": "not built: only 2 independent report(s) (2 sites)"
    }
   ],
   "moved": [],
@@ -1478,7 +1481,7 @@
    "id": "3oihQ0HnYto",
    "r": "ca",
    "o": "Global News",
-   "t": "“You’re a mean one”: Thief sneaks away with ‘Grinch’ Christmas decoration",
+   "t": "Thief caught on camera deflating, stealing ‘Grinch’ decoration from Calgary home",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=3oihQ0HnYto",
@@ -1545,20 +1548,6 @@
    "geo": "unknown"
   },
   {
-   "id": "6tfraQRgmkM",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "Congestion pricing: should Montreal drivers pay a fee to go downtown?",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=6tfraQRgmkM",
-   "img": "https://i.ytimg.com/vi/6tfraQRgmkM/hqdefault.jpg",
-   "up": "2026-12-06",
-   "added": "2026-12-06T17:25:43.671159+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "M5-EiDbhnxs",
    "r": "ca",
    "o": "APTN News",
@@ -1576,7 +1565,7 @@
    "id": "z2BmgEPnfHQ",
    "r": "ca",
    "o": "APTN News",
-   "t": "Is $30B enough to solve homelessness in Canada?",
+   "t": "Can Canada end homelessness in 10 years?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=z2BmgEPnfHQ",
@@ -1643,6 +1632,20 @@
    "geo": "unknown"
   },
   {
+   "id": "FmlDnbUNMw4",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "6 federal byelections set for Monday",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=FmlDnbUNMw4",
+   "img": "https://i.ytimg.com/vi/FmlDnbUNMw4/hqdefault.jpg",
+   "up": "2026-12-06",
+   "added": "2026-12-06T19:14:48.559538+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "Zsf9PKhffXU",
    "r": "us",
    "o": "CNBC",
@@ -1695,20 +1698,6 @@
    "img": "https://i.ytimg.com/vi/S18lwK0lhRc/hqdefault.jpg",
    "up": "2026-12-05",
    "added": "2026-12-06T12:39:14.116787+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "ShKy2Ak6Xjw",
-   "r": "us",
-   "o": "CBS News",
-   "t": "Watch: Soldier shot 7 times at Fort Hood and his son give statement after gunman's execution",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=ShKy2Ak6Xjw",
-   "img": "https://i.ytimg.com/vi/ShKy2Ak6Xjw/hqdefault.jpg",
-   "up": "2026-12-05",
-   "added": "2026-12-06T13:04:25.109300+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1783,20 +1772,6 @@
    "geo": "unknown"
   },
   {
-   "id": "55MaIaqEbGs",
-   "r": "us",
-   "o": "Fox News",
-   "t": "Fort Hood mass shooter executed in 'SURREAL' firing squad scene: Eyewitness",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=55MaIaqEbGs",
-   "img": "https://i.ytimg.com/vi/55MaIaqEbGs/hqdefault.jpg",
-   "up": "2026-12-06",
-   "added": "2026-12-06T17:15:43.722139+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "lkYUsgt9Heo",
    "r": "us",
    "o": "CNN",
@@ -1807,20 +1782,6 @@
    "img": "https://i.ytimg.com/vi/lkYUsgt9Heo/hqdefault.jpg",
    "up": "2026-12-06",
    "added": "2026-12-06T17:25:43.671159+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "USe2OccL_HI",
-   "r": "us",
-   "o": "CBS News",
-   "t": "Sen. Chuck Schumer won't run for reelection in 2028",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=USe2OccL_HI",
-   "img": "https://i.ytimg.com/vi/USe2OccL_HI/hqdefault.jpg",
-   "up": "2026-12-06",
-   "added": "2026-12-06T17:35:43.605308+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1839,24 +1800,10 @@
    "geo": "unknown"
   },
   {
-   "id": "YtcFJyteWf0",
-   "r": "us",
-   "o": "NBC News",
-   "t": "Why Schumer's retirement announcement is a 'transformational moment' for the Senate",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=YtcFJyteWf0",
-   "img": "https://i.ytimg.com/vi/YtcFJyteWf0/hqdefault.jpg",
-   "up": "2026-12-06",
-   "added": "2026-12-06T17:55:43.938058+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "oCgHnOCOqq4",
    "r": "us",
    "o": "Fox News",
-   "t": "Hillary Clinton TARGETS Elon Musk in NEW attack: 'Full accounting'",
+   "t": "Jim Jordan FIRES BACK at Hillary Clinton over 'WEAPONIZED OVERSIGHT' of DOGE",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=oCgHnOCOqq4",
@@ -1923,6 +1870,34 @@
    "geo": "unknown"
   },
   {
+   "id": "AWrPq0ZXaGM",
+   "r": "us",
+   "o": "NBC News",
+   "t": "Meet the Press Full Episode — December 6",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=AWrPq0ZXaGM",
+   "img": "https://i.ytimg.com/vi/AWrPq0ZXaGM/hqdefault.jpg",
+   "up": "2026-12-06",
+   "added": "2026-12-06T19:14:48.559538+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "__SlG-Osl4c",
+   "r": "us",
+   "o": "Fox News",
+   "t": "Mike Waltz sends BLUNT WARNING to White House press corps",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=__SlG-Osl4c",
+   "img": "https://i.ytimg.com/vi/__SlG-Osl4c/hqdefault.jpg",
+   "up": "2026-12-06",
+   "added": "2026-12-06T19:14:48.559538+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "9-Wqx-pe5og",
    "r": "world",
    "o": "Sky News",
@@ -1954,7 +1929,7 @@
    "id": "JtuI4tom9vM",
    "r": "world",
    "o": "BBC News",
-   "t": "Drones, Commandos and Goats: The hunt for India's escaped tiger | BBC News",
+   "t": "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=JtuI4tom9vM",
@@ -1968,7 +1943,7 @@
    "id": "ez5VlSTsHAo",
    "r": "world",
    "o": "Sky News",
-   "t": "Ceremony at Bondi Beach to remember victims of Hanukkah terror attack",
+   "t": "Australia marks first anniversary of Hanukkah terror attack",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ez5VlSTsHAo",
@@ -1996,7 +1971,7 @@
    "id": "oKGFa9sSv_o",
    "r": "world",
    "o": "DW News",
-   "t": "Germany's army learns lessons from Ukraine's drone war | DW News",
+   "t": "What Ukraine's drone war is teaching NATO | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=oKGFa9sSv_o",
@@ -2222,6 +2197,32 @@
    "auto": true
   },
   {
+   "inst": "Canadian Centre for Policy Alternatives",
+   "place": "Ottawa",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 4, 2026",
+   "d": "2026-12-04",
+   "pic": "chart",
+   "u": "https://www.policyalternatives.ca/news-research/bill-c-39-makes-canadas-new-climate-plan-meaningless/",
+   "t": "Bill C-39 makes Canada’s new climate plan meaningless",
+   "g": "The federal government is turning towards an authoritarian neoliberalism—and is sacrificing the climate in the process The post Bill C-39 makes Canada’s new climate plan meaningless appeared first on CCPA .",
+   "auto": true
+  },
+  {
+   "inst": "Canadian Centre for Policy Alternatives",
+   "place": "Ottawa",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 4, 2026",
+   "d": "2026-12-04",
+   "pic": "chart",
+   "u": "https://www.policyalternatives.ca/news-research/rebuilding-manitobas-health-care-system-staffing-and-the-road-ahead/",
+   "t": "Rebuilding Manitoba’s Health Care System: Staffing and the Road Ahead",
+   "g": "Manitoba's health care system must be staffed by publicly-funded personnel. More investment is needed. The post Rebuilding Manitoba’s Health Care System: Staffing and the Road Ahead appeared first on CCPA .",
+   "auto": true
+  },
+  {
    "inst": "Heritage Foundation",
    "place": "Washington",
    "kind": "Publication",
@@ -2284,32 +2285,6 @@
    "u": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
    "t": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
    "g": "Pew Research Center tracks Americans’ trust in different groups and institutions. In a November 2026 survey, 33% of U.S. adults said they had confidence in tech leaders, lower than for other groups we asked about. Related resources",
-   "auto": true
-  },
-  {
-   "inst": "C.D. Howe Institute",
-   "place": "Toronto",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 3, 2026",
-   "d": "2026-12-03",
-   "pic": "chart",
-   "u": "https://cdhowe.org/publication/mpcdecember2026/",
-   "t": "Bank of Canada Should Raise Overnight Rate to 2.75 Percent and Maintain It Through Next Year, Says C.D. Howe Institute Monetary Policy Council",
-   "g": "December 3, 2026 – The C.D. Howe Institute’s Monetary Policy Council (MPC) calls for the Bank of Canada to raise its target for the overnight rate, its benchmark policy interest rate, to 2.75 percent at its next announcement and maintain it at that level through December 2027. Peter MacKenzie, Senior Policy Analyst at…",
-   "auto": true
-  },
-  {
-   "inst": "Peterson Institute",
-   "place": "Washington",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 3, 2026",
-   "d": "2026-12-03",
-   "pic": "chart",
-   "u": "https://www.piie.com/blogs/realtime-economics/2026/uncle-sam-and-holding-company-why-washingtons-portfolio-needs-fed",
-   "t": "Uncle Sam and the holding company: Why Washington's portfolio needs a Fed-style manager, not a sovereign wealth fund",
-   "g": "Under President Donald Trump, the United States has taken $30.8 billion worth of equity and equity-like positions in 41 companies across several strategic sectors key to national defense and economic security, including critical minerals, semiconductors, and quantum computing. Socialism, in its narrowest sense, is on…",
    "auto": true
   }
  ],
@@ -2646,24 +2621,24 @@
     ]
    },
    {
-    "h": "'Embarrassing:' Council fends off proposal to cut $28 million from police in favour of firefighters",
-    "u": "https://calgaryherald.com/news/embarrassing-council-fends-off-proposal-to-cut-28-million-from-police-in-favor-of-firefighters/",
+    "h": "Calgary Stampede mare earns world championship award",
+    "u": "https://calgaryherald.com/news/calgary-stampede-mare-earns-world-championship-award/",
     "o": [
      [
       "Calgary Herald",
       1,
-      "https://calgaryherald.com/news/embarrassing-council-fends-off-proposal-to-cut-28-million-from-police-in-favor-of-firefighters/"
+      "https://calgaryherald.com/news/calgary-stampede-mare-earns-world-championship-award/"
      ]
     ]
    },
    {
-    "h": "Mama Stanley issues tearful plea to Edmonton Oilers: 'People are waking up and noticing the hockey culture'",
-    "u": "https://edmontonjournal.com/news/mama-stanley-edmonton-oilers-hockey-culture/",
+    "h": "Ex-cabinet minister Guthrie resigns as Progressive Tory leader",
+    "u": "https://edmontonjournal.com/news/alberta-politics/mark-guthrie-resigns-progressive-tory-leader/",
     "o": [
      [
       "Edmonton Journal",
       1,
-      "https://edmontonjournal.com/news/mama-stanley-edmonton-oilers-hockey-culture/"
+      "https://edmontonjournal.com/news/alberta-politics/mark-guthrie-resigns-progressive-tory-leader/"
      ]
     ]
    },
@@ -2737,11 +2712,11 @@
    "o": "BayToday",
    "region": "North Bay",
    "arctic": false,
-   "h": "'Getting unstuck': Newmarket author releases children's book about believing in yourself",
-   "u": "https://www.baytoday.ca/local-news/getting-unstuck-newmarket-author-releases-childrens-book-about-believing-in-yourself-13092784",
-   "t": "Sun 2:00 p.m.",
-   "desc": "Emily Gets Unstuck, Mabee’s third self-published children’s book, is the first instalment in a planned five-book series",
-   "img": "https://www.vmcdn.ca/f/files/newmarkettoday/images/people/2026-11-27-denise.png;w=1200;h=800;mode=crop"
+   "h": "Union members give $4,000 to New Liskeard Salvation Army",
+   "u": "https://www.baytoday.ca/more-local/union-members-give-4000-to-new-liskeard-salvation-army-13095038",
+   "t": "Sun 2:14 p.m.",
+   "desc": "The Nov. 19 contribution was presented by union representative Michael Bernier as part of nearly $250,000 in holiday-season donations across Ontario",
+   "img": "https://www.vmcdn.ca/f/files/baytoday/images/charity/2026-a-cheque-for-4000-to-geraldine-lindholm-of-the-new-liskeard-salvation-army.jpg;w=1200;h=800;mode=crop"
   },
   {
    "o": "Prince George Citizen",
@@ -2820,11 +2795,11 @@
    "tz": "America/Vancouver",
    "world": false,
    "w": "Police",
-   "label": "Police watchdog called in after 7-hour standoff at…",
-   "u": "https://vancouver.citynews.ca/2026/12/06/iio-man-jumps-apartment/",
-   "title": "Police watchdog called in after 7-hour standoff at Vancouver apartment building",
-   "outlet": "CityNews Vancouver",
-   "t": "Sun 12:05 p.m.",
+   "label": "B.C. police watchdog called four times Friday and Saturday",
+   "u": "https://www.narcity.com/vancouver/b-c-police-watchdog-called-four-times",
+   "title": "B.C. police watchdog called four times Friday and Saturday",
+   "outlet": "Narcity",
+   "t": "Sun 2:10 p.m.",
    "hot": false
   },
   {
@@ -2850,18 +2825,6 @@
    "outlet": "PBS NewsHour",
    "t": "Sun 1:34 p.m.",
    "hot": true
-  },
-  {
-   "city": "Jerusalem",
-   "tz": "Asia/Jerusalem",
-   "world": true,
-   "w": "Ceasefire",
-   "label": "Israeli airstrike kills Hamas' military chief and 3 senior…",
-   "u": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
-   "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
-   "outlet": "PBS NewsHour",
-   "t": "Sun 10:45 a.m.",
-   "hot": false
   }
  ],
  "bigweek": [],
@@ -2895,19 +2858,6 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sun 10:45 a.m.",
-   "iso": "2026-12-06T15:45:29+00:00",
-   "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
-   "summary": "Nafiz Sobaih was the third leader of Hamas' military wing killed by Israel since the militant group’s longtime leader, Yahya Sinwar, was struck in October 2024.",
-   "outlet": "PBS NewsHour (AP), Times Colonist (CP), CBC News (Reuters), Al Jazeera",
-   "n": 4,
-   "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
-   "img": "live/img/ca-1a4ac9e16852.jpg",
-   "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-06T105417Z_239232729_RC2A2PAJ5IX6_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-HAMAS-1024x683.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
    "t": "Sun 12:52 p.m.",
    "iso": "2026-12-06T17:52:24+00:00",
    "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran",
@@ -2934,11 +2884,24 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Sun 1:45 p.m.",
+   "iso": "2026-12-06T18:45:46+00:00",
+   "title": "Grand Chief Hopes Report Will Bring Better Future for Innu Children",
+   "summary": "The Grand Chief of the Innu Nation hopes the report into children in care will result in \"a better future for ...",
+   "outlet": "VOCM, Toronto Sun",
+   "n": 2,
+   "url": "https://vocm.com/2026/12/06/319003/",
+   "img": "live/img/ca-4a865747bb2d.jpg",
+   "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/11/jodie-ashini.png"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Sun 1:28 p.m.",
    "iso": "2026-12-06T18:28:29+00:00",
    "title": "Multiple tornados reported as storm system pushes across South",
    "summary": "More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.",
-   "outlet": "CBS News, Toronto Star + Global News (AP)",
+   "outlet": "CBS News, Global News (AP)",
    "n": 2,
    "url": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/",
    "img": "live/img/ca-0b74d1ef8d30.jpg",
@@ -2969,6 +2932,19 @@
    "url": "https://www.ctvnews.ca/world/article/search-for-long-missing-flight-mh370-resumes-victims-families/",
    "img": "live/img/ca-51b9204335a1.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/GYENTXP6WDWOF5R5YCYA56QCI4.jpg?smart=true&auth=505b5b5d392eb10d903eb543a64b4606da121c9965903bd2c738146b095cda0a&width=1200&height=630"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sun 2:06 p.m.",
+   "iso": "2026-12-06T19:06:55+00:00",
+   "title": "Arizona deputies launch urgent search for missing 6-year-old boy last seen on hiking trail",
+   "summary": "The Pima County Sheriff's Department is searching for Genghis Ahmed, 6, last seen Saturday at Pontatoc Trails. Anyone with information should call 911.",
+   "outlet": "Fox News",
+   "n": 1,
+   "url": "https://www.foxnews.com/us/arizona-deputies-launch-urgent-search-missing-6-year-old-boy-last-seen-hiking-trail",
+   "img": "live/img/ca-1b59c0eaec8d.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/genghis-ahmed-missing-child.jpg"
   },
   {
    "desk": "us",
@@ -3086,19 +3062,6 @@
    "img": ""
   },
   {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sun 8:33 a.m.",
-   "iso": "2026-12-06T13:33:19+00:00",
-   "title": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total",
-   "summary": "",
-   "outlet": "Middle East Eye",
-   "n": 1,
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/germany-set-approve-1bn-arms-exports-israel-2026-five-times-last-years",
-   "img": "live/img/ca-4388e8c2031c.jpg",
-   "img_src": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg"
-  },
-  {
    "desk": "us",
    "pic": "podium",
    "t": "Sun 8:09 a.m.",
@@ -3136,19 +3099,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
    "img": "live/img/ca-12676649b275.jpg",
    "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sun 7:01 a.m.",
-   "iso": "2026-12-06T12:01:33+00:00",
-   "title": "California children must soon fulfill new rules before riding in a car without a booster seat",
-   "summary": "SACRAMENTO, Calif. (AP) — California will soon require children as old as 15 to complete a checklist to ensure they are properly secured with a seat belt before they can",
-   "outlet": "Toronto Star (AP)",
-   "n": 1,
-   "url": "https://www.thestar.com/news/world/united-states/california-children-must-soon-fulfill-new-rules-before-riding-in-a-car-without-a-booster-seat/article_38a04d8b-d8a2-5e20-bd34-bf24938a8ccf.html",
-   "img": "live/img/ca-da40f39c6cc3.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/a5/7a5b8ea4-579a-51c6-b58a-30de3535052c/6b154f6d75551.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "politics",
@@ -3227,6 +3177,19 @@
    "url": "https://www.cbc.ca/news/canada/new-brunswick/edmundston-homelessness-chez-soi-pour-tous-9.7448695?cmp=rss",
    "img": "live/img/ca-ea78d93e0db0.jpg",
    "img_src": "https://i.cbc.ca/ais/dcaa0061-f591-4189-84c4-3498e7f2a612,1796414797571/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C102%2C750%2C421%29%3BResize%3D620"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Sat 11:37 p.m.",
+   "iso": "2026-12-06T04:37:29+00:00",
+   "title": "2 die after a market building collapses in Indonesia’s East Java",
+   "summary": "MALANG, Indonesia (AP) — A section of a market building in Indonesia's East Java province collapsed early Sunday, killing two people, officials said.",
+   "outlet": "Toronto Star (AP)",
+   "n": 1,
+   "url": "https://www.thestar.com/news/world/asia/market-building-collapses-in-indonesia-s-east-java-leaving-3-dead-and-others-feared-trapped/article_0ea6311e-0b0f-5a84-b5ca-c376b164bf20.html",
+   "img": "live/img/ca-7956fdb1e82e.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/f4/9f4471c0-4329-54da-b28d-5366a7a8243b/6b14e720df2f7.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   }
  ],
  "reads": [
@@ -3338,16 +3301,16 @@
    "h": [
     "CBC News - Latest Canada, World, Entertainment and Business News",
     "SpaceX plans to launch 1 million satellites. Here's why experts are worried",
+    "Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre",
     "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
-    "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
     "How Jesse McKeown's love for Newfoundland turned Below into a monster success",
     "Spain's Canary Islands overwhelmed by record migrant arrivals in November"
    ],
    "u": [
     "",
     "https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629",
+    "https://www.cbc.ca/news/canada/montreal/polytechnique-commemoration-ceremony-2026-9.7450161",
     "https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976",
-    "",
     "https://www.cbc.ca/news/entertainment/jesse-mckeown-below-josh-hartnett-9.7447264",
     "https://www.cbc.ca/news/world/canary-islands-migrant-influx-spanish-government-9.7449083"
    ]
@@ -3568,15 +3531,15 @@
    "h": [
     "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
     "One year on from Bondi Beach shooting, Australia remembers",
-    "Dozens killed in attacks in Nigerian plateau, local group says",
+    "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
     "New Yorkers march to honour immigrant chef killed in subway attack",
     "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-    "The detail behind the deception in Man City 'sham' deals - over 958 pages"
+    "'No doubt' Man City chairman knew of disguised funding, says new 958-page document"
    ],
    "u": [
     "https://www.bbc.com/news/articles/cmy0e526n42jo",
     "",
-    "https://www.bbc.com/news/articles/c6ewv711r4n0o",
+    "https://www.bbc.com/news/articles/c83vge4n64qyo",
     "https://www.bbc.com/news/articles/cr782l5pwg94o",
     "",
     ""
@@ -3592,7 +3555,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "63"
+    "watching": "61"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3601,7 +3564,7 @@
     "url": "https://www.youtube.com/watch?v=ws7C-c2UOEo",
     "img": "https://i.ytimg.com/vi/ws7C-c2UOEo/hqdefault.jpg",
     "story": "U.S. Senate Democratic leader Chuck Schumer won’t run in 202",
-    "watching": "469",
+    "watching": "451",
     "reports": [
      {
       "outlet": "The Japan Times",
@@ -3695,51 +3658,6 @@
    "updated": "2026-12-06T16:54:03+00:00",
    "ended": false,
    "img": ""
-  },
-  {
-   "net": "Middle East Eye",
-   "story": "Another tanker strikes mine, says Iran’s army",
-   "title": "Another tanker strikes mine, says Iran’s army",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/another-tanker-strikes-mine-says-irans-army",
-   "updated": "2026-12-06T19:03:41+00:00",
-   "ended": false,
-   "img": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg"
-  },
-  {
-   "net": "Middle East Eye",
-   "story": "Houthis claim attack on Riyadh’s Faisaliah Tower",
-   "title": "Houthis claim attack on Riyadh’s Faisaliah Tower",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-attack-riyadhs-faisaliah-tower",
-   "updated": "2026-12-06T17:27:11+00:00",
-   "ended": false,
-   "img": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg"
-  },
-  {
-   "net": "Middle East Eye",
-   "story": "Saudi Arabia seeks partnership with Iran but demands action and 'not j",
-   "title": "Saudi Arabia seeks partnership with Iran but demands action and 'not just words'",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-seeks-partnership-iran-demands-action-and-not-just-words",
-   "updated": "2026-12-06T16:59:16+00:00",
-   "ended": false,
-   "img": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg"
-  },
-  {
-   "net": "Middle East Eye",
-   "story": "Air strikes on Yemen's Sanaa injure three people, Houthi media report",
-   "title": "Air strikes on Yemen's Sanaa injure three people, Houthi media report",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-yemens-sanaa-injure-three-people-houthi-media",
-   "updated": "2026-12-06T16:45:26+00:00",
-   "ended": false,
-   "img": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg"
-  },
-  {
-   "net": "Middle East Eye",
-   "story": "Riyadh’s Faisaliah tower struck by drone, report says",
-   "title": "Riyadh’s Faisaliah tower struck by drone, report says",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/riyadhs-faisaliah-tower-struck-drone-report-says",
-   "updated": "2026-12-06T16:18:53+00:00",
-   "ended": false,
-   "img": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg"
   }
  ],
  "related": {},
