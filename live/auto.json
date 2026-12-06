@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-06T07:40:16.427102+00:00",
- "checkedLabel": "Sun 2:40 a.m.",
+ "checked": "2026-12-06T07:50:16.772127+00:00",
+ "checkedLabel": "Sun 2:50 a.m.",
  "stories": [
   {
    "key": "top",
@@ -31,13 +31,22 @@
  ],
  "wire": [
   [
+   "Sun 2:43 a.m.",
+   "World",
+   "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/world/2026/12/06/canadian-company-suspends-operations-at-pakistan-mining-project-after-militants-kill-8-hostages",
+   "2026-12-06T07:43:33+00:00",
+   1
+  ],
+  [
    "Sun 2:26 a.m.",
    "World",
    "Israel says it targeted Hamas military chief in overnight Gaza strike",
    "BBC News",
    "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
    "2026-12-06T07:26:23+00:00",
-   3
+   4
   ],
   [
    "Sun 2:14 a.m.",
@@ -168,31 +177,39 @@
  ],
  "leads": [
   {
-   "score": 17,
+   "score": 18,
    "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
    "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612",
-   "outlets": 12,
+   "outlets": 13,
    "why": [
     "CBC News front #2"
    ],
    "theme": ""
   },
   {
-   "score": 15,
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "outlets": 15,
+   "score": 17,
+   "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+   "url": "https://www.winnipegfreepress.com/world/2026/12/06/canadian-company-suspends-operations-at-pakistan-mining-project-after-militants-kill-8-hostages",
+   "outlets": 16,
    "why": [],
    "theme": ""
   },
   {
-   "score": 14,
+   "score": 15,
    "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
    "url": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648",
-   "outlets": 11,
+   "outlets": 12,
    "why": [
     "CBC News front #3"
    ],
+   "theme": ""
+  },
+  {
+   "score": 12,
+   "title": "General Staff: Russia has lost 1,670,117 troops in Ukraine since Feb. 24, 2022",
+   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-670-117-troops-in-ukraine-since-feb-24-2022/",
+   "outlets": 10,
+   "why": [],
    "theme": ""
   },
   {
@@ -218,9 +235,17 @@
    "theme": ""
   },
   {
-   "score": 10,
+   "score": 11,
    "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
    "url": "https://www.ctvnews.ca/world/article/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+   "outlets": 11,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 10,
+   "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+   "url": "https://www.ctvnews.ca/sci-tech/article/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
    "outlets": 10,
    "why": [],
    "theme": ""
@@ -243,36 +268,20 @@
     "National Newswatch #12"
    ],
    "theme": ""
-  },
-  {
-   "score": 9,
-   "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
-   "url": "https://www.ctvnews.ca/sci-tech/article/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
-   "outlets": 9,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 7,
-   "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
-   "url": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
-   "outlets": 5,
-   "why": [],
-   "theme": ""
   }
  ],
  "canada": [
   {
-   "t": "Sat 10:21 p.m.",
-   "iso": "2026-12-06T03:21:21+00:00",
+   "t": "Sat 4:18 p.m.",
+   "iso": "2026-12-05T21:18:10+00:00",
    "region": "National",
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "outlet": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "img": "live/img/ca-3bcbcea9fd64.jpg",
+   "title": "Eight killed, including foreign workers, after militants seize hostages at Canadian-run Pakistan mine",
+   "summary": "Eight people including three foreign nationals were killed at a Canadian-run mine in Pakistan on Saturday.",
+   "outlet": "CP24",
+   "url": "https://www.cp24.com/news/world/2026/12/05/eight-killed-including-foreign-workers-after-militants-seize-hostages-at-canadian-run-pakistan-mine/",
+   "img": "live/img/ca-336e97955f76.jpg",
    "moved": true,
-   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+   "img_src": "https://www.cp24.com/resizer/v2/NFZ7MGRPRZB6XGYENVFCCAR5BI.JPG?smart=true&auth=d7a3f196fe360af917e38b1d06a3873484fc32bd5f81c29bf3d3f2e6bc3201d2&width=1200&height=630"
   },
   {
    "t": "Sat 10:44 p.m.",
@@ -606,16 +615,16 @@
    {
     "key": "auto-672f65a5",
     "words": [
-     "nidal",
      "hasan",
-     "hood",
+     "nidal",
      "fort",
+     "hood",
      "army",
      "maj"
     ],
-    "score": 17,
+    "score": 18,
     "outlets": 8,
-    "carriers": 12,
+    "carriers": 13,
     "tag": "Breaking",
     "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
     "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612",
@@ -638,7 +647,7 @@
      "alt": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
      "outlet": "CBC News",
      "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612",
-     "since": "2026-12-06T07:41:50.862961+00:00"
+     "since": "2026-12-06T07:52:24.667621+00:00"
     },
     "photo_seen": [
      "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/06/22994441-40ff-4fa9-99e8-8230cf56460a/thumbnail/1200x630/ee9965ea51e789f6f8c5f49a3782e38c/gettyimages-2307779347.jpg",
@@ -748,12 +757,20 @@
       "desc": "Pentagon officials also had discussions about providing a livestream for Defense Secretary Pete Hegseth, though that never materialized, sources told NBC News."
      },
      {
+      "t": "Sat 7:58 p.m.",
+      "iso": "2026-12-06T00:58:00+00:00",
+      "outlet": "Toronto Star",
+      "title": "Fort Hood families and survivors meet Nidal Hasan's execution with anguish and relief",
+      "url": "https://www.thestar.com/news/world/united-states/fort-hood-families-and-survivors-meet-nidal-hasan-s-execution-with-anguish-and-relief/article_21fd2649-4b45-5171-ad38-839dba763dae.html",
+      "desc": "FORT HOOD, Texas (AP) — For some of the dozens of victims' family members and survivors of the 2009 Fort Hood attack, witnessing Saturday's execution of former Army Maj. Nidal"
+     },
+     {
       "t": "Sat 7:55 p.m.",
       "iso": "2026-12-06T00:55:35+00:00",
       "outlet": "ABC News",
       "title": "Nidal Hasan dies by firing squad at Army base where he committed massacre",
       "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233",
-      "desc": "Nidal Hasan died by firing squad Saturday at Fort Hood, the Texas Army base where he killed 13 people and wounded 32 others in 2009."
+      "desc": ""
      },
      {
       "t": "Sat 7:30 p.m.",
@@ -814,6 +831,11 @@
         "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
        },
        {
+        "outlet": "Toronto Star",
+        "src": "The Associated Press",
+        "byline": "Boone, Jim Vertuno And Anna Wilder The Associated Press\" \"Rebecca Boone, Ji"
+       },
+       {
         "outlet": "CBC News",
         "src": "The Associated Press",
         "byline": "\"photoURL\":\"\"},\"recentContent\":{}} \"The Associated Press\" \"The Associated Pr"
@@ -832,6 +854,10 @@
        {
         "outlet": "CP24",
         "url": "https://www.cp24.com/news/world/2026/12/05/firing-squad-executes-former-us-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people/"
+       },
+       {
+        "outlet": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/fort-hood-families-and-survivors-meet-nidal-hasan-s-execution-with-anguish-and-relief/article_21fd2649-4b45-5171-ad38-839dba763dae.html"
        },
        {
         "outlet": "CBC News",
@@ -985,7 +1011,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: leading 8 front pages (CBC News, CTV News, Global News, The Globe and Mail, CP24, NBC News).",
-    "weight": 50.0
+    "weight": 51
    }
   ],
   "considered": [
@@ -994,8 +1020,8 @@
     "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612",
     "rank": 1,
     "live": "",
-    "weight": 50.0,
-    "score": 17,
+    "weight": 51,
+    "score": 18,
     "independent": 8,
     "most_read": 5,
     "canada": "none",
@@ -1013,7 +1039,7 @@
      "BBC News"
     ],
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
-    "carriers": 12,
+    "carriers": 13,
     "judgment": "national",
     "why_judged": "National: leading 8 front pages (CBC News, CTV News, Global News, The Globe and Mail, CP24, NBC News)."
    },
@@ -1022,8 +1048,8 @@
     "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
     "rank": 2,
     "live": "",
-    "weight": 23.5,
-    "score": 5,
+    "weight": 25.0,
+    "score": 6,
     "independent": 3,
     "most_read": 0,
     "canada": "none",
@@ -1031,39 +1057,39 @@
     "top": false,
     "fronts": 0,
     "fronts_who": [],
-    "rule": "No Canadian tie",
-    "carriers": 3,
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 4,
     "judgment": "national",
-    "why_judged": "National: affects many people; carried by a few newsrooms."
+    "why_judged": "National: affects many people; carried beyond one city."
    },
    {
-    "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
-    "url": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
+    "title": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death",
+    "url": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death",
     "rank": 3,
     "live": "",
-    "weight": 11.5,
+    "weight": 9.0,
     "score": 7,
-    "independent": 3,
+    "independent": 4,
     "most_read": 0,
     "canada": "none",
     "theme": "",
     "top": false,
     "fronts": 1,
     "fronts_who": [
-     "BBC News"
+     "ABC News"
     ],
     "rule": "No Canadian tie",
-    "carriers": 3,
+    "carriers": 4,
     "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried by a few newsrooms."
+    "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
     "title": "Gas workers in Lima uncover two pre-Hispanic tombs with human remains and Chancay figures",
     "url": "https://www.euronews.com/2026/12/06/gas-workers-in-lima-uncover-two-pre-hispanic-tombs-with-human-remains-and-chancay-figures",
     "rank": 4,
     "live": "",
-    "weight": 15.5,
-    "score": 7,
+    "weight": 17.0,
+    "score": 8,
     "independent": 3,
     "most_read": 0,
     "canada": "none",
@@ -1072,37 +1098,43 @@
     "fronts": 0,
     "fronts_who": [],
     "rule": "No Canadian tie",
-    "carriers": 5,
+    "carriers": 6,
     "judgment": "regional",
     "why_judged": "Regional: a single incident touching a few people; carried across the country (national desks)."
    },
    {
-    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "title": "Eight killed, including foreign workers, after militants seize hostages at Canadian-run Pakistan mine",
+    "url": "https://www.cp24.com/news/world/2026/12/05/eight-killed-including-foreign-workers-after-militants-seize-hostages-at-canadian-run-pakistan-mine/",
     "rank": 5,
     "live": "",
-    "weight": 42,
-    "score": 15,
-    "independent": 5,
+    "weight": 51,
+    "score": 17,
+    "independent": 6,
     "most_read": 0,
     "canada": "canadian",
     "theme": "",
     "top": false,
-    "fronts": 3,
+    "fronts": 4,
     "fronts_who": [
      "Global News",
+     "BNN Bloomberg",
      "CBS News",
      "BBC News"
     ],
-    "rule": "Canadian, still developing",
-    "carriers": 14,
+    "rule": "Canadian and breaking",
+    "carriers": 15,
     "judgment": "national",
     "why_judged": "National: affects many people; carried across the country (8 cities)."
    },
    {
     "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
-    "score": 14,
-    "why": "not built: only 2 independent report(s) (11 sites)"
+    "score": 15,
+    "why": "not built: only 2 independent report(s) (12 sites)"
+   },
+   {
+    "title": "General Staff: Russia has lost 1,670,117 troops in Ukraine since Feb. 24, 2022",
+    "score": 12,
+    "why": "not built: only 2 independent report(s) (3 sites)"
    },
    {
     "title": "Carney to be awarded prestigious European prize for advancing continental unity",
@@ -1116,6 +1148,11 @@
    },
    {
     "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
+    "score": 11,
+    "why": "not built: only 1 independent report(s) (11 sites)"
+   },
+   {
+    "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
     "score": 10,
     "why": "not built: only 1 independent report(s) (10 sites)"
    },
@@ -1130,19 +1167,14 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
-    "score": 9,
-    "why": "not built: only 1 independent report(s) (9 sites)"
-   },
-   {
-    "title": "Trump names Mike Waltz as White House press secretary",
-    "score": 7,
-    "why": "not built: only 2 independent report(s) (3 sites)"
-   },
-   {
     "title": "Who pulled the trigger in North Carolina firefighter's shooting death?",
     "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Multiple reported tornadoes in Texas, Oklahoma as cross-country storm sweeps east",
+    "score": 6,
+    "why": "not built: only 1 independent report(s) (1 sites)"
    },
    {
     "title": "How the byelection in Brantford has turned into a national spectacle",
@@ -1154,13 +1186,13 @@
    {
     "to": "canada",
     "key": "auto-5a54b528",
-    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "outlet": "BBC News",
-    "t": "Sat 10:21 p.m.",
-    "iso": "2026-12-06T03:21:21+00:00",
-    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-    "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+    "title": "Eight killed, including foreign workers, after militants seize hostages at Canadian-run Pakistan mine",
+    "url": "https://www.cp24.com/news/world/2026/12/05/eight-killed-including-foreign-workers-after-militants-seize-hostages-at-canadian-run-pakistan-mine/",
+    "outlet": "CP24",
+    "t": "Sat 4:18 p.m.",
+    "iso": "2026-12-05T21:18:10+00:00",
+    "summary": "Eight people including three foreign nationals were killed at a Canadian-run mine in Pakistan on Saturday.",
+    "img": "https://www.cp24.com/resizer/v2/NFZ7MGRPRZB6XGYENVFCCAR5BI.JPG?smart=true&auth=d7a3f196fe360af917e38b1d06a3873484fc32bd5f81c29bf3d3f2e6bc3201d2&width=1200&height=630",
     "scoop": false,
     "into": "auto-672f65a5"
    }
@@ -1169,12 +1201,12 @@
   "more": [],
   "passed_over": [
    {
-    "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
-    "url": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california"
-   },
-   {
     "title": "Gas workers in Lima uncover two pre-Hispanic tombs with human remains and Chancay figures",
     "url": "https://www.euronews.com/2026/12/06/gas-workers-in-lima-uncover-two-pre-hispanic-tombs-with-human-remains-and-chancay-figures"
+   },
+   {
+    "title": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death",
+    "url": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death"
    },
    {
     "title": "Israel says its forces targeted head of Hamas' military wing in Gaza",
@@ -1495,7 +1527,7 @@
    "id": "R0nB758pZEU",
    "r": "us",
    "o": "CBS News",
-   "t": "Fort Hood victim’s sister speaks after gunman’s execution: “He did it to himself”",
+   "t": "Watch: Fort Hood victim's sister offers condolences to gunman's family after execution",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=R0nB758pZEU",
@@ -1579,7 +1611,7 @@
    "id": "I5ivR5Kg-U4",
    "r": "us",
    "o": "CNN",
-   "t": "Vance vs Rubio 2028, Huang testimony & more | NewsNight this week",
+   "t": "Schumer’s senate win, another Trump impeachment & more | NewsNight this week",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=I5ivR5Kg-U4",
@@ -1635,7 +1667,7 @@
    "id": "fpCxl8CTNzE",
    "r": "us",
    "o": "Fox News",
-   "t": "Kayleigh McEnany: 'I cannot WAIT to watch this'",
+   "t": "McEnany shares advice for Mike Waltz: 'Never lose your cool'",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=fpCxl8CTNzE",
@@ -1768,6 +1800,34 @@
    "img": "https://i.ytimg.com/vi/EwOK6-j4pLc/hqdefault.jpg",
    "up": "2026-12-05",
    "added": "2026-12-06T07:05:03.829817+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "9XBPzvLOQP8",
+   "r": "world",
+   "o": "BBC News",
+   "t": "Is this Andy Burnham’s first week of wobble? | BBC Newscast",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=9XBPzvLOQP8",
+   "img": "https://i.ytimg.com/vi/9XBPzvLOQP8/hqdefault.jpg",
+   "up": "2026-12-05",
+   "added": "2026-12-06T07:50:16.772127+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "mj8bAWEsiHc",
+   "r": "world",
+   "o": "BBC News",
+   "t": "Could AI really threaten humanity's survival? | BBC News",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=mj8bAWEsiHc",
+   "img": "https://i.ytimg.com/vi/mj8bAWEsiHc/hqdefault.jpg",
+   "up": "2026-12-05",
+   "added": "2026-12-06T07:50:16.772127+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -2024,13 +2084,6 @@
  ],
  "eds": [
   [
-   "Toronto Star",
-   "Opinion",
-   "Doug Ford claims he respects taxpayers. These three examples show Ontarians are actually paying the price",
-   "https://www.thestar.com/opinion/contributors/doug-ford-claims-he-respects-taxpayers-these-three-examples-show-ontarians-are-actually-paying-the-price/article_723dee26-488d-46ac-a1f3-ca3006ac544e.html",
-   "2026-12-05T12:00:00+00:00"
-  ],
-  [
    "Toronto Sun",
    "Editorial",
    "Canadian universities enabling antisemitism",
@@ -2160,10 +2213,10 @@
   "edition": "Sunday morning, December 6",
   "lines": [
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
-   "Pakistan’s government said Saturday that an Australian and two South Africans were among eight hostages killed in an attack on a Canadian owned copper and gold mining camp in the southwestern province of Balochistan, The Associated Press reports.",
+   "8 killed in deadly attack at Canadian-owned mine in Pakistan, The Associated Press reports.",
    "Firing squad executes former U.S. Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people, The Canadian Press reports.",
    "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says, The Canadian Press reports.",
-   "A relative of Sabih confirmed to Al Jazeera that he was killed and said that a funeral procession would be held later, Al Jazeera reports.",
+   "St. James Bridge partially closed due to damage, The Canadian Press reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -2265,35 +2318,35 @@
    "auto": true
   },
   {
-   "cat": "intl",
+   "cat": "pm",
    "media": "none",
-   "initials": "UN",
-   "name": "United Nations",
-   "role": "UN News",
+   "initials": "MC",
+   "name": "Mark Carney",
+   "role": "Prime Minister of Canada",
    "date": "Dec 4",
    "platform": "Official statement",
-   "handle": "news.un.org",
-   "hed": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-   "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
-   "href": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+   "handle": "pm.gc.ca",
+   "hed": "Prime Minister Carney to welcome Prime Minister of India Narendra Modi to Canada",
+   "summary": "In a more uncertain world, Canada is focused on what we can control: building our strength at home and diversifying our partnerships abroad. That is why, today, the Prime Minister, Mark Carney, announced that the Prime Minister of India,…",
+   "href": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi",
    "report": false,
-   "iso": "2026-12-04T12:00:00+00:00",
+   "iso": "2026-12-04T15:00:00+00:00",
    "auto": true
   },
   {
-   "cat": "intl",
+   "cat": "pm",
    "media": "none",
-   "initials": "UN",
-   "name": "United Nations",
-   "role": "UN News",
+   "initials": "MC",
+   "name": "Mark Carney",
+   "role": "Prime Minister of Canada",
    "date": "Dec 4",
    "platform": "Official statement",
-   "handle": "news.un.org",
-   "hed": "Gaza: Suspected meningitis cases quadruple",
-   "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
-   "href": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+   "handle": "pm.gc.ca",
+   "hed": "Statement by Prime Minister Carney to mark the start of Hanukkah",
+   "summary": "“Tonight, Jewish communities across Canada and around the world will gather with their loved ones to light the candles of their hanukkiahs, beginning eight nights of celebration, reflection, and hope. Hanukkah commemorates the courage of…",
+   "href": "https://www.pm.gc.ca/en/news/statements/2026/12/04/statement-prime-minister-carney-mark-start-hanukkah",
    "report": false,
-   "iso": "2026-12-04T12:00:00+00:00",
+   "iso": "2026-12-04T14:00:00+00:00",
    "auto": true
   }
  ],
@@ -2559,13 +2612,13 @@
    "city": "Washington",
    "tz": "America/New_York",
    "world": false,
-   "w": "Trade",
-   "label": "CIA director reveals warning to Cuban regime as Trump…",
-   "u": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana",
-   "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
-   "outlet": "Fox News",
-   "t": "Sun 2:01 a.m.",
-   "hot": true
+   "w": "Russia",
+   "label": "Mike Waltz vows to be a fighter for Trump as the next…",
+   "u": "https://www.thestar.com/news/world/united-states/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary/article_2b48c62a-3419-5e86-8800-507383842b9e.html",
+   "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+   "outlet": "Toronto Star",
+   "t": "Sat 10:40 p.m.",
+   "hot": false
   },
   {
    "city": "Beijing",
@@ -2580,18 +2633,6 @@
    "hot": false
   },
   {
-   "city": "Tehran",
-   "tz": "Asia/Tehran",
-   "world": true,
-   "w": "Hormuz",
-   "label": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-   "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-   "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-   "outlet": "Al Jazeera",
-   "t": "Sat 6:34 p.m.",
-   "hot": false
-  },
-  {
    "city": "Jerusalem",
    "tz": "Asia/Jerusalem",
    "world": true,
@@ -2602,10 +2643,35 @@
    "outlet": "Euronews",
    "t": "Sun 2:39 a.m.",
    "hot": true
+  },
+  {
+   "city": "Kyiv",
+   "tz": "Europe/Kyiv",
+   "world": true,
+   "w": "Drone strikes",
+   "label": "CIA chief says Russia won't end Ukraine war this winter",
+   "u": "https://www.ctvnews.ca/world/article/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/",
+   "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
+   "outlet": "CTV News",
+   "t": "Sat 9:51 p.m.",
+   "hot": false
   }
  ],
  "bigweek": [],
  "desks": [
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sat 10:40 p.m.",
+   "iso": "2026-12-06T03:40:22+00:00",
+   "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+   "summary": "SIMI VALLEY, Calif. (AP) — United Nations Ambassador Mike Waltz on Saturday said he will be a “blocker” and a “fighter” for President Donald Trump while serving as the next",
+   "outlet": "Toronto Star + CTV News + CP24 (AP), CBS News, NBC News, Fox News, Kyiv Independent, The Hill, Al Jazeera",
+   "n": 7,
+   "url": "https://www.thestar.com/news/world/united-states/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary/article_2b48c62a-3419-5e86-8800-507383842b9e.html",
+   "img": "live/img/ca-9c0f3e3d317a.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/b3/8b3c919a-2fc8-5b2b-82f5-a7181d35f3b8/6b14da3cde949.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+  },
   {
    "desk": "world",
    "pic": "globe",
@@ -2613,24 +2679,24 @@
    "iso": "2026-12-06T06:51:13+00:00",
    "title": "US military carries out execution of Fort Hood attacker by firing squad",
    "summary": "Nidal Hasan was pronounced dead at 1:17 pm local time on Saturday, the US army said in a press release. President Donald Trump called the execution an \"act of justice.\"",
-   "outlet": "Euronews + Global News + CTV News + CP24 + 1 more, The Hill, CBS News, ABC News, The Japan Times (Reuters), BBC News",
+   "outlet": "Euronews + CTV News + CP24 + Toronto Star + 1 more (CP), The Hill, CBS News, ABC News, The Japan Times (Reuters), BBC News",
    "n": 6,
    "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
    "img": "live/img/ca-8379f848a46d.jpg",
    "img_src": "https://images.euronews.com/articles/stories/10/02/23/96/1200x675_cmsv2_6b83294c-6d33-56d5-9c84-07f2debdfbca-10022396.jpg"
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sat 10:13 p.m.",
-   "iso": "2026-12-06T03:13:00+00:00",
-   "title": "Trump names Mike Waltz as White House press secretary",
-   "summary": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
-   "outlet": "CBS News, CTV News + CP24 (CP), NBC News, Kyiv Independent, Al Jazeera, The Hill",
-   "n": 6,
-   "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
-   "img": "live/img/ca-66ba206d63c5.jpg",
-   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2025/07/15/2bc18afe-c424-47d5-9764-7570e55c431b/thumbnail/1200x630/7367b0463247b5b7a39c6a76ed2c19df/gettyimages-2224574625.jpg"
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 10:02 p.m.",
+   "iso": "2026-12-06T03:02:01+00:00",
+   "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+   "summary": "A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday.",
+   "outlet": "CTV News + Toronto Star + CP24 (CP), Fox News, Al Jazeera, CBC News",
+   "n": 4,
+   "url": "https://www.ctvnews.ca/world/article/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/",
+   "img": "live/img/ca-af2e22af5910.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/5QIRVYC6GHQHSUA7QZKBHW453A.jpg?smart=true&auth=551662bca27cd52da99d78d443c7f311005299176d2af783ff59db0db6f9eb45&width=1200&height=630"
   },
   {
    "desk": "world",
@@ -2639,7 +2705,7 @@
    "iso": "2026-12-06T07:39:22+00:00",
    "title": "Israel says its forces targeted head of Hamas' military wing in Gaza",
    "summary": "Nafez Sabih is the fifth Hamas military wing chief to have been targeted since the Gaza war began in October 2023.",
-   "outlet": "Euronews (AP), BBC News, Al Jazeera",
+   "outlet": "Euronews + Toronto Star (AP), BBC News, Al Jazeera",
    "n": 3,
    "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
    "img": "live/img/ca-334fa8b8c6be.jpg",
@@ -2665,24 +2731,11 @@
    "iso": "2026-12-06T06:33:26+00:00",
    "title": "Gas workers in Lima uncover two pre-Hispanic tombs with human remains and Chancay figures",
    "summary": "Workers from the distributor Cálidda discover pre-Hispanic remains in Peru: two burials with eight ceramics in Lima's Puente Piedra district.",
-   "outlet": "Euronews, PBS NewsHour + CTV News + CP24 (AP), NBC News",
+   "outlet": "Euronews, Toronto Star + PBS NewsHour + CTV News + CP24 (AP), NBC News",
    "n": 3,
    "url": "https://www.euronews.com/2026/12/06/gas-workers-in-lima-uncover-two-pre-hispanic-tombs-with-human-remains-and-chancay-figures",
    "img": "live/img/ca-552ee247533a.jpg",
    "img_src": "https://images.euronews.com/articles/stories/10/01/49/48/1200x675_cmsv2_2cf4d51a-7f9e-5a4a-a7b3-f5686482cb3e-10014948.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 9:36 p.m.",
-   "iso": "2026-12-06T02:36:11+00:00",
-   "title": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
-   "summary": "Daniel Dae Kim calls out Mayor Zohran Mamdani over the death of Brooklyn chef Jacky Liang, asking if the mayor will be \"the change\" he promised.",
-   "outlet": "Fox News, CBC News, CTV News (CP)",
-   "n": 3,
-   "url": "https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly",
-   "img": "live/img/ca-31e44ea4979e.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/daniel-dae-kim-split-1.jpg"
   },
   {
    "desk": "world",
@@ -2700,15 +2753,14 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 10:02 p.m.",
-   "iso": "2026-12-06T03:02:01+00:00",
-   "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-   "summary": "A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday.",
-   "outlet": "CTV News + CP24 (CP), Al Jazeera",
+   "t": "Sat 10:31 p.m.",
+   "iso": "2026-12-06T03:31:33+00:00",
+   "title": "Democratic governors pick Hobbs to lead their campaign arm",
+   "summary": "",
+   "outlet": "The Hill, Toronto Star (AP)",
    "n": 2,
-   "url": "https://www.ctvnews.ca/world/article/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/",
-   "img": "live/img/ca-af2e22af5910.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/5QIRVYC6GHQHSUA7QZKBHW453A.jpg?smart=true&auth=551662bca27cd52da99d78d443c7f311005299176d2af783ff59db0db6f9eb45&width=1200&height=630"
+   "url": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/",
+   "img": ""
   },
   {
    "desk": "us",
@@ -2787,6 +2839,32 @@
    "img_src": "https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3BResize%3D620"
   },
   {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Sat 11:37 p.m.",
+   "iso": "2026-12-06T04:37:29+00:00",
+   "title": "2 die after a market building collapses in Indonesia’s East Java",
+   "summary": "MALANG, Indonesia (AP) — A section of a market building in Indonesia's East Java province collapsed early Sunday, killing two people, officials said.",
+   "outlet": "Toronto Star (AP)",
+   "n": 1,
+   "url": "https://www.thestar.com/news/world/asia/market-building-collapses-in-indonesia-s-east-java-leaving-3-dead-and-others-feared-trapped/article_0ea6311e-0b0f-5a84-b5ca-c376b164bf20.html",
+   "img": "live/img/ca-7956fdb1e82e.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/f4/9f4471c0-4329-54da-b28d-5366a7a8243b/6b14e720df2f7.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sat 11:05 p.m.",
+   "iso": "2026-12-06T04:05:50+00:00",
+   "title": "Southern California's famed Roscoe's House of Chicken and Waffles suspends operations",
+   "summary": "LOS ANGELES (AP) — Roscoe's House of Chicken and Waffles, a 51-year-old soul food restaurant chain in Southern California, has suspended operations.",
+   "outlet": "Toronto Star (AP)",
+   "n": 1,
+   "url": "https://www.thestar.com/news/world/united-states/southern-california-s-famed-roscoe-s-house-of-chicken-and-waffles-suspends-operations/article_9aa4c2a0-8d08-5628-a90c-07fce25381a5.html",
+   "img": "live/img/ca-bdb89256f4f4.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=600%2C600"
+  },
+  {
    "desk": "us",
    "pic": "podium",
    "t": "Sat 10:34 p.m.",
@@ -2824,19 +2902,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
    "img": "live/img/ca-200ff81f919b.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261202__D9A823P__v4__HighRes__DrcongoUnrest-1796537948.jpg?resize=1920%2C1440"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sat 9:02 p.m.",
-   "iso": "2026-12-06T02:02:03+00:00",
-   "title": "‘Significant reservations’: Bill C-39 now before the Senate raises concerns among some groups",
-   "summary": "For British Columbia’s Assembly of First Nations Chief Terry Teegee, the Building Canada Strong Act is a significant setback to reconciliation, and a betrayal of promises made to the Canadian people by previous governments.",
-   "outlet": "CTV News + CP24 (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/politics/article/significant-reservations-bill-c-39-now-before-the-senate-raises-concerns-among-some-groups/",
-   "img": "live/img/ca-ae14c493393e.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/SFNDNORQPEMAA5KDMSA27QJQC4.jpg?smart=true&auth=cb0a931b4d54beb078bb7c8543b4299d3cac42414bd7525cfd3d72a5240d1595&width=1200&height=630"
   },
   {
    "desk": "business",
@@ -2928,19 +2993,6 @@
    "url": "https://globalnews.ca/news/12180526/poilievre-brantford-byelection/",
    "img": "live/img/ca-078bf33e0df2.jpg",
    "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/Poilievre-2-e1796486327243.jpg?quality=65&strip=all&w=720&h=379&crop=1"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sat 10:56 a.m.",
-   "iso": "2026-12-05T15:56:51+00:00",
-   "title": "London’s unemployment rate drops in November",
-   "summary": "London’s unemployment rate fell slightly in November, while Canada recorded its first monthly employment gain since July.",
-   "outlet": "CTV News (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/london/article/london-unemployment-rate-drops-in-november/",
-   "img": "live/img/ca-b06823dc346c.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/HHRRTRKDIVGTXBVE5H4TJ5CB3Y.png?smart=true&auth=63ba9f28fe61e76fb41a2ad474f7b072b76628de21583b087c78f3dedbdd5ca2&width=1200&height=630"
   },
   {
    "desk": "politics",
@@ -3332,7 +3384,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "45"
+    "watching": "48"
    },
    {
     "net": "Sky News",
@@ -3341,7 +3393,7 @@
     "url": "https://www.youtube.com/watch?v=zfclEl6Ri_0",
     "img": "https://i.ytimg.com/vi/zfclEl6Ri_0/hqdefault.jpg",
     "story": "The Wrap",
-    "watching": "303"
+    "watching": "369"
    },
    {
     "net": "ABC News (Australia)",
@@ -3350,7 +3402,7 @@
     "url": "https://www.youtube.com/watch?v=h-fmk37K3Is",
     "img": "https://i.ytimg.com/vi/h-fmk37K3Is/hqdefault.jpg",
     "story": "Bondi: We Are One",
-    "watching": "258"
+    "watching": "332"
    }
   ],
   "upcoming": [
@@ -3457,7 +3509,139 @@
    "views": []
   }
  },
- "bds": [],
+ "bds": [
+  {
+   "id": "bd-auto-5a54b528",
+   "auto": true,
+   "desk": "Canada",
+   "status": "Developing",
+   "at": "2026-12-06T07:43:33+00:00",
+   "exact": true,
+   "img": "live/img/auto-5a54b528-336e97955f.jpg",
+   "credit": "via CP24",
+   "pic": "globe",
+   "h": "Eight killed, including foreign workers, after militants seize hostages at Canadian-run Pakistan mine",
+   "lede": "Eight people including three foreign nationals were killed at a Canadian-run mine in Pakistan on Saturday.",
+   "newl": "Now carried by 6 independent newsrooms.",
+   "rows": [
+    [
+     "The Canadian Press (via Winnipeg Free Press)",
+     "ISLAMABAD (AP) — Canadian mining company Barrick suspended all operations at its Reko Diq copper and gold project in southwestern Pakistan after a group of militants killed eight hostages, including an Australian and two South Africans, as authorities Sunday mulled how to further beef up security…",
+     [
+      1
+     ]
+    ],
+    [
+     "BBC News",
+     "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+     [
+      2
+     ]
+    ],
+    [
+     "Al Jazeera",
+     "Top diplomats from six countries meet in Doha and call for intensified diplomacy to de-escalate tensions, Riyadh says.",
+     [
+      3
+     ]
+    ],
+    [
+     "The Japan Times",
+     "All seven attackers and one Pakistani soldier were also killed in a military rescue operation.",
+     [
+      4
+     ]
+    ],
+    [
+     "CTV News",
+     "Eight people including three foreign nationals were killed at a Canadian-run mine in Pakistan on Saturday.",
+     [
+      5
+     ]
+    ],
+    [
+     "CityNews Winnipeg",
+     "Pakistan’s government said Saturday that an Australian and two South Africans were among eight hostages killed in an attack on a Canadian owned copper and gold mining camp in the southwestern province of Balochistan.",
+     [
+      7
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "The Canadian Press (via Winnipeg Free Press)",
+     "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+     "https://www.winnipegfreepress.com/world/2026/12/06/canadian-company-suspends-operations-at-pakistan-mining-project-after-militants-kill-8-hostages"
+    ],
+    [
+     "BBC News",
+     "Three foreigners among eight killed in militant attack on Pakistan mine",
+     "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Al Jazeera",
+     "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
+     "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss"
+    ],
+    [
+     "The Japan Times",
+     "Australian, South African nationals among dead in Pakistan gold mine attack",
+     "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/pakistan-gold-mine-attack/"
+    ],
+    [
+     "CTV News",
+     "Eight killed, including foreign workers, after militants seize hostages at Canadian-run Pakistan mine",
+     "https://www.ctvnews.ca/world/article/eight-killed-including-foreign-workers-after-militants-seize-hostages-at-canadian-run-pakistan-mine/"
+    ],
+    [
+     "CP24",
+     "Eight killed, including foreign workers, after militants seize hostages at Canadian-run Pakistan mine",
+     "https://www.cp24.com/news/world/2026/12/05/eight-killed-including-foreign-workers-after-militants-seize-hostages-at-canadian-run-pakistan-mine/"
+    ],
+    [
+     "CityNews Winnipeg",
+     "8 killed in deadly attack at Canadian-owned mine in Pakistan",
+     "https://winnipeg.citynews.ca/2026/12/05/8-killed-in-deadly-attack-at-canadian-owned-mine-in-pakistan/"
+    ],
+    [
+     "CityNews Vancouver",
+     "8 killed in deadly attack at Canadian-owned mine in Pakistan",
+     "https://vancouver.citynews.ca/2026/12/05/8-killed-in-deadly-attack-at-canadian-owned-mine-in-pakistan/"
+    ],
+    [
+     "CityNews Ottawa",
+     "8 killed in deadly attack at Canadian-owned mine in Pakistan",
+     "https://ottawa.citynews.ca/2026/12/05/8-killed-in-deadly-attack-at-canadian-owned-mine-in-pakistan/"
+    ],
+    [
+     "CityNews Montreal",
+     "8 killed in deadly attack at Canadian-owned mine in Pakistan",
+     "https://montreal.citynews.ca/2026/12/05/8-killed-in-deadly-attack-at-canadian-owned-mine-in-pakistan/"
+    ],
+    [
+     "CityNews Halifax",
+     "8 killed in deadly attack at Canadian-owned mine in Pakistan",
+     "https://halifax.citynews.ca/2026/12/05/8-killed-in-deadly-attack-at-canadian-owned-mine-in-pakistan/"
+    ],
+    [
+     "CityNews Edmonton",
+     "8 killed in deadly attack at Canadian-owned mine in Pakistan",
+     "https://edmonton.citynews.ca/2026/12/05/8-killed-in-deadly-attack-at-canadian-owned-mine-in-pakistan/"
+    ],
+    [
+     "CityNews Calgary",
+     "8 killed in deadly attack at Canadian-owned mine in Pakistan",
+     "https://calgary.citynews.ca/2026/12/05/8-killed-in-deadly-attack-at-canadian-owned-mine-in-pakistan/"
+    ],
+    [
+     "CityNews",
+     "8 killed in deadly attack at Canadian-owned mine in Pakistan",
+     "https://toronto.citynews.ca/2026/12/05/8-killed-in-deadly-attack-at-canadian-owned-mine-in-pakistan/"
+    ]
+   ],
+   "lead": 6
+  }
+ ],
  "geo": {
   "-YVOgH-f4qQ": {
    "v": "unknown",
@@ -4188,7 +4372,6 @@
   "-NabWfv-VdA"
  ],
  "noembed": [
-  "A_p82aTTRbE",
   "J3FV4iY8p5w",
   "L6qtnHZxwEw",
   "NuEr0Q_AS6U",
