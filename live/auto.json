@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-06T06:00:57.474846+00:00",
- "checkedLabel": "Sun 1:00 a.m.",
+ "checked": "2026-12-06T06:10:57.804197+00:00",
+ "checkedLabel": "Sun 1:10 a.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,24 @@
   }
  ],
  "wire": [
+  [
+   "Sun 1:05 a.m.",
+   "Latest",
+   "A Utah family's decades-long search for answers in teen's disappearance",
+   "CBS News",
+   "https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/",
+   "2026-12-06T06:05:17+00:00",
+   1
+  ],
+  [
+   "Sun 1:00 a.m.",
+   "Latest",
+   "Keeping the Porch Light on for Kiplyn",
+   "CBS News",
+   "https://www.cbsnews.com/video/120526-48-hours-keeping-the-porch-light-on-for-kiplyn-davis/",
+   "2026-12-06T06:00:00+00:00",
+   1
+  ],
   [
    "Sun 12:38 a.m.",
    "Latest",
@@ -137,24 +155,6 @@
    "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
    "2026-12-06T03:21:21+00:00",
    1
-  ],
-  [
-   "Sat 10:04 p.m.",
-   "World",
-   "Surfer dies in shark attack in eastern Australia",
-   "BBC News",
-   "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-   "2026-12-06T03:04:45+00:00",
-   1
-  ],
-  [
-   "Sat 10:02 p.m.",
-   "World",
-   "Fire breaks out in Chinese traffic tunnel, killing 26",
-   "CTV News",
-   "https://www.ctvnews.ca/world/article/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/",
-   "2026-12-06T03:02:01+00:00",
-   2
   ]
  ],
  "blogs": [
@@ -259,20 +259,21 @@
   },
   {
    "score": 9,
+   "title": "Good Talk -- Will This Be A Monday Night To Remember?",
+   "url": "https://youtu.be/tsKy0FHqaes",
+   "outlets": 2,
+   "why": [
+    "National Newswatch #4",
+    "National Newswatch #12"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 9,
    "title": "McCown, UTSA beat North Texas 38-37 to win American Conference championship, keep CFP hopes alive",
    "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/06/mccown-utsa-beat-north-texas-38-37-to-win-american-conference-championship-keep-cfp-hopes-alive",
    "outlets": 7,
    "why": [],
-   "theme": ""
-  },
-  {
-   "score": 8,
-   "title": "Carney to be awarded prestigious European prize for advancing continental unity",
-   "url": "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508",
-   "outlets": 2,
-   "why": [
-    "National Newswatch #1"
-   ],
    "theme": ""
   }
  ],
@@ -621,11 +622,11 @@
    {
     "key": "auto-672f65a5",
     "words": [
-     "hasan",
      "nidal",
-     "army",
+     "hasan",
      "hood",
      "fort",
+     "army",
      "maj"
     ],
     "score": 16,
@@ -653,7 +654,7 @@
      "alt": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
      "outlet": "CBC News",
      "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612",
-     "since": "2026-12-06T06:03:41.293791+00:00"
+     "since": "2026-12-06T06:12:52.055449+00:00"
     },
     "photo_seen": [
      "https://i.cbc.ca/ais/cafd27b8-457b-4a26-b53c-b10d089ce7a0,1796498582074/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4286%2C2410%29%3BResize%3D620",
@@ -663,7 +664,8 @@
      "https://i.abcnewsfe.com/a/30f72b3b-32b6-44c7-9f17-7c3437c5c7d9/ft-hood-2-rt-gmh-261204_1796413615576_hpMain_16x9.jpg?w=1600",
      "https://www.ctvnews.ca/resizer/v2/V63M3LGGDH62FQWTOOPVXISR3U.jpg?smart=true&auth=fe87650cf344f8bebcf4290f2e8fef41989c27914e64f4e713d22ac59d207bff&width=1200&height=630",
      "https://www.cp24.com/resizer/v2/V63M3LGGDH62FQWTOOPVXISR3U.jpg?smart=true&auth=fe87650cf344f8bebcf4290f2e8fef41989c27914e64f4e713d22ac59d207bff&width=1200&height=630",
-     "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577701.jpg?v=3.1"
+     "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/577701.jpg?v=3.1",
+     "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
     ],
     "photos": [
      {
@@ -1085,8 +1087,9 @@
     "canada": "canadian",
     "theme": "",
     "top": false,
-    "fronts": 1,
+    "fronts": 2,
     "fronts_who": [
+     "Global News",
      "CBS News"
     ],
     "rule": "Canadian, still developing",
@@ -1125,17 +1128,17 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
+    "title": "Good Talk -- Will This Be A Monday Night To Remember?",
+    "score": 9,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
     "title": "McCown, UTSA beat North Texas 38-37 to win American Conference championship, keep CFP hopes alive",
     "score": 9,
     "why": "not built: only 1 independent report(s) (1 sites)"
    },
    {
     "title": "Carney to be awarded prestigious European prize for advancing continental unity",
-    "score": 8,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Good Talk -- Will This Be A Monday Night To Remember?",
     "score": 8,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1665,7 +1668,7 @@
    "id": "mj8bAWEsiHc",
    "r": "world",
    "o": "BBC News",
-   "t": "Why one AI investor fears human extinction 'within years' | BBC News",
+   "t": "Could AI really threaten humanity's survival? | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=mj8bAWEsiHc",
@@ -1805,11 +1808,11 @@
  "ledes": [
   {
    "o": "CBS News",
-   "h": "This week on \"Sunday Morning\" (Dec. 6)",
-   "u": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
-   "img": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/03/5384dc7c-2b12-41a2-b6ce-f10582511844/thumbnail/1200x630/91315f6bc766d55b48474922cf3dc760/smith-pascal-sun.jpg",
-   "w": "Sun 12:22 a.m.",
-   "iso": "2026-12-06T05:22:58+00:00"
+   "h": "A Utah family's decades-long search for answers in teen's disappearance",
+   "u": "https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/",
+   "img": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/05/cbb865b2-559e-4147-b714-eb6f63b97cd9/thumbnail/1200x630/a5a7a52ceb2604cd13a0734c4bb54628/kiplyn-davis-missing.jpg",
+   "w": "Sun 1:05 a.m.",
+   "iso": "2026-12-06T06:05:17+00:00"
   },
   {
    "o": "ABC News",
@@ -2134,6 +2137,13 @@
     "url": "https://www.cbc.ca/news/politics/india-s-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-free-trade-deal-9.7448191?cmp=rss"
    },
    {
+    "t": "Thu 6:45 p.m.",
+    "iso": "2026-12-03T23:45:00+00:00",
+    "outlet": "Toronto Star",
+    "title": "Mark Carney says tariff-free trade with the U.S. isn't coming back, even with a deal in sight",
+    "url": "https://www.thestar.com/politics/mark-carney-says-tariff-free-trade-with-the-u-s-isn-t-coming-back-even-with-a-deal-in-sight/article_673963a1-e859-48ca-828b-00d4bb3028c9.html"
+   },
+   {
     "t": "Thu 5:54 p.m.",
     "iso": "2026-12-03T22:54:23+00:00",
     "outlet": "CBC News",
@@ -2153,13 +2163,6 @@
     "outlet": "CBC News",
     "title": "Carney says there is a 'potential landing zone' in trade talks with U.S.",
     "url": "https://www.cbc.ca/player/play/video/9.7447215"
-   },
-   {
-    "t": "Thu 3:35 p.m.",
-    "iso": "2026-12-03T20:35:00+00:00",
-    "outlet": "CBC News",
-    "title": "New Canada Border Services boat at work in Saint John Harbour",
-    "url": "https://www.cbc.ca/player/play/9.7447007?cmp=rss"
    }
   ],
   "usmedia": [
@@ -2391,13 +2394,13 @@
     ]
    },
    {
-    "h": "Varcoe: 'Another dagger in the back': Calgary businesses fear painful hike in property taxes, water rates",
-    "u": "https://calgaryherald.com/opinion/columnists/varcoe-another-dagger-in-the-back-calgary-businesses-brace-for-hefty-jump-in-property-taxes-and-city-water-rates/",
+    "h": "'Embarrassing:' Council fends off proposal to cut $28 million from police in favour of firefighters",
+    "u": "https://calgaryherald.com/news/embarrassing-council-fends-off-proposal-to-cut-28-million-from-police-in-favor-of-firefighters/",
     "o": [
      [
       "Calgary Herald",
       1,
-      "https://calgaryherald.com/opinion/columnists/varcoe-another-dagger-in-the-back-calgary-businesses-brace-for-hefty-jump-in-property-taxes-and-city-water-rates/"
+      "https://calgaryherald.com/news/embarrassing-council-fends-off-proposal-to-cut-28-million-from-police-in-favor-of-firefighters/"
      ]
     ]
    },
@@ -2409,6 +2412,22 @@
       "Edmonton Journal",
       1,
       "https://edmontonjournal.com/sports/hockey/edmonton-oilers/matheson-edmonton-oilers-one-line-team/"
+     ]
+    ]
+   },
+   {
+    "h": "Smith says Alberta pension plan remains on 'the back burner'",
+    "u": "https://calgaryherald.com/news/alberta-politics/danielle-smith-alberta-pension-plan/",
+    "o": [
+     [
+      "Calgary Herald",
+      2,
+      "https://calgaryherald.com/news/alberta-politics/danielle-smith-alberta-pension-plan/"
+     ],
+     [
+      "Edmonton Journal",
+      5,
+      "https://edmontonjournal.com/news/alberta-politics/danielle-smith-alberta-pension-plan/"
      ]
     ]
    },
@@ -2431,17 +2450,6 @@
       "Nunatsiaq News",
       2,
       "https://nunatsiaq.com/stories/article/iqaluit-audience-puts-defence-officials-on-the-defensive/"
-     ]
-    ]
-   },
-   {
-    "h": "DH NEWS Vancouver filming locations for hit Netflix political series revealed",
-    "u": "https://dailyhive.com/vancouver/vancouver-filming-locations-netflix-dec-2026",
-    "o": [
-     [
-      "Daily Hive",
-      2,
-      "https://dailyhive.com/vancouver/vancouver-filming-locations-netflix-dec-2026"
      ]
     ]
    }
@@ -2504,12 +2512,12 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "Jobs",
-   "label": "Transportation minister says government remains focused on…",
-   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/transportation-minister-says-government-remains-focused-on-hiring-public-operators-for-snow-clearing-9.7449520?cmp=rss",
-   "title": "Transportation minister says government remains focused on hiring public operators for snow clearing",
-   "outlet": "CBC News",
-   "t": "Sat 12:02 p.m.",
+   "w": "Faring Much Better",
+   "label": "Labrador Faring Much Better than Previous Years in…",
+   "u": "https://vocm.com/2026/12/05/318947/",
+   "title": "Labrador Faring Much Better than Previous Years in Atlantic Salmon Stock Assessment",
+   "outlet": "VOCM",
+   "t": "Sat 12:52 p.m.",
    "hot": false
   },
   {
@@ -2542,7 +2550,7 @@
    "world": false,
    "w": "Vancouver",
    "label": "Flat start costs Saskatchewan Rush in 10-9 home opening…",
-   "u": "http://www.ckom.com/2026/12/05/flat-start-costs-saskatchewan-rush-10-9-home-opening-loss-vancouver/",
+   "u": "https://www.ckom.com/2026/12/05/flat-start-costs-saskatchewan-rush-10-9-home-opening-loss-vancouver/",
    "title": "Flat start costs Saskatchewan Rush in 10-9 home opening loss to Vancouver",
    "outlet": "CKOM / PAnow",
    "t": "Sun 12:29 a.m.",
@@ -2888,9 +2896,22 @@
    "summary": "CAA Saskatchewan is urging drivers to prepare for winter by checking road conditions, carrying emergency supplies, maintaining vehicles and adjusting driving habits as temperatures and weather worsen.",
    "outlet": "CKOM / PAnow",
    "n": 1,
-   "url": "http://www.ckom.com/2026/12/05/caa-sask-shares-driving-tips-in-preparation-for-winter-weather/",
+   "url": "https://www.ckom.com/2026/12/05/caa-sask-shares-driving-tips-in-preparation-for-winter-weather/",
    "img": "live/img/ca-6ab66e78ba25.jpg",
    "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/653/files/2026/11/window-scraping.jpg"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Sat 12:52 p.m.",
+   "iso": "2026-12-05T17:52:06+00:00",
+   "title": "Labrador Faring Much Better than Previous Years in Atlantic Salmon Stock Assessment",
+   "summary": "The stock assessment on Atlantic salmon is in and while the numbers for Newfoundland are not good, Labrador is...",
+   "outlet": "VOCM",
+   "n": 1,
+   "url": "https://vocm.com/2026/12/05/318947/",
+   "img": "live/img/ca-0a04a3f1b7ae.jpg",
+   "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2022/03/atlantic-salmon-dfo.jpg"
   },
   {
    "desk": "business",
@@ -2969,19 +2990,6 @@
    "url": "https://www.cbc.ca/news/canada/edmonton/premier-popularity-poll-wab-kinew-danielle-smith-9.7448873?cmp=rss",
    "img": "live/img/ca-597fbf360486.jpg",
    "img_src": "https://i.cbc.ca/ais/38c25596-5efe-4b7f-94c2-364b1ba08e79,1796418281353/full/max/0/default.jpg?im=Crop%2Crect%3D%281576%2C700%2C4297%2C2417%29%3BResize%3D620"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sat 7:00 a.m.",
-   "iso": "2026-12-05T12:00:56+00:00",
-   "title": "Carmichael: Two good quarters don’t tell the whole story of Canada’s economy",
-   "summary": "The GDP numbers are pumping, but precarity lies just beneath the surface",
-   "outlet": "The Logic (subscribers)",
-   "n": 1,
-   "url": "https://thelogic.co/commentary/kevin-carmichael-canadian-economy-labour/",
-   "img": "live/img/ca-67bf4e410a37.jpg",
-   "img_src": "https://thelogic.co/wp-content/uploads/2026/12/No_Frills-Toronto-P-Chris_Young-CP177145334-1920x1280-1.jpeg"
   }
  ],
  "reads": [
@@ -3132,11 +3140,11 @@
    "ca": true,
    "h": [
     "Add Global News to Home Screen Close",
+    "Fort Hood shooter executed in same place he killed 13 people",
     "Another of Canada’s internal trade barriers set to fall with expanded deal",
-    "A strong El Nino and lack of snow ‘very unusual’ for many parts of Canada",
     "Canadian tourist attacked by crocodile on Mexico beach: reports",
     "Why some are calling PJ.2.1 or ‘perijove’ variant the ‘Canadian Covid’",
-    "Fort Hood shooter executed in same place he killed 13 people"
+    "5 killed, hostages taken at Canadian company gold mine in Pakistan, officials say"
    ],
    "u": [
     "",
@@ -3347,7 +3355,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "43"
+    "watching": "42"
    },
    {
     "net": "Sky News",
@@ -3356,7 +3364,7 @@
     "url": "https://www.youtube.com/watch?v=zfclEl6Ri_0",
     "img": "https://i.ytimg.com/vi/zfclEl6Ri_0/hqdefault.jpg",
     "story": "The Wrap",
-    "watching": "269"
+    "watching": "283"
    }
   ],
   "upcoming": [],
@@ -3405,25 +3413,7 @@
  },
  "pm": [],
  "blogs_auto": [],
- "related": {
-  "auto-672f65a5": {
-   "ties": [
-    "hood",
-    "fort"
-   ],
-   "stories": [
-    {
-     "t": "Sat 10:11 a.m.",
-     "iso": "2026-12-05T15:11:37+00:00",
-     "outlet": "BBC News",
-     "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-     "tie": "Fort"
-    }
-   ],
-   "views": []
-  }
- },
+ "related": {},
  "canangle": {},
  "canangle_live": {
   "https://www.politico.com/news/2026/12/05/poll-democrat-republican-party-leader-00963946": {
@@ -3431,6 +3421,15 @@
    "us": true,
    "specific": 0,
    "stories": [
+    {
+     "t": "Thu 6:45 p.m.",
+     "iso": "2026-12-03T23:45:00+00:00",
+     "outlet": "Toronto Star",
+     "title": "Mark Carney says tariff-free trade with the U.S. isn't coming back, even with a deal in sight",
+     "url": "https://www.thestar.com/politics/mark-carney-says-tariff-free-trade-with-the-u-s-isn-t-coming-back-even-with-a-deal-in-sight/article_673963a1-e859-48ca-828b-00d4bb3028c9.html",
+     "ca": true,
+     "tie": "Canada and the U.S."
+    },
     {
      "t": "Thu 5:54 p.m.",
      "iso": "2026-12-03T22:54:23+00:00",
@@ -3601,8 +3600,8 @@
    "at": "2026-12-04T14:55:06.141515+00:00"
   },
   "ATh8mLymzoM": {
-   "v": "ok",
-   "at": "2026-12-06T00:02:59.164313+00:00"
+   "v": "unknown",
+   "at": "2026-12-06T06:10:57.804197+00:00"
   },
   "A_p82aTTRbE": {
    "v": "ok",
@@ -4117,8 +4116,8 @@
    "at": "2026-12-04T14:55:06.141515+00:00"
   },
   "vEMNft0Le7c": {
-   "v": "ok",
-   "at": "2026-12-06T00:02:59.164313+00:00"
+   "v": "unknown",
+   "at": "2026-12-06T06:10:57.804197+00:00"
   },
   "v_jNGRiXXJo": {
    "v": "unknown",
@@ -4141,8 +4140,8 @@
    "at": "2026-12-04T14:55:06.141515+00:00"
   },
   "x_Ih9Q3Wru8": {
-   "v": "ok",
-   "at": "2026-12-06T00:02:59.164313+00:00"
+   "v": "unknown",
+   "at": "2026-12-06T06:10:57.804197+00:00"
   },
   "xhVv8I9j3KI": {
    "v": "unknown",
@@ -4184,5 +4183,11 @@
  "geo_blocked": [
   "-NabWfv-VdA"
  ],
- "noembed": []
+ "noembed": [
+  "J3FV4iY8p5w",
+  "L6qtnHZxwEw",
+  "NuEr0Q_AS6U",
+  "ldElU-Q5Qyo",
+  "t_HBrWb84eY"
+ ]
 }
