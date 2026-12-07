@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-07T04:36:15.045849+00:00",
- "checkedLabel": "Sun 11:36 p.m.",
+ "checked": "2026-12-07T04:46:14.443578+00:00",
+ "checkedLabel": "Sun 11:46 p.m.",
  "stories": [
   {
    "key": "top",
@@ -43,6 +43,15 @@
   }
  ],
  "wire": [
+  [
+   "Sun 11:42 p.m.",
+   "World",
+   "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+   "CBC News",
+   "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272",
+   "2026-12-07T04:42:37.583000+00:00",
+   1
+  ],
   [
    "Sun 11:27 p.m.",
    "Canada",
@@ -258,15 +267,6 @@
    "https://www.thestar.com/news/gta/registration-for-toronto-winter-recreation-programs-opening-this-week/article_f2847780-0548-4e86-8185-3a2d7bd6513f.html",
    "2026-12-07T01:58:00+00:00",
    1
-  ],
-  [
-   "Sun 8:47 p.m.",
-   "Latest",
-   "\"There will never be another\": Dems praise Schumer upon retirement",
-   "CBS News",
-   "https://www.cbsnews.com/news/chuck-schumer-retirement-democrats-reaction/",
-   "2026-12-07T01:47:26+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -304,7 +304,6 @@
    "outlets": 6,
    "why": [
     "National Newswatch #2",
-    "CBC News front #6",
     "National Newswatch #8",
     "National Newswatch #11",
     "National Newswatch #16",
@@ -314,12 +313,13 @@
    "theme": ""
   },
   {
-   "score": 13,
-   "title": "The National | Eisenkot says he's formed a new government",
-   "url": "https://www.cbc.ca/player/play/video/9.4236164",
+   "score": 16,
+   "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+   "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272",
    "outlets": 8,
    "why": [
-    "CBC News front #5"
+    "CBC News front #3",
+    "CBC News front #6"
    ],
    "theme": ""
   },
@@ -331,16 +331,6 @@
    "why": [
     "National Newswatch #3",
     "National Newswatch #5"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 8,
-   "title": "Father of Vancouver teen who died by suicide speaks out following arrest of alleged online extremist in U.S.",
-   "url": "https://www.cbc.ca/news/canada/british-columbia/father-of-penelope-sokolowski-vancouver-on-culprit-s-arrest-9.7450540",
-   "outlets": 3,
-   "why": [
-    "CBC News front #1"
    ],
    "theme": ""
   },
@@ -358,12 +348,30 @@
   },
   {
    "score": 7,
+   "title": "Father of Vancouver teen who died by suicide speaks out following arrest of alleged online extremist in U.S.",
+   "url": "https://www.cbc.ca/news/canada/british-columbia/father-of-penelope-sokolowski-vancouver-on-culprit-s-arrest-9.7450540",
+   "outlets": 2,
+   "why": [
+    "CBC News front #1"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 7,
    "title": "Child dies after being shot by another child in Esterhazy, Sask.: RCMP",
    "url": "https://www.cbc.ca/news/canada/saskatchewan/rcmp-investigates-child-shooting-and-killing-another-child-9.7450446",
    "outlets": 4,
    "why": [
     "CBC News front #2"
    ],
+   "theme": ""
+  },
+  {
+   "score": 7,
+   "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+   "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+   "outlets": 5,
+   "why": [],
    "theme": ""
   },
   {
@@ -389,14 +397,6 @@
    "title": "Hiroshima’s ex-mayor recounts fight to get Atomic Bomb Dome on World Heritage list",
    "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/society/a-bomb-dome-former-hiroshima-mayor/",
    "outlets": 4,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 5,
-   "title": "Liberals Hold Nine-Point Lead, But Declining Concern About Trump Could Reshape Canada’s Political Landscape",
-   "url": "https://abacusdata.ca/liberals-hold-nine-point-lead-but-declining-concern-about-trump-could-reshape-canadas-political-landscape/",
-   "outlets": 3,
    "why": [],
    "theme": ""
   }
@@ -792,11 +792,212 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
+    "key": "auto-267e94b4",
+    "words": [
+     "hormuz",
+     "strait"
+    ],
+    "score": 7,
+    "outlets": 5,
+    "carriers": 5,
+    "tag": "Breaking",
+    "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+    "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+    "outlet": "Euronews",
+    "t": "Sun 11:38 p.m.",
+    "iso": "2026-12-07T04:38:25+00:00",
+    "summary": "A pilot made an emergency ejection and was rescued after a US F-16 fighter jet went down over the Strait of Hormuz on Friday.",
+    "first": {
+     "outlet": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/",
+     "t": "Sun 5:49 p.m.",
+     "title": "Another American aircraft brought down U.S. F-16 jet near Strait of Hormuz, U.S. military says",
+     "iso": "2026-12-06T22:49:00+00:00"
+    },
+    "newest": "2026-12-07T04:38:25+00:00",
+    "photo": {
+     "src": "live/img/auto-267e94b4-508ed1723d.jpg",
+     "orig": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1920%2C1440",
+     "caption": "US military says F-16 that crashed near Hormuz hit by another US aircraft. — via Al Jazeera",
+     "alt": "US military says F-16 that crashed near Hormuz hit by another US aircraft",
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+     "since": "2026-12-07T04:49:18.835564+00:00"
+    },
+    "photo_seen": [
+     "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1920%2C1440"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-267e94b4-508ed1723d.jpg",
+      "orig": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1920%2C1440",
+      "caption": "US military says F-16 that crashed near Hormuz hit by another US aircraft. — via Al Jazeera",
+      "alt": "US military says F-16 that crashed near Hormuz hit by another US aircraft",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss"
+     },
+     {
+      "src": "live/img/auto-267e94b4-4acdaaeee6.jpg",
+      "orig": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577793.jpg?v=3.1",
+      "caption": "From: Another American aircraft brought down U.S. F-16 jet near Strait of Hormuz, U.S. military says. — via The Japan Times",
+      "alt": "Another American aircraft brought down U.S. F-16 jet near Strait of Hormuz, U.S. military says",
+      "outlet": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/"
+     }
+    ],
+    "independent": 5,
+    "reports": [
+     {
+      "t": "Sun 11:38 p.m.",
+      "iso": "2026-12-07T04:38:25+00:00",
+      "outlet": "Euronews",
+      "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+      "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+      "desc": "A pilot made an emergency ejection and was rescued after a US F-16 fighter jet went down over the Strait of Hormuz on Friday."
+     },
+     {
+      "t": "Sun 7:45 p.m.",
+      "iso": "2026-12-07T00:45:21+00:00",
+      "outlet": "BBC News",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "desc": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
+     },
+     {
+      "t": "Sun 7:00 p.m.",
+      "iso": "2026-12-07T00:00:00+00:00",
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+      "desc": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft."
+     },
+     {
+      "t": "Sun 6:00 p.m.",
+      "iso": "2026-12-06T23:00:16+00:00",
+      "outlet": "The Hill",
+      "title": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz",
+      "url": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/",
+      "desc": ""
+     },
+     {
+      "t": "Sun 5:49 p.m.",
+      "iso": "2026-12-06T22:49:00+00:00",
+      "outlet": "The Japan Times",
+      "title": "Another American aircraft brought down U.S. F-16 jet near Strait of Hormuz, U.S. military says",
+      "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/",
+      "desc": "The pilot was rescued and was “in good condition,” according to the U.S. military."
+     }
+    ],
+    "sources": [
+     {
+      "t": "Sun 11:38 p.m.",
+      "primary": false,
+      "outlet": "Euronews",
+      "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+      "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+      "desc": "A pilot made an emergency ejection and was rescued after a US F-16 fighter jet went down over the Strait of Hormuz on Friday.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Euronews",
+        "src": "Euronews",
+        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Dom\", \"givenName\": \"Evelyn Ann-Marie\", \"name\": \"Evelyn Ann-Marie Dom\", , \"worksFor"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sun 7:45 p.m.",
+      "primary": false,
+      "outlet": "BBC News",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "desc": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "BBC News",
+        "src": "BBC News",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Max Matza\"}] https://www.facebook.com/bbcnews"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sun 7:00 p.m.",
+      "primary": false,
+      "outlet": "Al Jazeera",
+      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+      "desc": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Al Jazeera",
+        "src": "Al Jazeera",
+        "byline": "{\"@type\":\"Person\",\"name\":\"Ali Mustafa\",} Ali Mustafa By Add Al Jazeera on Google"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sun 6:00 p.m.",
+      "primary": false,
+      "outlet": "The Hill",
+      "title": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz",
+      "url": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "The Hill",
+        "src": "The Hill",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sun 5:49 p.m.",
+      "primary": false,
+      "outlet": "The Japan Times",
+      "title": "Another American aircraft brought down U.S. F-16 jet near Strait of Hormuz, U.S. military says",
+      "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/",
+      "desc": "The pilot was rescued and was “in good condition,” according to the U.S. military.",
+      "wire": "Reuters",
+      "by": [
+       {
+        "outlet": "The Japan Times",
+        "src": "Reuters",
+        "byline": "Reuters \n           By  Ale"
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "none",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 1,
+    "fronts_ca": 0,
+    "fronts_who": [
+     "BBC News"
+    ],
+    "judgment": "national",
+    "judgment_why": "National: affects many people; carried by a few newsrooms.",
+    "weight": 28.5
+   },
+   {
     "key": "auto-d37a019e",
     "words": [
      "eisenkot"
     ],
-    "score": 13,
+    "score": 16,
     "outlets": 4,
     "carriers": 6,
     "tag": "Developing",
@@ -1004,17 +1205,38 @@
     ],
     "judgment": "national",
     "judgment_why": "National: affects many people; carried across the country (national desks).",
-    "weight": 31.0
+    "weight": 34.0
    }
   ],
   "considered": [
    {
-    "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-    "url": "https://www.ctvnews.ca/world/article/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval/",
+    "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+    "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
     "rank": 1,
     "live": "",
-    "weight": 31.0,
-    "score": 13,
+    "weight": 28.5,
+    "score": 7,
+    "independent": 5,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": true,
+    "fronts": 1,
+    "fronts_who": [
+     "BBC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 5,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried by a few newsrooms."
+   },
+   {
+    "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+    "url": "https://www.ctvnews.ca/world/article/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval/",
+    "rank": 2,
+    "live": "",
+    "weight": 34.0,
+    "score": 16,
     "independent": 4,
     "most_read": 0,
     "canada": "none",
@@ -1043,7 +1265,7 @@
    },
    {
     "title": "Father of Vancouver teen who died by suicide speaks out following arrest of alleged online extremist in U.S.",
-    "score": 8,
+    "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
@@ -1082,12 +1304,12 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "These Kyiv students are learning without power in an underground shelter",
+    "title": "F-16 jet went down after 'incorrect targeting' by another U.S. aircraft, military says",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Interac says AI-assisted 'data security incident' detected, contained",
+    "title": "These Kyiv students are learning without power in an underground shelter",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1095,15 +1317,10 @@
     "title": "Conditional sentence for B.C. man in $100K Lululemon theft investigation",
     "score": 4,
     "why": "not built: only 1 independent report(s) (2 sites)"
-   },
-   {
-    "title": "Malaysia sends nearly 1,500 Myanmar nationals home in new wave of return",
-    "score": 4,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
-  "top_n": 1,
+  "top_n": 2,
   "more": [],
   "passed_over": []
  },
@@ -1154,7 +1371,7 @@
    "id": "jQZLrXk_jN4",
    "r": "ca",
    "o": "CBC News",
-   "t": "Are cellphone retailers keeping you in the dark? Mystery shoppers found out | Go Public",
+   "t": "Sample contracts or sticky notes? Secret shoppers tested 96 cellphone retailers | Go Public",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=jQZLrXk_jN4",
@@ -1235,20 +1452,6 @@
    "geo": "unknown"
   },
   {
-   "id": "UnO-6XB-IWw",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "Are Canadians prepared for another wave of cyber attacks?",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=UnO-6XB-IWw",
-   "img": "https://i.ytimg.com/vi/UnO-6XB-IWw/hqdefault.jpg",
-   "up": "2026-12-06",
-   "added": "2026-12-07T04:31:18.218685+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "dwY1547q5yo",
    "r": "ca",
    "o": "CP24",
@@ -1273,6 +1476,20 @@
    "img": "https://i.ytimg.com/vi/Vuep33T2fFk/hqdefault.jpg",
    "up": "2026-12-06",
    "added": "2026-12-07T04:36:15.045849+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "XOxpAXyrklg",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "‘Anne of Green Gables’ gets Christmas makeover",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=XOxpAXyrklg",
+   "img": "https://i.ytimg.com/vi/XOxpAXyrklg/hqdefault.jpg",
+   "up": "2026-12-06",
+   "added": "2026-12-07T04:46:14.443578+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1434,7 +1651,7 @@
    "id": "dq_ke72z72s",
    "r": "us",
    "o": "ABC News",
-   "t": "ABC World News Tonight with David Muir Full Broadcast - Dec. 6, 2026",
+   "t": "Storm system leaves multiple states reeling: ABC World News Tonight with David Muir - Dec. 6, 2026",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=dq_ke72z72s",
@@ -1574,7 +1791,7 @@
    "id": "OR487HoEkFA",
    "r": "world",
    "o": "DW News",
-   "t": "Marine Le Pen wants France, Italy and Spain to reform Europe | DW News",
+   "t": "Marine Le Pen pushes new France-Italy-Spain alliance | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=OR487HoEkFA",
@@ -1907,6 +2124,13 @@
  ],
  "eds": [
   [
+   "Toronto Star",
+   "Opinion",
+   "Why a verdict in the Steven Galloway defamation trial may change few minds",
+   "https://www.thestar.com/opinion/star-columnists/why-a-verdict-in-the-steven-galloway-defamation-trial-may-change-few-minds/article_b632d9fe-2013-4f20-92e0-779db7e7efae.html",
+   "2026-12-06T21:00:00+00:00"
+  ],
+  [
    "Toronto Sun",
    "Editorial",
    "Hockey boycott puts Canada in penalty box",
@@ -1950,10 +2174,10 @@
   ],
   [
    "Washington Examiner",
-   "Editorial",
-   "What the AR-15 argument tells us about the Supreme Court",
-   "https://www.washingtonexaminer.com/opinion/editorials/4823007/ar-15-argument-supreme-court/",
-   "2026-12-06T10:00:00+00:00"
+   "Opinion",
+   "From JD Vance, a preview of 2028",
+   "https://www.washingtonexaminer.com/daily-memo/4824584/from-jd-vance-a-preview-of-2028/",
+   "2026-12-07T04:35:30+00:00"
   ]
  ],
  "canus": {
@@ -1971,13 +2195,6 @@
     "outlet": "CBC News",
     "title": "India's Modi to visit Canada Dec. 11-12 as countries look to ink free trade deal",
     "url": "https://www.cbc.ca/news/politics/india-s-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-free-trade-deal-9.7448191?cmp=rss"
-   },
-   {
-    "t": "Thu 6:45 p.m.",
-    "iso": "2026-12-03T23:45:00+00:00",
-    "outlet": "Toronto Star",
-    "title": "Mark Carney says tariff-free trade with the U.S. isn't coming back, even with a deal in sight",
-    "url": "https://www.thestar.com/politics/mark-carney-says-tariff-free-trade-with-the-u-s-isn-t-coming-back-even-with-a-deal-in-sight/article_673963a1-e859-48ca-828b-00d4bb3028c9.html"
    },
    {
     "t": "Thu 5:54 p.m.",
@@ -1999,13 +2216,6 @@
     "outlet": "CBC News",
     "title": "Carney says there is a 'potential landing zone' in trade talks with U.S.",
     "url": "https://www.cbc.ca/player/play/video/9.7447215"
-   },
-   {
-    "t": "Thu 11:53 a.m.",
-    "iso": "2026-12-03T16:53:21+00:00",
-    "outlet": "Toronto Star",
-    "title": "Supreme Court of Canada to weigh Charter's application in cross-border drug case",
-    "url": "https://www.thestar.com/news/canada/supreme-court-of-canada-to-weigh-charter-s-application-in-cross-border-drug-case/article_398f678f-356b-5dc1-b4f5-03ddc1f4737d.html"
    }
   ],
   "usmedia": [
@@ -2356,7 +2566,7 @@
    "title": "Thai Prime Minister faces no-confidence vote in Parliament as opposition accuses him of corruption",
    "outlet": "Toronto Star",
    "t": "Sun 10:37 p.m.",
-   "hot": true
+   "hot": false
   },
   {
    "city": "Winnipeg",
@@ -2411,24 +2621,24 @@
    "tz": "Asia/Tehran",
    "world": true,
    "w": "Hormuz",
-   "label": "Fighter jet downed near Hormuz was 'friendly fire'…",
-   "u": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "outlet": "BBC News",
-   "t": "Sun 7:45 p.m.",
-   "hot": false
+   "label": "Fighter jet downed near Hormuz was 'incorrectly targeted'…",
+   "u": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+   "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+   "outlet": "Euronews",
+   "t": "Sun 11:38 p.m.",
+   "hot": true
   },
   {
    "city": "Jerusalem",
    "tz": "Asia/Jerusalem",
    "world": true,
    "w": "Eisenkot",
-   "label": "American detained by Israel, US Embassy refused to help",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
-   "title": "American detained by Israel, US Embassy refused to help",
-   "outlet": "Al Jazeera",
-   "t": "Sun 9:42 p.m.",
-   "hot": false
+   "label": "Eisenkot says he has formed a government that",
+   "u": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272",
+   "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+   "outlet": "CBC News",
+   "t": "Sun 11:42 p.m.",
+   "hot": true
   }
  ],
  "bigweek": [],
@@ -2436,15 +2646,28 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sun 7:45 p.m.",
-   "iso": "2026-12-07T00:45:21+00:00",
-   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-   "outlet": "BBC News, Al Jazeera, The Hill, The Japan Times (Reuters)",
-   "n": 4,
-   "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "img": "live/img/ca-c6317146ed22.jpg",
-   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg"
+   "t": "Sun 11:38 p.m.",
+   "iso": "2026-12-07T04:38:25+00:00",
+   "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+   "summary": "A pilot made an emergency ejection and was rescued after a US F-16 fighter jet went down over the Strait of Hormuz on Friday.",
+   "outlet": "Euronews, BBC News, Al Jazeera, The Hill, The Japan Times (Reuters)",
+   "n": 5,
+   "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+   "img": "live/img/ca-05e85262387f.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/02/29/40/1200x675_cmsv2_5f983d65-f414-5036-accc-dc07d5e52db8-10022940.jpg"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Sun 11:42 p.m.",
+   "iso": "2026-12-07T04:42:37.583000+00:00",
+   "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+   "summary": "After weeks of trying to form a coalition to oust Israeli Prime Minister Benjamin Netanyahu, opposition leader Gadi Eisenkot says he has formed a new government for parliament's approval.",
+   "outlet": "CBC News + Times Colonist + CTV News + CP24 (AP), Al Jazeera, ABC News",
+   "n": 3,
+   "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272",
+   "img": "live/img/ca-f45501abf086.jpg",
+   "img_src": "https://i.cbc.ca/ais/ecef7cc3-d316-4e57-9c9f-ba1c944f44e4,1796585320726/full/max/0/default.jpg?im=Crop%2Crect%3D%281343%2C1098%2C7103%2C3995%29%3BResize%3D620"
   },
   {
    "desk": "politics",
@@ -2458,32 +2681,6 @@
    "url": "https://www.cbc.ca/news/canada/montreal/polytechnique-commemoration-ceremony-2026-9.7450161",
    "img": "live/img/ca-0cd28be171bb.jpg",
    "img_src": "https://i.cbc.ca/ais/f97b0794-2a43-4d6f-a42f-6314a05ffba5,1796600002509/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C208%2C3311%2C1862%29%3BResize%3D620"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Sun 8:42 p.m.",
-   "iso": "2026-12-07T01:42:33+00:00",
-   "title": "Ottawa marks National Day of Remembrance and Action on Violence Against Women",
-   "summary": "Flags are flying at half-mast across the capital as Canadians mark the National Day of Remembrance and Action on Violence Against Women.",
-   "outlet": "CTV News + CBC News + Times Colonist + CP24 (AP), Al Jazeera, ABC News",
-   "n": 3,
-   "url": "https://www.ctvnews.ca/ottawa/article/ottawa-marks-national-day-of-remembrance-and-action-on-violence-against-women-2/",
-   "img": "live/img/ca-abb2816c292d.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/UDJBMMIDMRBOHHCSNCM3F4TQXA.jpeg?smart=true&auth=596cffa3998f32bbf6ea740caa987c968f24bb812c2e642aa86fc76056c62015&width=1200&height=630"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 7:40 p.m.",
-   "iso": "2026-12-07T00:40:11+00:00",
-   "title": "US military launches another boat strike in Caribbean Sea, killing two",
-   "summary": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
-   "outlet": "Al Jazeera, The Hill, CTV News + CP24 (CP)",
-   "n": 3,
-   "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-   "img": "live/img/ca-70b6c4fc97fc.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26334735229933-1796603862.jpg?resize=1920%2C1440"
   },
   {
    "desk": "world",
@@ -2551,6 +2748,32 @@
    "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/06/18af8139-a6e3-4107-990c-4c5c22e19931/thumbnail/1200x630/a9df5f92968ee9227e6fb9ce566a748f/gettyimages-2307198839.jpg"
   },
   {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sun 7:40 p.m.",
+   "iso": "2026-12-07T00:40:11+00:00",
+   "title": "US military launches another boat strike in Caribbean Sea, killing two",
+   "summary": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
+   "outlet": "Al Jazeera, The Hill",
+   "n": 2,
+   "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+   "img": "live/img/ca-70b6c4fc97fc.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26334735229933-1796603862.jpg?resize=1920%2C1440"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sun 11:29 p.m.",
+   "iso": "2026-12-07T04:29:00+00:00",
+   "title": "Hiroshima’s ex-mayor recounts fight to get Atomic Bomb Dome on World Heritage list",
+   "summary": "The site had been considered as nothing more than concrete rubble at the time, said Takashi Hiraoka, who was Hiroshima mayor between 1991 and 1999.",
+   "outlet": "The Japan Times",
+   "n": 1,
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/society/a-bomb-dome-former-hiroshima-mayor/",
+   "img": "live/img/ca-1adb3d299a5b.jpg",
+   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/07/577835.jpg?v=3.1"
+  },
+  {
    "desk": "business",
    "pic": "chart",
    "t": "Sun 11:04 p.m.",
@@ -2575,19 +2798,6 @@
    "url": "https://www.foxnews.com/politics/trump-reveals-stunning-vision-lincoln-memorial-waterfront-promenade",
    "img": "live/img/ca-8e69867662c4.jpg",
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/trump-memorial-view.png"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 10:41 p.m.",
-   "iso": "2026-12-07T03:41:05+00:00",
-   "title": "Malaysia sends nearly 1,500 Myanmar nationals home in new wave of return",
-   "summary": "MANJUNG, Malaysia (AP) — Malaysia is preparing to repatriate nearly 1,500 Myanmar nationals on Monday in a second sea-based operation in less than three months.",
-   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press)",
-   "n": 1,
-   "url": "https://www.thestar.com/news/world/asia/malaysia-sends-nearly-1-500-myanmar-nationals-home-in-new-wave-of-return/article_fc82abe7-cdc5-5499-a630-621ec09a72bd.html",
-   "img": "live/img/ca-d3487b6d48fc.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/84/c8417c93-647e-53a8-bfd5-506606995007/6b162bbce3883.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -2919,17 +3129,17 @@
     "CBC News - Latest Canada, World, Entertainment and Business News",
     "Father of Vancouver teen who died by suicide speaks out following arrest of alleged online extremist in U.S.",
     "Child dies after being shot by another child in Esterhazy, Sask.: RCMP",
-    "These Kyiv students are learning without power in an underground shelter",
-    "Interac says AI-assisted 'data security incident' detected, contained",
-    "The National | Eisenkot says he's formed a new government"
+    "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+    "F-16 jet went down after 'incorrect targeting' by another U.S. aircraft, military says",
+    "These Kyiv students are learning without power in an underground shelter"
    ],
    "u": [
     "",
     "https://www.cbc.ca/news/canada/british-columbia/father-of-penelope-sokolowski-vancouver-on-culprit-s-arrest-9.7450540",
     "https://www.cbc.ca/news/canada/saskatchewan/rcmp-investigates-child-shooting-and-killing-another-child-9.7450446",
-    "https://www.cbc.ca/news/world/ukraine-war-school-9.7450286",
-    "https://www.cbc.ca/news/canada/interac-data-security-9.7450260",
-    "https://www.cbc.ca/player/play/video/9.4236164"
+    "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272",
+    "https://www.cbc.ca/news/world/us-f16-targeted-emergency-ejection-9.7450370",
+    "https://www.cbc.ca/news/world/ukraine-war-school-9.7450286"
    ]
   },
   {
@@ -3148,7 +3358,7 @@
    "h": [
     "Eisenkot says he's ready to form Israeli government",
     "What hurdles remain for Eisenkot to become Israel's next PM?",
-    "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+    "India wants to be a chip powerhouse. What's standing in its way?",
     "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
     "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
     "One year on from Bondi Beach shooting, Australia remembers"
@@ -3172,16 +3382,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "70"
-   },
-   {
-    "net": "Associated Press",
-    "r": "us",
-    "title": "LIVE: China's Zhuhai Airshow 2026 begins",
-    "url": "https://www.youtube.com/watch?v=kY4P2HQA89E",
-    "img": "https://i.ytimg.com/vi/kY4P2HQA89E/hqdefault.jpg",
-    "story": "China's Zhuhai Airshow 2026 begins",
-    "watching": "256"
+    "watching": "62"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3190,7 +3391,7 @@
     "url": "https://www.youtube.com/watch?v=ws7C-c2UOEo",
     "img": "https://i.ytimg.com/vi/ws7C-c2UOEo/hqdefault.jpg",
     "story": "TOP STORIES: Chuck Schumer to retire, Ft. Hood shooter executed, Luigi",
-    "watching": "239",
+    "watching": "242",
     "reports": [
      {
       "outlet": "The Japan Times",
@@ -3327,7 +3528,7 @@
    "story": "Iran war live: US says F-16 downed near Hormuz hit by another US aircr",
    "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-   "updated": "2026-12-07T04:22:00+00:00",
+   "updated": "2026-12-07T04:45:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1920%2C1440"
   }
@@ -4118,6 +4319,9 @@
   "-NabWfv-VdA"
  ],
  "noembed": [
+  "J3FV4iY8p5w",
+  "L6qtnHZxwEw",
+  "NuEr0Q_AS6U",
   "ldElU-Q5Qyo",
   "t_HBrWb84eY"
  ]
