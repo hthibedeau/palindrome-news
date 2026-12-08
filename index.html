@@ -3085,8 +3085,13 @@ header.site { border-bottom: 0; }
       const sec = document.getElementById('autoBreaking'); if (!sec || sec.hidden) return;
       const D = (window.PAL_autoupdate && window.PAL_autoupdate.data) || {}, S = (D.auto && D.auto.stories) || [], used = new Set();
       sec.querySelectorAll(':scope > .ab-story[data-key]').forEach((art) => {
-        const tg = art.querySelector('.tag'); if (tg && !/^\s*Breaking/i.test(tg.textContent)) return;
+        // A big scheduled event's night (an election or byelection night) is Breaking too, under its own tag "Election
+        // night · ..." (Hannah, Mon Dec 7, 2026: "The live coverage of the byelection should be in the breaking news section")
         const st = S.find((x) => x.key === art.dataset.key); if (!st) return;
+        const tg = art.querySelector('.tag'); if (tg && !/^\s*Breaking/i.test(tg.textContent) && !st.event_day) return;
+        // the event's own pattern (tools/autopilot.py: its distinctive words, e.g. byelection and the ridings' names)
+        // ties a stream or blog to it even when it shares only one headline word ("Canada Votes | Federal byelection night")
+        let evRe = null; try { evRe = st.event_day && st.match && st.match[0] ? new RegExp(st.match[0], 'i') : null; } catch (e) { evRe = null; }
         const words = slWords((st.words || []).join(' ')), head = slWords(st.title);
         const own = new Set([st.live && st.live.url].filter(Boolean)), seenWhat = new Set();
         // the other networks carrying the story's own stream, and its other live streams, as video tiles first
@@ -3097,7 +3102,7 @@ header.site { border-bottom: 0; }
         const hits = extraV.filter((c) => !own.has(c.url) && !used.has(c.url) && own.add(c.url)).concat(liveItems.filter((c) => {
           if (own.has(c.url) || used.has(c.url)) return false;
           const t = slWords(c.story + ' ' + c.what), shared = [...words].filter((w) => t.has(w)), sharedH = [...head].filter((w) => t.has(w));
-          if (!(shared.length >= 2 || sharedH.length >= 3)) return false;
+          if (!(shared.length >= 2 || sharedH.length >= 3 || (evRe && evRe.test(c.story + ' ' + c.what)))) return false;
           const k = String(c.what || '').toLowerCase().replace(/\W+/g, ''); if (c.kind !== 'video' && seenWhat.has(k)) return false;
           seenWhat.add(k); return true;
         })).slice(0, 10);

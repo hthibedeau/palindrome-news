@@ -2332,7 +2332,19 @@ def promote_live(res, now):
         title = e.get("title", "")
         theme = _live_theme(title)
         us_ev = any(c.get("event_us") for c in cands) and bool(US_ELECTION.search(title))  # election night coverage
-        if ROUTINE_LIVE.search(title) or not (CAN_TIE.search(title) or theme or us_ev):
+        # a big scheduled event's own coverage (Hannah, Mon Dec 7, 2026: "The live coverage of the byelection should be
+        # in the breaking news section"): a stream naming the event's distinctive words (its match pattern: byelection,
+        # the ridings) belongs to that story, even with no other Canadian word ("Special coverage of 6 federal byelections")
+        ev_hit = None
+        for c in cands:
+            if c.get("event_day") and c.get("match"):
+                try:
+                    if re.search(c["match"][0], title, re.I):
+                        ev_hit = c
+                        break
+                except re.error:
+                    pass
+        if ROUTINE_LIVE.search(title) or not (CAN_TIE.search(title) or theme or us_ev or ev_hit):
             continue
         ew = event_words(title) - EVENT_KIND_STOP
         ev_urls = {r["url"] for r in e.get("reports") or []}
@@ -2340,7 +2352,9 @@ def promote_live(res, now):
         for s in cands:
             if s["canada"] == "none":
                 continue
-            if theme and s.get("theme") == theme:
+            if s is ev_hit:
+                n = 10
+            elif theme and s.get("theme") == theme:
                 n = 10
             elif us_ev and s.get("event_us"):
                 n = 10
