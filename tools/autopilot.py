@@ -4154,6 +4154,12 @@ BIG_EVENTS = [  # name, date (Eastern), what it is, the headlines about it (both
      r"wins? (?:re-?election|the race|the seat|control)|flips?|concedes?|race call|election results)\b", r"\b(U\.?S\.?|American|Americans|Trump|Republicans?|Democrats?|GOP|Congress|Senate|House)\b"),
     ("Federal budget", "2026-11-05", "Finance Minister François-Philippe Champagne tables Ottawa's budget",
      r"\bbudget\b", r"\b(federal|Champagne|Carney|Ottawa|Liberals?|PBO|parliamentary budget officer|deficit|fall budget|budget day|finance minister|tax breaks?)\b"),
+    # Hannah, Mon Dec 7, 2026: missed on the night because it was never listed here (now found by itself too: election_days)
+    ("Federal byelections", "2026-12-07", "Six federal byelections in Ontario, Quebec and Saskatchewan: Scarborough North, Brantford—Brant South, "
+     "Laurier—Sainte-Marie, Rosemont—La Petite-Patrie, Saint-Hyacinthe—Bagot—Acton and Yorkton—Melville",
+     r"\b(by-?elections?|ridings?|Scarborough North|Brantford|Brant South|Laurier|Sainte-Marie|Rosemont|Petite-Patrie|Saint-Hyacinthe|Bagot|Acton|Yorkton|Melville)\b",
+     r"\b(by-?elections?|federal|Elections Canada|Carney|Poilievre|Liberals?|Conservatives?|Tor(?:y|ies)|NDP|New Democrats?|Bloc|Greens?|MPs?|"
+     r"Ontario|Quebec|Québec|Saskatchewan|Scarborough|Brantford|Montreal|Yorkton|Saint-Hyacinthe)\b"),
 ]
 # Each card also carries (Hannah, Sat Oct 31, 2026: "there's stuff from the government website, there are news stories
 # from the past. Make sure these go in"): the official sources first (government news releases, statements and the
@@ -4161,6 +4167,7 @@ BIG_EVENTS = [  # name, date (Eastern), what it is, the headlines about it (both
 BIG_BACK_DAYS = 30
 BIG_OFFICIAL = {  # an event's own official site, always listed first: event name -> [(who, url, what)]
     "Federal budget": [("Department of Finance Canada", "https://budget.canada.ca/", "The official budget site, where the budget is published on budget day")],
+    "Federal byelections": [("Elections Canada", "https://enr.elections.ca/", "Elections Canada's official results, riding by riding, as the polls close")],
     "U.S. midterm elections": [("U.S. Election Assistance Commission", "https://www.eac.gov/", "The U.S. federal agency for elections: voting dates, results and how Americans vote")],
 }
 # Past coverage is searched for, not waited for (Hannah, Sat Oct 31, 2026: "Where are the previous stories on the federal
@@ -4168,6 +4175,8 @@ BIG_OFFICIAL = {  # an event's own official site, always listed first: event nam
 # update searches Bing News for every event (BIG_QUERIES, or the event's name), keeps only links to the newsroom's own
 # site (never a copy on MSN or Yahoo), and adds what matches the event to its newest reports and earlier coverage.
 BIG_QUERIES = {"Federal budget": ["federal budget Champagne", "Budget 2026 Canada", "federal budget November 5", "Champagne budget deficit"],
+               "Federal byelections": ["federal byelections results", "byelection Scarborough North", "byelection Brantford Brant South",
+                                       "byelection Montreal Laurier Rosemont", "byelection Yorkton Melville", "byelection Saint-Hyacinthe Bagot"],
                "U.S. midterm elections": ["U.S. midterms Canada", "midterm elections 2026", "midterms Senate House races"]}
 BIG_SEARCH_SKIP = re.compile(r"msn\.com|yahoo\.com|news\.google|bing\.com|aol\.com|newsbreak|/opinion|/life/|/style/|/sports?/|/video/|/podcasts?/", re.I)
 # searched coverage only from established newsrooms (their own sites)
@@ -4541,6 +4550,144 @@ EVENT_WHOLE = re.compile(r"\b(Election Day|America votes|Americans (?:vote|head 
 EVENT_DAY_US = re.compile(r"\bU\.?S\.?\b|American|midterm|Congress|White House", re.I)  # a U.S. event: it gets the U.S. election treatment
 
 
+# ===== ELECTION NIGHT, FOUND BY ITSELF (Hannah, Mon Dec 7, 2026, the night of six federal byelections, when "Canada
+# Car Dealers Urge Tougher Rules on Sales of Chinese EV Brands" led the page while CTV, CP24, the Star, the National Post
+# and BNN all led with the byelections: "The top story should be the federal by elections tonight, especially since it's
+# such a big Canadian story ... can we fix the code so this doesn't happen again").
+# Why it missed: an event day only came from BIG_EVENTS, a list written by hand, and nobody had added Dec. 7. The
+# coverage itself never clustered into one story (six ridings, six sets of headlines), the same way the midterms didn't.
+# Now a Canadian vote TODAY is an event day without anyone naming it: when, on the day (Eastern), at least
+# ELECTION_MIN_FRONTS Canadian front pages lead with it, or ELECTION_MIN_OUTLETS Canadian newsrooms report that voters
+# are at the polls / the results are in, the vote becomes an event day (event_day_stories): the top story, Breaking,
+# with every newsroom's report, live coverage and projections, through the night into the morning after.
+#   - Federal or provincial, general election or byelection. Never a municipal race, a strike vote or a party vote.
+#   - Its name says what it is: "Federal byelections", "Federal election", "Ontario election", "Quebec byelection".
+#   - An event already in BIG_EVENTS for the day wins; this never makes a second one.
+#   - Results: "Liberals hold Scarborough North", "Conservatives win byelection" are results (EVENT_RESULT_CA), so the
+#     morning after leads with the outcome, and a network's call (CBC News projects ...) leads as Breaking on the night.
+ELECTION_MIN_FRONTS, ELECTION_MIN_OUTLETS = 2, 3
+ELECTION_UNTIL = 12          # an election night stays a top story until noon the day after (the morning after from 5 a.m.)
+CA_PROVINCES = (r"Ontario|Quebec|Québec|Alberta|British Columbia|B\.C\.|Manitoba|Saskatchewan|Nova Scotia|New Brunswick|"
+                r"Prince Edward Island|P\.E\.I\.|Newfoundland and Labrador|Newfoundland|Yukon|Northwest Territories|Nunavut")
+ELECTION_KIND = re.compile(r"\b(by-?elections?|(?:federal|provincial|general|snap) elections?|elections?|Election (?:Day|Night)|"
+                           r"(?:voters?|Canadians|Ontarians|Quebecers|Albertans)\s+(?:head|go|went|are going|vote|voting|cast)|polls? (?:open|opened|close|closed|closing))\b", re.I)
+ELECTION_TODAY = re.compile(r"\b(today|tonight|head(?:s|ing)? to (?:the )?polls|go(?:es|ing)? to the polls|send(?:s)? voters|polls? (?:open|opened|close|closed|closing)|"
+                            r"voters? (?:head|go|went|cast|are voting)|vote (?:in|today)|cast(?:ing)? ballots|live(?: updates| results| coverage| blog)?|"
+                            r"results?|Election (?:Day|Night)|elected|wins?|won|holds?|held|keeps?|kept|flips?|flipped|takes?|took|steals?|captures?|"
+                            r"concedes?|projects?|projected|victory|defeat|too close to call)\b", re.I)
+ELECTION_NOT = re.compile(r"\b(mayor\w*|municipal|council(?:lor)?s?|school (?:board|trustee)|ward|strike vote|ratification|leadership (?:race|vote|review)|"
+                          r"nomination|union|student|referendum on|primary|primaries|U\.?S\.?|American|Congress|Senate|midterms?|"
+                          r"call(?:s|ed)? (?:a |six |five |four |three |two |\d+ )?(?:federal |provincial |snap )?(?:by-?)?elections?|will be held|set for|scheduled for)\b", re.I)
+ELECTION_FEDERAL = re.compile(r"\b(federal|Elections Canada|House of Commons|Commons|MPs?|Carney|Poilievre|Ottawa|Parliament)\b", re.I)
+ELECTION_PROVINCE = re.compile(r"\b(" + CA_PROVINCES + r")\b|\bprovincial\b|Queen['’]s Park|National Assembly|MPPs?|MNAs?|MLAs?", re.I)
+EVENT_RESULT_CA = re.compile(r"\b(?:Liberals?|Conservatives?|Tories|Tory|NDP|New Democrats?|Bloc(?: Québécois)?|Greens?|PQ|Parti Québécois|CAQ|UCP|"
+                             r"Progressive Conservatives?|PCs?)\b.{0,70}\b(?:win|wins|won|hold|holds|held|keep|keeps|kept|retain|retains|retained|take|takes|took|"
+                             r"flip|flips|flipped|steal|steals|stole|sweep|sweeps|swept|capture|captures|captured|lose|loses|lost|gain|gains|gained)\b"
+                             r".{0,60}\b(?:by-?elections?|seats?|ridings?|majority|minority|government|stronghold)\b|"
+                             r"\b(?:wins?|won|holds?|held|takes?|took|flips?|flipped|captures?|captured)\b.{0,50}\bby-?elections?\b|"
+                             r"\bby-?election (?:results|win|wins|victory|loss|upset)\b|\belected (?:MP|MPP|MNA|MLA)\b", re.I)
+EVENT_RESULT = re.compile(EVENT_RESULT.pattern + "|" + EVENT_RESULT_CA.pattern, re.I)
+EVENT_RESULT_STATED = re.compile(EVENT_RESULT_STATED.pattern + "|" + EVENT_RESULT_CA.pattern, re.I)
+EVENT_WHOLE = re.compile(EVENT_WHOLE.pattern + r"|\b(?:federal |provincial )?by-?elections\b|\b(?:six|five|four|three|two|\d) (?:federal |provincial )?by-?elections?\b|"
+                         r"\b(?:voters|Canadians) (?:head|go) to (?:the )?polls\b|\belection night\b", re.I)
+DETECTED_EVENTS = []  # this run's election days found in the news (set by run(), used with BIG_EVENTS)
+
+
+def all_events():
+    """BIG_EVENTS, then the election days found in the news this run."""
+    return list(BIG_EVENTS) + [e for e in DETECTED_EVENTS if e[0] not in {b[0] for b in BIG_EVENTS}]
+
+
+def is_election(name):
+    return bool(re.search(r"election|vote|referendum", name or "", re.I))
+
+
+def event_until(name):
+    """Hours into the next day an event stays a top story: as set in EVENT_DAY_UNTIL, else ELECTION_UNTIL for any
+    election (results come in after midnight), else 0 (midnight)."""
+    return EVENT_DAY_UNTIL.get(name, ELECTION_UNTIL if is_election(name) else 0)
+
+
+def event_day_tag(name, loc):
+    """The tag over the headline on the day: EVENT_DAY_TAG, else "Election night" from 6 p.m. Eastern on an election
+    day ("Voting today" before), else "Today"."""
+    if name in EVENT_DAY_TAG:
+        return EVENT_DAY_TAG[name]
+    if is_election(name):
+        return "Election night" if loc.hour >= 18 or loc.hour < 5 else "Voting today"
+    return "Today"
+
+
+def election_days(items, fronts, now):
+    """Canadian votes happening today, found in the news (ELECTION NIGHT, FOUND BY ITSELF above): BIG_EVENTS-style
+    tuples (name, date, what, event test, place test). Empty when nothing qualifies."""
+    import autoupdate as au
+    from collections import Counter
+    from zoneinfo import ZoneInfo
+    et = ZoneInfo("America/Toronto")
+    loc = now.astimezone(et)
+    today = loc.date()
+    weekday = loc.strftime("%A")
+    month_day = re.compile(r"\b" + loc.strftime("%b") + r"[a-z]*\.?\s+" + str(loc.day) + r"\b", re.I)
+
+    def today_vote(t):
+        if not ELECTION_KIND.search(t) or ELECTION_NOT.search(t) and not month_day.search(t):
+            return False
+        if re.search(r"\bmayor|municipal|council|school board|U\.?S\.?\b|American|midterm", t, re.I):
+            return False
+        return bool(ELECTION_TODAY.search(t) or re.search(r"\b" + weekday + r"(?:['’]s)?\b", t) or month_day.search(t))
+
+    hits = []  # (who, headline, on a front page?)
+    fronts_ca = set()
+    for f in fronts or []:
+        if not f.get("ca"):
+            continue
+        for h in f["h"][:FRONT_TOP]:
+            if today_vote(h):
+                fronts_ca.add(f["o"])
+                hits.append((f["o"], h, True))
+                break
+    outlets = set()
+    for dt, outlet, title, link, _ in items:
+        if dt.astimezone(et).date() != today or (now - dt).total_seconds() > 20 * 3600:
+            continue
+        o = au.clean_outlet(outlet)
+        canadian = CAN_TIE.search(title) or ELECTION_FEDERAL.search(title) or ELECTION_PROVINCE.search(title) \
+            or re.search(r"\.ca/|cbc\.ca|ctvnews|globalnews|thestar\.com|nationalpost|cp24|citynews", link)
+        if canadian and today_vote(title) and not au.OPINION.search(title + " " + link):
+            outlets.add(o)
+            hits.append((o, title, False))
+    if len(fronts_ca) < ELECTION_MIN_FRONTS and len(outlets | fronts_ca) < ELECTION_MIN_OUTLETS:
+        return []
+    # federal or provincial; general or by
+    fed = sum(1 for _, h, _f in hits if ELECTION_FEDERAL.search(h))
+    prov = Counter()
+    for _, h, _f in hits:
+        for m in re.finditer(r"\b(" + CA_PROVINCES + r")\b", h):
+            prov[m.group(1).replace("Québec", "Quebec").replace("B.C.", "British Columbia").replace("P.E.I.", "Prince Edward Island")] += 1
+    provincial = sum(1 for _, h, _f in hits if re.search(r"\bprovincial\b|Queen['’]s Park|National Assembly|MPPs?\b|MNAs?\b|MLAs?\b", h))
+    by = sum(1 for _, h, _f in hits if re.search(r"\bby-?elections?\b", h, re.I))
+    plural = sum(1 for _, h, _f in hits if re.search(r"\bby-?elections\b", h, re.I))
+    kind = ("byelections" if plural else "byelection") if by * 2 >= len(hits) else "election"
+    if fed >= max(1, provincial) or (not provincial and not prov):
+        place, name = "federal", "Federal " + kind
+        where = r"\b(federal|Canad\w*|Elections Canada|House of Commons|Commons|Carney|Poilievre|Ottawa|Liberals?|Conservatives?|Tor(?:y|ies)|NDP|"
+        where += r"New Democrats?|Bloc|Greens?|MPs?|ridings?|" + CA_PROVINCES + r")\b"
+        what = "Canadians vote in federal " + kind + "; results from Elections Canada as the polls close"
+    else:
+        pr = prov.most_common(1)[0][0] if prov else "Provincial"
+        place, name = pr, pr + " " + kind
+        where = r"\b(" + re.escape(pr) + r"|provincial|Queen['’]s Park|National Assembly|MPPs?|MNAs?|MLAs?|ridings?|premier|Liberals?|"
+        where += r"Conservatives?|PCs?|NDP|Greens?|PQ|Parti Québécois|CAQ|UCP)\b"
+        what = pr + " votes in " + ("a provincial " + kind if kind != "election" else "a provincial election")
+    event = r"\b(" + ("by-?elections?" if kind != "election" else r"elections?|Election (?:Day|Night)|votes?|voters?|polls?|ballots?|majority|minority|government") + \
+        r"|ridings?|elected|projects?|projected|concedes?|results?)\b"
+    if any(e[1] == today.isoformat() and is_election(e[0]) and (place == "federal") == bool(re.search(r"federal", e[0], re.I)) for e in BIG_EVENTS):
+        return []  # already named by hand
+    print(f"election day found: {name} ({len(fronts_ca)} Canadian front pages: {', '.join(sorted(fronts_ca))}; {len(outlets)} newsrooms)")
+    return [(name, today.isoformat(), what, event, where)]
+
+
 # ===== WHAT EVERY OTHER NEWSROOM IS LEADING WITH (Hannah, Tue Nov 3, 2026: "it should also be looking at what the big
 # story is across other websites. If I go across every other website, it's the top story. How can it not be for us?")
 # Each run reads the top of the front pages below (the first FRONT_TOP headlines, in page order). A story at the top
@@ -4616,7 +4763,7 @@ def _front_match(s, head):
     words with the story's own headline and first reports."""
     import gap_check as gc
     if s.get("event_day"):
-        ev = next((e for e in BIG_EVENTS if e[0] == s["event_day"]), None)
+        ev = next((e for e in all_events() if e[0] == s["event_day"]), None)
         if ev and re.search(ev[3], head, re.I) and re.search(ev[4], head, re.I):
             return True
         return bool(s.get("event_us") and (US_ELECTION.search(head) or re.search(r"\bAmerica votes\b|\bvotes?\b|\bpolls\b|\bmidterm", head, re.I))
@@ -4674,7 +4821,7 @@ PROJ_PLAIN = re.compile(r"\b(projected (?:to win|winner|to flip|to hold|to keep|
                         r"survives?|holds? (?:on|off)|re-?elected|wins? (?:a )?(?:second|third|fourth|fifth|sixth|seventh|new) term|"
                         r"wins? .{0,40}?(?:Senate|House|governor['’]?s?|gubernatorial) (?:race|seat|election|contest)|defeats .{3,40}? (?:in|for) .{0,30}?(?:Senate|House|governor)|"
                         r"will (?:win|keep|retain|hold|flip) (?:control|the (?:House|Senate|seat))|flips?\b.*\b(?:seat|House|Senate)|"
-                        r"(?:Liberal|Conservative|NDP|Bloc) (?:majority|minority) government)\b", re.I)
+                        r"(?:Liberal|Conservative|NDP|Bloc) (?:majority|minority) government)\b|" + EVENT_RESULT_CA.pattern, re.I)
 PROJ_SKIP = re.compile(r"\b(forecast|odds|poll(?:s|ing)?|could|might|may|would|if |what if|how |why |prediction|predicts|on (?:the )?brink|"
                        r"hopes?|on track|push(?:es)? for|pushing|leads?|leading|ahead in|react|reacts|ask |here['’]s|what keeps|bid to|aims?|seeks?|"
                        r"battle|fight|eyes|expects?|expected|likely|one day out|day before|watch:|explainer|analysis|opinion|"
@@ -4700,7 +4847,7 @@ def parse_projection(text, outlet):
     m = PROJ_BEFORE.match(t)
     if m:
         return {"call": t, "net": _net(m.group("net")), "named": True}
-    if PROJ_PLAIN.search(t) and (US_ELECTION.search(t) or re.search(r"\b(House|Senate|governor|seat|majority|minority|government)\b", t, re.I)):
+    if PROJ_PLAIN.search(t) and (US_ELECTION.search(t) or re.search(r"\b(House|Senate|governor|seats?|ridings?|by-?elections?|majority|minority|government)\b", t, re.I)):
         return {"call": t, "net": outlet, "named": False}
     return None
 
@@ -4741,8 +4888,8 @@ def proj_weight(race, call):
     """Biggest call first: chamber control or a government, then a Senate seat or governor, then the rest."""
     if race.startswith("Control of") or race == "The next government":
         return 3
-    if re.search(r"\b(Senate|governor|gubernatorial)\b", call, re.I):
-        return 2
+    if re.search(r"\b(Senate|governor|gubernatorial|by-?elections?|ridings?)\b", call, re.I):
+        return 2  # a Canadian byelection: every seat is the story
     return 1
 
 
@@ -4897,10 +5044,10 @@ def event_day_stories(bigweek, items, now, imgdir, prev):
     et = ZoneInfo("America/Toronto")
     loc = now.astimezone(et)
     out = []
-    for name, d, what, a, b in BIG_EVENTS:
+    for name, d, what, a, b in all_events():  # named by hand, or an election day found in the news (election_days)
         day = datetime.strptime(d, "%Y-%m-%d").date()
         start = datetime(day.year, day.month, day.day, EVENT_DAY_FROM, tzinfo=et)
-        end = datetime(day.year, day.month, day.day, tzinfo=et) + timedelta(days=1, hours=EVENT_DAY_UNTIL.get(name, 0))
+        end = datetime(day.year, day.month, day.day, tzinfo=et) + timedelta(days=1, hours=event_until(name))
         if not (start <= loc < end):
             continue
         ra, rb = re.compile(a, re.I), re.compile(b, re.I)
@@ -4975,7 +5122,7 @@ def event_day_stories(bigweek, items, now, imgdir, prev):
         desc = lambda u: ((INFO_CACHE.get(u) or {}).get("desc") or "")[:300]
         official = [{"t": x.get("t") or "", "primary": True, "outlet": x.get("who", ""), "title": x.get("title", ""), "url": x.get("url", ""),
                      "desc": "", "wire": "", "by": [], "copies": []} for x in card.get("official") or []]
-        tag = EVENT_AFTER_TAG.get(name, "The day after") if aftermath else EVENT_DAY_TAG.get(name, "Today")
+        tag = EVENT_AFTER_TAG.get(name, "Results" if is_election(name) else "The day after") if aftermath else event_day_tag(name, loc)
         out.append({
             "aftermath": aftermath, "after_since": after_since.isoformat(), "after_found": after_found,
             "key": key, "event_day": name, "event_tag": tag + " · " + name if tag != name else tag,
@@ -5336,6 +5483,12 @@ def run(page, items, groups, breaking, now, imgdir, prev):
     except Exception as e:
         print("front pages failed:", e)
         FRONTS = []
+    global DETECTED_EVENTS
+    try:  # ELECTION NIGHT, FOUND BY ITSELF: a Canadian vote today is an event day even when nobody named it in BIG_EVENTS
+        DETECTED_EVENTS = election_days(items, FRONTS, now)
+    except Exception as e:
+        print("election day check failed:", e)
+        DETECTED_EVENTS = []
     try:  # EVENT DAY: election day, budget day lead the page all day (BIG_EVENTS, EVENT_DAY_UNTIL)
         a_ = res.get("auto") or {}
         ev = event_day_stories(res.get("bigweek") or [], items, now, imgdir, (prev.get("auto") or {}).get("stories", []))

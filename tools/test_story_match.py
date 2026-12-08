@@ -185,6 +185,28 @@ check(not lc.disruption_themes(_rows[:2]), "two newsrooms are not enough to make
 check(not lc.disruption_themes([(None, o, "Nvidia shares down after CEO steps down", "") for o in ("A", "B", "C", "D")]),
       "shares down and a CEO stepping down are not an outage")
 
+# ELECTION NIGHT, FOUND BY ITSELF (Hannah, Mon Dec 7, 2026: the federal byelections should have led the page)
+from datetime import timezone as _tz
+_night = _dt(2026, 12, 8, 1, 57, tzinfo=_tz.utc)  # 8:57 p.m. Eastern, Dec. 7
+_fronts = [{"o": o, "ca": True, "h": [h]} for o, h in [
+    ("CTV News", "Federal byelections in Ontario, Quebec and Saskatchewan send voters to the polls. Live updates here."),
+    ("CP24", "Voters head to the polls in Scarborough North as Canadians vote in 6 federal byelections. Live updates here"),
+    ("National Post", "Monday byelections to test Carney's popularity in Quebec after PQ win")]]
+_saved = ap.BIG_EVENTS
+ap.BIG_EVENTS = [e for e in _saved if e[0] != "Federal byelections"]  # as if nobody had listed it
+_found = ap.election_days([], _fronts, _night)
+check(bool(_found) and _found[0][0] == "Federal byelections" and _found[0][1] == "2026-12-07",
+      "federal byelections tonight become an event day without being listed by hand")
+check(not ap.election_days([], [{"o": "CBC News", "ca": True, "h": ["Ontario calls byelection for March 3"]},
+                                {"o": "CTV News", "ca": True, "h": ["Toronto mayoral byelection: voters head to the polls tonight"]}], _night),
+      "a byelection being called, or a mayor's race, is not an election night")
+ap.BIG_EVENTS = _saved
+check(not ap.election_days([], _fronts, _night), "an election already listed in BIG_EVENTS is never made twice")
+check(ap.event_until("Federal byelections") >= 5 and ap.event_day_tag("Federal byelections", _night.astimezone(_Z("America/Toronto"))) == "Election night",
+      "an election night runs past midnight, tagged Election night")
+check(bool(ap.EVENT_RESULT_STATED.search("Liberals hold Scarborough North in federal byelection")), "a Canadian byelection result is a result")
+check(bool(ap.parse_projection("Conservatives flip Brantford—Brant South seat", "CBC News")), "a Canadian seat call is a projection")
+
 
 print("\nall passed" if not fails else f"\n{fails} failed")
 sys.exit(1 if fails else 0)

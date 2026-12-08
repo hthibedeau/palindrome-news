@@ -184,3 +184,13 @@ On the record cards carry `data-embed` (the original post link) and `data-platfo
 "When you click on a specific section, it would probably be better to go to a new page rather than scroll down." A tap on a section in the menu (the main menu or the bar that follows you down the page) now opens that section as its own page, at the top of the screen, with its own address that can be shared or bookmarked (for example `#/canada`, `#/politics`, `#/most-read`, `#/watch`). The page shows a "← Front page" link and the section's name; Back, "Front page" or the bottom link return to the front page where the reader left it, and "Top stories" or the logo go to the top of it. The section keeps updating as usual, and the "New update" button keeps the reader on the same section page. Nothing is removed: the front page is exactly as before, and other links on the page (a story's report count, How this developed, a Breakdown entry) still move within the page. The code is in `index.html` between `<!-- secpage:start -->` and `<!-- secpage:end -->` (a copy in `tools/section_pages_layer.html`).
 
 The links at the bottom of the page (Methodology, Sources, Corrections, Contact & takedowns, Privacy, Sponsorship policy, Sponsor services) open as their own pages too, already open, at `#/methodology`, `#/privacy` and so on (Hannah, Thu Nov 12, 2026: "Let's do it"). A "Talk to us about sponsoring" link opens the Contact page.
+
+## Election night leads by itself (Hannah, Mon Dec 7, 2026)
+
+"The top story should be the federal by elections tonight ... can we fix the code so this doesn't happen again." The six federal byelections were on CTV, CP24, the Star, the National Post, BNN and CBC's front pages, but the page led with a story on Chinese EV dealers: an event day only came from the hand-written `BIG_EVENTS` list, and Dec. 7 was never added.
+
+- **Found in the news.** `election_days()` in `tools/autopilot.py`: when two Canadian front pages (or three Canadian newsrooms) say a federal or provincial vote is happening today (voters at the polls, results, election night), it becomes an event day: the top story, Breaking, with every newsroom's report, live coverage and projections. No one has to list it first. Municipal races, strike votes and "byelection called for ..." never count.
+- **Through the night.** An election stays the top story until noon the next day (tag "Election night", then "Results" from 5 a.m.).
+- **Canadian results.** "Liberals hold Scarborough North", "Conservatives flip ... seat" count as results and calls, so the morning after leads with the outcome.
+- Dec. 7's byelections are also in `BIG_EVENTS`, with Elections Canada's results page as the official source.
+- Checks: `python3 tools/test_story_match.py`.
