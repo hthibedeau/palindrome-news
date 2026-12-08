@@ -5006,9 +5006,47 @@ def projections(items, now, prev, live_pages=None):
     return sorted(found.values(), key=lambda p_: p_["seen"], reverse=True)
 
 
+CA_VOTE = re.compile(r"\b(Liberals?|Conservatives?|Tory|Tories|NDP|New Democrats?|Bloc|Greens?|PPC|ridings?|by-?elections?|"
+                     r"House of Commons|MPs?|Carney|Poilievre|Singh|Blanchet)\b", re.I)
+US_VOTE = re.compile(r"\b(Democrats?|Republicans?|GOP|Senate|House|Congress|governor['’]?s?|gubernatorial|midterms?|Trump)\b", re.I)
+
+
+def proj_on_story(p_, story):
+    """Is this call about THIS story's election? (Hannah, Tue Dec 8, 2026, the morning after the federal byelections:
+    "In the results, who called what, there's a story about the German Chancellor by Fox News. That doesn't fit in the
+    Canadian story.") Fox's home page carried "Anti-immigration conservative party wins German state governor race in
+    rebuke to chancellor", which reads like a race call, and every call found on any page went on every election story.
+    A call now joins a story only when it is about that story's own vote:
+      - a Canadian election: the event's own words (its match pattern: byelection, the ridings), a Canadian place or
+        name (CAN_TIE, CANADA_PLACE), or a Canadian party, riding or the Commons; never a call that names another
+        country (FOREIGN_SUBJECT) or an American state with no Canadian tie. A shared word like "conservative" is not
+        enough on its own: the German call is out because it is German and has no Canadian tie.
+      - an American election: a U.S. state, a chamber or party, or control of Congress; never another country's vote."""
+    c = p_.get("call", "") + " " + (p_.get("race") or "")
+    rx = None
+    try:
+        rx = re.compile(story["match"][0], re.I) if story.get("match") else None
+    except re.error:
+        rx = None
+    ca = bool((rx and rx.search(c)) or CAN_TIE.search(c) or CANADA_PLACE.search(c))
+    if story.get("event_us"):
+        if ca and not US_STATE.search(c):
+            return False
+        if FOREIGN_SUBJECT.search(c) and not US_STATE.search(c):
+            return False
+        return bool(US_STATE.search(c) or US_VOTE.search(c) or (p_.get("race") or "").startswith("Control of"))
+    if ca:
+        return True  # a Canadian place, name or the event's own words
+    if FOREIGN_SUBJECT.search(c) or US_STATE.search(c) or US_VOTE.search(c) and not CA_VOTE.search(c):
+        return False
+    return bool(CA_VOTE.search(c)) and not re.search(r"\bparty wins .{0,40}\b(state|governor|chancellor|president)\b", c, re.I)
+
+
 def lead_with_projection(story, calls, now):
     """A projection is always Breaking: the newest of the biggest calls in the last PROJ_BREAKING_HOURS becomes the
-    election story's headline, in the network's own words and credited to it."""
+    election story's headline, in the network's own words and credited to it. Only calls on the story's own election
+    go on it (proj_on_story)."""
+    calls = [p_ for p_ in calls if proj_on_story(p_, story)]
     story["projections"] = calls[:40]
     fresh = [p_ for p_ in calls if p_.get("named") and (now - datetime.fromisoformat(p_["seen"])).total_seconds() < PROJ_BREAKING_HOURS * 3600]
     if story.get("aftermath"):  # THE MORNING AFTER: only a new call on control of a chamber or a government leads again
@@ -5572,7 +5610,7 @@ def run(page, items, groups, breaking, now, imgdir, prev):
                     lead_with_projection(s_, res["projections"], now)
                     if s_.get("aftermath") and not s_.get("after_found"):
                         # THE MORNING AFTER, no report on the whole result yet: the biggest call leads, not the newest
-                        big = sorted([p_ for p_ in res["projections"] if p_["w"] >= 3], key=lambda p_: p_["seen"])
+                        big = sorted([p_ for p_ in s_.get("projections") or [] if p_["w"] >= 3], key=lambda p_: p_["seen"])
                         if big:
                             b_ = big[0]  # the first network to call it
                             s_.update({"title": b_["call"], "url": b_["url"], "outlet": b_["net"], "t": b_["t"], "iso": b_["seen"]})
