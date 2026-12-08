@@ -4826,7 +4826,8 @@ PROJ_PAGES = [  # (network, page): their home and election pages, where the call
 ]
 PROJ_NETS = (r"CNN(?:['’]s Decision Desk)?|NBC News|NBC|CBS News|CBS|ABC News|ABC|Fox News(?: Decision Desk)?|Fox|"
              r"The Associated Press|Associated Press|AP|Decision Desk HQ|DDHQ|MS NOW|MSNBC|CNBC|The New York Times|"
-             r"The Washington Post|NPR|Edison Research|CBC News|CBC|CTV News|CTV|Global News|Radio-Canada")
+             r"The Washington Post|NPR|Edison Research|CBC News|CBC|CTV News|CTV|Global News|Radio-Canada|CityNews|CP24|"
+             r"The Canadian Press|Canadian Press|Toronto Star|La Presse|TVA Nouvelles|TVA")
 PROJ_VERB = r"(?:projects|projected|has projected|calls|has called|declares|race call)"
 PROJ_AFTER = re.compile(r"^(?P<call>.{12,220}?)[,;:—–-]?\s+(?:according to\s+)?(?P<net>" + PROJ_NETS + r")\s+" + PROJ_VERB + r"\.?$", re.I)
 PROJ_BEFORE = re.compile(r"^(?P<net>" + PROJ_NETS + r")\s+(?:projects|projection|calls|declares)\s*[:,—–-]?\s*(?:that\s+)?(?P<call>.{12,220})$", re.I)
@@ -4840,6 +4841,29 @@ PROJ_SKIP = re.compile(r"\b(forecast|odds|poll(?:s|ing)?|could|might|may|would|i
                        r"hopes?|on track|push(?:es)? for|pushing|leads?|leading|ahead in|react|reacts|ask |here['’]s|what keeps|bid to|aims?|seeks?|"
                        r"battle|fight|eyes|expects?|expected|likely|one day out|day before|watch:|explainer|analysis|opinion|"
                        r"projects? \$|projects? (?:billion|million)|infrastructure|housing projects?)", re.I)
+PROJ_WINNER = re.compile(r"\b(elected|re-?elected|wins?|won|projected to|will (?:win|keep|hold|retain|take|form)|holds?|held|keeps?|kept|"
+                         r"retains?|retained|takes?|took|flips?|flipped|captures?|captured|sweeps?|swept|defeats?|defeated|survives?|"
+                         r"steals?|stole|gains?|gained|loses|lost|majority|minority)\b", re.I)
+# A Canadian riding's name in a call: the Capitalized words (joined by hyphens or dashes) after "elected in", "wins",
+# "hold on to", "keep" ... so every network's call on Scarborough North sits on one line, under "Scarborough North".
+RIDING_IN = re.compile(r"\b(?:elected|re-?elected|wins?|won|win the (?:by-?election|seat|riding) in|by-?election in|riding of|seat (?:of|in)|"
+                       r"hold(?:s|ing)?(?: on)?(?: to)?|keeps?|keep|retains?|takes?|flips?|captures?|steals?)\s+(?:in\s+|the\s+)?"
+                       r"((?:[A-Z][\w'’.]+)(?:(?:\s*[-–—]\s*|\s+)(?:[A-Z][\w'’.]+|la|le|les|de|du|des))*)")
+RIDING_STOP = {"The", "Liberal", "Liberals", "Conservative", "Conservatives", "NDP", "Bloc", "Green", "Greens", "CBC", "CTV", "News", "Monday",
+               "Tuesday", "Ontario", "Quebec", "Québec", "Saskatchewan", "Canada", "Ottawa", "Parliament"}
+
+
+def proj_ridings(call):
+    """The ridings a Canadian byelection call names, in order: ["Yorkton-Melville", "Scarborough North"]."""
+    out = []
+    for m in RIDING_IN.finditer(call):
+        r = re.sub(r"\s*[-–—]\s*", "-", m.group(1)).strip(" .,'’")  # one spelling, so CBC's and CTV's calls share a line
+        r = re.sub(r"(?:'s|’s)$", "", r)
+        if r and r.split("–")[0].split()[0] not in RIDING_STOP and r not in out:
+            out.append(r)
+    return out
+
+
 NET_NAME = {"cnn": "CNN", "cnn's decision desk": "CNN", "cnn’s decision desk": "CNN", "nbc": "NBC News", "cbs": "CBS News", "abc": "ABC News",
             "fox": "Fox News", "fox news decision desk": "Fox News", "ap": "The Associated Press", "associated press": "The Associated Press",
             "ddhq": "Decision Desk HQ", "msnbc": "MS NOW", "cbc": "CBC News", "ctv": "CTV News"}
@@ -4862,6 +4886,11 @@ def parse_projection(text, outlet):
     if m:
         return {"call": t, "net": _net(m.group("net")), "named": True}
     if PROJ_PLAIN.search(t) and (US_ELECTION.search(t) or re.search(r"\b(House|Senate|governor|seats?|ridings?|by-?elections?|majority|minority|government)\b", t, re.I)):
+        # A CALL SAYS WHO WON (Hannah, Mon Dec 7, 2026, byelection night: "It says in the projections who's calling
+        # what, but I don't see any calls"): CBC's "Federal byelection results" page was listed as a call. A headline
+        # with no winner in it (results, live results, results map) is never a projection.
+        if not PROJ_WINNER.search(t):
+            return None
         return {"call": t, "net": outlet, "named": False}
     return None
 
@@ -4879,6 +4908,10 @@ def proj_race(call):
                   ("The next government", r"(?:majority|minority) government|will form (?:the )?government")):
         if not one_seat and re.search(rx, c):
             return k
+    if not US_STATE.search(call) and re.search(r"by-?elections?|ridings?|elected in|CBC|CTV|Global News|Liberal|Conservative|NDP|Bloc", call, re.I):
+        rd = proj_ridings(call)
+        if rd:
+            return " and ".join(rd)  # a summary naming two ridings ("hold on to Yorkton-Melville ... keep Scarborough North") is its own line
     st = US_STATE.search(call)
     office = re.search(r"\b(Senate|House|governor|gubernatorial|mayor|attorney general|Sen(?=\.)|Gov(?=\.))\b", call, re.I)
     dist = re.search(r"\b(\d{1,2})(?:st|nd|rd|th)?[- ]district\b|\bdistrict (\d{1,2})\b", call, re.I)
@@ -4902,14 +4935,18 @@ def proj_weight(race, call):
     """Biggest call first: chamber control or a government, then a Senate seat or governor, then the rest."""
     if race.startswith("Control of") or race == "The next government":
         return 3
-    if re.search(r"\b(Senate|governor|gubernatorial|by-?elections?|ridings?)\b", call, re.I):
+    if re.search(r"\b(Senate|governor|gubernatorial|by-?elections?|ridings?)\b", call, re.I) or (proj_ridings(call) and race in (" and ".join(proj_ridings(call)),)):
         return 2  # a Canadian byelection: every seat is the story
     return 1
 
 
-def projections(items, now, prev):
+def projections(items, now, prev, live_pages=None):
     """Every race call on the networks' pages and in the feeds: [{race, call, net, named, via, url, seen, iso, w}],
-    newest first, one per network per race. `prev` = last run's list, so a call keeps the time we first saw it."""
+    newest first, one per network per race. `prev` = last run's list, so a call keeps the time we first saw it.
+    `live_pages` = [(network, url)]: the election's own live results pages and live blogs. That is where a Canadian
+    network posts each riding call first ("Liberal candidate James Li elected in Scarborough North, CBC News
+    projects", on CBC's byelection live story, Mon Dec 7, 2026), long before it reaches a home page or a feed;
+    each call found there links to that live page."""
     import autoupdate as au
     old = {(p_["net"], p_["race"]): p_ for p_ in prev or []}
     found = {}
@@ -4926,7 +4963,8 @@ def projections(items, now, prev):
                     "seen": seen, "t": w.eastern(datetime.fromisoformat(seen)), "w": proj_weight(race, call)}
 
     def page(p_):
-        net, url = p_
+        net, url = p_[0], p_[1]
+        on_live = len(p_) > 2 and p_[2]  # a live page: every call on it links to the live page itself
         x = curl(url) or ""
         if len(x) < 3000:
             return []
@@ -4937,7 +4975,7 @@ def projections(items, now, prev):
             pr = parse_projection(txt, net)
             if not pr:
                 continue
-            hrefs = re.findall(r'href="([^"#]+(?:#[^"]*)?)"', body[max(0, m.start() - 4000):m.start()])
+            hrefs = [] if on_live else re.findall(r'href="([^"#]+(?:#[^"]*)?)"', body[max(0, m.start() - 4000):m.start()])
             link = _h.unescape(hrefs[-1]) if hrefs else url
             if link.startswith("//"):
                 link = "https:" + link
@@ -4949,7 +4987,7 @@ def projections(items, now, prev):
         return out
 
     with ThreadPoolExecutor(10) as ex:
-        for res_ in ex.map(page, PROJ_PAGES):
+        for res_ in ex.map(page, list(PROJ_PAGES) + [(n_, u_, True) for n_, u_ in live_pages or []]):
             for pr, via, link in res_:
                 add(pr["call"], pr["net"], pr["named"], via, link, None)
     for dt, outlet, title, link, _ in items:  # the feeds: a call reported by another newsroom keeps who made it
@@ -4960,8 +4998,11 @@ def projections(items, now, prev):
         if pr:
             add(pr["call"], pr["net"], pr["named"], o_, link, dt)
     for k, o in old.items():  # calls from earlier runs stay up for PROJ_KEEP_HOURS
-        if k not in found and (now - datetime.fromisoformat(o["seen"])).total_seconds() < PROJ_KEEP_HOURS * 3600:
-            found[k] = o
+        if k not in found and (now - datetime.fromisoformat(o["seen"])).total_seconds() < PROJ_KEEP_HOURS * 3600 \
+                and parse_projection(o.get("call", ""), o.get("net", "")):  # an old entry that is not a call (a "results" page) goes
+            o = dict(o, race=proj_race(o["call"]))  # grouped by today's rules (each riding on its own line)
+            o["w"] = proj_weight(o["race"], o["call"])
+            found[(o["net"], o["race"])] = o
     return sorted(found.values(), key=lambda p_: p_["seen"], reverse=True)
 
 
@@ -5510,7 +5551,22 @@ def run(page, items, groups, breaking, now, imgdir, prev):
         elex = [s_ for s_ in ev if s_.get("event_us") or re.search(r"election|vote|referendum", s_.get("event_day", ""), re.I)]
         if elex:
             try:
-                res["projections"] = projections(items, now, prev.get("projections") or [])
+                import autoupdate as au
+                lp, seen_lp = [], set()
+                for s_ in elex:
+                    try:
+                        rx_ = re.compile(s_["match"][0], re.I) if s_.get("match") else None
+                    except re.error:
+                        rx_ = None
+                    cands_ = [(s_.get("outlet", ""), s_.get("url", ""), s_.get("title", ""))]
+                    cands_ += [(r_.get("outlet", ""), r_.get("url", ""), r_.get("title", "")) for r_ in (s_.get("sources") or []) + (s_.get("reports") or [])]
+                    cands_ += [(b_.get("net", ""), b_.get("url", ""), b_.get("title", "")) for b_ in prev.get("blogs_auto") or [] if not b_.get("ended")]
+                    for o_, u_, t_ in cands_:
+                        live_ = re.search(r"livestory|/live|-live|live-|liveblog|live[- ]updates|results", u_ + " " + t_, re.I)
+                        if u_ and u_ not in seen_lp and live_ and (rx_ is None or rx_.search(t_ + " " + u_)):
+                            seen_lp.add(u_); lp.append((au.clean_outlet(o_) or o_, u_))
+                print(f"projections: reading {len(lp)} live pages on the election: {', '.join(n_ for n_, _ in lp[:8])}")
+                res["projections"] = projections(items, now, prev.get("projections") or [], lp[:12])
                 print(f"projections: {len(res['projections'])} calls ({', '.join(sorted({p_['net'] for p_ in res['projections']}))})")
                 for s_ in elex:
                     lead_with_projection(s_, res["projections"], now)
