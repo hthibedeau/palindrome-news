@@ -504,6 +504,7 @@ def main():
     try:
         _localize([r for r in (out.get("canada") or []) if isinstance(r, dict)])
         _localize([r for r in (out.get("desks") or []) if isinstance(r, dict)])
+        _localize([r for r in ((out.get("hill") or {}).get("stories") or []) if isinstance(r, dict)])  # Canadian politics desk
     except Exception as e:  # never block the run
         print("photo localize failed:", e)
     # a bot wall's text ("px-captcha", "Access denied") never shows as a story's summary (Hannah, Sun Nov 29, 2026)

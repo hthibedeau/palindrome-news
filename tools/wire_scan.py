@@ -108,6 +108,9 @@ FEEDS = [
     # Playbook newsletter page and its feed refuse automated reading (403); this is Politico's Canada news feed, the
     # stories its Ottawa bureau files (e.g. its Carney interview, Oct 30).
     ("Politico", "https://rss.politico.com/canada.xml"),
+    # iPolitics, which covers Parliament Hill full time, for the Canadian politics desk (Hannah, Wed Dec 9, 2026). Most of
+    # it is for subscribers, so its pages go after the free ones (PAYWALL in autopilot.py). The Hill Times has no feed.
+    ("iPolitics", "https://www.ipolitics.ca/feed/"),
     # CBC's regional desks, so every clock at the top has its region's news (Hannah, Sat Oct 31, 2026: "my clocks aren't
     # working again"): Winnipeg and St. John's had little or nothing in the feeds
     ("CBC News", "https://www.cbc.ca/webfeed/rss/rss-canada-newfoundland"),
@@ -178,6 +181,7 @@ def eastern(dt):
 # there's not a picture for every article")
 FEED_IMG = {}
 FEED_DESC = {}  # each feed item's own summary, by link
+FEED_OPINION = set()  # links a feed files under Opinion
 _IMG_RX = [r'<media:content[^>]*\burl="([^"]+)"[^>]*(?:type="image|medium="image)', r'<media:content[^>]*(?:type="image|medium="image)[^>]*\burl="([^"]+)"',
            r'<enclosure[^>]*\burl="([^"]+)"[^>]*type="image', r'<enclosure[^>]*type="image[^>]*\burl="([^"]+)"',
            r'<media:thumbnail[^>]*\burl="([^"]+)"', r'<img[^>]*\bsrc=["\']([^"\']+)["\']', r'&lt;img[^&]*?\bsrc=(?:&quot;|["\'])([^"\'&]+)']
@@ -214,6 +218,10 @@ def rss(outlet, url):
             txt = re.sub(r"\s+", " ", re.sub(r"The post .*? appeared first on .*$", "", txt)).strip()
             if len(txt) > 40:
                 FEED_DESC[link] = txt
+        # a feed that files the piece under Opinion (iPolitics does; its addresses don't say so) is remembered, so the
+        # Canadian politics desk never shows a column as news (Hannah, Wed Dec 9, 2026)
+        if re.search(r"<category>(?:<!\[CDATA\[)?\s*(?:Opinions?|Columns?|Columnists?|Editorials?|Commentary)\s*(?:\]\]>)?</category>", it, re.I):
+            FEED_OPINION.add(link)
         out.append((dt, outlet, title, link))
     return out
 

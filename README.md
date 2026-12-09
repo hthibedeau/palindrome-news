@@ -149,6 +149,7 @@ The page script (`PAL_orderTop` in `index.html`) keeps this order by itself, wha
 1. The two Breaking/Developing top stories (the automatic pair, or the hand-written top story and any hand-written Breaking event).
    The automatic pair is picked by `pick_by_canada()` in `tools/autopilot.py` (Hannah, Oct 28: "If there are Canadian ties to a top story, that should be there instead"). Up to 8 ranked candidates are built. A story from another country with no Canadian tie in the news gives way to the next-ranked story that is Canadian or has a tie. U.S. political stories count as tied when the Canada–U.S. relationship is in the news. Running themes like Canada and the U.S. are split into their separate stories, so a Canada–U.S. story can lead, one per theme in the top pair.
 2. The Canada desk, "Across Canada": today's stories province by province.
+   Then the politics desk, "Canadian Politics" (since Dec 9, 2026; see below).
 3. A scheduled live broadcast the code has promoted to the event slot, then Live coverage, then everything else.
 
 The Canada desk heading is styled like the Palindrome News nameplate (a "The Canada desk" kicker, "Across *Canada*" in the nameplate's purple italic, under a double rule). It has no maple leaf, so it never looks like a government logo.
@@ -194,3 +195,14 @@ The links at the bottom of the page (Methodology, Sources, Corrections, Contact 
 - **Canadian results.** "Liberals hold Scarborough North", "Conservatives flip ... seat" count as results and calls, so the morning after leads with the outcome.
 - Dec. 7's byelections are also in `BIG_EVENTS`, with Elections Canada's results page as the official source.
 - Checks: `python3 tools/test_story_match.py`.
+
+## Canadian politics near the top (Hannah, Wed Dec 9, 2026)
+
+"Should we consider a Canadian Politics section close to the top on a regular basis" ... "build it into the code please." The Politics desk moved up from "The day so far" to sit right under the Canada desk, every day, styled like it ("The politics desk" over "Canadian *Politics*"). The menu's Politics link and `#/politics` still open it. Business and World stay in The day so far and now fill its width.
+
+- **The House.** Whether the House of Commons sits today comes from the House's own sitting calendar (ourcommons.ca), read once a day. On a sitting day: Question Period's time (2:15 p.m. ET Monday to Thursday, 11:15 a.m. Friday). The live link (a network's own Question Period stream when the code finds one, otherwise CPAC) shows only while Question Period is on, never after. The last sitting days before a break say when the House returns. On other days the desk reads "Off the Hill", with the day the House sits again.
+- **Today's politics stories**, federal first. Never a story already at the top of the page, and the same story told twice is kept once.
+- **The leaders today.** Every federal party leader gets the same slot, in order of seats: Carney, Poilievre, Blanchet, Lewis, Morrice. Each shows the newest report naming them from the last 36 hours, never one already shown above, or "Nothing new in the last day". When a party changes leader, update `POL_LEADERS` in `tools/autopilot.py`.
+- **From the Hill's newsrooms**: Politico's Ottawa bureau and iPolitics (added as a source; its pages are for subscribers, so they go after free ones; pieces it files under Opinion never show).
+
+`politics_desk()` and `house_status()` in `tools/autopilot.py` (live/auto.json "hill"); `polFront()` and `polDesk()` in `index.html`. Checks in `tools/test_story_match.py`.

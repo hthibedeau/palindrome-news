@@ -207,6 +207,22 @@ check(ap.event_until("Federal byelections") >= 5 and ap.event_day_tag("Federal b
 check(bool(ap.EVENT_RESULT_STATED.search("Liberals hold Scarborough North in federal byelection")), "a Canadian byelection result is a result")
 check(bool(ap.parse_projection("Conservatives flip Brantford—Brant South seat", "CBC News")), "a Canadian seat call is a projection")
 
+# CANADIAN POLITICS NEAR THE TOP (Hannah, Wed Dec 9, 2026)
+check(ap._same_story("Carney government releases new foreign policy document focused on economy",
+                     "Carney government's foreign policy reboot focuses on 'autonomy' and 'resilience'"),
+      "the same politics story told twice is one story")
+check(not ap._same_story("Carney government releases new foreign policy document focused on economy",
+                         "Carney government says Governor General is 'entitled to her views' on Gaza war crimes allegations"),
+      "two different Carney government stories stay two")
+_desk = ap.politics_desk({"auto": {"stories": [{"title": "Alberta premier acknowledges 'hurt feelings' after UCP president quits over board vote", "url": "https://x/top", "reports": []}]},
+                          "desks": [{"desk": "politics", "title": "Alberta premier acknowledges ‘hurt feelings’ after UCP president quits over board vote", "url": "https://x/a", "t": "Wed 1:00 p.m.", "iso": "2026-12-09T18:00:00+00:00", "outlet": "CTV News", "n": 3},
+                                    {"desk": "politics", "title": "Poilievre says he won't resign after byelection loss", "url": "https://x/b", "t": "Wed 1:00 p.m.", "iso": "2026-12-09T18:00:00+00:00", "outlet": "CBC News", "n": 2}]},
+                         [], _dt(2026, 12, 9, 18, 30, tzinfo=_tz.utc), {"hill": {"house": {"read": "2026-12-09", "days": ["2026-12-09", "2026-12-10", "2026-12-11", "2027-01-25"]}}})
+check([x["url"] for x in _desk["stories"]] == ["https://x/b"], "the politics desk never repeats a story already at the top")
+check(_desk["house"].get("sitting") and _desk["house"].get("rises") == "2026-12-11" and _desk["house"].get("returns") == "2027-01-25"
+      and _desk["house"]["qp"]["label"] == "2:15 p.m.", "the House calendar: sitting today, rises Dec. 11, back Jan. 25, QP at 2:15")
+check([x["party"] for x in _desk["leaders"]] == ["Liberal", "Conservative", "Bloc Québécois", "NDP", "Green"], "every party leader gets a slot, by seats")
+
 
 print("\nall passed" if not fails else f"\n{fails} failed")
 sys.exit(1 if fails else 0)

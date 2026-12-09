@@ -220,7 +220,7 @@ WIRE_NAMES = {"The Canadian Press", "The Associated Press", "Reuters", "AFP", "B
 # hard-paywall reports after them, still one tap away for subscribers. Metered sites that give some free articles (the
 # Toronto Star, Postmedia papers, The New York Times, The Washington Post) are treated as free.
 PAYWALL = re.compile(r"(?:^|//|\.)(theglobeandmail\.com|thelogic\.co|hilltimes\.com|wsj\.com|ft\.com|economist\.com|"
-                     r"bloomberg\.com|barrons\.com|theathletic\.com|thetimes\.co\.uk|thetimes\.com|politico\.com/pro)(?:/|$)", re.I)
+                     r"bloomberg\.com|barrons\.com|theathletic\.com|thetimes\.co\.uk|thetimes\.com|politico\.com/pro|ipolitics\.ca)(?:/|$)", re.I)
 
 
 def paywalled(url):
@@ -5400,6 +5400,196 @@ def desks(items, groups, now):
     return final
 
 
+
+# ===== CANADIAN POLITICS, NEAR THE TOP, EVERY DAY (Hannah, Wed Dec 9, 2026: "Should we consider a Canadian Politics
+# section close to the top on a regular basis" ... "build it into the code please"). The Politics desk moves up from
+# "The day so far" to sit right under the Canada desk (PAL_orderTop in index.html), and this adds what makes it a
+# politics desk rather than a list:
+#   house    Is the House of Commons sitting today? Read from the House's own sitting calendar (ourcommons.ca), once a
+#            day. Sitting: Question Period's time today (2:15 p.m. ET Monday to Thursday, 11:15 a.m. Friday), with
+#            CPAC's live link only while it is on. Not sitting: "Off the Hill", and the day the House comes back.
+#   stories  Today's Canadian politics stories (the Politics desk from desks()), NEVER one already at the top of the
+#            page (house rule: no repeats of the Breaking/top stories), the same story told twice kept once.
+#   leaders  Every federal party leader gets the same slot, in the order of seats in the House: the newest report from
+#            the last POL_LEADER_HOURS whose headline names them, credited, never one already shown above. A leader
+#            with nothing new gets "Nothing new today", never another leader's story. Change POL_LEADERS when a party
+#            changes leader.
+#   hill     The newest from the newsrooms that cover Parliament Hill full time (Politico's Ottawa bureau, iPolitics),
+#            subscription pages after free ones.
+# Everything is the outlets' own headline and link. Nothing is written or guessed.
+POL_LEADER_HOURS = 36
+POL_STORIES = 7
+POL_HILL = 4
+POL_CAL_URL = "https://www.ourcommons.ca/en/sitting-calendar"
+# (party, leader, role, regex for the leader in a headline); order: seats in the House of Commons
+POL_LEADERS = [
+    ("Liberal", "Mark Carney", "Prime Minister", r"\bCarney\b|\bPrime Minister\b|\bPM\b"),
+    ("Conservative", "Pierre Poilievre", "Leader of the Opposition", r"\bPoilievre\b|\bConservative leader\b|\bTory leader\b"),
+    ("Bloc Québécois", "Yves-François Blanchet", "Bloc leader", r"\bBlanchet\b|\bBloc(?: Québécois| Quebecois)? leader\b"),
+    ("NDP", "Avi Lewis", "NDP leader", r"\bAvi Lewis\b|\b(?:NDP|New Democrat) leader\b|\bLewis\b(?=.{0,60}\bNDP\b)|\bNDP\b.{0,60}\bLewis\b"),
+    ("Green", "Mike Morrice", "Green leader", r"\bMorrice\b|\bGreen (?:Party )?leader\b"),
+]
+POL_HILL_OUTLETS = re.compile(r"^(Politico|iPolitics|The Hill Times)", re.I)
+# a federal story (not a provincial legislature's): Parliament, the federal parties and leaders, Ottawa
+POL_FEDERAL = re.compile(r"\b(Parliament|House of Commons|Senate of Canada|senators?|MPs?|federal|Ottawa|Carney|Poilievre|Blanchet|"
+                         r"Avi Lewis|Morrice|Liberals?|Conservatives?|NDP|Bloc|Green Party|cabinet|Elections Canada|PMO|"
+                         r"question period|byelections?|by-elections?|Governor General|Prime Minister|minister)\b", re.I)
+POL_PROVINCIAL = re.compile(r"\b(premier|MPPs?|MLAs?|MNAs?|legislature|Queen's Park|National Assembly|UCP|provincial)\b", re.I)
+
+
+def house_days(year):
+    """The House of Commons sitting days in a year, from its own calendar page ("For December 2026: ... Sitting days:
+    Tuesday, December 1 ..."). Empty when the page can't be read."""
+    url = POL_CAL_URL if year == datetime.now(timezone.utc).year else POL_CAL_URL + "/%d" % year
+    s = w.curl(url)
+    days = []
+    parts = re.split(r"For (\w+) (\d{4}):", s)
+    for i in range(1, len(parts) - 2, 3):
+        month, yr, body = parts[i], int(parts[i + 1]), parts[i + 2][:4000]
+        if yr != year:
+            continue
+        ul = re.search(r'aria-label="Sitting days:"[^>]*>(.*?)</ul>', body, re.S)
+        for d in re.findall(r"<li>\s*\w+day, (\w+ \d{1,2})\s*</li>", ul.group(1) if ul else ""):
+            try:
+                days.append(datetime.strptime("%s %d" % (d, yr), "%B %d %Y").date().isoformat())
+            except ValueError:
+                pass
+    return sorted(set(days))
+
+
+def house_status(now, prev):
+    """Sitting today or not, Question Period's time, the House's last day before a break and the day it returns.
+    The calendar is read once a day and kept in live/auto.json (hill.house.days)."""
+    from zoneinfo import ZoneInfo
+    et = now.astimezone(ZoneInfo("America/Toronto"))
+    today = et.date()
+    old = ((prev or {}).get("hill") or {}).get("house") or {}
+    days = old.get("days") or []
+    if old.get("read") != today.isoformat() or not days:
+        got = house_days(today.year)
+        if got and today.month >= 11:
+            got += house_days(today.year + 1)  # December: the new year's calendar, for the day the House returns
+        if got:  # this year's calendar read: otherwise keep yesterday's copy, never guess
+            days, read = sorted(set(got)), today.isoformat()
+        else:
+            read = old.get("read")  # keep yesterday's copy when the page can't be read
+    else:
+        read = old.get("read")
+    if not days:
+        return {}
+    iso = today.isoformat()
+    sitting = iso in days
+    after = [d for d in days if d > iso]
+    out = {"days": [d for d in days if d >= (today - timedelta(days=7)).isoformat()], "read": read, "source": POL_CAL_URL,
+           "today": iso, "sitting": sitting, "next": after[0] if after else ""}
+    # the last sitting day before the next break: walk forward while the next sitting day is within four days
+    run = [iso] if sitting else []
+    for d in after:
+        last = datetime.fromisoformat(run[-1] if run else iso).date()
+        if (datetime.fromisoformat(d).date() - last).days <= 4 and (run or sitting):
+            run.append(d)
+        else:
+            break
+    out["rises"] = run[-1] if run else ""
+    # the day it returns after that break
+    back = [d for d in days if out["rises"] and d > out["rises"]]
+    out["returns"] = back[0] if back else (out["next"] if not sitting else "")
+    if sitting:
+        fri = et.weekday() == 4
+        start = et.replace(hour=11 if fri else 14, minute=15, second=0, microsecond=0)
+        out["qp"] = {"label": "11:15 a.m." if fri else "2:15 p.m.", "start": start.isoformat(),
+                     "end": (start + timedelta(minutes=45)).isoformat(),
+                     "live": "https://www.cpac.ca/", "net": "CPAC", "official": "https://www.ourcommons.ca/en/parliamentary-business/" }
+    return out
+
+
+def _pol_words(t):
+    # the first five letters of each word, so "focused"/"focuses" and "government"/"government's" match
+    return {x.replace("'s", "")[:5] for x in desk_words(t)}
+
+
+def _same_story(a, b):
+    """Two headlines on the same story: they share at least half of the shorter one's words (three at least)."""
+    wa, wb = _pol_words(a), _pol_words(b)
+    return len(wa & wb) >= max(3, 0.4 * min(len(wa), len(wb)))
+
+
+def politics_desk(res, items, now, prev):
+    import autoupdate as au
+    a = res.get("auto") or {}
+    top = a.get("stories") or []
+    top_urls = {s_.get("url") for s_ in top} | {r.get("url") for s_ in top for r in (s_.get("reports") or []) + (s_.get("sources") or [])}
+    top_titles = [s_.get("title") or "" for s_ in top]
+    def on_top(title, url):
+        return url in top_urls or any(_same_story(title, t) for t in top_titles if t)
+    # today's politics stories: the Politics desk, federal first, never a top story, one telling of each story
+    stories = []
+    for d in res.get("desks") or []:
+        if d.get("desk") != "politics" or on_top(d["title"], d["url"]):
+            continue
+        if any(_same_story(d["title"], x["title"]) for x in stories):
+            continue
+        x = dict(d)
+        x["level"] = "federal" if POL_FEDERAL.search(d["title"]) else "provincial"
+        stories.append(x)
+    stories.sort(key=lambda x: x["level"] != "federal")  # federal first, each group keeps the desk's order
+    stories = stories[:POL_STORIES]
+    shown = top_urls | {x["url"] for x in stories}
+    shown_titles = top_titles + [x["title"] for x in stories]
+    fresh = [(d, o, t, l) for d, o, t, l, _ in items if (now - d).total_seconds() < POL_LEADER_HOURS * 3600
+             and au.ok_item(o, l) and not au.OPINION.search(t + " " + l) and not VIDEO.search(l) and not SPORT.search(t + " " + l)
+             and not au.FRENCH.search(o) and not NOT_NEWS.search(t) and l not in w.FEED_OPINION]
+    fresh.sort(key=lambda r: r[0], reverse=True)
+    # every leader, the same slot: newest reports naming them (up to three, so the page can skip one shown above)
+    leaders = []
+    for party, name, role, rx in POL_LEADERS:
+        r_ = re.compile(rx)
+        picks = []
+        for d, o, t, l in fresh:
+            if not r_.search(t) or l in shown or any(_same_story(t, x) for x in shown_titles):
+                continue
+            if not (CANADIAN_OUTLET.search(au.clean_outlet(o)) or POL_HILL_OUTLETS.search(au.clean_outlet(o)) or CAN_TIE.search(t)):
+                continue
+            if any(_same_story(t, p["title"]) for p in picks):
+                continue
+            picks.append({"title": clean(t), "url": l, "outlet": au.clean_outlet(o).replace(" (subscribers)", ""), "t": w.eastern(d),
+                          "iso": d.isoformat(), "sub": paywalled(l)})
+            if len(picks) >= 3:
+                break
+        picks = [p for p in picks if not p["sub"]] + [p for p in picks if p["sub"]]
+        leaders.append({"party": party, "leader": name, "role": role, "reports": picks})
+    # the Hill's own newsrooms
+    hill = []
+    for d, o, t, l in fresh:
+        oc = au.clean_outlet(o)
+        if not POL_HILL_OUTLETS.search(oc) or l in shown or not POL_FEDERAL.search(t):
+            continue
+        if "politico.com" in l and not CAN_TIE.search(t):
+            continue  # Politico's U.S. feeds: only its Canada stories
+        if any(_same_story(t, h["title"]) for h in hill) or any(_same_story(t, x) for x in shown_titles):
+            continue
+        hill.append({"title": clean(t), "url": l, "outlet": oc.replace(" (subscribers)", ""), "t": w.eastern(d), "iso": d.isoformat(), "sub": paywalled(l)})
+    hill = ([h for h in hill if not h["sub"]] + [h for h in hill if h["sub"]])[:POL_HILL]
+    try:
+        house = house_status(now, prev)
+    except Exception as e:
+        print("house calendar failed:", e)
+        house = ((prev or {}).get("hill") or {}).get("house") or {}
+    # Question Period's live link: a network's own live stream of it when the code found one (its own picture), else
+    # CPAC's live channel with CPAC's own logo; the page shows it only while Question Period is on, never after
+    qp = house.get("qp") if isinstance(house, dict) else None
+    if qp:
+        lv = res.get("live") or {}
+        hit = next((x for x in (lv.get("now") or []) + (lv.get("upcoming") or [])
+                    if re.search(r"question period|house of commons", (x.get("title") or "") + " " + (x.get("story") or ""), re.I)), None)
+        if hit:
+            qp.update({"live": hit.get("url"), "net": hit.get("net") or "CPAC", "img": hit.get("img") or ""})
+        qp.setdefault("img", "https://www.cpac.ca/static-assets/images/common/CPAC_logo_positive_RGB.svg")
+    print(f"politics desk: House {'sitting' if house.get('sitting') else 'not sitting'} (next {house.get('next')}), {len(stories)} stories "
+          f"({sum(x['level'] == 'federal' for x in stories)} federal), leaders {[len(x['reports']) for x in leaders]}, hill {len(hill)}")
+    return {"house": house, "stories": [{k: v for k, v in x.items() if k != "words"} for x in stories], "leaders": leaders, "hill": hill}
+
+
 # ===== Today's reading, filled from today's news (Hannah, Sun Nov 8, 2026: "a lot of outdated stories on the website";
 # the reading list was the editor's picks from Oct 18-19). Long reads from Canadian newsrooms in the last READS_HOURS:
 # analysis, explainers, investigations and features, never opinion (Editorials has that), each with the outlet's own
@@ -5672,6 +5862,11 @@ def run(page, items, groups, breaking, now, imgdir, prev):
         res["canangle"] = prev.get("canangle") or {}
         res["canangle_live"] = prev.get("canangle_live") or {}
     print(f"autopilot Canadian angle: {len(res['canangle'])} top stories ({', '.join(res['canangle'])}), {len(res.get('canangle_live') or {})} live/U.S. headlines")
+    try:  # CANADIAN POLITICS near the top (Hannah, Wed Dec 9, 2026)
+        res["hill"] = politics_desk(res, items, now, prev)
+    except Exception as e:
+        print("politics desk failed:", e)
+        res["hill"] = prev.get("hill") or {}
     try:
         skip = {r["url"] for st in a.get("stories", []) for r in st.get("reports", [])}
         res["bds"] = auto_breakdowns(groups, page, now, imgdir, skip, (prev.get("auto") or {}).get("stories", []))
