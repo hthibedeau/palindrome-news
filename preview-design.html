@@ -3952,7 +3952,13 @@ header.site { border-bottom: 0; }
     // has nothing, and only with stories from today: never last week's news.
     const D = (window.PAL_autoupdate && window.PAL_autoupdate.data && window.PAL_autoupdate.data.desks) || [];
     const NAME = { politics: 'Politics', business: 'Business & Economy', world: 'World' };
-    const autoDesk = D.filter((r) => isToday(r.t) && Date.now() - Date.parse(r.iso) < 30 * 3600e3)
+    // CANADIAN POLITICS (Hannah, Wed Dec 9, 2026): the Politics desk comes from live/auto.json "hill", which never
+    // repeats a story already at the top of the page and keeps one telling of each story (politics_desk() in
+    // tools/autopilot.py). The plain desk list fills in only when an older update has no "hill" yet.
+    const HILL = (window.PAL_autoupdate && window.PAL_autoupdate.data && window.PAL_autoupdate.data.hill) || null;
+    const hillStories = HILL && Array.isArray(HILL.stories) ? HILL.stories.map((r) => Object.assign({ desk: 'politics' }, r)) : null;
+    const autoDesk = D.filter((r) => !(hillStories && r.desk === 'politics')).concat(hillStories || [])
+      .filter((r) => isToday(r.t) && Date.now() - Date.parse(r.iso) < 30 * 3600e3)
       .map((r) => [r.pic || 'globe', NAME[r.desk], '', r.title, r.summary || '', r.outlet, r.url, r.img || '', r.t, '']);
     const covered = new Set(autoDesk.map((x) => x[1]));
     const all = stories.filter((x) => isToday(x[8]) && window.PAL_handFresh([x[6]], 36) && !covered.has(x[1])).concat(autoCa, autoDesk);
@@ -3972,6 +3978,7 @@ header.site { border-bottom: 0; }
       const list = placed.filter((x) => desk[x[1]] === id);
       const wide = id === 'canada';
       const regions = wide ? [...new Set(list.map((x) => x[8]).filter(Boolean))] : [];
+      if (id === 'politics') return polFront(list);
       return '<div class="front' + (wide ? ' front-wide' : '') + '" id="sec-' + id + '"><h3>' + (wide ? '<span class="ca-kick">The Canada desk</span><span class="ca-name">Across <em>Canada</em></span>' : esc(name)) + '<small>' + list.length + (list.length === 1 ? ' story' : ' stories') + (wide ? (regions.length ? ' · ' + regions.length + (regions.length === 1 ? ' region' : ' provinces and territories') : '') + ' · tap your region' : (regions.length ? ' · ' + esc(regions.join(', ')) : '')) + '</small></h3>' + (wide ? '<div class="ca-grid">' : '') +
         list.map(([pic, , h, sum, src, link, img, time, region], i) => {
           const n = src.split(',').length;
@@ -3988,7 +3995,91 @@ header.site { border-bottom: 0; }
     }).join('');
     const band = document.querySelector('.ca-band'), fresh = $('fronts').querySelector('#sec-canada');
     if (band && fresh) { const old = band.querySelector('#sec-canada'); if (old) old.replaceWith(fresh); else band.appendChild(fresh); }
+    const pband = document.querySelector('.pol-band'), pfresh = $('fronts').querySelector('#sec-politics');
+    if (pband && pfresh) { const old = pband.querySelector('#sec-politics'); if (old) old.replaceWith(pfresh); else pband.appendChild(pfresh); }
+    try { polDesk(); } catch (e) { console.warn('politics desk', e); }
   }
+  // ===== CANADIAN POLITICS, NEAR THE TOP, EVERY DAY (Hannah, Wed Dec 9, 2026: "Should we consider a Canadian Politics
+  // section close to the top on a regular basis" ... "build it into the code please"). The Politics desk sits right
+  // under the Canada desk (PAL_orderTop), styled like it: "The politics desk" over "Canadian Politics". It has:
+  //   - the House: sitting today or not (the House of Commons' own calendar), Question Period's time, and the live
+  //     link only while Question Period is on, never after; on days the House doesn't sit, "Off the Hill" and the day
+  //     it returns;
+  //   - today's politics stories, never one already at the top of the page;
+  //   - the leaders today: every federal party leader in the same slot, in order of seats, the newest report naming
+  //     them, never one shown above; "Nothing new" when there is none;
+  //   - from the Hill's own newsrooms (Politico's Ottawa bureau, iPolitics), subscription pages after free ones.
+  // Everything is the outlets' own headline and link (tools/autopilot.py politics_desk()).
+  function polFront(list) {
+    const ord = (x) => String(x[4] || '').split(',').length;
+    return '<div class="front front-wide pol-front" id="sec-politics"><h3><span class="ca-kick pol-kick">The politics desk</span><span class="ca-name">Canadian <em>Politics</em></span>' +
+      '<small>' + list.length + (list.length === 1 ? ' story' : ' stories') + ' today</small></h3><div class="pol-house" aria-live="polite"></div>' +
+      (list.length ? '<div class="ca-grid pol-grid">' + list.map(([pic, , h, sum, src, link, img, time], i) => {
+        const n = src.split(',').length;
+        return '<article class="fs' + (i === 0 ? ' top' : img ? ' th' : '') + '">' +
+          (i === 0 ? '<a class="fimg" href="' + esc(link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + photo(img, pic, h, src.split(/,| \+ | \(/)[0]) + '</a>' : '') +
+          (i > 0 && img ? '<a class="fthumb" href="' + esc(link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + photo(img, pic, h) + '</a>' : '') +
+          '<h4><a href="' + esc(link) + '" target="_blank" rel="noopener">' + esc(h) + '</a></h4>' +
+          (sum ? '<p>' + esc(sum) + '</p>' : '') +
+          '<div class="fm">' + meter(n) + (time ? '<span class="ts">' + esc(time) + '</span>' : '') + '</div>' +
+          '<div class="fm srcs" data-src="' + esc(src) + '" data-link="' + esc(link) + '">' + esc(src.split(',').map((o) => o.trim()).join(' · ')) + '</div></article>';
+      }).join('') + '</div>' : '<p class="pol-none">No new politics stories yet today beyond the top of the page.</p>') +
+      '<div class="pol-extra"></div></div>';
+  }
+  function polDesk() {
+    const sec = document.getElementById('sec-politics'); if (!sec) return;
+    const H = (window.PAL_autoupdate && window.PAL_autoupdate.data && window.PAL_autoupdate.data.hill) || {};
+    const hs = sec.querySelector('.pol-house'), ex = sec.querySelector('.pol-extra');
+    const MON = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
+    const day = (iso) => { const d = new Date(iso + 'T12:00:00Z'); return ['Sun.', 'Mon.', 'Tue.', 'Wed.', 'Thu.', 'Fri.', 'Sat.'][d.getUTCDay()] + ', ' + MON[d.getUTCMonth()] + ' ' + d.getUTCDate(); };
+    const H0 = H.house || {};
+    const todayIso = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toronto' });
+    // the House: only today's word counts; an update from yesterday says nothing about today
+    if (hs) {
+      let html = '';
+      if (H0.today === todayIso && H0.sitting) {
+        const q = H0.qp || {}, now = Date.now(), st = Date.parse(q.start), en = Date.parse(q.end);
+        const last = H0.rises === todayIso;
+        html = '<span class="pol-state on">The House is sitting today</span>';
+        if (now >= st && now < en && q.live) {
+          html += '<a class="pol-live" href="' + esc(q.live) + '" target="_blank" rel="noopener"><img src="' + esc(q.img || '') + '" alt="' + esc(q.net || 'CPAC') + '" loading="lazy" onerror="this.remove()"><span><b>Live now</b> Watch Question Period in the House of Commons, live on ' + esc(q.net || 'CPAC') + ' ↗</span></a>';
+        } else if (now < st) {
+          html += '<span>Question Period at ' + esc(q.label || '2:15 p.m.') + ' ET, live on ' + esc(q.net || 'CPAC') + '</span>';
+        } else if (q.official) {
+          html += '<span>Question Period is over for today · <a href="' + esc(q.official) + '" target="_blank" rel="noopener">Today’s House business ↗</a></span>';
+        }
+        if (last && H0.returns) html += '<span class="pol-rise">Last sitting day before the break. The House returns ' + esc(day(H0.returns)) + '</span>';
+        else if (H0.rises && H0.returns && Date.parse(H0.rises) - Date.now() < 6 * 864e5) html += '<span class="pol-rise">The House rises after ' + esc(day(H0.rises)) + ' and returns ' + esc(day(H0.returns)) + '</span>';
+      } else if (H0.today === todayIso && H0.next) {
+        const gap = (Date.parse(H0.next) - Date.parse(todayIso)) / 864e5;
+        html = '<span class="pol-state off">Off the Hill</span><span>' + (gap > 4 ? 'The House is on a break. It returns ' : 'The House is not sitting today. It sits again ') + esc(day(H0.next)) + '</span>';
+      }
+      if (html && H0.source) html += '<a class="pol-cal" href="' + esc(H0.source) + '" target="_blank" rel="noopener">House calendar ↗</a>';
+      hs.innerHTML = html; hs.hidden = !html;
+      sec.classList.toggle('pol-off', !!html && !(H0.today === todayIso && H0.sitting));
+      const kick = sec.querySelector('.pol-kick'); if (kick) kick.textContent = H0.today === todayIso && !H0.sitting ? 'The politics desk · Off the Hill' : 'The politics desk';
+    }
+    if (!ex) return;
+    // links already on the page above (the top stories, this desk's own stories): never repeated in the rows below
+    const top = document.getElementById('topSlot');
+    const shown = new Set([...(top ? top.querySelectorAll('a[href^="http"]') : [])].filter((a) => !a.closest('.pol-extra')).map((a) => a.href.split('#')[0]));
+    const fresh = (r) => r && r.iso && Date.now() - Date.parse(r.iso) < 36 * 3600e3;
+    const row = (r) => '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.title) + '</a><small>' + esc(r.outlet) + (r.sub ? ' (subscribers)' : '') + (r.t ? ' · ' + esc(r.t) : '') + '</small>';
+    let html = '';
+    const L = (H.leaders || []);
+    if (L.length) {
+      html += '<div class="pol-leaders"><h4 class="pol-h">The leaders today</h4><ol>' + L.map((x) => {
+        const r = (x.reports || []).find((r) => fresh(r) && !shown.has(r.url));
+        if (r) shown.add(r.url);
+        return '<li><span class="pol-party">' + esc(x.party) + '</span><b class="pol-who">' + esc(x.leader) + '</b><span class="pol-role">' + esc(x.role) + '</span>' +
+          (r ? row(r) : '<em class="pol-quiet">Nothing new in the last day</em>') + '</li>';
+      }).join('') + '</ol></div>';
+    }
+    const Hl = (H.hill || []).filter((r) => fresh(r) && !shown.has(r.url));
+    if (Hl.length) html += '<div class="pol-hill"><h4 class="pol-h">From the Hill’s newsrooms</h4><ul>' + Hl.map((r) => '<li>' + row(r) + '</li>').join('') + '</ul></div>';
+    ex.innerHTML = html;
+  }
+  setInterval(() => { try { polDesk(); } catch (e) {} }, 60000);  // Question Period's live link comes and goes on time
   renderFronts();
   window.PAL_renderFronts = renderFronts;
   // What to watch: an item disappears by itself once its date has passed (data-until), so nothing old stays up
@@ -4112,6 +4203,11 @@ header.site { border-bottom: 0; }
     const band = document.createElement('section'); band.className = 'fronts ca-band'; band.setAttribute('aria-label', 'Canada');
     band.appendChild(ca);
     top.appendChild(band);
+    // Canadian politics, right under the Canada desk (Hannah, Wed Dec 9, 2026)
+    const pol = document.getElementById('sec-politics');
+    const pband = document.createElement('section'); pband.className = 'fronts ca-band pol-band'; pband.setAttribute('aria-label', 'Canadian politics');
+    if (pol) pband.appendChild(pol);
+    band.after(pband);
     const order = () => {
       // A scheduled live broadcast the code promotes into the event slot (id auto-…) is not a Breaking story: it goes
       // after the Canada desk, just above Live coverage. A hand-written Breaking event stays with the top stories.
@@ -4122,7 +4218,8 @@ header.site { border-bottom: 0; }
       blocks.forEach((el) => { if (at && at.nextElementSibling !== el) at.after(el); else if (!at && top.firstElementChild !== el) top.prepend(el); at = el; });
       const last = [...blocks].reverse().find((el) => !el.hidden) || blocks[blocks.length - 1];
       if (last && band.previousElementSibling !== last) last.after(band);
-      if (evAuto && ev.parentNode === top && band.nextElementSibling !== ev) band.after(ev);
+      if (band.nextElementSibling !== pband) band.after(pband);
+      if (evAuto && ev.parentNode === top && pband.nextElementSibling !== ev) pband.after(ev);
       // Hannah, Tue Nov 3, 2026, U.S. Election Night: "The live coverage should go under the breaking news story at
       // this point, so people can choose where they want to go to get their news story." While the lead story is
       // Breaking and something is live, Live coverage sits right under that story (before the second top story and
@@ -8605,6 +8702,48 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
   setTimeout(run, 800); setInterval(run, 120000);
 })();
 </script>
+<style id="pol-desk">
+/* CANADIAN POLITICS, NEAR THE TOP (Hannah, Wed Dec 9, 2026). The politics desk sits right under the Canada desk and
+   reads like it: a small "The politics desk" kicker over "Canadian Politics" in the nameplate's purple italic, under a
+   newspaper double rule. No flag, no government look. */
+.pol-band { margin-top: 30px; }
+#sec-politics > h3 { display: flex; justify-content: flex-start; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 12px; padding-top: 8px; border-top: 3px double var(--title); font-family: var(--serif); font-size: clamp(30px, 4.2vw, 44px); font-weight: 700; line-height: 1.02; letter-spacing: -.01em; color: var(--title); text-transform: none; }
+#sec-politics > h3::before { content: none; display: none; }
+#sec-politics > h3 .ca-kick { flex-basis: 100%; font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+#sec-politics > h3 .ca-name em { font-style: italic; font-weight: 600; color: var(--accent); }
+#sec-politics > h3 small { align-self: baseline; font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: .02em; color: var(--muted); text-transform: none; }
+.pol-house { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 0 0 18px; padding: 10px 14px; border-left: 3px solid var(--accent); background: rgba(106, 63, 200, .06); font-size: 14px; color: var(--body, #333); }
+.pol-house[hidden] { display: none; }
+.pol-state { font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: 12px; color: var(--accent); }
+.pol-state.on::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%; background: var(--wine, #7A1F3D); vertical-align: 1px; }
+.pol-rise { color: var(--wine, #7A1F3D); font-weight: 600; }
+.pol-cal { margin-left: auto; font-size: 13px; font-weight: 600; color: var(--accent); }
+.pol-live { display: inline-flex; align-items: center; gap: 10px; padding: 4px 12px 4px 4px; border-radius: 6px; background: var(--wine, #7A1F3D); color: #fff !important; text-decoration: none; font-weight: 600; }
+.pol-live img { width: 64px; height: 36px; object-fit: contain; background: #fff; border-radius: 4px; }
+.pol-live b { display: inline-block; margin-right: 6px; padding: 1px 6px; border-radius: 3px; background: #fff; color: var(--wine, #7A1F3D); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.pol-none { color: var(--muted); font-style: italic; }
+.pol-extra { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px 32px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.pol-extra:empty { display: none; }
+.pol-h { margin: 0 0 10px; font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--title); }
+.pol-leaders ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px 20px; }
+@media (min-width: 600px) { .pol-leaders ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .pol-leaders ol { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .pol-leaders ol { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.pol-leaders li { display: flex; flex-direction: column; gap: 2px; padding: 10px 0 0; border-top: 2px solid var(--rule, #CBBFE8); }
+.pol-party { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.pol-who { font-family: var(--serif); font-size: 18px; color: var(--title); }
+.pol-role { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.pol-leaders a, .pol-hill a { font-weight: 600; color: var(--title); text-decoration: none; line-height: 1.3; }
+.pol-leaders a:hover, .pol-hill a:hover { text-decoration: underline; }
+.pol-leaders small, .pol-hill small { display: block; margin-top: 2px; font-size: 12px; color: var(--muted); }
+.pol-quiet { font-size: 13px; color: var(--muted); }
+.pol-hill ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 28px; }
+@media (min-width: 700px) { .pol-hill ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .pol-hill ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.pol-hill li { padding: 8px 0; border-top: 1px solid var(--line); }
+/* the desks left in "The day so far" (Business, World) fill the width now that Politics has moved up: no empty column */
+@media (min-width: 1100px) { #fronts:not(:has(#sec-politics)):not(:has(.front-wide)) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
 <style id="front-wide">
 /* A newspaper front on a wide screen (iPad, desktop; Hannah, Sat Oct 31, 2026: "the page doesn't seem to utilize all of
    the space ... on my ipad"): the lead story on the left, the second and third stories stacked in the right column,
