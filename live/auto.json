@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-11T04:26:35.269763+00:00",
- "checkedLabel": "Thu 11:26 p.m.",
+ "checked": "2026-12-11T04:36:35.343270+00:00",
+ "checkedLabel": "Thu 11:36 p.m.",
  "stories": [
   {
    "key": "top",
@@ -38,6 +38,15 @@
  ],
  "wire": [
   [
+   "Thu 11:26 p.m.",
+   "World",
+   "Will the US government shut down? Here’s what to know",
+   "Al Jazeera",
+   "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss",
+   "2026-12-11T04:26:04+00:00",
+   1
+  ],
+  [
    "Thu 11:22 p.m.",
    "World",
    "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
@@ -45,6 +54,15 @@
    "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
    "2026-12-11T04:22:31+00:00",
    5
+  ],
+  [
+   "Thu 11:18 p.m.",
+   "World",
+   "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+   "Al Jazeera",
+   "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
+   "2026-12-11T04:18:58+00:00",
+   1
   ],
   [
    "Thu 11:16 p.m.",
@@ -62,7 +80,7 @@
    "CBC News",
    "https://www.cbc.ca/news/canada/edmonton/federal-officials-inquiry-board-cfb-wainwright-fire-9.7456992",
    "2026-12-11T04:13:37.399000+00:00",
-   6
+   15
   ],
   [
    "Thu 11:07 p.m.",
@@ -83,30 +101,12 @@
    1
   ],
   [
-   "Thu 10:33 p.m.",
-   "Latest",
-   "No. 19 Illinois women get 27 points from Berry Wallace in milestone win for coach Shauna Green",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/uncategorized/2026/12/10/no-19-illinois-women-get-27-points-from-berry-wallace-in-milestone-win-for-coach-shauna-green",
-   "2026-12-11T03:33:47+00:00",
-   1
-  ],
-  [
    "Thu 10:25 p.m.",
    "World",
    "Thai PM Anutin Charnvirakul survives no-confidence vote",
    "Al Jazeera",
    "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
    "2026-12-11T03:25:55+00:00",
-   1
-  ],
-  [
-   "Thu 10:20 p.m.",
-   "U.S.",
-   "Madison Booker’s 17 points and 10 assists lead No. 3 Texas to 104-42 win over Arkansas State",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/uncategorized/2026/12/10/madison-bookers-17-points-and-10-assists-lead-no-3-texas-to-104-42-win-over-arkansas-state",
-   "2026-12-11T03:20:26+00:00",
    1
   ],
   [
@@ -243,15 +243,6 @@
    "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
    "2026-12-11T01:42:30+00:00",
    1
-  ],
-  [
-   "Thu 8:34 p.m.",
-   "World",
-   "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
-   "Al Jazeera",
-   "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
-   "2026-12-11T01:34:40+00:00",
-   2
   ]
  ],
  "blogs": [
@@ -294,13 +285,23 @@
    "theme": ""
   },
   {
+   "score": 20,
+   "title": "Federal officials to release details about board of inquiry investigating deadly fire at CFB Wainwright",
+   "url": "https://www.cbc.ca/news/canada/edmonton/federal-officials-inquiry-board-cfb-wainwright-fire-9.7456992",
+   "outlets": 15,
+   "why": [
+    "CBC News front #3"
+   ],
+   "theme": ""
+  },
+  {
    "score": 17,
    "title": "Federal, Ontario governments poised to strike deal averting Stellantis sale",
    "url": "https://www.ctvnews.ca/politics/article/federal-ontario-governments-poised-to-strike-deal-averting-stellantis-sale/",
    "outlets": 6,
    "why": [
     "National Newswatch #1",
-    "CBC News front #2"
+    "CBC News front #4"
    ],
    "theme": "Canadian auto jobs"
   },
@@ -310,16 +311,6 @@
    "url": "https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/",
    "outlets": 11,
    "why": [],
-   "theme": ""
-  },
-  {
-   "score": 11,
-   "title": "Federal officials to release details about board of inquiry investigating deadly fire at CFB Wainwright",
-   "url": "https://www.cbc.ca/news/canada/edmonton/federal-officials-inquiry-board-cfb-wainwright-fire-9.7456992",
-   "outlets": 6,
-   "why": [
-    "CBC News front #4"
-   ],
    "theme": ""
   },
   {
@@ -334,18 +325,10 @@
    "theme": ""
   },
   {
-   "score": 8,
-   "title": "Northlander train leaves Union Station in Toronto for 1st time in 14 years",
-   "url": "https://www.cbc.ca/news/canada/toronto/ontario-northlander-resumes-service-9.7456478",
-   "outlets": 6,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 5,
+   "score": 6,
    "title": "Why Mark Carney has reached peak popularity",
    "url": "https://www.ctvnews.ca/politics/article/james-moore-why-mark-carney-has-reached-peak-popularity/",
-   "outlets": 0,
+   "outlets": 1,
    "why": [
     "National Newswatch #5",
     "National Newswatch #17"
@@ -369,11 +352,24 @@
    "theme": ""
   },
   {
-   "score": 5,
-   "title": "Nurse killed by inmate at Tennessee prison, authorities say",
-   "url": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/",
-   "outlets": 3,
-   "why": [],
+   "score": 4,
+   "title": "Political ground shifts, economic worries persist: The Liberal-Conservative ballot gap narrows as inflation becomes a more prominent concern and attention to US relations diminishes.",
+   "url": "https://nanos.co/political-ground-shifts-economic-worries-persist-the-liberal-conservative-ballot-gap-narrows-as-inflation-becomes-a-more-prominent-concern-and-attention-to-us-relations-diminishes-nanos/",
+   "outlets": 0,
+   "why": [
+    "National Newswatch #3"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 4,
+   "title": "Does a Liberal setback in Montreal mean that we’ve passed peak Carney?",
+   "url": "https://www.theglobeandmail.com/business/commentary/article-liberal-setback-lauriersainte-marie-carney/",
+   "outlets": 0,
+   "why": [
+    "National Newswatch #9",
+    "National Newswatch #12"
+   ],
    "theme": ""
   }
  ],
@@ -384,7 +380,7 @@
    "region": "Alberta",
    "title": "Federal officials to release details about board of inquiry investigating deadly fire at CFB Wainwright",
    "summary": "Federal officials will provide information Friday about a military board of inquiry that will investigate October's fatal fire at Canadian Forces Base Wainwright.",
-   "outlet": "CBC News, Winnipeg Free Press",
+   "outlet": "CBC News, CityNews + Winnipeg Free Press",
    "n": 2,
    "url": "https://www.cbc.ca/news/canada/edmonton/federal-officials-inquiry-board-cfb-wainwright-fire-9.7456992",
    "img": "live/img/ca-73ce91699d68.jpg",
@@ -456,7 +452,7 @@
    "region": "Ontario",
    "title": "OSAP money for career college students won't flow until 2027, minister says",
    "summary": "Ontario's legislature passed a bill Thursday containing new rules for career colleges, but the minister in charge says the province's pause on student financial assistance won't be lifted until the new year.",
-   "outlet": "CBC News + CityNews + Global News + CP24 (CP)",
+   "outlet": "CBC News + Global News + CP24 (CP)",
    "n": 1,
    "url": "https://www.cbc.ca/news/canada/toronto/ont-osap-9.7456258",
    "img": "live/img/ca-6efd8caf42a3.jpg",
@@ -989,8 +985,8 @@
      "governments",
      "stellantis",
      "averting",
-     "poised",
      "strike",
+     "poised",
      "plant"
     ],
     "score": 17,
@@ -1012,25 +1008,26 @@
     },
     "newest": "2026-12-11T03:18:47+00:00",
     "photo": {
-     "src": "live/img/auto-6e5a09d2-13706567b0.jpg",
-     "orig": "https://www.ctvnews.ca/resizer/v2/HZPGETL5K5B6BCT3HGYR3VDO4Y.jpg?smart=true&auth=d8d9d05202aa32f584c2aa1e899712f3a5ad34d326bf9815fb354781440aa63b&width=1200&height=630",
-     "caption": "Prime Minister Mark Carney, the idled Stellantis assembly plant and Ontario Premier Doug Ford are seen in this composite image. THE CANADIAN PRESS/Adrian Wyld; Arlyn McAdorey; Chris Young. — via CTV News",
+     "src": "live/img/auto-6e5a09d2-0eadd02ce8.jpg",
+     "orig": "https://www.cp24.com/resizer/v2/HZPGETL5K5B6BCT3HGYR3VDO4Y.jpg?smart=true&auth=d8d9d05202aa32f584c2aa1e899712f3a5ad34d326bf9815fb354781440aa63b&width=1200&height=630",
+     "caption": "Prime Minister Mark Carney, the idled Stellantis assembly plant and Ontario Premier Doug Ford are seen in this composite image. THE CANADIAN PRESS/Adrian Wyld; Arlyn McAdorey; Chris Young. — via CP24",
      "alt": "Prime Minister Mark Carney, the idled Stellantis assembly plant and Ontario Premier Doug Ford are seen in this composite image. THE CANADIAN PRESS/Adrian Wyld; ",
-     "outlet": "CTV News",
-     "url": "https://www.ctvnews.ca/politics/article/federal-ontario-governments-poised-to-strike-deal-averting-stellantis-sale/",
-     "since": "2026-12-11T04:02:39.380711+00:00"
+     "outlet": "CP24",
+     "url": "https://www.cp24.com/news/canada/2026/12/11/federal-ontario-governments-poised-to-strike-deal-averting-stellantis-sale/",
+     "since": "2026-12-11T04:38:08.421090+00:00"
     },
     "photo_seen": [
-     "https://www.ctvnews.ca/resizer/v2/HZPGETL5K5B6BCT3HGYR3VDO4Y.jpg?smart=true&auth=d8d9d05202aa32f584c2aa1e899712f3a5ad34d326bf9815fb354781440aa63b&width=1200&height=630"
+     "https://www.ctvnews.ca/resizer/v2/HZPGETL5K5B6BCT3HGYR3VDO4Y.jpg?smart=true&auth=d8d9d05202aa32f584c2aa1e899712f3a5ad34d326bf9815fb354781440aa63b&width=1200&height=630",
+     "https://www.cp24.com/resizer/v2/HZPGETL5K5B6BCT3HGYR3VDO4Y.jpg?smart=true&auth=d8d9d05202aa32f584c2aa1e899712f3a5ad34d326bf9815fb354781440aa63b&width=1200&height=630"
     ],
     "photos": [
      {
-      "src": "live/img/auto-6e5a09d2-13706567b0.jpg",
-      "orig": "https://www.ctvnews.ca/resizer/v2/HZPGETL5K5B6BCT3HGYR3VDO4Y.jpg?smart=true&auth=d8d9d05202aa32f584c2aa1e899712f3a5ad34d326bf9815fb354781440aa63b&width=1200&height=630",
-      "caption": "Prime Minister Mark Carney, the idled Stellantis assembly plant and Ontario Premier Doug Ford are seen in this composite image. THE CANADIAN PRESS/Adrian Wyld; Arlyn McAdorey; Chris Young. — via CTV News",
+      "src": "live/img/auto-6e5a09d2-0eadd02ce8.jpg",
+      "orig": "https://www.cp24.com/resizer/v2/HZPGETL5K5B6BCT3HGYR3VDO4Y.jpg?smart=true&auth=d8d9d05202aa32f584c2aa1e899712f3a5ad34d326bf9815fb354781440aa63b&width=1200&height=630",
+      "caption": "Prime Minister Mark Carney, the idled Stellantis assembly plant and Ontario Premier Doug Ford are seen in this composite image. THE CANADIAN PRESS/Adrian Wyld; Arlyn McAdorey; Chris Young. — via CP24",
       "alt": "Prime Minister Mark Carney, the idled Stellantis assembly plant and Ontario Premier Doug Ford are seen in this composite image. THE CANADIAN PRESS/Adrian Wyld; ",
-      "outlet": "CTV News",
-      "url": "https://www.ctvnews.ca/politics/article/federal-ontario-governments-poised-to-strike-deal-averting-stellantis-sale/"
+      "outlet": "CP24",
+      "url": "https://www.cp24.com/news/canada/2026/12/11/federal-ontario-governments-poised-to-strike-deal-averting-stellantis-sale/"
      },
      {
       "src": "live/img/auto-6e5a09d2-52e844988d.jpg",
@@ -1191,11 +1188,10 @@
     "incoherent": false,
     "popular": 0,
     "us_election": false,
-    "fronts": 5,
-    "fronts_ca": 5,
+    "fronts": 4,
+    "fronts_ca": 4,
     "fronts_who": [
      "CTV News",
-     "Toronto Star",
      "The Globe and Mail",
      "CP24",
      "BNN Bloomberg"
@@ -1643,7 +1639,7 @@
      "ABC News",
      "BBC News"
     ],
-    "outled_ca": 5,
+    "outled_ca": 4,
     "judgment": "national",
     "judgment_why": "National: affects many people; carried across the country (3 cities).",
     "weight": 49,
@@ -1654,14 +1650,6 @@
       "title": "Netanyahu ousted as Eisenkot wins vote to become new Israeli PM",
       "img": "https://i.ytimg.com/vi/TeGLgmJm7zQ/hqdefault.jpg",
       "rec": true,
-      "up": ""
-     },
-     {
-      "net": "Global News",
-      "url": "https://www.youtube.com/watch?v=U0N3DrcNyxA",
-      "title": "Netanyahu poised to lose power as Israel’s parliament prepares to vote on new government",
-      "img": "https://i.ytimg.com/vi/U0N3DrcNyxA/hqdefault.jpg",
-      "rec": false,
       "up": ""
      },
      {
@@ -1677,6 +1665,14 @@
       "url": "https://www.youtube.com/watch?v=RXylC95NMww",
       "title": "Trump reacts after Gadi Eisenkot replaces Netanyahu as Israeli prime minister",
       "img": "https://i.ytimg.com/vi/RXylC95NMww/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CBS News",
+      "url": "https://www.youtube.com/watch?v=FV_jQoSBVJE",
+      "title": "Benjamin Netanyahu ousted as Israeli prime minister",
+      "img": "https://i.ytimg.com/vi/FV_jQoSBVJE/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
@@ -1696,10 +1692,9 @@
     "canada": "canadian",
     "theme": "Canadian auto jobs",
     "top": true,
-    "fronts": 5,
+    "fronts": 4,
     "fronts_who": [
      "CTV News",
-     "Toronto Star",
      "The Globe and Mail",
      "CP24",
      "BNN Bloomberg"
@@ -1755,28 +1750,9 @@
     "why_judged": "National: affects some people; carried across the country (national desks)."
    },
    {
-    "title": "Nurse killed by inmate at Tennessee prison, authorities say",
-    "url": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/",
-    "rank": 4,
-    "live": "",
-    "weight": 12.5,
-    "score": 5,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "No Canadian tie",
-    "carriers": 3,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
     "title": "Federal officials to release details about board of inquiry investigating deadly fire at CFB Wainwright",
-    "score": 11,
-    "why": "not built: only 2 independent report(s) (6 sites)"
+    "score": 20,
+    "why": "not built: only 2 independent report(s) (15 sites)"
    },
    {
     "title": "U.S. senators question Pentagon's posture against Canada",
@@ -1784,13 +1760,8 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Northlander train leaves Union Station in Toronto for 1st time in 14 years",
-    "score": 8,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "Why Mark Carney has reached peak popularity",
-    "score": 5,
+    "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
@@ -1824,12 +1795,22 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Mystery buyer of Diana 'revenge dress' revealed",
+    "title": "16-year-old girl charged with 2nd-degree murder in Toronto home invasion that left musician dead",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Madison Booker’s 17 points and 10 assists lead No. 3 Texas to 104-42 win over Arkansas State",
+    "title": "Zaire Wade, son of Dwyane Wade, indicted on attempted murder",
+    "score": 4,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Northlander train leaves Union Station in Toronto for 1st time in 14 years",
+    "score": 4,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "BOJ watchers expect rate hikes in both December and March",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
@@ -1841,10 +1822,6 @@
    {
     "title": "Lawmakers not satisfied with Jensen Huang’s answers after closed-door testimony",
     "url": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005"
-   },
-   {
-    "title": "Nurse killed by inmate at Tennessee prison, authorities say",
-    "url": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/"
    }
   ]
  },
@@ -1867,7 +1844,7 @@
    "id": "fvcGJ6DxJls",
    "r": "ca",
    "o": "APTN News",
-   "t": "AFN, protests, senators: A lot of reaction in Ottawa this week over Bill C-39 | Truth & Politics",
+   "t": "Some senators say they’ll vote against Bill C-39 unless it’s amended | Truth & Politics",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=fvcGJ6DxJls",
@@ -1993,7 +1970,7 @@
    "id": "M3XGqdXJ_xA",
    "r": "ca",
    "o": "Global News",
-   "t": "Tumbler Ridge firearms details released",
+   "t": "Tumbler Ridge shooting: New details reveal guns used in mass killing were confiscated before attack",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=M3XGqdXJ_xA",
@@ -2203,7 +2180,7 @@
    "id": "NBBUPlFWUyg",
    "r": "us",
    "o": "CNN",
-   "t": "Trump wavers on Huang, AI attacks 17 state unemployment systems & more | CNN Primetime Roundup",
+   "t": "Netanyahu out, Huang’s change in tone & more | CNN Primetime Roundup",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=NBBUPlFWUyg",
@@ -2250,20 +2227,6 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=oHwLpXfcISI",
    "img": "https://i.ytimg.com/vi/oHwLpXfcISI/hqdefault.jpg",
-   "up": "2026-12-10",
-   "added": "2026-12-11T03:19:58.690642+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "1feRdWUlRwk",
-   "r": "us",
-   "o": "Fox News",
-   "t": "NEW ERA: Gadi Eisenkot unseats longtime Israeli Prime Minister Benjamin Netanyahu",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=1feRdWUlRwk",
-   "img": "https://i.ytimg.com/vi/1feRdWUlRwk/hqdefault.jpg",
    "up": "2026-12-10",
    "added": "2026-12-11T03:19:58.690642+00:00",
    "pic": "globe",
@@ -2326,10 +2289,24 @@
    "geo": "unknown"
   },
   {
+   "id": "xeuZX-7gkw4",
+   "r": "us",
+   "o": "Fox News",
+   "t": "Gutfeld: This is a big deal because you made it one",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=xeuZX-7gkw4",
+   "img": "https://i.ytimg.com/vi/xeuZX-7gkw4/hqdefault.jpg",
+   "up": "2026-12-10",
+   "added": "2026-12-11T04:36:35.343270+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "TXttxRCsOvA",
    "r": "world",
    "o": "Sky News",
-   "t": "Gadi Eisenkot elected prime minister of Israel ending rule of Benjamin Netanyahu",
+   "t": "Netanyahu ousted as prime minister of Israel",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=TXttxRCsOvA",
@@ -2850,16 +2827,7 @@
    }
   ]
  },
- "brief": {
-  "edition": "Thursday night, December 10",
-  "lines": [
-   "Good evening. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
-   "The federal and provincial governments are expected to announce as early as Friday a deal with Stellantis to cancel the sale of its Brampton assembly plant to defence manufacturer Roshel, a dramatic about-face following intense union pressure, The Canadian Press reports.",
-   "Gadi Eisenkot , a retired general, became Israel’s new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most, The Canadian Press reports.",
-   "A Tennessee inmate fatally stabbed a prison nurse this week in the eighth killing at the privately run facility in two years, pushing county and local, The Associated Press reports.",
-   "That’s your brief. We’ll keep watching, so you don’t have to."
-  ]
- },
+ "brief": null,
  "otr": [
   {
    "cat": "mp",
@@ -2976,6 +2944,7 @@
  ],
  "mostread": {
   "sites": [
+   "Toronto Star",
    "Winnipeg Free Press",
    "Global News",
    "Daily Hive",
@@ -2997,6 +2966,17 @@
       "Calgary Herald",
       2,
       "https://calgaryherald.com/news/coaldale-rcmp-to-speak-on-fatal-collision-involving-two-children/"
+     ]
+    ]
+   },
+   {
+    "h": "Girl, 16, charged with murder in home invasion killing of Toronto musician Michael Eckert",
+    "u": "https://www.thestar.com/news/gta/police-to-provide-update-on-fatal-home-invasion-in-casa-loma-neighbourhood/article_7895a6da-6d78-466d-aa3e-5bfce0e568c1.html",
+    "o": [
+     [
+      "Toronto Star",
+      1,
+      "https://www.thestar.com/news/gta/police-to-provide-update-on-fatal-home-invasion-in-casa-loma-neighbourhood/article_7895a6da-6d78-466d-aa3e-5bfce0e568c1.html"
      ]
     ]
    },
@@ -3056,6 +3036,17 @@
     ]
    },
    {
+    "h": "Nick Kypreos: John Tavares is at a crossroads with his hometown Maple Leafs. There’s only one thing left to do",
+    "u": "https://www.thestar.com/sports/leafs/john-tavares-is-at-a-crossroads-with-his-hometown-maple-leafs-there-s-only-one-thing-left-to-do/article_9f0caa9b-1f69-4c2c-aaee-deef046be8c9.html",
+    "o": [
+     [
+      "Toronto Star",
+      2,
+      "https://www.thestar.com/sports/leafs/john-tavares-is-at-a-crossroads-with-his-hometown-maple-leafs-there-s-only-one-thing-left-to-do/article_9f0caa9b-1f69-4c2c-aaee-deef046be8c9.html"
+     ]
+    ]
+   },
+   {
     "h": "SCO sued over downtown Bay store development",
     "u": "https://www.winnipegfreepress.com/breakingnews/2026/12/10/sco-sued-over-downtown-bay-store-development",
     "o": [
@@ -3074,28 +3065,6 @@
       "Daily Hive",
       2,
       "https://dailyhive.com/vancouver/kobe-burnaby"
-     ]
-    ]
-   },
-   {
-    "h": "McDavid magic sets the tone in Edmonton Oilers win over Sabres",
-    "u": "https://edmontonjournal.com/sports/mcdavid-magic-sets-the-tone-in-edmonton-oilers-win-over-sabres/",
-    "o": [
-     [
-      "Edmonton Journal",
-      2,
-      "https://edmontonjournal.com/sports/mcdavid-magic-sets-the-tone-in-edmonton-oilers-win-over-sabres/"
-     ]
-    ]
-   },
-   {
-    "h": "Search continues for missing North Vancouver teen",
-    "u": "https://vancouversun.com/news/search-continues-missing-north-vancouver-teen/",
-    "o": [
-     [
-      "Vancouver Sun",
-      2,
-      "https://vancouversun.com/news/search-continues-missing-north-vancouver-teen/"
      ]
     ]
    }
@@ -3170,12 +3139,12 @@
    "city": "Halifax",
    "tz": "America/Halifax",
    "world": false,
-   "w": "African",
-   "label": "A wild African cat called a serval has been spotted in a…",
-   "u": "https://globalnews.ca/news/12188367/serval-halifax-purcells-cove/",
-   "title": "A wild African cat called a serval has been spotted in a Halifax neighbourhood",
-   "outlet": "Global News",
-   "t": "Thu 6:48 p.m.",
+   "w": "Fire",
+   "label": "Military police release details of deadly fire at CFB…",
+   "u": "https://halifax.citynews.ca/2026/12/11/military-police-release-details-of-deadly-fire-at-cfb-wainwright/",
+   "title": "Military police release details of deadly fire at CFB Wainwright",
+   "outlet": "CityNews Halifax",
+   "t": "Thu 11:13 p.m.",
    "hot": false
   },
   {
@@ -3194,12 +3163,12 @@
    "city": "Winnipeg",
    "tz": "America/Winnipeg",
    "world": false,
-   "w": "First Nations",
-   "label": "SCO head says child welfare authority's takeover would…",
-   "u": "https://www.cbc.ca/news/canada/manitoba/sco-head-says-child-welfare-authority-s-takeover-would-erase-first-nations-self-government-rights-9.7456958?cmp=rss",
-   "title": "SCO head says child welfare authority's takeover would 'erase First Nations' self-government rights'",
-   "outlet": "CBC News",
-   "t": "Thu 10:42 p.m.",
+   "w": "Fire",
+   "label": "Military police release details of deadly fire at CFB…",
+   "u": "https://winnipeg.citynews.ca/2026/12/10/military-police-release-details-of-deadly-fire-at-cfb-wainwright/",
+   "title": "Military police release details of deadly fire at CFB Wainwright",
+   "outlet": "CityNews Winnipeg",
+   "t": "Thu 11:13 p.m.",
    "hot": false
   },
   {
@@ -3218,12 +3187,12 @@
    "city": "Vancouver",
    "tz": "America/Vancouver",
    "world": false,
-   "w": "Washington",
-   "label": "B.C. could soon wind up an hour ahead of Washington state…",
-   "u": "https://www.ctvnews.ca/vancouver/article/bc-could-soon-wind-up-an-hour-ahead-of-washington-statepermanently/",
-   "title": "B.C. could soon wind up an hour ahead of Washington state — permanently",
-   "outlet": "CTV News",
-   "t": "Thu 9:28 p.m.",
+   "w": "Fire",
+   "label": "Military police release details of deadly fire at CFB…",
+   "u": "https://www.timescolonist.com/national-news/military-police-release-details-of-deadly-fire-at-cfb-wainwright-13119966",
+   "title": "Military police release details of deadly fire at CFB Wainwright",
+   "outlet": "Times Colonist",
+   "t": "Thu 11:13 p.m.",
    "hot": false
   },
   {
@@ -3294,19 +3263,6 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Thu 10:23 p.m.",
-   "iso": "2026-12-11T03:23:06+00:00",
-   "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
-   "summary": "Saudi Crown Prince Mohammed bin Salman skips Trump's Miami G20 summit to stay home amid Houthi attacks after a Riyadh Kingdom Tower strike hurt 13.",
-   "outlet": "Fox News, Toronto Sun, Toronto Star, Toronto Star (AP)",
-   "n": 4,
-   "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
-   "img": "live/img/ca-3144440bb863.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/trump-mohammed-bin-salman-white-house.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
    "t": "Thu 11:16 p.m.",
    "iso": "2026-12-11T04:16:11+00:00",
    "title": "US House votes again to end war on Iran, with support of four Republicans",
@@ -3316,6 +3272,19 @@
    "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
    "img": "live/img/ca-937124d305d5.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261209__2309009614__v1__HighRes__RepsMassieAndKhannaHoldPressConferenceOnEndi-1796957805.jpg?resize=1920%2C1440"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Thu 10:23 p.m.",
+   "iso": "2026-12-11T03:23:06+00:00",
+   "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
+   "summary": "Saudi Crown Prince Mohammed bin Salman skips Trump's Miami G20 summit to stay home amid Houthi attacks after a Riyadh Kingdom Tower strike hurt 13.",
+   "outlet": "Fox News, Toronto Sun, Toronto Star (AP)",
+   "n": 3,
+   "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
+   "img": "live/img/ca-3144440bb863.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/trump-mohammed-bin-salman-white-house.jpg"
   },
   {
    "desk": "us",
@@ -3337,7 +3306,7 @@
    "iso": "2026-12-11T04:13:37.399000+00:00",
    "title": "Federal officials to release details about board of inquiry investigating deadly fire at CFB Wainwright",
    "summary": "Federal officials will provide information Friday about a military board of inquiry that will investigate October's fatal fire at Canadian Forces Base Wainwright.",
-   "outlet": "CBC News, Times Colonist + The Canadian Press (via Winnipeg Free Press) + Medicine Hat News + CKOM / PAnow + 1 more",
+   "outlet": "CBC News, Toronto Star + Times Colonist + The Canadian Press (via Winnipeg Free Press) + Medicine Hat News + 5 more",
    "n": 2,
    "url": "https://www.cbc.ca/news/canada/edmonton/federal-officials-inquiry-board-cfb-wainwright-fire-9.7456992",
    "img": ""
@@ -3420,19 +3389,6 @@
    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=600%2C600"
   },
   {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Thu 11:19 p.m.",
-   "iso": "2026-12-11T04:19:00+00:00",
-   "title": "Canada to launch foreign intel service, Carney says",
-   "summary": "The new Canadian service will aim to work more closely with NATO, European and Nordic partners.",
-   "outlet": "The Japan Times (AFP)",
-   "n": 1,
-   "url": "https://www.japantimes.co.jp/news/2026/12/11/world/canada-foreign-spy-agency/",
-   "img": "live/img/ca-606f5a154f46.jpg",
-   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578808.jpg?v=3.1"
-  },
-  {
    "desk": "us",
    "pic": "podium",
    "t": "Thu 11:13 p.m.",
@@ -3474,18 +3430,6 @@
   {
    "desk": "us",
    "pic": "podium",
-   "t": "Thu 10:33 p.m.",
-   "iso": "2026-12-11T03:33:47+00:00",
-   "title": "No. 19 Illinois women get 27 points from Berry Wallace in milestone win for coach Shauna Green",
-   "summary": "CHAMPAIGN, Ill. (AP) — Berry Wallace scored a season-high 27 points, Shauna Green picked up her 250th career win, and No. 19 Illinois won the Braggin’ Rights game 86-68 over Missouri on Thursday night.",
-   "outlet": "The Canadian Press (via Winnipeg Free Press)",
-   "n": 1,
-   "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/10/no-19-illinois-women-get-27-points-from-berry-wallace-in-milestone-win-for-coach-shauna-green",
-   "img": ""
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
    "t": "Thu 9:37 p.m.",
    "iso": "2026-12-11T02:37:44+00:00",
    "title": "John Wayne’s son wants airport statue to spend a few years in Texas, then come home to Newport Beach",
@@ -3521,6 +3465,18 @@
    "url": "https://www.ctvnews.ca/windsor/article/auto-industry-hopeful-deal-can-avert-looming-50-per-cent-tariffs/",
    "img": "live/img/ca-8fdea9f62a0f.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/GZEEZYGMDZG6FDIZIQGOS2NNOQ.JPG?smart=true&auth=277e0025703f9926942c5dfc8c67e8b35931120cc146d663a6b3511ffc813a35&width=1200&height=630"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Thu 8:51 p.m.",
+   "iso": "2026-12-11T01:51:52+00:00",
+   "title": "Judge halts enforcement of transgender sports ban passed by Colorado voters",
+   "summary": "",
+   "outlet": "Toronto Star + CityNews",
+   "n": 1,
+   "url": "https://www.thestar.com/news/world/united-states/judge-halts-enforcement-of-transgender-sports-ban-passed-by-colorado-voters/article_180c71a1-65f5-532b-a69e-4ec9783a9945.html",
+   "img": ""
   },
   {
    "desk": "business",
@@ -3637,6 +3593,19 @@
    "n": 1,
    "url": "https://www.nationalobserver.com/2026/12/10/analysis/carneys-net-zero-agenda-faces-275-million-tonne-question",
    "img": ""
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Thu 5:45 p.m.",
+   "iso": "2026-12-10T22:45:00+00:00",
+   "title": "Canada has a secret spy service operating abroad, Mark Carney reveals",
+   "summary": "Carney said Canadian spies are operating covertly abroad as part of an intelligence strategy unveiled Thursday at CSIS headquarters.",
+   "outlet": "Toronto Star",
+   "n": 1,
+   "url": "https://www.thestar.com/politics/federal/canada-has-a-secret-spy-service-operating-abroad-mark-carney-reveals/article_8a5b7ddb-035a-4dbf-9363-4c2c87f930f1.html",
+   "img": "live/img/ca-30676ff05d90.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/0c/20cb95f8-8af2-5a3f-9c79-a93d6b45962d/6b1aee8234877.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "politics",
@@ -3796,26 +3765,6 @@
    ]
   },
   {
-   "o": "Toronto Star",
-   "ca": true,
-   "h": [
-    "Toronto Star News - Breaking News Stories",
-    "Federal, provincial governments expected to announce deal to avert Stellantis plant sale",
-    "Toronto council votes to ban data centre development for a year",
-    "Girl, 16, charged with murder in home invasion killing of Toronto musician Michael Eckert",
-    "The Northlander’s first passengers boarded today. Will it survive this time?",
-    "Canada has a secret spy service operating abroad, Mark Carney reveals"
-   ],
-   "u": [
-    "",
-    "https://www.thestar.com/business/federal-provincial-governments-expected-to-announce-deal-to-avert-stellantis-plant-sale/article_bc2422f2-bbef-4638-8a4e-08fb867e3317.html",
-    "https://www.thestar.com/business/toronto-council-votes-to-ban-data-centres-for-a-year/article_3a053a24-f411-44ad-8a2a-5f623317c5a1.html",
-    "https://www.thestar.com/news/gta/police-to-provide-update-on-fatal-home-invasion-in-casa-loma-neighbourhood/article_7895a6da-6d78-466d-aa3e-5bfce0e568c1.html",
-    "https://www.thestar.com/news/gta/the-northlander-s-first-passengers-board-today-will-it-survive-this-time/article_04cc0fd3-8782-40b3-9608-ea1f86e438cc.html",
-    "https://www.thestar.com/politics/federal/canada-has-a-secret-spy-service-operating-abroad-mark-carney-reveals/article_8a5b7ddb-035a-4dbf-9363-4c2c87f930f1.html"
-   ]
-  },
-  {
    "o": "National Post",
    "ca": true,
    "h": [
@@ -3934,7 +3883,7 @@
     "Don McLean, \"American Pie\" singer, dies at 81",
     "Trump orders White House lawyers to review pardon industry",
     "Thune says Senate will vote on House bill to avoid shutdown",
-    "Dario Amodei: AI \"unpredictable\" compared to other kinds of tech"
+    "U.S.-Canada rift widens as Pentagon plans to slash cooperation"
    ],
    "u": [
     "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
@@ -3942,7 +3891,7 @@
     "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/",
     "https://www.cbsnews.com/news/trump-pardon-industry-review/",
     "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
-    "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+    "https://www.cbsnews.com/news/us-canada-military-rift-pentagon-cooperation-trump-carney-hegseth/"
    ]
   },
   {
@@ -3950,7 +3899,7 @@
    "ca": false,
    "h": [
     "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
-    "ABCNL Prime with Linsey Davis",
+    "World News Tonight with David Muir",
     "Rubio's plans for early 2027 leave door open for presidential run: Sources",
     "Senate Majority Leader John Thune signals government shutdown is all but averted",
     "Arkansas man charged with murder after missing wife found dead",
@@ -3995,7 +3944,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "39"
+    "watching": "58"
    },
    {
     "net": "LiveNOW from FOX",
@@ -4004,7 +3953,7 @@
     "url": "https://www.youtube.com/watch?v=8CvIes-mqlI",
     "img": "https://i.ytimg.com/vi/8CvIes-mqlI/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "258",
+    "watching": "254",
     "rolling": true
    }
   ],
@@ -4085,7 +4034,7 @@
   "auto-0e85b527": {
    "story": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
    "us": false,
-   "specific": 1,
+   "specific": 2,
    "stories": [
     {
      "t": "Thu 7:33 p.m.",
@@ -4093,6 +4042,15 @@
      "outlet": "CTV News",
      "title": "Carney hopes for 'working constructively' with post-Netanyahu Israeli government",
      "url": "https://www.ctvnews.ca/politics/article/carney-hopes-for-working-constructively-with-post-netanyahu-israeli-government/",
+     "ca": true,
+     "tie": ""
+    },
+    {
+     "t": "Tue 5:44 p.m.",
+     "iso": "2026-12-08T22:44:00+00:00",
+     "outlet": "Toronto Star",
+     "title": "Montreal-area mayor explains why city is flying an Israeli flag outside town hall",
+     "url": "https://www.thestar.com/news/canada/montreal-area-mayor-explains-why-city-is-flying-an-israeli-flag-outside-town-hall/article_b1486743-154e-5689-8d61-fda0f0c120a5.html",
      "ca": true,
      "tie": ""
     }
@@ -4112,7 +4070,7 @@
   "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606": {
    "story": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
    "us": false,
-   "specific": 1,
+   "specific": 2,
    "stories": [
     {
      "t": "Thu 7:33 p.m.",
@@ -4120,6 +4078,15 @@
      "outlet": "CTV News",
      "title": "Carney hopes for 'working constructively' with post-Netanyahu Israeli government",
      "url": "https://www.ctvnews.ca/politics/article/carney-hopes-for-working-constructively-with-post-netanyahu-israeli-government/",
+     "ca": true,
+     "tie": ""
+    },
+    {
+     "t": "Tue 5:44 p.m.",
+     "iso": "2026-12-08T22:44:00+00:00",
+     "outlet": "Toronto Star",
+     "title": "Montreal-area mayor explains why city is flying an Israeli flag outside town hall",
+     "url": "https://www.thestar.com/news/canada/montreal-area-mayor-explains-why-city-is-flying-an-israeli-flag-outside-town-hall/article_b1486743-154e-5689-8d61-fda0f0c120a5.html",
      "ca": true,
      "tie": ""
     }
@@ -4337,20 +4304,6 @@
    {
     "desk": "politics",
     "pic": "parliament",
-    "t": "Thu 11:19 p.m.",
-    "iso": "2026-12-11T04:19:00+00:00",
-    "title": "Canada to launch foreign intel service, Carney says",
-    "summary": "The new Canadian service will aim to work more closely with NATO, European and Nordic partners.",
-    "outlet": "The Japan Times (AFP)",
-    "n": 1,
-    "url": "https://www.japantimes.co.jp/news/2026/12/11/world/canada-foreign-spy-agency/",
-    "img": "live/img/ca-606f5a154f46.jpg",
-    "level": "federal",
-    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578808.jpg?v=3.1"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
     "t": "Thu 7:49 p.m.",
     "iso": "2026-12-11T00:49:31+00:00",
     "title": "Professor says B.C. appointee controversy highlights conservative factional 'tension'",
@@ -4388,6 +4341,20 @@
     "url": "https://www.nationalobserver.com/2026/12/10/analysis/carneys-net-zero-agenda-faces-275-million-tonne-question",
     "img": "",
     "level": "federal"
+   },
+   {
+    "desk": "politics",
+    "pic": "parliament",
+    "t": "Thu 5:45 p.m.",
+    "iso": "2026-12-10T22:45:00+00:00",
+    "title": "Canada has a secret spy service operating abroad, Mark Carney reveals",
+    "summary": "Carney said Canadian spies are operating covertly abroad as part of an intelligence strategy unveiled Thursday at CSIS headquarters.",
+    "outlet": "Toronto Star",
+    "n": 1,
+    "url": "https://www.thestar.com/politics/federal/canada-has-a-secret-spy-service-operating-abroad-mark-carney-reveals/article_8a5b7ddb-035a-4dbf-9363-4c2c87f930f1.html",
+    "img": "live/img/ca-30676ff05d90.jpg",
+    "level": "federal",
+    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/0c/20cb95f8-8af2-5a3f-9c79-a93d6b45962d/6b1aee8234877.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize"
    },
    {
     "desk": "politics",
@@ -4447,19 +4414,19 @@
       "sub": false
      },
      {
+      "title": "Prime Minister Carney launches Canada’s Intelligence Strategy to cement Canada’s strategic autonomy",
+      "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy-cement",
+      "outlet": "Prime Minister of Canada",
+      "t": "Thu 7:56 p.m.",
+      "iso": "2026-12-11T00:56:04+00:00",
+      "sub": false
+     },
+     {
       "title": "Carney hopes for 'working constructively' with post-Netanyahu Israeli government",
       "url": "https://www.ctvnews.ca/politics/article/carney-hopes-for-working-constructively-with-post-netanyahu-israeli-government/",
       "outlet": "CTV News",
       "t": "Thu 7:33 p.m.",
       "iso": "2026-12-11T00:33:39+00:00",
-      "sub": false
-     },
-     {
-      "title": "Hungary's Orbán-era intelligence illegally monitored PM Magyar during campaign, report says",
-      "url": "https://www.thestar.com/news/world/europe/hungary-s-orb-n-era-intelligence-illegally-monitored-pm-magyar-during-campaign-report-says/article_542f1982-cb6a-5bdc-b6bd-98dfd985613c.html",
-      "outlet": "Toronto Star",
-      "t": "Thu 6:03 p.m.",
-      "iso": "2026-12-10T23:03:52+00:00",
       "sub": false
      }
     ]
@@ -4525,19 +4492,19 @@
     "sub": true
    },
    {
+    "title": "Carney announces foreign spy services, says it’s ready to go once Parliament approves",
+    "url": "https://ipolitics.ca/2026/12/10/carney-announces-foreign-spy-services-says-its-ready-to-go-once-parliament-approves/",
+    "outlet": "iPolitics",
+    "t": "Thu 11:38 a.m.",
+    "iso": "2026-12-10T16:38:12+00:00",
+    "sub": true
+   },
+   {
     "title": "The by-election debrief",
     "url": "https://ipolitics.ca/2026/12/10/the-by-election-debrief/",
     "outlet": "iPolitics",
     "t": "Thu 10:20 a.m.",
     "iso": "2026-12-10T15:20:05+00:00",
-    "sub": true
-   },
-   {
-    "title": "House of Commons rises for winter break after busy fall sitting",
-    "url": "https://ipolitics.ca/2026/12/10/house-of-commons-rises-for-winter-break-after-busy-fall-sitting/",
-    "outlet": "iPolitics",
-    "t": "Thu 7:41 a.m.",
-    "iso": "2026-12-10T12:41:15+00:00",
     "sub": true
    }
   ]
