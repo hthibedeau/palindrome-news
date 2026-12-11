@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-11T09:24:00.964562+00:00",
- "checkedLabel": "Fri 4:24 a.m.",
+ "checked": "2026-12-11T09:34:00.352928+00:00",
+ "checkedLabel": "Fri 4:34 a.m.",
  "stories": [
   {
    "key": "top",
@@ -37,6 +37,24 @@
   }
  ],
  "wire": [
+  [
+   "Fri 4:30 a.m.",
+   "Latest",
+   "The Nutcracker is loved the world over, and a St. John's company is marking its 40th year on stage",
+   "CBC News",
+   "https://www.cbc.ca/player/play/9.7456348?cmp=rss",
+   "2026-12-11T09:30:00+00:00",
+   1
+  ],
+  [
+   "Fri 4:13 a.m.",
+   "World",
+   "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+   "Al Jazeera",
+   "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
+   "2026-12-11T09:13:11+00:00",
+   1
+  ],
   [
    "Fri 4:01 a.m.",
    "World",
@@ -80,7 +98,7 @@
    "Toronto Star",
    "https://www.thestar.com/politics/federal/deadly-fire-at-cfb-wainwright-to-be-investigated-by-public-board-of-inquiry/article_a322fa7a-6f14-54b6-8831-137570e793ba.html",
    "2026-12-11T09:00:38+00:00",
-   6
+   7
   ],
   [
    "Fri 4:00 a.m.",
@@ -98,7 +116,7 @@
    "Times Colonist",
    "https://www.timescolonist.com/the-mix/from-arms-deals-to-interference-7-things-to-watch-for-during-modis-visit-to-canada-13120081",
    "2026-12-11T09:00:20+00:00",
-   3
+   4
   ],
   [
    "Fri 4:00 a.m.",
@@ -107,7 +125,7 @@
    "Toronto Star",
    "https://www.thestar.com/news/ontario/thousands-expected-to-attend-rally-for-indian-pm-modi-at-toronto-s-rogers-centre/article_eabfb4ab-f100-5388-b815-1a3b414eddf3.html",
    "2026-12-11T09:00:18+00:00",
-   5
+   6
   ],
   [
    "Fri 4:00 a.m.",
@@ -134,7 +152,7 @@
    "Toronto Star",
    "https://www.thestar.com/news/ontario/auto-parts-magnate-frank-stronach-set-to-be-sentenced-in-toronto-sex-assault-trial/article_79a7f617-04ff-5fba-8132-b7237df0fc1c.html",
    "2026-12-11T09:00:10+00:00",
-   6
+   7
   ],
   [
    "Fri 4:00 a.m.",
@@ -243,24 +261,6 @@
    "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss",
    "2026-12-11T07:56:26+00:00",
    1
-  ],
-  [
-   "Fri 2:12 a.m.",
-   "Latest",
-   "'Counterintelligence catastrophe': Lawmakers criticize Huang after hearing",
-   "ABC News",
-   "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435",
-   "2026-12-11T07:12:04+00:00",
-   1
-  ],
-  [
-   "Fri 2:06 a.m.",
-   "Latest",
-   "Gadi Eisenkot becomes Israeli leader, ousting Benjamin Netanyahu",
-   "CBS News",
-   "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
-   "2026-12-11T07:06:53+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -295,7 +295,7 @@
    "score": 25,
    "title": "Gadi Eisenkot becomes Israel’s new prime minister, unseating Netanyahu",
    "url": "https://www.ctvnews.ca/world/article/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
-   "outlets": 29,
+   "outlets": 31,
    "why": [
     "National Newswatch #6",
     "National Newswatch #8",
@@ -304,12 +304,13 @@
    "theme": ""
   },
   {
-   "score": 18,
+   "score": 22,
    "title": "Federal, Ontario governments poised to strike deal averting Stellantis sale",
    "url": "https://www.ctvnews.ca/politics/article/federal-ontario-governments-poised-to-strike-deal-averting-stellantis-sale/",
-   "outlets": 10,
+   "outlets": 11,
    "why": [
-    "National Newswatch #1"
+    "National Newswatch #1",
+    "CBC News front #6"
    ],
    "theme": "Canadian auto jobs"
   },
@@ -317,7 +318,7 @@
    "score": 17,
    "title": "Deadly fire at CFB Wainwright to be investigated by public board of inquiry",
    "url": "https://www.narcity.com/public-board-of-inquiry-to-examine-wainwright-fire",
-   "outlets": 15,
+   "outlets": 16,
    "why": [],
    "theme": ""
   },
@@ -326,6 +327,14 @@
    "title": "Don McLean, singer of 'American Pie', dies aged 81",
    "url": "https://www.euronews.com/2026/12/11/don-mclean-singer-of-american-pie-dies-aged-81",
    "outlets": 13,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 12,
+   "title": "Thousands expected to attend rally for Indian PM Modi at Toronto's Rogers Centre",
+   "url": "https://www.thestar.com/news/ontario/thousands-expected-to-attend-rally-for-indian-pm-modi-at-toronto-s-rogers-centre/article_eabfb4ab-f100-5388-b815-1a3b414eddf3.html",
+   "outlets": 10,
    "why": [],
    "theme": ""
   },
@@ -340,31 +349,13 @@
    "theme": ""
   },
   {
-   "score": 11,
-   "title": "Frank Stronach to be sentenced for indecent assault conviction",
-   "url": "https://www.cbc.ca/news/canada/toronto/frank-stronach-conviction-sentence-9.7453903",
-   "outlets": 6,
-   "why": [
-    "CBC News front #5"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 10,
-   "title": "Thousands expected to attend rally for Indian PM Modi at Toronto's Rogers Centre",
-   "url": "https://www.thestar.com/news/ontario/thousands-expected-to-attend-rally-for-indian-pm-modi-at-toronto-s-rogers-centre/article_eabfb4ab-f100-5388-b815-1a3b414eddf3.html",
-   "outlets": 8,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 9,
    "title": "U.S. senators question Pentagon's posture against Canada",
    "url": "https://www.cbc.ca/news/world/hegseth-trump-canada-defence-senate-hearing-9.7456266",
    "outlets": 1,
    "why": [
     "National Newswatch #2",
-    "CBC News front #6"
+    "CBC News front #5"
    ],
    "theme": ""
   },
@@ -380,6 +371,14 @@
   },
   {
    "score": 9,
+   "title": "Auto parts magnate Frank Stronach set to be sentenced in Toronto sex assault trial",
+   "url": "https://www.thestar.com/news/ontario/auto-parts-magnate-frank-stronach-set-to-be-sentenced-in-toronto-sex-assault-trial/article_79a7f617-04ff-5fba-8132-b7237df0fc1c.html",
+   "outlets": 7,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 9,
    "title": "Canada to learn group-stage opponents at Women's World Cup draw",
    "url": "https://www.timescolonist.com/national-sports/canada-to-learn-group-stage-opponents-at-womens-world-cup-draw-13120085",
    "outlets": 7,
@@ -388,6 +387,18 @@
   }
  ],
  "canada": [
+  {
+   "t": "Fri 4:30 a.m.",
+   "iso": "2026-12-11T09:30:00+00:00",
+   "region": "N.L.",
+   "title": "Gap between detox and rehab a huge hurdle to sobriety, says N.L. woman",
+   "summary": "A woman who is waiting to get into rehab for alcohol addiciton says the period of time between detox and treatment is dangerously long in Newfoundland and Labrador.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-detox-rehab-wait-times-9.7448531",
+   "img": "live/img/ca-49035c1c234e.jpg",
+   "img_src": "https://i.cbc.ca/ais/b7ea17ad-3d87-4cfb-89fa-44796746abbc,1796405423183/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C318%2C5712%2C3213%29%3BResize%3D620"
+  },
   {
    "t": "Fri 4:00 a.m.",
    "iso": "2026-12-11T09:00:38+00:00",
@@ -456,6 +467,18 @@
    "url": "https://www.cbc.ca/news/canada/calgary/coalhurst-fatal-collision-children-9.7456099",
    "img": "live/img/ca-2b065e218267.jpg",
    "img_src": "https://i.cbc.ca/ais/4564cb07-0355-4f7b-89b2-faf1ae70b518,1796942575329/full/max/0/default.jpg?im=Crop%2Crect%3D%2831%2C40%2C1308%2C735%29%3BResize%3D620"
+  },
+  {
+   "t": "Thu 11:53 p.m.",
+   "iso": "2026-12-11T04:53:05.134000+00:00",
+   "region": "Alberta",
+   "title": "Pulp Fiction, Bridget Jones's Diary on Edmonton library's restricted list",
+   "summary": "The list includes 880 items, ranging from books to DVDs to graphic novels, that will be restricted to comply with new provincial rules coming into effect on Jan. 1.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/edmonton/epl-restricted-items-pulp-fiction-bridget-joness-diary-9.7456604",
+   "img": "live/img/ca-e40c9ef3b142.jpg",
+   "img_src": "https://i.cbc.ca/ais/256edd98-e702-4a87-9c09-9fd707d199a2,1796095996352/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3BResize%3D620"
   },
   {
    "t": "Thu 11:49 p.m.",
@@ -914,18 +937,6 @@
    "img_src": "https://yukon-news.com/wp-content/uploads/sites/7/2026/12/Screenshot202026-12-1020at2013.03.27.jpg?w=1024"
   },
   {
-   "t": "Thu 3:17 p.m.",
-   "iso": "2026-12-10T20:17:55+00:00",
-   "region": "National",
-   "title": "Feds announce $125M to support northern telecommunications to get more First Nations at the table for major projects",
-   "summary": "The federal minister of Northern and Arctic Affairs says the investment is a step toward Indigenous sovereignty.",
-   "outlet": "APTN News",
-   "n": 1,
-   "url": "https://www.aptnnews.ca/national-news/feds-announce-125m-to-support-northern-telecommunications-to-get-more-first-nations-at-the-table-for-major-projects/",
-   "img": "live/img/ca-6b175544a617.jpg",
-   "img_src": "https://www.aptnnews.ca/wp-content/uploads/2026/12/NA-Minister-Rebecca-Chartrand-2-.jpg"
-  },
-  {
    "t": "Thu 2:09 p.m.",
    "iso": "2026-12-10T19:09:52+00:00",
    "region": "Quebec",
@@ -972,18 +983,6 @@
    "url": "https://globalnews.ca/news/12187421/bridge-collapse-kings-county-nova-scotia/",
    "img": "live/img/ca-cb9d61304b94.jpg",
    "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/collapsed-bridge-2.jpg?quality=65&strip=all&w=720&h=379&crop=1"
-  },
-  {
-   "t": "Thu 10:42 a.m.",
-   "iso": "2026-12-10T15:42:02+00:00",
-   "region": "Alberta",
-   "title": "Calgary ends latest round of water restrictions amid latest round of pipe repairs",
-   "summary": "Calgary city officials had asked residents to flush toilets less often, fill their laundry and dishwasher loads to the brim and keep their showers to only a few minutes.",
-   "outlet": "Global News (CP), CBC News",
-   "n": 2,
-   "url": "https://globalnews.ca/news/12187257/calgary-bearspaw-water-restrictions-lifted/",
-   "img": "live/img/ca-e57b0a6b571e.jpg",
-   "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/782cd896453219b2971520fb1dc77dd6e5a51637710a361ed522253e20101be4.jpg?quality=65&strip=all&w=720&h=379&crop=1"
   }
  ],
  "auto": {
@@ -1000,7 +999,7 @@
      "strike",
      "plant"
     ],
-    "score": 18,
+    "score": 22,
     "outlets": 5,
     "carriers": 7,
     "tag": "Breaking",
@@ -1009,7 +1008,7 @@
     "outlet": "CBC News",
     "t": "Thu 8:50 p.m.",
     "iso": "2026-12-11T01:50:20+00:00",
-    "summary": "Sources say details are still being finalized, but a deal could be announced as early as Friday morning.",
+    "summary": "The U-turn ends a weeks-long row in which Prime Minister Mark Carney accused the carmaker of betraying its workers.",
     "first": {
      "outlet": "CBC News",
      "url": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942?cmp=rss",
@@ -1019,13 +1018,13 @@
     },
     "newest": "2026-12-11T09:09:33+00:00",
     "photo": {
-     "src": "live/img/auto-6e5a09d2-13706567b0.jpg",
-     "orig": "https://www.ctvnews.ca/resizer/v2/HZPGETL5K5B6BCT3HGYR3VDO4Y.jpg?smart=true&auth=d8d9d05202aa32f584c2aa1e899712f3a5ad34d326bf9815fb354781440aa63b&width=1200&height=630",
-     "caption": "Prime Minister Mark Carney, the idled Stellantis assembly plant and Ontario Premier Doug Ford are seen in this composite image. THE CANADIAN PRESS/Adrian Wyld; Arlyn McAdorey; Chris Young. — via CTV News",
-     "alt": "Prime Minister Mark Carney, the idled Stellantis assembly plant and Ontario Premier Doug Ford are seen in this composite image. THE CANADIAN PRESS/Adrian Wyld; ",
-     "outlet": "CTV News",
-     "url": "https://www.ctvnews.ca/politics/article/federal-ontario-governments-poised-to-strike-deal-averting-stellantis-sale/",
-     "since": "2026-12-11T09:11:00.729319+00:00"
+     "src": "live/img/auto-6e5a09d2-9f83957264.jpg",
+     "orig": "https://images.euronews.com/articles/stories/10/03/01/57/1200x675_cmsv2_67818038-c05c-530e-b098-0f2fe93119f2-10030157.jpg",
+     "caption": "Stellantis scraps sale of Canadian car factory as government steps in with cash. — via Euronews",
+     "alt": "Stellantis scraps sale of Canadian car factory as government steps in with cash",
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/11/stellantis-scraps-sale-of-canadian-car-factory-as-government-steps-in-with-cash",
+     "since": "2026-12-11T09:36:25.160912+00:00"
     },
     "photo_seen": [
      "https://www.ctvnews.ca/resizer/v2/HZPGETL5K5B6BCT3HGYR3VDO4Y.jpg?smart=true&auth=d8d9d05202aa32f584c2aa1e899712f3a5ad34d326bf9815fb354781440aa63b&width=1200&height=630",
@@ -1037,6 +1036,14 @@
      "https://www.narcity.com/media-library/stellantis-reverses-sale-of-idled-plant.jpg?id=68906759&width=1200&height=600&coordinates=0%2C116%2C0%2C117"
     ],
     "photos": [
+     {
+      "src": "live/img/auto-6e5a09d2-9f83957264.jpg",
+      "orig": "https://images.euronews.com/articles/stories/10/03/01/57/1200x675_cmsv2_67818038-c05c-530e-b098-0f2fe93119f2-10030157.jpg",
+      "caption": "Stellantis scraps sale of Canadian car factory as government steps in with cash. — via Euronews",
+      "alt": "Stellantis scraps sale of Canadian car factory as government steps in with cash",
+      "outlet": "Euronews",
+      "url": "https://www.euronews.com/2026/12/11/stellantis-scraps-sale-of-canadian-car-factory-as-government-steps-in-with-cash"
+     },
      {
       "src": "live/img/auto-6e5a09d2-13706567b0.jpg",
       "orig": "https://www.ctvnews.ca/resizer/v2/HZPGETL5K5B6BCT3HGYR3VDO4Y.jpg?smart=true&auth=d8d9d05202aa32f584c2aa1e899712f3a5ad34d326bf9815fb354781440aa63b&width=1200&height=630",
@@ -1052,14 +1059,6 @@
       "alt": "Federal, provincial governments expected to announce deal to avert Stellantis plant sale",
       "outlet": "Toronto Star",
       "url": "https://www.thestar.com/business/federal-provincial-governments-expected-to-announce-deal-to-avert-stellantis-plant-sale/article_bc2422f2-bbef-4638-8a4e-08fb867e3317.html"
-     },
-     {
-      "src": "live/img/auto-6e5a09d2-53849eb293.jpg",
-      "orig": "https://globalnews.ca/wp-content/uploads/2026/11/Stellantis-brampton-special-envoy-e1795622158519.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-      "caption": "The idled Stellantis assembly plant is pictured in Brampton, Ont., on Tuesday, Nov. 10, 2026. THE CANADIAN PRESS/Arlyn McAdorey. — via Global News",
-      "alt": "The idled Stellantis assembly plant is pictured in Brampton, Ont., on Tuesday, Nov. 10, 2026. THE CANADIAN PRESS/Arlyn McAdorey",
-      "outlet": "Global News",
-      "url": "https://globalnews.ca/news/12188601/stellantis-brampton-plant-sale-deal-federal-government/"
      }
     ],
     "independent": 5,
@@ -1079,7 +1078,7 @@
       "outlet": "Euronews",
       "title": "Stellantis scraps sale of Canadian car factory as government steps in with cash",
       "url": "https://www.euronews.com/2026/12/11/stellantis-scraps-sale-of-canadian-car-factory-as-government-steps-in-with-cash",
-      "desc": ""
+      "desc": "The U-turn ends a weeks-long row in which Prime Minister Mark Carney accused the carmaker of betraying its workers."
      },
      {
       "t": "Thu 10:18 p.m.",
@@ -1147,13 +1146,13 @@
       "outlet": "Euronews",
       "title": "Stellantis scraps sale of Canadian car factory as government steps in with cash",
       "url": "https://www.euronews.com/2026/12/11/stellantis-scraps-sale-of-canadian-car-factory-as-government-steps-in-with-cash",
-      "desc": "",
+      "desc": "The U-turn ends a weeks-long row in which Prime Minister Mark Carney accused the carmaker of betraying its workers.",
       "wire": "",
       "by": [
        {
         "outlet": "Euronews",
         "src": "Euronews",
-        "byline": ""
+        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Ormiston\", \"givenName\": \"Simon\", \"name\": \"Simon Ormiston\", , \"worksFor\": { \"@id\": "
        }
       ],
       "copies": []
@@ -1250,7 +1249,7 @@
     "leads_ca": true,
     "judgment": "national",
     "judgment_why": "National: leading 6 front pages (CTV News, Global News, Toronto Star, The Globe and Mail, CP24, BNN Bloomberg).",
-    "weight": 48.5,
+    "weight": 52.5,
     "scoop": true,
     "scoop_outlet": "CBC News",
     "exclusive": {
@@ -1264,17 +1263,9 @@
       "Toronto Star"
      ]
     },
-    "was_title": "Feds to announce deal to stop sale of Stellantis’ Brampton plant: sources",
+    "was_title": "Stellantis scraps sale of Canadian car factory as government steps in with cash",
     "scoop_why": "Exclusive: CBC News reported it from its own sources (Thu 8:50 p.m.), since confirmed by Global News, Toronto Star; credited and led with its report.",
     "videos": [
-     {
-      "net": "CP24",
-      "url": "https://www.youtube.com/watch?v=B1zkTUFmsUk",
-      "title": "Federal, Ontario governments poised to strike deal averting Stellantis sale",
-      "img": "https://i.ytimg.com/vi/B1zkTUFmsUk/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
      {
       "net": "CTV News",
       "url": "https://www.youtube.com/watch?v=xQj8mfAFo5Q",
@@ -1298,6 +1289,14 @@
       "img": "https://i.ytimg.com/vi/cfYX4HrIcZY/hqdefault.jpg",
       "rec": false,
       "up": ""
+     },
+     {
+      "net": "CP24",
+      "url": "https://www.youtube.com/watch?v=B1zkTUFmsUk",
+      "title": "Federal, Ontario governments poised to strike deal averting Stellantis sale",
+      "img": "https://i.ytimg.com/vi/B1zkTUFmsUk/hqdefault.jpg",
+      "rec": false,
+      "up": ""
      }
     ]
    }
@@ -1308,8 +1307,8 @@
     "url": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942?cmp=rss",
     "rank": 1,
     "live": "",
-    "weight": 48.5,
-    "score": 18,
+    "weight": 52.5,
+    "score": 22,
     "independent": 5,
     "most_read": 0,
     "canada": "canadian",
@@ -1330,29 +1329,28 @@
     "why_judged": "National: leading 6 front pages (CTV News, Global News, Toronto Star, The Globe and Mail, CP24, BNN Bloomberg)."
    },
    {
-    "title": "Don McLean, singer of 'American Pie', dies aged 81",
-    "url": "https://www.euronews.com/2026/12/11/don-mclean-singer-of-american-pie-dies-aged-81",
+    "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
+    "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683",
     "rank": 2,
     "live": "",
-    "weight": 38,
-    "score": 15,
-    "independent": 3,
+    "weight": 52,
+    "score": 25,
+    "independent": 7,
     "most_read": 0,
     "canada": "none",
     "theme": "",
     "top": false,
-    "fronts": 5,
+    "fronts": 4,
     "fronts_who": [
-     "CTV News",
-     "CP24",
-     "NBC News",
+     "The Globe and Mail",
      "CBS News",
+     "ABC News",
      "BBC News"
     ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 13,
+    "rule": "Big international story, on every front page",
+    "carriers": 18,
     "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (8 cities)."
+    "why_judged": "National: affects many people; carried across the country (7 cities)."
    },
    {
     "title": "‘How do you fight them?’: 4 years after Qatar’s World Cup, ticket seller still hasn’t been paid by FIFA",
@@ -1393,48 +1391,63 @@
     "why_judged": "Local: a single incident touching a few people; carried only by Manitoba desks."
    },
    {
-    "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
-    "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683",
+    "title": "Don McLean, singer of 'American Pie', dies aged 81",
+    "url": "https://www.euronews.com/2026/12/11/don-mclean-singer-of-american-pie-dies-aged-81",
     "rank": 5,
     "live": "",
-    "weight": 48,
-    "score": 25,
-    "independent": 6,
+    "weight": 35,
+    "score": 15,
+    "independent": 3,
     "most_read": 0,
     "canada": "none",
     "theme": "",
     "top": false,
-    "fronts": 4,
+    "fronts": 5,
     "fronts_who": [
-     "The Globe and Mail",
+     "CTV News",
+     "CP24",
+     "NBC News",
      "CBS News",
-     "ABC News",
      "BBC News"
     ],
     "rule": "No Canadian tie",
-    "carriers": 17,
+    "carriers": 13,
     "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (7 cities)."
+    "why_judged": "National: affects some people; carried across the country (8 cities)."
+   },
+   {
+    "title": "Soai and Kagan receive 2026 Nobel Prize in chemistry",
+    "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/science-health/soai-nobel-ceremony/",
+    "rank": 6,
+    "live": "",
+    "weight": 16.0,
+    "score": 7,
+    "independent": 4,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "No Canadian tie",
+    "carriers": 4,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
     "title": "Deadly fire at CFB Wainwright to be investigated by public board of inquiry",
     "score": 17,
-    "why": "not built: only 2 independent report(s) (15 sites)"
+    "why": "not built: only 2 independent report(s) (16 sites)"
+   },
+   {
+    "title": "Thousands expected to attend rally for Indian PM Modi at Toronto's Rogers Centre",
+    "score": 12,
+    "why": "not built: only 2 independent report(s) (7 sites)"
    },
    {
     "title": "Carney says AI poses ‘risk’ of existential threat to humanity",
     "score": 11,
     "why": "not built: only 1 independent report(s) (9 sites)"
-   },
-   {
-    "title": "Frank Stronach to be sentenced for indecent assault conviction",
-    "score": 11,
-    "why": "not built: only 1 independent report(s) (5 sites)"
-   },
-   {
-    "title": "Thousands expected to attend rally for Indian PM Modi at Toronto's Rogers Centre",
-    "score": 10,
-    "why": "not built: only 2 independent report(s) (6 sites)"
    },
    {
     "title": "U.S. senators question Pentagon's posture against Canada",
@@ -1445,6 +1458,11 @@
     "title": "Narendra Modi will be in Toronto today. How did he get so popular — and is his star fading?",
     "score": 9,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Auto parts magnate Frank Stronach set to be sentenced in Toronto sex assault trial",
+    "score": 9,
+    "why": "not built: only 1 independent report(s) (6 sites)"
    },
    {
     "title": "Federal Tracker: Liberals Lead by Eight; NDP Falls to 13%",
@@ -1462,13 +1480,8 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Dollarama sees sales boom as shoppers in Canada cut back at major grocers",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "The U.S. presidential race will soon heat up. Here are the early contenders for each party",
-    "score": 6,
+    "title": "Russia launches missile attack on Ukraine, explosions reported in Cherkasy Oblast",
+    "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
@@ -1506,7 +1519,7 @@
      "alt": "Jim Curran decided to put his 2022 World Cup tickets on FIFA's resale marketplace after learning he couldn't get into Qatar. Four years later, he's still waitin",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/vancouver/article/how-do-you-fight-them-4-years-after-qatars-world-cup-ticket-seller-still-hasnt-been-paid-by-fifa/",
-     "since": "2026-12-11T09:27:44.317830+00:00"
+     "since": "2026-12-11T09:36:32.228730+00:00"
     },
     "photo_seen": [
      "https://www.ctvnews.ca/resizer/v2/DSMLILJ3FFC6NN5OW62KRKKGP4.jpeg?smart=true&auth=da6ee29aed5c0e5675221145305112d63c3bf7ef70ec9cc6e4666c745de4eb0b&width=1200&height=630"
@@ -1656,7 +1669,7 @@
      "alt": "First Nations child welfare authority in court to block Manitoba takeover",
      "outlet": "CKOM / PAnow",
      "url": "https://www.ckom.com/2026/12/11/first-nations-child-welfare-authority-in-court-to-block-manitoba-takeover/",
-     "since": "2026-12-11T09:27:44.760986+00:00"
+     "since": "2026-12-11T09:36:32.628329+00:00"
     },
     "photo_seen": [
      "https://media-cdn.socastsrm.com/wpRssService/imageRedirect?url=http%3A%2F%2Fmapi.cp.org%2Fasset-photos%2F42853b0e-e252-4c0d-9044-4251b020ecd9%2Fdc7457e809ea51f08a7e13555e1963955460cf9586472574e0cfe142179d9b5b.jpg"
@@ -1779,7 +1792,7 @@
        {
         "outlet": "APTN News",
         "src": "APTN News",
-        "byline": ""
+        "byline": "own staff: journalist"
        }
       ],
       "copies": []
@@ -1809,6 +1822,10 @@
    {
     "title": "Don McLean, singer of 'American Pie', dies aged 81",
     "url": "https://www.euronews.com/2026/12/11/don-mclean-singer-of-american-pie-dies-aged-81"
+   },
+   {
+    "title": "Soai and Kagan receive 2026 Nobel Prize in chemistry",
+    "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/science-health/soai-nobel-ceremony/"
    }
   ]
  },
@@ -1901,7 +1918,7 @@
    "id": "M3XGqdXJ_xA",
    "r": "ca",
    "o": "Global News",
-   "t": "Tumbler Ridge firearms details released",
+   "t": "Judge heard Tumbler Ridge shooter had \"turned a corner\" before guns were returned",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=M3XGqdXJ_xA",
@@ -2010,20 +2027,6 @@
    "geo": "unknown"
   },
   {
-   "id": "iV4DlVMEvS8",
-   "r": "us",
-   "o": "C-SPAN",
-   "t": "Washington Today (12-10-26): Senate to vote on House-passed CR, lessening chance of gov't shutdown",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=iV4DlVMEvS8",
-   "img": "https://i.ytimg.com/vi/iV4DlVMEvS8/hqdefault.jpg",
-   "up": "2026-12-10",
-   "added": "2026-12-11T00:22:04.617232+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "4Gh1qXAp6jI",
    "r": "us",
    "o": "CBS News",
@@ -2108,20 +2111,6 @@
    "geo": "unknown"
   },
   {
-   "id": "xyBabeL3-Zg",
-   "r": "us",
-   "o": "C-SPAN",
-   "t": "Former VP Dan Quayle on Trump: \"The American people basically have had it with him.\"",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=xyBabeL3-Zg",
-   "img": "https://i.ytimg.com/vi/xyBabeL3-Zg/hqdefault.jpg",
-   "up": "2026-12-11",
-   "added": "2026-12-11T05:00:53.189950+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "ZoKlhCRysyQ",
    "r": "us",
    "o": "CNN",
@@ -2173,20 +2162,6 @@
    "u": "https://www.youtube.com/watch?v=tBVYQ-2J7rY",
    "img": "https://i.ytimg.com/vi/tBVYQ-2J7rY/hqdefault.jpg",
    "up": "2026-12-10",
-   "added": "2026-12-11T07:18:20.293793+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "pamDgL74uSI",
-   "r": "us",
-   "o": "Associated Press",
-   "t": "El Niño remains dangerous but meteorologists are split on whether it's strongest on record",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=pamDgL74uSI",
-   "img": "https://i.ytimg.com/vi/pamDgL74uSI/hqdefault.jpg",
-   "up": "2026-12-11",
    "added": "2026-12-11T07:18:20.293793+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -2290,6 +2265,20 @@
    "geo": "unknown"
   },
   {
+   "id": "XcQIY2hP5EU",
+   "r": "us",
+   "o": "Associated Press",
+   "t": "Don McLean, 'American Pie' singer, dies at 81",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=XcQIY2hP5EU",
+   "img": "https://i.ytimg.com/vi/XcQIY2hP5EU/hqdefault.jpg",
+   "up": "2026-12-11",
+   "added": "2026-12-11T09:34:00.352928+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "VOqfcEzednc",
    "r": "world",
    "o": "BBC News",
@@ -2335,7 +2324,7 @@
    "id": "l4gVaZw4X54",
    "r": "world",
    "o": "Sky News",
-   "t": "How will the US greet the Eisenkot era in Israel?",
+   "t": "What can we expect when the G20 reaches Miami?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=l4gVaZw4X54",
@@ -2349,7 +2338,7 @@
    "id": "vsHNbmRGuRM",
    "r": "world",
    "o": "BBC News",
-   "t": "How Justice created the soundtrack to GTA 6 | BBC News",
+   "t": "The French electronic music duo behind GTA 6’s music | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=vsHNbmRGuRM",
@@ -2363,7 +2352,7 @@
    "id": "vBPIVUWE948",
    "r": "world",
    "o": "Sky News",
-   "t": "DNA breakthrough in search for PC's bag snatch killer",
+   "t": "DNA breakthrough in search for PC stabbed to death 35 years ago",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=vBPIVUWE948",
@@ -2822,6 +2811,7 @@
    "Google released the most-searched news and events in Canada and the FIFA World Cup 2026 took the top spot followed by the 2026 Winter Olympics in Italy, Global News reports.",
    "The head of the Southern Chiefs’ Organization says the province’s order to dissolve the board of its largest child welfare authority would erase First Nations’ self-government rights over child and family services, CBC News reports.",
    "Carney hopes for ‘working constructively’ with post-Netanyahu Israeli government, The Canadian Press reports.",
+   "Canadian poet-scholar Anne Carson has accepted her Nobel Prize in Literature at a ceremony in Stockholm, The Canadian Press reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -3140,12 +3130,12 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "Weather",
-   "label": "Messy winter weather expected across Newfoundland over 2…",
-   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-storm-dec-11-26-9.7456712?cmp=rss",
-   "title": "Messy winter weather expected across Newfoundland over 2 days",
+   "w": "Nutcracker",
+   "label": "The Nutcracker is loved the world over",
+   "u": "https://www.cbc.ca/player/play/9.7456348?cmp=rss",
+   "title": "The Nutcracker is loved the world over, and a St. John's company is marking its 40th year on stage",
    "outlet": "CBC News",
-   "t": "Thu 6:20 p.m.",
+   "t": "Fri 4:30 a.m.",
    "hot": false
   },
   {
@@ -3233,32 +3223,45 @@
    "hot": false
   },
   {
-   "city": "New Delhi",
-   "tz": "Asia/Kolkata",
-   "world": true,
-   "w": "Protests",
-   "label": "From arms deals to interference",
-   "u": "https://www.timescolonist.com/the-mix/from-arms-deals-to-interference-7-things-to-watch-for-during-modis-visit-to-canada-13120081",
-   "title": "From arms deals to interference: 7 things to watch for during Modi's visit to Canada",
-   "outlet": "Times Colonist",
-   "t": "Fri 4:00 a.m.",
-   "hot": true
-  },
-  {
    "city": "Jerusalem",
    "tz": "Asia/Jerusalem",
    "world": true,
-   "w": "Eisenkot",
-   "label": "Gadi Eisenkot becomes Israeli leader",
-   "u": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
-   "title": "Gadi Eisenkot becomes Israeli leader, ousting Benjamin Netanyahu",
-   "outlet": "CBS News",
-   "t": "Fri 2:06 a.m.",
-   "hot": false
+   "w": "Gadi Eisenkot",
+   "label": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new…",
+   "u": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
+   "title": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+   "outlet": "Al Jazeera",
+   "t": "Fri 4:13 a.m.",
+   "hot": true
+  },
+  {
+   "city": "Kyiv",
+   "tz": "Europe/Kyiv",
+   "world": true,
+   "w": "Missile strikes",
+   "label": "Russia launches missile attack on Ukraine",
+   "u": "https://kyivindependent.com/russia-launches-missile-attack-on-ukraine-explosions-reported-in-cherkasy-oblast/",
+   "title": "Russia launches missile attack on Ukraine, explosions reported in Cherkasy Oblast",
+   "outlet": "Kyiv Independent",
+   "t": "Fri 4:22 a.m.",
+   "hot": true
   }
  ],
  "bigweek": [],
  "desks": [
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Fri 4:13 a.m.",
+   "iso": "2026-12-11T09:13:11+00:00",
+   "title": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+   "summary": "The cabinet boasts a heavy security profile with a former head of Shin Bet and retired major-general amongst its ranks.",
+   "outlet": "Al Jazeera, Times Colonist + Medicine Hat News + Lethbridge Herald + CKOM / PAnow, Euronews, ABC News, CBS News, CBC News (Reuters)",
+   "n": 6,
+   "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
+   "img": "live/img/ca-6779bfc0d16d.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1babcb-1796975563.jpg?resize=1920%2C1440"
+  },
   {
    "desk": "world",
    "pic": "globe",
@@ -3266,11 +3269,24 @@
    "iso": "2026-12-11T06:51:00+00:00",
    "title": "Soai and Kagan receive 2026 Nobel Prize in chemistry",
    "summary": "The Nobel Prize medals and diplomas were awarded by Swedish King Carl XVI Gustaf.",
-   "outlet": "The Japan Times, PBS NewsHour (AP), Euronews, CP24 (CP)",
-   "n": 4,
+   "outlet": "The Japan Times, Kyiv Independent, PBS NewsHour (AP), Euronews, CP24 (CP)",
+   "n": 5,
    "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/science-health/soai-nobel-ceremony/",
    "img": "live/img/ca-8fe1212d21c8.jpg",
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578858.jpg?v=3.1"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Fri 4:22 a.m.",
+   "iso": "2026-12-11T09:22:12+00:00",
+   "title": "Russia launches missile attack on Ukraine, explosions reported in Cherkasy Oblast",
+   "summary": "The first cruise missiles were launched toward Ukraine at around 8:30 a.m. local time, while Russian strategic aviation had been active throughout the night.",
+   "outlet": "Kyiv Independent, CP24 + PBS NewsHour (AP), The Hill, BBC News",
+   "n": 4,
+   "url": "https://kyivindependent.com/russia-launches-missile-attack-on-ukraine-explosions-reported-in-cherkasy-oblast/",
+   "img": "live/img/ca-115d6afc3fbd.jpg",
+   "img_src": "https://assets.kyivindependent.com/content/images/2026/04/GettyImages-1912052382.jpg"
   },
   {
    "desk": "world",
@@ -3375,32 +3391,6 @@
    "url": "https://www.japantimes.co.jp/environment/2026/12/11/climate-change/ecuador-flood-el-nino/",
    "img": "live/img/ca-15671c3733fc.jpg",
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578772.JPG?v=3.1"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Thu 7:23 p.m.",
-   "iso": "2026-12-11T00:23:08+00:00",
-   "title": "Zelenskyy says Russia is boosting its forces near Poland and Lithuania",
-   "summary": "Russia is preparing more destabilization operations in Europe and is building up its military presence in the Kaliningrad exclave between Poland and Lithuania, Ukrainian President Volodymyr Zelenskyy said Thursday, citing Ukrainian military intelligence reports.",
-   "outlet": "PBS NewsHour + CP24 (AP), The Hill, Kyiv Independent",
-   "n": 3,
-   "url": "https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania",
-   "img": "live/img/ca-0b43eb5cd091.jpg",
-   "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-08T083035Z_1854681788_RC2K3PADYQNC_RTRMADP_3_UKRAINE-CRISIS-FINLAND-1024x683.jpg"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Thu 2:20 p.m.",
-   "iso": "2026-12-10T19:20:56+00:00",
-   "title": "Hamilton police charge Winnipeg man after homeowners paid for services that weren't completed",
-   "summary": "Police say the contractor used low initial bids, hidden damage claims and high-pressure sales to extort more money from homeowners in a series of home renovation scams.",
-   "outlet": "CBC News (CP), Daily Hive, CBC News",
-   "n": 3,
-   "url": "https://www.cbc.ca/news/canada/hamilton/home-renovation-scam-9.7456271?cmp=rss",
-   "img": "live/img/ca-2fb2dc47c439.jpg",
-   "img_src": "https://i.cbc.ca/ais/4dd9c7aa-a37b-4bb3-9016-840e93212a55,1796235105061/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
   },
   {
    "desk": "world",
@@ -3518,13 +3508,25 @@
    "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/trains00000001.png?w=720&h=379&crop=1"
   },
   {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Fri 4:22 a.m.",
+   "iso": "2026-12-11T09:22:39+00:00",
+   "title": "French PM faces crucial budget test as far right maintains pressure",
+   "summary": "",
+   "outlet": "Euronews",
+   "n": 1,
+   "url": "https://www.euronews.com/2026/12/11/french-pm-faces-crucial-budget-test-as-far-right-maintains-pressure",
+   "img": ""
+  },
+  {
    "desk": "us",
    "pic": "podium",
    "t": "Fri 3:13 a.m.",
    "iso": "2026-12-11T08:13:33+00:00",
    "title": "Democrats ran on affordability. How much can they do to actually bring costs down?",
    "summary": "Democrats won robust new majorities in Congress, promising to make life more affordable",
-   "outlet": "ABC News + Toronto Star (AP)",
+   "outlet": "ABC News + Toronto Star",
    "n": 1,
    "url": "https://abcnews.com/Business/wireStory/democrats-ran-affordability-bring-costs-138838649",
    "img": "live/img/ca-893f2b135e20.jpg",
@@ -3533,9 +3535,22 @@
   {
    "desk": "business",
    "pic": "chart",
+   "t": "Fri 2:30 a.m.",
+   "iso": "2026-12-11T07:30:34+00:00",
+   "title": "Caught up in the Spanish paella: Madrid's politics wreck EU budget talks",
+   "summary": "Good morning. Luca Bertuzzi here with your Friday newsletter. In today's edition: Spain's messy handover derails the EU budget talks, Montenegro hits a snag over voting rights on the road to membership, and EU ambassadors try once more to agree new Russia sanctions. #EuropeToday",
+   "outlet": "Euronews",
+   "n": 1,
+   "url": "https://www.euronews.com/2026/12/11/caught-up-in-the-spanish-paella-madrids-politics-wreck-eu-budget-talks",
+   "img": "live/img/ca-b6aa378553ce.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/02/91/59/1200x675_cmsv2_a3090065-651f-59d6-abb8-19d3a9926593-10029159.jpg"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
    "t": "Fri 2:18 a.m.",
    "iso": "2026-12-11T07:18:53+00:00",
-   "title": "Further sell-off in tech stocks as anxiety grows over the future of AI",
+   "title": "Further sell-off in tech stocks as anxiety grows over the future of AI and oil drops 5%",
    "summary": "European shares fell sharply at the open on Friday. US inflation data reinforced expectations of more Federal Reserve rate rises, adding to pressure on tech shares across the globe. Oil prices plunged on renewed hopes of an end to the war with Iran.",
    "outlet": "Euronews",
    "n": 1,
@@ -3562,12 +3577,11 @@
    "t": "Thu 11:43 p.m.",
    "iso": "2026-12-11T04:43:06+00:00",
    "title": "World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5%",
-   "summary": "BANGKOK (AP) — Shares tumbled Friday in Asia after the latest update on inflation pulled U.S. stocks sharply lower, while U.S. futures also declined and oil prices fell more than",
-   "outlet": "Toronto Star (AP)",
+   "summary": "",
+   "outlet": "Toronto Star",
    "n": 1,
    "url": "https://www.thestar.com/news/world/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/article_091aa9ab-6be2-5030-aac9-b1afc0d8edf6.html",
-   "img": "live/img/ca-d09d8af837ae.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/2a/02a5c1e3-f7fb-5a45-8456-93d529480c40/6b1b7fcd01893.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+   "img": ""
   },
   {
    "desk": "politics",
@@ -3620,32 +3634,6 @@
    "url": "https://www.ctvnews.ca/politics/article/ottawa-expanding-ei-benefits-for-parents-who-adopt-choose-surrogacy/",
    "img": "live/img/ca-dc4be0688bca.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/M7IEZ2OSVPKMROYAXH5ZQCBADQ.jpg?smart=true&auth=62aa5b17075ef103a4cdd9039feafe965abd3397d69dfb96d856850ca78c046f&width=1200&height=630"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Thu 8:11 p.m.",
-   "iso": "2026-12-11T01:11:25+00:00",
-   "title": "Quebec government says new business tax breaks are delaying plans to balance budget",
-   "summary": "Quebec’s Parti Québécois government says it will achieve a balanced budget a year later than promised during the election campaign due to billions of dollars in new tax breaks for businesses.",
-   "outlet": "CTV News (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/montreal/politics/article/pq-government-to-unveil-first-economic-update/",
-   "img": "live/img/ca-e64c4688057d.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/H2UOEKEGWZC4TKN3CGY3QYXFYQ.JPG?smart=true&auth=336e4c232c51c6dde72fddf29b7e2e1fa591ae292554b5cf0ec366e7c40084a6&width=1200&height=630"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Thu 8:04 p.m.",
-   "iso": "2026-12-11T01:04:36+00:00",
-   "title": "Cyberattacks are affecting unemployment claims and government paycheques in multiple states",
-   "summary": "Cyberattacks have impacted government payroll and unemployment insurance benefit systems in multiple states, possibly delaying some employee paycheques and changing the way unemployment claims must be filed — and prompting a federal investigation.",
-   "outlet": "CTV News + PBS NewsHour + CP24 (AP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/sci-tech/article/cyberattacks-are-affecting-unemployment-claims-and-government-paycheques-in-multiple-states/",
-   "img": "live/img/ca-f164121ff5d4.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/DFAKRGZDQAEIFA6YXHKITMCKPY.jpg?smart=true&auth=52c6bcee61cc5156e875b81f72248a43d99209fd2cbd29832ece3b9a35dd70ec&width=1200&height=630"
   }
  ],
  "reads": [
@@ -3815,20 +3803,20 @@
    "o": "National Post",
    "ca": true,
    "h": [
-    "In Bonavista, N.L., a couple has been banned from town hall for 'aggressive behaviour'",
+    "'The signalling is pretty obvious': Is Canada teaming up with India to show Trump it has options?",
+    "Carney announces foreign spy service, sweeping intelligence reform",
     "Carson Jerema: Mark Carney must protect the Crown from his own government",
-    "Arbour 'stepped over the line,' says the man who wrote the book on governors general",
+    "Rubio skeptical a trade deal with Canada will be reached at G20 summit",
     "Chris Selley: Eurovision is silly. Canada could use some silly",
-    "Nakba exhibit 'isn't going anywhere,' says Canadian Museum for Human Rights",
-    "Terry Newman: Israel is not committing genocide, but this news service wants you to think it is"
+    "Nakba exhibit 'isn't going anywhere,' says Canadian Museum for Human Rights"
    ],
    "u": [
-    "https://nationalpost.com/news/canada/bonavista-nl-couple-banned-from-town-hall/",
+    "https://nationalpost.com/news/canada-india-modi-donald-trump/",
+    "https://nationalpost.com/news/canadian-politics/carney-promises-foreign-spy-service-sweeping-intelligence-reform/",
     "https://nationalpost.com/opinion/carson-jerema-mark-carney-must-protect-the-crown-from-his-own-government/",
-    "https://nationalpost.com/news/canadian-politics/louise-arbour-q-a-john-fraser/",
+    "https://nationalpost.com/news/world/united-states/rubio-skeptical-a-trade-deal-with-canada-will-be-reached-at-g20-summit/",
     "https://nationalpost.com/opinion/chris-selley-eurovision-is-silly-canada-could-use-some-silly/",
-    "https://nationalpost.com/news/canada/nakba-exhibit-canadian-museum-human-rights-not-going-anywhere/",
-    "https://nationalpost.com/opinion/terry-newman-israel-is-not-committing-genocide-but-this-news-service-wants-you-to-think-it-is/"
+    "https://nationalpost.com/news/canada/nakba-exhibit-canadian-museum-human-rights-not-going-anywhere/"
    ]
   },
   {
@@ -3985,32 +3973,23 @@
  "live": {
   "now": [
    {
-    "net": "Fox News",
+    "net": "Associated Press",
     "r": "us",
-    "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-    "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
-    "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
-    "story": "Fox News' All-American Christmas tree",
-    "watching": "39"
-   },
-   {
-    "net": "LiveNOW from FOX",
-    "r": "us",
-    "title": "Rolling live news coverage, as it happens",
-    "url": "https://www.youtube.com/watch?v=8CvIes-mqlI",
-    "img": "https://i.ytimg.com/vi/8CvIes-mqlI/hqdefault.jpg",
-    "story": "Live news, as it happens",
-    "watching": "202",
-    "rolling": true
-   },
-   {
-    "net": "Reuters",
-    "r": "world",
-    "title": "LIVE: Nobel Peace laureate Pillay holds presser with Norway’s Stoere",
-    "url": "https://www.youtube.com/watch?v=mA8pfUuBa_0",
-    "img": "https://i.ytimg.com/vi/mA8pfUuBa_0/hqdefault.jpg",
-    "story": "Nobel Peace laureate Pillay holds presser with Norway’s Stoere",
-    "watching": "8",
+    "title": "LIVE: Nobel laureate Navi Pillay and Norway’s PM Jonas Gahr Støre hold press conference",
+    "url": "https://www.youtube.com/watch?v=cV8Gpd5QnsE",
+    "img": "https://i.ytimg.com/vi/cV8Gpd5QnsE/hqdefault.jpg",
+    "story": "Nobel laureate Navi Pillay and Norway’s PM Jonas Gahr Støre hold press",
+    "watching": "51",
+    "also": [
+     {
+      "net": "Reuters",
+      "url": "https://www.youtube.com/watch?v=mA8pfUuBa_0"
+     },
+     {
+      "net": "Sky News",
+      "url": "https://www.youtube.com/watch?v=KuxA_nUAAa0"
+     }
+    ],
     "reports": [
      {
       "outlet": "PBS NewsHour",
@@ -4022,13 +4001,32 @@
     ]
    },
    {
+    "net": "Fox News",
+    "r": "us",
+    "title": "WATCH LIVE: Fox News' All-American Christmas tree",
+    "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
+    "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
+    "story": "Fox News' All-American Christmas tree",
+    "watching": "46"
+   },
+   {
+    "net": "LiveNOW from FOX",
+    "r": "us",
+    "title": "Rolling live news coverage, as it happens",
+    "url": "https://www.youtube.com/watch?v=8CvIes-mqlI",
+    "img": "https://i.ytimg.com/vi/8CvIes-mqlI/hqdefault.jpg",
+    "story": "Live news, as it happens",
+    "watching": "209",
+    "rolling": true
+   },
+   {
     "net": "Sky News",
     "r": "world",
     "title": "Netanyahu ousted as prime minister with Eisenkot replacing him | Mornings with Jones and Melbourne",
     "url": "https://www.youtube.com/watch?v=xoBPU5w21Ng",
     "img": "https://i.ytimg.com/vi/xoBPU5w21Ng/hqdefault.jpg",
     "story": "Netanyahu ousted as prime minister with Eisenkot replacing him",
-    "watching": "641",
+    "watching": "582",
     "reports": [
      {
       "outlet": "CBC News",
@@ -4082,27 +4080,7 @@
     ]
    }
   ],
-  "upcoming": [
-   {
-    "net": "Associated Press",
-    "r": "us",
-    "title": "LIVE: Nobel laureate Navi Pillay and Norway’s PM Jonas Gahr Støre hold press conference",
-    "url": "https://www.youtube.com/watch?v=cV8Gpd5QnsE",
-    "img": "https://i.ytimg.com/vi/cV8Gpd5QnsE/hqdefault.jpg",
-    "story": "Nobel laureate Navi Pillay and Norway’s PM Jonas Gahr Støre hold press",
-    "when": "2026-12-11T09:30:00+00:00",
-    "breaking": false,
-    "reports": [
-     {
-      "outlet": "PBS NewsHour",
-      "title": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC",
-      "url": "https://www.pbs.org/newshour/world/nobel-peace-prize-winner-navi-pillay-condemns-u-s-and-russian-attacks-on-the-icc",
-      "t": "Thu 6:55 p.m.",
-      "iso": "2026-12-10T23:55:39+00:00"
-     }
-    ]
-   }
-  ],
+  "upcoming": [],
   "always": [
    {
     "net": "CBC News",
@@ -4369,6 +4347,20 @@
    {
     "desk": "politics",
     "pic": "parliament",
+    "t": "Fri 4:13 a.m.",
+    "iso": "2026-12-11T09:13:11+00:00",
+    "title": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+    "summary": "The cabinet boasts a heavy security profile with a former head of Shin Bet and retired major-general amongst its ranks.",
+    "outlet": "Al Jazeera, Times Colonist + Medicine Hat News + Lethbridge Herald + CKOM / PAnow, Euronews, ABC News, CBS News, CBC News (Reuters)",
+    "n": 6,
+    "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
+    "img": "live/img/ca-6779bfc0d16d.jpg",
+    "level": "federal",
+    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1babcb-1796975563.jpg?resize=1920%2C1440"
+   },
+   {
+    "desk": "politics",
+    "pic": "parliament",
     "t": "Fri 4:00 a.m.",
     "iso": "2026-12-11T09:00:00+00:00",
     "title": "NDP Leader Avi Lewis says he's preparing to run for a seat in House of Commons",
@@ -4439,20 +4431,6 @@
    {
     "desk": "politics",
     "pic": "parliament",
-    "t": "Thu 2:20 p.m.",
-    "iso": "2026-12-10T19:20:56+00:00",
-    "title": "Hamilton police charge Winnipeg man after homeowners paid for services that weren't completed",
-    "summary": "Police say the contractor used low initial bids, hidden damage claims and high-pressure sales to extort more money from homeowners in a series of home renovation scams.",
-    "outlet": "CBC News (CP), Daily Hive, CBC News",
-    "n": 3,
-    "url": "https://www.cbc.ca/news/canada/hamilton/home-renovation-scam-9.7456271?cmp=rss",
-    "img": "live/img/ca-2fb2dc47c439.jpg",
-    "level": "provincial",
-    "img_src": "https://i.cbc.ca/ais/4dd9c7aa-a37b-4bb3-9016-840e93212a55,1796235105061/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
     "t": "Thu 4:00 p.m.",
     "iso": "2026-12-10T21:00:37+00:00",
     "title": "Queen’s Park legislators are giving themselves an extended 110-day recess",
@@ -4487,11 +4465,11 @@
       "sub": false
      },
      {
-      "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
-      "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683",
-      "outlet": "CBC News",
-      "t": "Fri 12:29 a.m.",
-      "iso": "2026-12-11T05:29:16.665000+00:00",
+      "title": "Prime Minister Carney launches Canada’s Intelligence Strategy to cement Canada’s strategic autonomy",
+      "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy-cement",
+      "outlet": "Prime Minister of Canada",
+      "t": "Thu 7:56 p.m.",
+      "iso": "2026-12-11T00:56:04+00:00",
       "sub": false
      }
     ]
@@ -4562,48 +4540,48 @@
    "auto": true,
    "desk": "World",
    "status": "Developing",
-   "at": "2026-12-11T07:06:53+00:00",
+   "at": "2026-12-11T09:13:11+00:00",
    "exact": true,
    "img": "live/img/auto-b0add29d-6cd0b1995a.jpg",
    "credit": "via CBC News",
    "pic": "globe",
    "h": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
    "lede": "Former Israeli army chief Gadi Eisenkot ousted Benjamin Netanyahu as prime minister on Thursday, winning parliamentary approval for a fragile minority government that ends the veteran leader's grip on power but faces daunting challenges at home and abroad.",
-   "newl": "Now carried by 6 independent newsrooms.",
+   "newl": "Now carried by 7 independent newsrooms.",
    "rows": [
+    [
+     "Al Jazeera",
+     "The cabinet boasts a heavy security profile with a former head of Shin Bet and retired major-general amongst its ranks.",
+     [
+      1
+     ]
+    ],
     [
      "CBS News",
      "Longtime Israeli leader and Trump ally Benjamin Netanyahu's government has been replaced by a new coalition helmed by centrist Gadi Eisenkot.",
      [
-      1
+      2
      ]
     ],
     [
      "CBC News",
      "Former Israeli army chief Gadi Eisenkot ousted Benjamin Netanyahu as prime minister on Thursday, winning parliamentary approval for a fragile minority government that ends the veteran leader's grip on power but faces daunting challenges at home and abroad.",
      [
-      2
+      3
      ]
     ],
     [
      "BBC News",
      "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
      [
-      3
+      4
      ]
     ],
     [
      "CTV News",
      "Gadi Eisenkot's victory on Thursday, while narrow, sends Benjamin Netanyahu into the opposition and disbands the most nationalist and religious government in Israeli history.",
      [
-      4
-     ]
-    ],
-    [
-     "Al Jazeera",
-     "Prime Minister Gadi Eisenkot opened Israel’s 38th government’s first cabinet meeting, pledging service to all Israelis.",
-     [
-      6
+      5
      ]
     ],
     [
@@ -4615,6 +4593,11 @@
     ]
    ],
    "src": [
+    [
+     "Al Jazeera",
+     "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+     "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss"
+    ],
     [
      "CBS News",
      "Gadi Eisenkot becomes Israeli leader, ousting Benjamin Netanyahu",
@@ -4639,11 +4622,6 @@
      "CP24",
      "Gadi Eisenkot becomes Israel’s new prime minister, unseating Netanyahu",
      "https://www.cp24.com/news/world/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/"
-    ],
-    [
-     "Al Jazeera",
-     "Israel’s new PM Eisenkot holds first cabinet meeting",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss"
     ],
     [
      "Toronto Star",
@@ -4686,7 +4664,7 @@
      "https://calgary.citynews.ca/2026/12/10/carney-hopes-for-working-constructively-with-post-netanyahu-israeli-government/"
     ]
    ],
-   "lead": 2
+   "lead": 3
   }
  ],
  "geo": {
@@ -5420,6 +5398,10 @@
  ],
  "noembed": [
   "J3FV4iY8p5w",
-  "L6qtnHZxwEw"
+  "L6qtnHZxwEw",
+  "LwLRUeIWzP0",
+  "NuEr0Q_AS6U",
+  "ldElU-Q5Qyo",
+  "t_HBrWb84eY"
  ]
 }
