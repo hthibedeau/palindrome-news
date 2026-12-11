@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-11T05:56:50.452283+00:00",
- "checkedLabel": "Fri 12:56 a.m.",
+ "checked": "2026-12-11T06:06:50.851001+00:00",
+ "checkedLabel": "Fri 1:06 a.m.",
  "stories": [
   {
    "key": "top",
@@ -295,7 +295,7 @@
    "score": 25,
    "title": "Gadi Eisenkot becomes Israel’s new prime minister, unseating Netanyahu",
    "url": "https://www.ctvnews.ca/world/article/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
-   "outlets": 30,
+   "outlets": 29,
    "why": [
     "National Newswatch #6",
     "National Newswatch #8",
@@ -1285,15 +1285,15 @@
     "key": "auto-b0add29d",
     "words": [
      "netanyahu",
-     "benjamin",
      "eisenkot",
      "israeli",
      "prime",
-     "gadi"
+     "gadi",
+     "pm"
     ],
     "score": 25,
     "outlets": 8,
-    "carriers": 21,
+    "carriers": 20,
     "tag": "Breaking",
     "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
     "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683",
@@ -1382,14 +1382,6 @@
       "desc": "The Israeli Knesset voted to approve Eisenkot's new government."
      },
      {
-      "t": "Thu 8:42 p.m.",
-      "iso": "2026-12-11T01:42:50+00:00",
-      "outlet": "Times Colonist",
-      "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
-      "url": "https://www.timescolonist.com/world-news/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu-13116152",
-      "desc": "JERUSALEM (AP) — Gadi Eisenkot , a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most"
-     },
-     {
       "t": "Thu 8:38 p.m.",
       "iso": "2026-12-11T01:38:06+00:00",
       "outlet": "CTV News",
@@ -1427,7 +1419,7 @@
       "outlet": "The Japan Times",
       "title": "The challenges awaiting Gadi Eisenkot, Israel’s new leader",
       "url": "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-challenges/",
-      "desc": ""
+      "desc": "New Prime Minister Gadi Eisenkot faces immediate and pressing challenges on Iran, the Gaza Strip, U.S. relations and domestic politics."
      },
      {
       "t": "Thu 6:19 p.m.",
@@ -1467,6 +1459,14 @@
       "outlet": "CityNews Ottawa",
       "title": "Carney hopes for ‘working constructively’ with post-Netanyahu Israeli government",
       "url": "https://ottawa.citynews.ca/2026/12/10/carney-hopes-for-working-constructively-with-post-netanyahu-israeli-government/",
+      "desc": ""
+     },
+     {
+      "t": "Thu 6:18 p.m.",
+      "iso": "2026-12-10T23:18:44+00:00",
+      "outlet": "CityNews Montreal",
+      "title": "Carney hopes for ‘working constructively’ with post-Netanyahu Israeli government",
+      "url": "https://montreal.citynews.ca/2026/12/10/carney-hopes-for-working-constructively-with-post-netanyahu-israeli-government/",
       "desc": ""
      }
     ],
@@ -1552,6 +1552,11 @@
         "byline": "[] \"Dylan Robertson, The Canadian Press\" News Staff \n\t\t\tBy"
        },
        {
+        "outlet": "CityNews Montreal",
+        "src": "The Canadian Press",
+        "byline": "[] \"Dylan Robertson, The Canadian Press\" News Staff \n\t\t\tBy"
+       },
+       {
         "outlet": "Narcity",
         "src": "The Canadian Press",
         "byline": "ma.org\",\"@type\":\"Person\",\"description\":\"The Canadian Press is Canada&#39;s tru"
@@ -1565,11 +1570,6 @@
         "outlet": "CP24",
         "src": "The Associated Press",
         "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
-       },
-       {
-        "outlet": "Times Colonist",
-        "src": "The Associated Press",
-        "byline": "ngham, Avia Federman And Cara Anna, The Associated Press\" \r\n             \r\nE"
        }
       ],
       "copies": [
@@ -1586,6 +1586,10 @@
         "url": "https://ottawa.citynews.ca/2026/12/10/carney-hopes-for-working-constructively-with-post-netanyahu-israeli-government/"
        },
        {
+        "outlet": "CityNews Montreal",
+        "url": "https://montreal.citynews.ca/2026/12/10/carney-hopes-for-working-constructively-with-post-netanyahu-israeli-government/"
+       },
+       {
         "outlet": "Narcity",
         "url": "https://www.narcity.com/carney-welcomes-new-israeli-government"
        },
@@ -1596,10 +1600,6 @@
        {
         "outlet": "CP24",
         "url": "https://www.cp24.com/news/world/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/"
-       },
-       {
-        "outlet": "Times Colonist",
-        "url": "https://www.timescolonist.com/world-news/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu-13116152"
        }
       ]
      },
@@ -1659,8 +1659,8 @@
     "events": [],
     "theme": "",
     "ca_angle": {
-     "specific": 2,
-     "official": 1
+     "specific": 5,
+     "official": 2
     },
     "canada": "tie",
     "canus": false,
@@ -1677,7 +1677,7 @@
     ],
     "outled_ca": 5,
     "judgment": "national",
-    "judgment_why": "National: affects many people; carried across the country (3 cities).",
+    "judgment_why": "National: affects many people; carried across the country (4 cities).",
     "weight": 53,
     "videos": [
      {
@@ -1686,6 +1686,14 @@
       "title": "Netanyahu ousted as Eisenkot wins vote to become new Israeli PM",
       "img": "https://i.ytimg.com/vi/TeGLgmJm7zQ/hqdefault.jpg",
       "rec": true,
+      "up": ""
+     },
+     {
+      "net": "CBC News",
+      "url": "https://www.youtube.com/watch?v=a5tZl-tdzz8",
+      "title": "Eisenkot coalition gets Israeli parliamentary approval, ousting Netanyahu",
+      "img": "https://i.ytimg.com/vi/a5tZl-tdzz8/hqdefault.jpg",
+      "rec": false,
       "up": ""
      },
      {
@@ -1701,14 +1709,6 @@
       "url": "https://www.youtube.com/watch?v=RXylC95NMww",
       "title": "Trump reacts after Gadi Eisenkot replaces Netanyahu as Israeli prime minister",
       "img": "https://i.ytimg.com/vi/RXylC95NMww/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "CBS News",
-      "url": "https://www.youtube.com/watch?v=FV_jQoSBVJE",
-      "title": "Benjamin Netanyahu ousted as Israeli prime minister",
-      "img": "https://i.ytimg.com/vi/FV_jQoSBVJE/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
@@ -1761,9 +1761,9 @@
      "BBC News"
     ],
     "rule": "Big international story, on every front page",
-    "carriers": 21,
+    "carriers": 20,
     "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (3 cities)."
+    "why_judged": "National: affects many people; carried across the country (4 cities)."
    },
    {
     "title": "Fires reported at Russian Baltic Sea port, near chemical plant amid overnight drone attacks",
@@ -1785,9 +1785,28 @@
     "why_judged": "Regional: affects some people; carried by a few newsrooms."
    },
    {
+    "title": "SCO head says child welfare authority's takeover would 'erase First Nations' self-government rights'",
+    "url": "https://www.cbc.ca/news/canada/manitoba/sco-head-says-child-welfare-authority-s-takeover-would-erase-first-nations-self-government-rights-9.7456958?cmp=rss",
+    "rank": 4,
+    "live": "",
+    "weight": 12.5,
+    "score": 5,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "general",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried only by Manitoba desks."
+   },
+   {
     "title": "BOJ watchers expect rate hikes in both December and March",
     "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/",
-    "rank": 4,
+    "rank": 5,
     "live": "",
     "weight": 10.5,
     "score": 6,
@@ -1844,11 +1863,6 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "GOP rep: ‘Every American should be concerned’ Huang’s Nvidia scandal",
-    "score": 6,
-    "why": "not built: only 1 independent report(s) (3 sites)"
-   },
-   {
     "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
     "score": 6,
     "why": "not built: only 2 independent report(s) (3 sites)"
@@ -1867,6 +1881,138 @@
   "moved": [],
   "top_n": 2,
   "more": [
+   {
+    "key": "auto-2251d999",
+    "words": [
+     "nations"
+    ],
+    "score": 5,
+    "outlets": 3,
+    "carriers": 3,
+    "tag": "Developing",
+    "title": "SCO head says child welfare authority's takeover would 'erase First Nations' self-government rights'",
+    "url": "https://www.cbc.ca/news/canada/manitoba/sco-head-says-child-welfare-authority-s-takeover-would-erase-first-nations-self-government-rights-9.7456958?cmp=rss",
+    "outlet": "CBC News",
+    "t": "Thu 10:42 p.m.",
+    "iso": "2026-12-11T03:42:24+00:00",
+    "summary": "The head of the Southern Chiefs' Organization says the province's order to dissolve the board of its largest child welfare authority would erase First Nations' self-government rights over child and family services.",
+    "first": {
+     "outlet": "APTN News",
+     "url": "https://www.aptnnews.ca/national-news/feds-announce-125m-to-support-northern-telecommunications-to-get-more-first-nations-at-the-table-for-major-projects/",
+     "t": "Thu 3:17 p.m.",
+     "title": "Feds announce $125M to support northern telecommunications to get more First Nations at the table for major projects",
+     "iso": "2026-12-10T20:17:55+00:00"
+    },
+    "newest": "2026-12-11T03:42:24+00:00",
+    "photo": {
+     "src": "live/img/auto-2251d999-2398915d1b.jpg",
+     "orig": "https://cabinradio.ca/wp-content/uploads/2026/12/20261210-Mandy-Gull-Masty-2.jpg",
+     "caption": "From: Gull-Masty pledges to give First Nations jurisdiction over citizenship. — via Cabin Radio",
+     "alt": "Gull-Masty pledges to give First Nations jurisdiction over citizenship",
+     "outlet": "Cabin Radio",
+     "url": "https://cabinradio.ca/326337/news/politics/federal-politics/gull-masty-pledges-to-give-first-nations-jurisdiction-over-citizenship/",
+     "since": "2026-12-11T06:09:02.566358+00:00"
+    },
+    "photo_seen": [
+     "https://cabinradio.ca/wp-content/uploads/2026/12/20261210-Mandy-Gull-Masty-2.jpg"
+    ],
+    "photos": [],
+    "independent": 3,
+    "reports": [
+     {
+      "t": "Thu 10:42 p.m.",
+      "iso": "2026-12-11T03:42:24+00:00",
+      "outlet": "CBC News",
+      "title": "SCO head says child welfare authority's takeover would 'erase First Nations' self-government rights'",
+      "url": "https://www.cbc.ca/news/canada/manitoba/sco-head-says-child-welfare-authority-s-takeover-would-erase-first-nations-self-government-rights-9.7456958?cmp=rss",
+      "desc": "The head of the Southern Chiefs' Organization says the province's order to dissolve the board of its largest child welfare authority would erase First Nations' self-government rights over child and family services."
+     },
+     {
+      "t": "Thu 5:06 p.m.",
+      "iso": "2026-12-10T22:06:35+00:00",
+      "outlet": "Cabin Radio",
+      "title": "Gull-Masty pledges to give First Nations jurisdiction over citizenship",
+      "url": "https://cabinradio.ca/326337/news/politics/federal-politics/gull-masty-pledges-to-give-first-nations-jurisdiction-over-citizenship/",
+      "desc": "Canada's minister of Indigenous services says she will introduce a bill that, if passed, gives First Nations jurisdiction over citizenship of their nations."
+     },
+     {
+      "t": "Thu 3:17 p.m.",
+      "iso": "2026-12-10T20:17:55+00:00",
+      "outlet": "APTN News",
+      "title": "Feds announce $125M to support northern telecommunications to get more First Nations at the table for major projects",
+      "url": "https://www.aptnnews.ca/national-news/feds-announce-125m-to-support-northern-telecommunications-to-get-more-first-nations-at-the-table-for-major-projects/",
+      "desc": "The federal minister of Northern and Arctic Affairs says the investment is a step toward Indigenous sovereignty."
+     }
+    ],
+    "sources": [
+     {
+      "t": "Thu 10:42 p.m.",
+      "primary": false,
+      "outlet": "CBC News",
+      "title": "SCO head says child welfare authority's takeover would 'erase First Nations' self-government rights'",
+      "url": "https://www.cbc.ca/news/canada/manitoba/sco-head-says-child-welfare-authority-s-takeover-would-erase-first-nations-self-government-rights-9.7456958?cmp=rss",
+      "desc": "The head of the Southern Chiefs' Organization says the province's order to dissolve the board of its largest child welfare authority would erase First Nations' self-government rights over child and family services.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CBC News",
+        "src": "CBC",
+        "byline": "own staff: Reporter"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Thu 5:06 p.m.",
+      "primary": false,
+      "outlet": "Cabin Radio",
+      "title": "Gull-Masty pledges to give First Nations jurisdiction over citizenship",
+      "url": "https://cabinradio.ca/326337/news/politics/federal-politics/gull-masty-pledges-to-give-first-nations-jurisdiction-over-citizenship/",
+      "desc": "Canada's minister of Indigenous services says she will introduce a bill that, if passed, gives First Nations jurisdiction over citizenship of their nations.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Cabin Radio",
+        "src": "Cabin Radio",
+        "byline": "own staff: correspondent"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Thu 3:17 p.m.",
+      "primary": false,
+      "outlet": "APTN News",
+      "title": "Feds announce $125M to support northern telecommunications to get more First Nations at the table for major projects",
+      "url": "https://www.aptnnews.ca/national-news/feds-announce-125m-to-support-northern-telecommunications-to-get-more-first-nations-at-the-table-for-major-projects/",
+      "desc": "The federal minister of Northern and Arctic Affairs says the investment is a step toward Indigenous sovereignty.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "APTN News",
+        "src": "APTN News",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "general",
+    "canus": false,
+    "incoherent": true,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 0,
+    "fronts_ca": 0,
+    "fronts_who": [],
+    "outled_ca": 5,
+    "judgment": "regional",
+    "judgment_why": "Regional: affects some people; carried only by Manitoba desks.",
+    "weight": 12.5
+   },
    {
     "key": "auto-7ed9c569",
     "words": [
@@ -1897,7 +2043,7 @@
      "alt": "BOJ watchers expect rate hikes in both December and March",
      "outlet": "The Japan Times",
      "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/",
-     "since": "2026-12-11T05:58:51.690053+00:00"
+     "since": "2026-12-11T06:09:01.977863+00:00"
     },
     "photo_seen": [
      "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578776.jpg?v=3.1"
@@ -2200,7 +2346,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=8to2Bc53IwY",
    "img": "https://i.ytimg.com/vi/8to2Bc53IwY/hqdefault.jpg",
-   "up": "2026-12-10",
+   "up": "2026-12-11",
    "added": "2026-12-11T04:16:35.731655+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -2214,7 +2360,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=xQj8mfAFo5Q",
    "img": "https://i.ytimg.com/vi/xQj8mfAFo5Q/hqdefault.jpg",
-   "up": "2026-12-10",
+   "up": "2026-12-11",
    "added": "2026-12-11T04:50:52.656486+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -2228,22 +2374,8 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=1TOT9DcSWz4",
    "img": "https://i.ytimg.com/vi/1TOT9DcSWz4/hqdefault.jpg",
-   "up": "2026-12-10",
+   "up": "2026-12-11",
    "added": "2026-12-11T05:00:53.189950+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "_l5LuvLuwVw",
-   "r": "us",
-   "o": "Bloomberg",
-   "t": "Jensen Huang Ends Closed Door Testimony",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=_l5LuvLuwVw",
-   "img": "https://i.ytimg.com/vi/_l5LuvLuwVw/hqdefault.jpg",
-   "up": "2026-12-10",
-   "added": "2026-12-10T23:45:19.523084+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2377,7 +2509,7 @@
    "id": "oHwLpXfcISI",
    "r": "us",
    "o": "CNN",
-   "t": "FBI told not to document national database hack probe: Rep. Raskin",
+   "t": "Rep. Raskin accuses Patel of keeping FBI hack probe off the record",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=oHwLpXfcISI",
@@ -2424,7 +2556,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=cB6SaZWzsws",
    "img": "https://i.ytimg.com/vi/cB6SaZWzsws/hqdefault.jpg",
-   "up": "2026-12-10",
+   "up": "2026-12-11",
    "added": "2026-12-11T05:00:53.189950+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -2438,7 +2570,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=xyBabeL3-Zg",
    "img": "https://i.ytimg.com/vi/xyBabeL3-Zg/hqdefault.jpg",
-   "up": "2026-12-10",
+   "up": "2026-12-11",
    "added": "2026-12-11T05:00:53.189950+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -2514,16 +2646,16 @@
    "geo": "unknown"
   },
   {
-   "id": "TXttxRCsOvA",
-   "r": "world",
-   "o": "Sky News",
-   "t": "Netanyahu ousted as prime minister of Israel",
+   "id": "SrBN3_U_ydE",
+   "r": "us",
+   "o": "Bloomberg",
+   "t": "China Stocks Drop as Selloff Overshadows Policy Pledges",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=TXttxRCsOvA",
-   "img": "https://i.ytimg.com/vi/TXttxRCsOvA/hqdefault.jpg",
-   "up": "2026-12-10",
-   "added": "2026-12-10T20:45:23.814292+00:00",
+   "u": "https://www.youtube.com/watch?v=SrBN3_U_ydE",
+   "img": "https://i.ytimg.com/vi/SrBN3_U_ydE/hqdefault.jpg",
+   "up": "2026-12-11",
+   "added": "2026-12-11T06:06:50.851001+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2601,7 +2733,7 @@
    "id": "uAbkZqIWHR4",
    "r": "world",
    "o": "DW News",
-   "t": "Pillay condemns U.S., Russian attacks on ICC | DW News",
+   "t": "Pillay slams 'disgraceful' US, Russian attacks on ICC | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=uAbkZqIWHR4",
@@ -2634,7 +2766,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=_cLkupOVIPg",
    "img": "https://i.ytimg.com/vi/_cLkupOVIPg/hqdefault.jpg",
-   "up": "2026-12-10",
+   "up": "2026-12-11",
    "added": "2026-12-11T05:20:52.575450+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -2650,6 +2782,20 @@
    "img": "https://i.ytimg.com/vi/CCHxJesLxN8/hqdefault.jpg",
    "up": "2026-12-10",
    "added": "2026-12-11T05:20:52.575450+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "901F7wNHKxk",
+   "r": "world",
+   "o": "Sky News",
+   "t": "Is Britain becoming a back door in the US-China AI race?",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=901F7wNHKxk",
+   "img": "https://i.ytimg.com/vi/901F7wNHKxk/hqdefault.jpg",
+   "up": "2026-12-11",
+   "added": "2026-12-11T06:06:50.851001+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -2906,6 +3052,13 @@
  ],
  "eds": [
   [
+   "Toronto Star",
+   "Opinion",
+   "A hopeful step in the fight against the gig economy of criminality",
+   "https://www.thestar.com/opinion/star-columnists/a-hopeful-step-in-the-fight-against-the-gig-economy-of-criminality/article_779c0b5c-074d-4388-a615-19bcf82d13d3.html",
+   "2026-12-11T00:05:00+00:00"
+  ],
+  [
    "Toronto Sun",
    "Editorial",
    "Questions about our new foreign spies",
@@ -2929,9 +3082,9 @@
   [
    "The New York Times",
    "Opinion",
-   "Tell Us Your Smallest, Silliest Resolutions",
-   "https://www.nytimes.com/2026/12/10/opinion/small-manageable-silly-resolutions.html",
-   "2026-12-10T21:19:56+00:00"
+   "This Is the Heart of Europe’s Discontent",
+   "https://www.nytimes.com/2026/12/11/opinion/europe-economy-far-right.html",
+   "2026-12-11T06:00:03+00:00"
   ],
   [
    "Fox News",
@@ -3043,8 +3196,9 @@
   "lines": [
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "The federal and provincial governments are expected to announce as early as Friday a deal with Stellantis to cancel the sale of its Brampton assembly plant to defence manufacturer Roshel, a dramatic about-face following intense union pressure, The Canadian Press reports.",
-   "Gadi Eisenkot , a retired general, became Israel’s new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most, The Canadian Press reports.",
+   "Carney hopes for ‘working constructively’ with post-Netanyahu Israeli government, The Canadian Press reports.",
    "The suspected strike comes exactly one year after a reported drone attack started a fire near the same chemical plant on Dec. 11, 2025, Kyiv Independent reports.",
+   "The head of the Southern Chiefs’ Organization says the province’s order to dissolve the board of its largest child welfare authority would erase First Nations’ self-government rights over child and family services, CBC News reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -3159,22 +3313,6 @@
    "href": "https://www.pm.gc.ca/en/news/news-releases/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy",
    "report": false,
    "iso": "2026-12-10T15:05:00+00:00",
-   "auto": true
-  },
-  {
-   "cat": "intl",
-   "media": "none",
-   "initials": "UN",
-   "name": "United Nations",
-   "role": "UN News",
-   "date": "Dec 10",
-   "platform": "Official statement",
-   "handle": "news.un.org",
-   "hed": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-   "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on…",
-   "href": "https://news.un.org/feed/view/en/story/2026/12/1168983",
-   "report": false,
-   "iso": "2026-12-10T12:00:00+00:00",
    "auto": true
   }
  ],
@@ -3343,24 +3481,24 @@
    "img": "https://yukon-news.com/wp-content/uploads/sites/7/2026/12/261218-YKN-Yukon-Coastal-Study.jpg?w=1024"
   },
   {
-   "o": "Prince George Citizen",
-   "region": "Northern B.C.",
+   "o": "CHEK News",
+   "region": "Vancouver Island",
    "arctic": false,
-   "h": "More than 200 fill Veterans Plaza for rally in support of SOGI resources",
-   "u": "https://www.princegeorgecitizen.com/latest/more-than-200-fill-veterans-plaza-for-rally-in-support-of-sogi-resources-13119853",
-   "t": "Thu 10:28 p.m.",
-   "desc": "The rally was organized by Prince George Pride Society and Northern BC Queer Connection Society",
-   "img": "https://www.vmcdn.ca/f/files/princegeorgematters/pgc-sogirally2026-7.JPG;w=1200;h=800;mode=crop"
+   "h": "Man wanted on Canada-wide warrant after failing to return to Victoria facility",
+   "u": "https://cheknews.ca/man-wanted-on-canada-wide-warrant-after-failing-to-return-to-victoria-facility-1368492/",
+   "t": "Fri 1:01 a.m.",
+   "desc": "Victoria Police is asking for help locating a 29-year-old man who is considered at large and wanted on a Canada-wide warrant. VicPD says Nicholas Hornaday-Hildbrandt left a community residential facility in Victoria on Dec. 9 and failed to ",
+   "img": "https://cheknews.ca/wp-content/uploads/2026/12/vicpd-missing-guy-e1796968617312.jpg"
   },
   {
-   "o": "Canada's National Observer",
-   "region": "National",
+   "o": "The Coast",
+   "region": "Halifax",
    "arctic": false,
-   "h": "Northlander passenger train returns after 14 years",
-   "u": "https://www.nationalobserver.com/2026/12/10/news/northlander-passenger-train-ontario",
-   "t": "Thu 8:49 p.m.",
-   "desc": "The Ford government has reinstated passenger rail service connecting Northeastern Ontario to Toronto after a 14-year hiatus.",
-   "img": ""
+   "h": "Queer-owned businesses honoured during awards celebration in Halifax",
+   "u": "https://www.thecoast.ca/news-opinion/queer-owned-businesses-honoured-during-awards-celebration-in-halifax/",
+   "t": "Fri 1:00 a.m.",
+   "desc": "The Canadian Queer Chamber of Commerce hosted its annual Night of Distinction event at Pier 21 on Thursday, Dec 10.",
+   "img": "https://i0.wp.com/www.thecoast.ca/wp-content/uploads/2026/12/20261210_201108-scaled-e1796956495345.jpg?fit=2027%2C1353&ssl=1"
   }
  ],
  "clocks": [
@@ -3446,7 +3584,7 @@
    "title": "Can Eisenkot match Netanyahu’s closeness to Trump?",
    "outlet": "Al Jazeera",
    "t": "Thu 11:59 p.m.",
-   "hot": true
+   "hot": false
   },
   {
    "city": "New Delhi",
@@ -3476,7 +3614,7 @@
    "city": "Jerusalem",
    "tz": "Asia/Jerusalem",
    "world": true,
-   "w": "The vote",
+   "w": "Eisenkot",
    "label": "Israeli Prime Minister Benjamin Netanyahu ousted from…",
    "u": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683",
    "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
@@ -3494,7 +3632,7 @@
    "iso": "2026-12-11T05:29:16.665000+00:00",
    "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
    "summary": "Former Israeli army chief Gadi Eisenkot ousted Benjamin Netanyahu as prime minister on Thursday, winning parliamentary approval for a fragile minority government that ends the veteran leader's grip on power but faces daunting challenges at home and abroad.",
-   "outlet": "CBC News (Reuters), CTV News + CP24 + Times Colonist + Toronto Star (CP), BBC News, Al Jazeera, NBC News, ABC News, The Japan Times",
+   "outlet": "CBC News (Reuters), CTV News + CP24 + Toronto Star (CP), BBC News, Al Jazeera, NBC News, ABC News, The Japan Times",
    "n": 7,
    "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683",
    "img": "live/img/ca-6cd0b1995af3.jpg",
@@ -3636,7 +3774,7 @@
    "iso": "2026-12-11T02:36:00+00:00",
    "title": "Nurse killed by inmate at Tennessee prison, authorities say",
    "summary": "CoreCivic said the nurse died after being assaulted by an inmate at the South Central Correctional Facility in Clifton on Wednesday.",
-   "outlet": "CBS News, Toronto Star (AP)",
+   "outlet": "CBS News, Toronto Star",
    "n": 2,
    "url": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/",
    "img": "live/img/ca-6c4c4eed5346.jpg",
@@ -3736,12 +3874,11 @@
    "t": "Fri 12:04 a.m.",
    "iso": "2026-12-11T05:04:28+00:00",
    "title": "Democrats ran on affordability. How much can they do to actually bring costs down?",
-   "summary": "Democrats are returning to power in Congress after a campaign in which they pledged to address affordability. But they may run into the same problem as Joe Biden and Donald",
+   "summary": "",
    "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press)",
    "n": 1,
    "url": "https://www.thestar.com/news/world/united-states/democrats-ran-on-affordability-how-much-can-they-do-to-actually-bring-costs-down/article_57bfea4d-df42-57e7-966c-37049f8a5cb6.html",
-   "img": "live/img/ca-c0dec5fee7ce.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/3d/03d8c3a5-e880-5860-ae37-983254fc8b4d/6b1b85aca6846.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+   "img": ""
   },
   {
    "desk": "business",
@@ -4172,19 +4309,19 @@
    "ca": false,
    "h": [
     "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
-    "Good Morning America First Look",
     "Rubio's plans for early 2027 leave door open for presidential run: Sources",
     "Senate Majority Leader John Thune signals government shutdown is all but averted",
     "Arkansas man charged with murder after missing wife found dead",
-    "'Counterintelligence catastrophe': Republicans and Dems criticize Huang after hearing"
+    "'Counterintelligence catastrophe': Republicans and Dems criticize Huang after hearing",
+    "Fundraiser for family of chef killed in NYC subway attack largest GoFundMe this year"
    ],
    "u": [
     "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606",
-    "",
     "https://abcnews.com/Politics/rubios-plans-early-2027-leave-door-open-presidential/story?id=138831341",
     "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
     "https://abcnews.com/US/arkansas-woman-found-dead-week-after-missing/story?id=138830541",
-    "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+    "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435",
+    "https://abcnews.com/US/fundraiser-family-chef-killed-nyc-subway-attack-largest/story?id=138816384"
    ]
   },
   {
@@ -4217,7 +4354,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "37"
+    "watching": "36"
    },
    {
     "net": "LiveNOW from FOX",
@@ -4226,11 +4363,9 @@
     "url": "https://www.youtube.com/watch?v=8CvIes-mqlI",
     "img": "https://i.ytimg.com/vi/8CvIes-mqlI/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "230",
+    "watching": "208",
     "rolling": true
-   }
-  ],
-  "upcoming": [
+   },
    {
     "net": "Sky News",
     "r": "world",
@@ -4238,8 +4373,7 @@
     "url": "https://www.youtube.com/watch?v=xoBPU5w21Ng",
     "img": "https://i.ytimg.com/vi/xoBPU5w21Ng/hqdefault.jpg",
     "story": "Israeli Prime Minister Benjamin Netanyahu ousted from power ",
-    "when": "2026-12-11T06:00:00+00:00",
-    "breaking": false,
+    "watching": "71",
     "reports": [
      {
       "outlet": "CBC News",
@@ -4254,13 +4388,6 @@
       "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606",
       "t": "Thu 8:51 p.m.",
       "iso": "2026-12-11T01:51:54+00:00"
-     },
-     {
-      "outlet": "Times Colonist",
-      "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
-      "url": "https://www.timescolonist.com/world-news/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu-13116152",
-      "t": "Thu 8:42 p.m.",
-      "iso": "2026-12-11T01:42:50+00:00"
      },
      {
       "outlet": "CTV News",
@@ -4296,10 +4423,18 @@
       "url": "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/",
       "t": "Thu 3:41 p.m.",
       "iso": "2026-12-10T20:41:29+00:00"
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
+      "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+      "t": "Thu 12:00 p.m.",
+      "iso": "2026-12-10T17:00:59+00:00"
      }
     ]
    }
   ],
+  "upcoming": [],
   "always": [
    {
     "net": "CBC News",
@@ -4344,21 +4479,10 @@
   ]
  },
  "pm": [],
- "blogs_auto": [
-  {
-   "net": "Al Jazeera",
-   "story": "Iran war live: Tehran closes some schools to save energy as shortages ",
-   "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
-   "updated": "2026-12-11T05:50:11+00:00",
-   "ended": false,
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/14511418-1796940593.jpg?resize=1920%2C1440"
-  }
- ],
+ "blogs_auto": [],
  "related": {
   "auto-b0add29d": {
    "ties": [
-    "israeli",
     "gadi"
    ],
    "stories": [],
@@ -4376,8 +4500,17 @@
   "auto-b0add29d": {
    "story": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
    "us": false,
-   "specific": 2,
+   "specific": 5,
    "stories": [
+    {
+     "t": "Thu 7:56 p.m.",
+     "iso": "2026-12-11T00:56:04+00:00",
+     "outlet": "Prime Minister of Canada",
+     "title": "Prime Minister Carney launches Canada’s Intelligence Strategy to cement Canada’s strategic autonomy",
+     "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy-cement",
+     "ca": true,
+     "tie": ""
+    },
     {
      "t": "Thu 7:33 p.m.",
      "iso": "2026-12-11T00:33:39+00:00",
@@ -4388,11 +4521,29 @@
      "tie": ""
     },
     {
-     "t": "Tue 5:44 p.m.",
-     "iso": "2026-12-08T22:44:00+00:00",
+     "t": "Thu 1:53 p.m.",
+     "iso": "2026-12-10T18:53:05+00:00",
+     "outlet": "CBC News",
+     "title": "Extradition of disgraced Manitoba law dean now in hands of French prime minister, appeals court says",
+     "url": "https://www.cbc.ca/news/canada/manitoba/manitoba-university-law-jonathan-black-branch-extradition-9.7455672?cmp=rss",
+     "ca": true,
+     "tie": ""
+    },
+    {
+     "t": "Thu 7:36 a.m.",
+     "iso": "2026-12-10T12:36:56+00:00",
+     "outlet": "Halifax Examiner",
+     "title": "Prime Minister Mark Carney and Wind West",
+     "url": "https://www.halifaxexaminer.ca/economy/energy/prime-minister-mark-carney-and-wind-west/",
+     "ca": false,
+     "tie": ""
+    },
+    {
+     "t": "Wed 4:30 p.m.",
+     "iso": "2026-12-09T21:30:00+00:00",
      "outlet": "Toronto Star",
-     "title": "Montreal-area mayor explains why city is flying an Israeli flag outside town hall",
-     "url": "https://www.thestar.com/news/canada/montreal-area-mayor-explains-why-city-is-flying-an-israeli-flag-outside-town-hall/article_b1486743-154e-5689-8d61-fda0f0c120a5.html",
+     "title": "Mark Carney won't attend Toronto rally for Indian Prime Minister Narendra Modi",
+     "url": "https://www.thestar.com/politics/federal/mark-carney-won-t-attend-toronto-rally-for-indian-prime-minister-narendra-modi/article_7f6be4df-ae97-4643-a68e-2965732a1d90.html",
      "ca": true,
      "tie": ""
     }
@@ -4402,6 +4553,12 @@
      "outlet": "Mark Carney",
      "title": "Statement by Prime Minister Carney on the formation of a new government in Israel",
      "url": "https://www.pm.gc.ca/en/news/statements/2026/12/10/statement-prime-minister-carney-formation-new-government-israel",
+     "t": "Dec 10"
+    },
+    {
+     "outlet": "Mark Carney",
+     "title": "Prime Minister Carney launches Canada’s Intelligence Strategy to cement Canada’s strategic autonomy",
+     "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy",
      "t": "Dec 10"
     }
    ],
