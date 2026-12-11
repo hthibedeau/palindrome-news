@@ -2067,7 +2067,11 @@ ANGLE_LABELS = set("""republican republicans democrat democrats democratic gop p
 conservatives progressive ndp bloc green greens libertarian independent independents caucus leader leaders leadership
 candidate candidates campaign campaigns race primary primaries nominee nomination endorse endorses endorsed endorsement
 rift feud split resign resigns resigned resignation join joins joined vote votes voters poll polls senator senators
-congressman congresswoman representative governor mayor premier member members seat seats""".split())
+congressman congresswoman representative governor mayor premier member members seat seats
+prime minister ministers chancellor""".split())
+# Hannah, Fri Dec 11, 2026: Netanyahu's ouster pulled in Carney's intelligence strategy, a Manitoba dean's extradition
+# "in hands of French prime minister", Wind West and a Modi rally - all because they said "prime minister". A title is
+# a label, never the tie between a story and Canada.
 # a party in Canada (the Alberta Republican Party, the Republican Party of Alberta, the Ontario NDP ...) is never the
 # American party, whatever its name
 CAN_PARTY = re.compile(r"\b(?:(?:Alberta|Canadian|Canada|Ontario|Quebec|Québec|B\.?C\.?|British Columbia|Manitoba|Saskatchewan|Nova Scotia|"
@@ -2521,10 +2525,18 @@ def _select(auto, cands, ranked, tier):
         # ... unless the big story from abroad has a lot of Canadian content in it (Hannah, Thu Nov 12, 2026: "Unless
         # that big story abroad has a lot of Canadian content or Canadian angles to it"): then it keeps the lead and
         # the Canadian story sits beside it (strong_ca_angle())
+        big_ = top2[0]
         if partner and strong_ca_angle(top2[0]):
             top2 = top2[:1] + [partner]
         else:
             top2 = [partner] + top2[:1] if partner else top2[:1]
+        # a big story from abroad that affects Canada stays at the top too, after Canada's own (world_partner())
+        if big_.get("canada") == "canadian" and len(top2) < TOP_MAX:
+            wp = next((s for s in rest if s not in top2 and world_partner(s, big_)), None)
+            if wp:
+                rest.remove(wp)
+                auto["moved"] = [m for m in auto["moved"] if m.get("key") != wp.get("key")]
+                top2.append(wp)
     moved_keys = {m["key"] for m in auto["moved"]}
     rest = [s for s in rest if s.get("key") not in moved_keys] + [s for s in rest if s.get("key") in moved_keys]
     ranked = top2 + rest
@@ -3239,6 +3251,40 @@ def shares_big_day(s, big):
         return True
     ca = s.get("fronts_ca") or 0
     return ca >= LEADS_CA_MIN and (bool(s.get("leads_ca")) or ca >= (big.get("fronts_ca") or 0))
+
+
+# BIG STORIES THAT AFFECT CANADA ARE BREAKING TOO (Hannah, Fri Dec 11, 2026: "These big stories that affect Canada
+# should also have any Canadian angle on it as well. Continue with the breaking on it. And write this all in the code so
+# that it doesn't miss it next time.") The Stellantis Brampton deal led Canada's front pages, so it stood alone at the
+# top, and Netanyahu's ouster in Israel - nine independent newsrooms, the Globe, CBS and the BBC leading with it, Carney
+# already responding - was pushed off the top. A big story from abroad with a Canadian tie now sits beside Canada's own
+# big story as Breaking, with its Canadian angle: see world_partner().
+WORLD_PARTNER_INDEPENDENT = 7   # at least this many independent newsrooms (BIG_WORLD_INDEPENDENT) ...
+WORLD_PARTNER_FRONTS = 2        # ... leading at least this many front pages, here or abroad ...
+WORLD_PARTNER_FRESH_HOURS = 6   # ... with a report this recent
+
+
+def world_partner(s, big):
+    """Does this big story from abroad share the top, as Breaking, beside a Canadian big story? It must be from abroad,
+    tied to Canada (a Canadian angle: Ottawa's response, Canadians caught up in it), one national story, not sport, with
+    WORLD_PARTNER_INDEPENDENT newsrooms, WORLD_PARTNER_FRONTS front pages and a report in the last
+    WORLD_PARTNER_FRESH_HOURS. Scheduled event days (an election night) still stand alone."""
+    from datetime import datetime, timezone
+    if s is big or big.get("event_day") or s.get("event_day") or s.get("incoherent"):
+        return False
+    if s.get("canada") == "canadian" or s.get("canada") == "none" or s.get("judgment") == "local":
+        return False
+    if SPORT.search((s.get("title") or "") + " " + (s.get("url") or "")):
+        return False
+    if (s.get("independent") or 0) < WORLD_PARTNER_INDEPENDENT or (s.get("fronts") or 0) < WORLD_PARTNER_FRONTS:
+        return False
+    if s.get("theme") and s.get("theme") == big.get("theme"):
+        return False
+    try:
+        age = (datetime.now(timezone.utc) - datetime.fromisoformat(s.get("newest") or "")).total_seconds() / 3600
+    except Exception:
+        return False
+    return age <= WORLD_PARTNER_FRESH_HOURS
 
 
 def third_worthy(s, top2, tier):
@@ -4587,9 +4633,14 @@ ELECTION_KIND = re.compile(r"\b(by-?elections?|(?:federal|provincial|general|sna
                            r"(?:voters?|Canadians|Ontarians|Quebecers|Albertans)\s+(?:head|go|went|are going|vote|voting|cast)|polls? (?:open|opened|close|closed|closing))\b", re.I)
 ELECTION_TODAY = re.compile(r"\b(today|tonight|head(?:s|ing)? to (?:the )?polls|go(?:es|ing)? to the polls|send(?:s)? voters|polls? (?:open|opened|close|closed|closing)|"
                             r"voters? (?:head|go|went|cast|are voting)|vote (?:in|today)|cast(?:ing)? ballots|live(?: updates| results| coverage| blog)?|"
-                            r"results?|Election (?:Day|Night)|elected|wins?|won|holds?|held|keeps?|kept|flips?|flipped|takes?|took|steals?|captures?|"
+                            r"results?|Election (?:Day|Night)|elected|wins?|won(?!['’]t)|holds?|held|keeps?|kept|flips?|flipped|takes?|took|steals?|captures?|"
                             r"concedes?|projects?|projected|victory|defeat|too close to call)\b", re.I)
-ELECTION_NOT = re.compile(r"\b(mayor\w*|municipal|council(?:lor)?s?|school (?:board|trustee)|ward|strike vote|ratification|leadership (?:race|vote|review)|"
+# Hannah, Fri Dec 11, 2026: "Conservative MP Michael Kram won't seek re-election" became a federal ELECTION DAY and
+# took over the whole top of the page (Stellantis and Netanyahu's ouster pushed off): "won't" read as "won", and
+# "re-election" as a vote today. An MP not running, a re-election bid or "the next election" is never a vote today.
+ELECTION_NOT = re.compile(r"\b(re-?elections?|seek(?:s|ing)? (?:a |another )?(?:re-?election|term)|(?:not|won['’]t|will not|isn['’]t|doesn['’]t) (?:run|seek|be running|stand|re-?offer)|"
+                          r"next (?:federal |provincial |general )?election|retir(?:e|es|ed|ing|ement)|stepping down|step down|"
+                          r"mayor\w*|municipal|council(?:lor)?s?|school (?:board|trustee)|ward|strike vote|ratification|leadership (?:race|vote|review)|"
                           r"nomination|union|student|referendum on|primary|primaries|U\.?S\.?|American|Congress|Senate|midterms?|"
                           r"call(?:s|ed)? (?:a |six |five |four |three |two |\d+ )?(?:federal |provincial |snap )?(?:by-?)?elections?|will be held|set for|scheduled for)\b", re.I)
 ELECTION_FEDERAL = re.compile(r"\b(federal|Elections Canada|House of Commons|Commons|MPs?|Carney|Poilievre|Ottawa|Parliament)\b", re.I)
