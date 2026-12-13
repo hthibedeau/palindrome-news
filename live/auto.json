@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-13T15:36:21.199050+00:00",
- "checkedLabel": "Sun 10:36 a.m.",
+ "checked": "2026-12-13T15:42:19.589646+00:00",
+ "checkedLabel": "Sun 10:42 a.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,24 @@
   }
  ],
  "wire": [
+  [
+   "Sun 10:40 a.m.",
+   "Latest",
+   "Raskin: Democrats will 'reassert congressional power immediately' in new year",
+   "ABC News",
+   "https://abcnews.com/Politics/raskin-democrats-reassert-congressional-power-immediately-taking-majority/story?id=138883959",
+   "2026-12-13T15:40:49+00:00",
+   1
+  ],
+  [
+   "Sun 10:35 a.m.",
+   "World",
+   "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+   "Al Jazeera",
+   "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "2026-12-13T15:35:31+00:00",
+   1
+  ],
   [
    "Sun 10:35 a.m.",
    "Latest",
@@ -176,15 +194,6 @@
   ],
   [
    "Sun 9:58 a.m.",
-   "Latest",
-   "Raskin: Democrats will 'reassert congressional power immediately' in new year",
-   "ABC News",
-   "https://abcnews.com/Politics/raskin-democrats-reassert-congressional-power-immediately-taking-majority/story?id=138883959",
-   "2026-12-13T14:58:30+00:00",
-   1
-  ],
-  [
-   "Sun 9:58 a.m.",
    "U.S.",
    "DUI driver thanks Ohio state trooper who arrested her",
    "CBS News",
@@ -245,15 +254,6 @@
    "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
    "2026-12-13T14:50:45+00:00",
    1
-  ],
-  [
-   "Sun 9:48 a.m.",
-   "World",
-   "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
-   "Toronto Star",
-   "https://www.thestar.com/news/world/united-states/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds/article_3391c4c6-8dc4-59d4-9ccc-275f47c9a5e0.html",
-   "2026-12-13T14:48:54+00:00",
-   2
   ]
  ],
  "blogs": [
@@ -297,10 +297,18 @@
    "theme": "Canada and the U.S."
   },
   {
-   "score": 16,
+   "score": 17,
+   "title": "Carney heads to Trump's G20 meeting, where U.S. trade talks are No. 1 priority",
+   "url": "https://www.cbc.ca/news/politics/g20-carney-u-s-trade-talks-9.7459045",
+   "outlets": 17,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 17,
    "title": "Death toll rises to 13 after Serbian explosives factory blast, as rescuers find more bodies",
    "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608",
-   "outlets": 13,
+   "outlets": 14,
    "why": [
     "CBC News front #3"
    ],
@@ -308,8 +316,8 @@
   },
   {
    "score": 16,
-   "title": "Trump pushes Zelenskyy to ‘make a deal’ as Russia hammers Ukraine",
-   "url": "https://globalnews.ca/news/12190754/ukraine-zelenskyy-warning-putin-trump-urges-deal/",
+   "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+   "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
    "outlets": 14,
    "why": [],
    "theme": ""
@@ -341,14 +349,6 @@
    "theme": ""
   },
   {
-   "score": 12,
-   "title": "Eisenkot says probe into Oct. 7 security failures to launch, and other Mideast news",
-   "url": "https://winnipeg.citynews.ca/2026/12/13/eisenkot-says-probe-into-oct-7-security-failures-to-launch-and-other-mideast-news/",
-   "outlets": 12,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 10,
    "title": "Community honors volunteer security guard killed in attack at Islamic center",
    "url": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098",
@@ -366,9 +366,9 @@
   },
   {
    "score": 9,
-   "title": "Kraft Heinz Canada bets on new flavours to win back shoppers",
-   "url": "https://www.timescolonist.com/the-mix/kraft-heinz-canada-bets-on-new-flavours-to-win-back-shoppers-13125729",
-   "outlets": 9,
+   "title": "Rescuers capture an elusive tiger after frustrating 8-day search in southern India",
+   "url": "https://www.euronews.com/2026/12/13/rescuers-capture-an-elusive-tiger-after-frustrating-8-day-search-in-southern-india",
+   "outlets": 7,
    "why": [],
    "theme": ""
   }
@@ -427,7 +427,7 @@
    "iso": "2026-12-13T14:48:24.877000+00:00",
    "region": "Saskatchewan",
    "title": "Power outages, cancelled flights after blizzard hits Saskatoon",
-   "summary": "The power is still out in areas east of the city according to SaskPower. City crews are working to clear streets and several flights were cancelled due to the winter storm.",
+   "summary": "According to Saskatoon Light & Power, outages continued throughout Friday night after power was restored as wind affected the power lines. Drivers in the area said the road conditions were some of the worst they'd seen because of the wind and ice.",
    "outlet": "CBC News",
    "n": 1,
    "url": "https://www.cbc.ca/news/canada/saskatchewan/power-outages-cancelled-flights-after-blizzard-hits-saskatoon-9.7459057",
@@ -695,6 +695,7 @@
     "key": "auto-b3da7ac3",
     "words": [
      "historic",
+     "conclude",
      "india",
      "talks",
      "trade",
@@ -738,6 +739,14 @@
       "alt": "Prime Minister Mark Carney speaks at a news conference at the Canadian Security Intelligence Service in Ottawa on Thursday.",
       "outlet": "CBC News",
       "url": "https://www.cbc.ca/news/politics/g20-carney-u-s-trade-talks-9.7459045?cmp=rss"
+     },
+     {
+      "src": "live/img/auto-b3da7ac3-054b424c16.jpg",
+      "orig": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/33/a33c68d0-3a3a-54a9-8ac1-569cd428d3e7/6b1d2a5ddbd39.image.jpg?crop=1400%2C735%2C0%2C99&resize=1200%2C630&order=crop%2Cresize",
+      "caption": "From: Canada, India conclude trade talks, ink defence deal as Narendra Modi visits Ottawa. — via Toronto Star",
+      "alt": "Canada, India conclude trade talks, ink defence deal as Narendra Modi visits Ottawa",
+      "outlet": "Toronto Star",
+      "url": "https://www.thestar.com/politics/federal/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/article_57ba00c7-6927-57c1-815f-fdfcb0577861.html"
      },
      {
       "src": "live/img/auto-b3da7ac3-d4c1409de9.jpg",
@@ -784,12 +793,12 @@
       "desc": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi head next to President Donald Trump's Group of 20 summit in Florida with a trade deal between their countries as both seek to diversify away from the U.S."
      },
      {
-      "t": "Sat 1:45 p.m.",
-      "iso": "2026-12-12T18:45:00+00:00",
+      "t": "Sat 4:50 p.m.",
+      "iso": "2026-12-12T21:50:01+00:00",
       "outlet": "Toronto Star",
-      "title": "Mark Carney announces ‘historic’ trade deal with India during Narendra Modi’s visit to Ottawa",
-      "url": "https://www.thestar.com/news/canada/modi-s-canada-visit-draws-cheering-crowds-and-protesters-with-a-landmark-trade-deal-in-the-balance/article_4b1427a2-16ab-46c9-92d8-cc3a20491d54.html",
-      "desc": "Following his meeting with Indian Prime Minister Narendra Modi on Saturday, Carney said the deal would open India’s market with tariffs on more than 95 per cent of trade to be “reduced or eliminated.”"
+      "title": "Canada, India conclude trade talks, ink defence deal as Narendra Modi visits Ottawa",
+      "url": "https://www.thestar.com/politics/federal/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/article_57ba00c7-6927-57c1-815f-fdfcb0577861.html",
+      "desc": "OTTAWA - Canada and India completed negotiations Saturday for a free-trade agreement that has been in the works for 16 years, during Indian Prime Minister Narendra Modi's official visit to"
      },
      {
       "t": "Sat 7:06 p.m.",
@@ -813,7 +822,7 @@
        {
         "outlet": "Global News",
         "src": "Corus",
-        "byline": "\"Mackenzie Gray and Reggie Cecchini\" Name Good Citizen Oda Hamilton Good Citizen Canadian in Florida Anonymous Jules Sto"
+        "byline": "\"Mackenzie Gray and Reggie Cecchini\" Name Keith Millican Good Citizen Oda Hamilton Good Citizen Canadian in Florida Anon"
        }
       ],
       "copies": [],
@@ -871,18 +880,18 @@
       "copies": []
      },
      {
-      "t": "Sat 1:45 p.m.",
+      "t": "Sat 4:50 p.m.",
       "primary": false,
       "outlet": "Toronto Star",
-      "title": "Mark Carney announces ‘historic’ trade deal with India during Narendra Modi’s visit to Ottawa",
-      "url": "https://www.thestar.com/news/canada/modi-s-canada-visit-draws-cheering-crowds-and-protesters-with-a-landmark-trade-deal-in-the-balance/article_4b1427a2-16ab-46c9-92d8-cc3a20491d54.html",
-      "desc": "Following his meeting with Indian Prime Minister Narendra Modi on Saturday, Carney said the deal would open India’s market with tariffs on more than 95 per cent of trade to be “reduced or eliminated.”",
-      "wire": "",
+      "title": "Canada, India conclude trade talks, ink defence deal as Narendra Modi visits Ottawa",
+      "url": "https://www.thestar.com/politics/federal/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/article_57ba00c7-6927-57c1-815f-fdfcb0577861.html",
+      "desc": "OTTAWA - Canada and India completed negotiations Saturday for a free-trade agreement that has been in the works for 16 years, during Indian Prime Minister Narendra Modi's official visit to",
+      "wire": "The Canadian Press",
       "by": [
        {
         "outlet": "Toronto Star",
-        "src": "Torstar",
-        "byline": "own staff: Bureau Chief"
+        "src": "The Canadian Press",
+        "byline": "\"Dylan Robertson The Canadian Press\" \"Dylan Robertson <"
        }
       ],
       "copies": []
@@ -940,17 +949,17 @@
     "videos": [
      {
       "net": "Global News",
-      "url": "https://www.youtube.com/watch?v=snUejc9RRss",
-      "title": "G20 Summit: Is progress likely on Canada-US trade as Carney travels to Miami",
-      "img": "https://i.ytimg.com/vi/snUejc9RRss/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NOq0lSmttds",
+      "title": "Global National: Dec. 12, 2026 | Canada, India conclude free trade negotiations",
+      "img": "https://i.ytimg.com/vi/NOq0lSmttds/hqdefault.jpg",
       "rec": false,
       "up": ""
      },
      {
       "net": "Global News",
-      "url": "https://www.youtube.com/watch?v=NOq0lSmttds",
-      "title": "Global National: Dec. 12, 2026 | Canada, India conclude free trade negotiations",
-      "img": "https://i.ytimg.com/vi/NOq0lSmttds/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=FghlEtutMm8",
+      "title": "Canada and India target $70B in bilateral trade as Modi arrives in Ottawa",
+      "img": "https://i.ytimg.com/vi/FghlEtutMm8/hqdefault.jpg",
       "rec": false,
       "up": ""
      },
@@ -963,10 +972,10 @@
       "up": ""
      },
      {
-      "net": "CityNews",
-      "url": "https://www.youtube.com/watch?v=6sRbGlLcNkk",
-      "title": "Canada and India reach new free trade deal",
-      "img": "https://i.ytimg.com/vi/6sRbGlLcNkk/hqdefault.jpg",
+      "net": "Global News",
+      "url": "https://www.youtube.com/watch?v=JRFfoE2QCKI",
+      "title": "This Week in Washington: Carney says no progress on trade deal ahead of G20 summit",
+      "img": "https://i.ytimg.com/vi/JRFfoE2QCKI/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
@@ -1268,9 +1277,9 @@
    {
     "key": "auto-3206771e",
     "words": [
+     "asian",
      "jacky",
-     "liang",
-     "asian"
+     "liang"
     ],
     "score": 8,
     "outlets": 6,
@@ -1517,6 +1526,14 @@
     "weight": 20.0,
     "videos": [
      {
+      "net": "Global News",
+      "url": "https://www.youtube.com/watch?v=L1IhoHY3I-k",
+      "title": "Thousands gather across Canadian cities to remember Jacky Liang",
+      "img": "https://i.ytimg.com/vi/L1IhoHY3I-k/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
       "net": "NBC News",
       "url": "https://www.youtube.com/watch?v=0U1UYep38t4",
       "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
@@ -1632,9 +1649,9 @@
     "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608",
     "rank": 5,
     "live": "",
-    "weight": 32.0,
-    "score": 16,
-    "independent": 3,
+    "weight": 35.5,
+    "score": 17,
+    "independent": 5,
     "most_read": 0,
     "canada": "none",
     "theme": "",
@@ -1645,7 +1662,7 @@
      "ABC News"
     ],
     "rule": "No Canadian tie",
-    "carriers": 4,
+    "carriers": 5,
     "judgment": "national",
     "why_judged": "National: affects many people; carried across the country (national desks)."
    },
@@ -1670,11 +1687,11 @@
    },
    {
     "title": "The deadly blast in Serbia follows fires and other incidents at European defense sites",
-    "url": "https://www.thestar.com/news/world/europe/the-deadly-blast-in-serbia-follows-fires-and-other-incidents-at-european-defense-sites/article_11015cd7-6bd9-559c-aa50-e69a6c77e97e.html",
+    "url": "https://www.winnipegfreepress.com/world/2026/12/13/the-deadly-blast-in-serbia-follows-fires-and-other-incidents-at-european-defense-sites",
     "rank": 7,
     "live": "",
-    "weight": 18.0,
-    "score": 7,
+    "weight": 19.0,
+    "score": 8,
     "independent": 3,
     "most_read": 0,
     "canada": "none",
@@ -1692,9 +1709,9 @@
     "url": "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/",
     "rank": 8,
     "live": "",
-    "weight": 31.5,
-    "score": 16,
-    "independent": 3,
+    "weight": 34.0,
+    "score": 17,
+    "independent": 4,
     "most_read": 0,
     "canada": "none",
     "theme": "",
@@ -1702,14 +1719,14 @@
     "fronts": 0,
     "fronts_who": [],
     "rule": "No Canadian tie",
-    "carriers": 3,
+    "carriers": 4,
     "judgment": "national",
     "why_judged": "National: affects many people; carried by a few newsrooms."
    },
    {
     "title": "Carney heading to Miami today for Trump’s G20 summit to push for AI safety",
     "score": 29,
-    "why": "not built: only 1 independent report(s) (15 sites)"
+    "why": "not built: only 1 independent report(s) (16 sites)"
    },
    {
     "title": "Canada’s Carney stood up to Trump. Now, he’s bringing the global clout that followed to the G20",
@@ -1717,19 +1734,24 @@
     "why": "not built: only 1 independent report(s) (10 sites)"
    },
    {
-    "title": "Pope announces 7 new cardinals, including the archbishop of New York",
-    "score": 13,
+    "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+    "score": 16,
     "why": "not built: only 1 independent report(s) (9 sites)"
    },
    {
-    "title": "Eisenkot says probe into Oct. 7 security failures to launch, and other Mideast news",
-    "score": 12,
+    "title": "Pope announces 7 new cardinals, including the archbishop of New York",
+    "score": 13,
     "why": "not built: only 1 independent report(s) (9 sites)"
    },
    {
     "title": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans",
     "score": 10,
     "why": "not built: only 2 independent report(s) (5 sites)"
+   },
+   {
+    "title": "Rescuers capture an elusive tiger after frustrating 8-day search in southern India",
+    "score": 9,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Kraft Heinz Canada bets on new flavours to win back shoppers",
@@ -1743,11 +1765,6 @@
    },
    {
     "title": "Does a Liberal setback in Montreal mean that we’ve passed peak Carney?",
-    "score": 8,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "\"Man-eater\" tiger captured in India after 8-day search",
     "score": 8,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
@@ -1788,7 +1805,7 @@
      "alt": "Prime Minister Mark Carney and Indian Prime Minister Narendra Modi arrive to make joint statements on Parliament Hill, during a visit to Ottawa, on Saturday, De",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/politics/article/pm-carney-announces-conclusion-of-canada-india-trade-negotiations/",
-     "since": "2026-12-13T15:39:12.400980+00:00"
+     "since": "2026-12-13T15:45:34.362372+00:00"
     },
     "photo_seen": [
      "https://www.ctvnews.ca/resizer/v2/SBEXRWBUE5HJREJFNUBHFFKRSQ.JPG?smart=true&auth=ef2e1f36612b68a44e674b2639fb75ba1cc2c18182acc3d6b49cc079bbe3236c&width=1200&height=630"
@@ -1913,7 +1930,7 @@
        {
         "outlet": "CTV News",
         "src": "The Canadian Press",
-        "byline": "reuil\" \"Daniel J. Rowe\" \"Stephen Hunt\" \"The Canadian Press\" \"Paul Hollingswort"
+        "byline": "\" \"\" \"Alex Arsenych\" \"Jermaine Wilson\" \"The Canadian Press\" \"Ian Holliday\" \"Sh"
        },
        {
         "outlet": "CP24",
@@ -1998,16 +2015,8 @@
      {
       "net": "Global News",
       "url": "https://www.youtube.com/watch?v=FghlEtutMm8",
-      "title": "What's at stake as Indian PM Modi meets with Carney in Ottawa?",
+      "title": "Canada and India target $70B in bilateral trade as Modi arrives in Ottawa",
       "img": "https://i.ytimg.com/vi/FghlEtutMm8/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "CityNews",
-      "url": "https://www.youtube.com/watch?v=niBCJOohMT8",
-      "title": "Indian PM Modi heads to Ottawa to talk trade Saturday",
-      "img": "https://i.ytimg.com/vi/niBCJOohMT8/hqdefault.jpg",
       "rec": false,
       "up": ""
      },
@@ -2021,9 +2030,17 @@
      },
      {
       "net": "CTV News",
-      "url": "https://www.youtube.com/watch?v=EkZNsfgotZU",
-      "title": "Carney, Modi target $70B trade goal | CTV News Ottawa at Six for December 12, 2026",
-      "img": "https://i.ytimg.com/vi/EkZNsfgotZU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jF9v9olnyyI",
+      "title": "Canada-India partnership marks ‘significant’ conclusion of negotiations: expert",
+      "img": "https://i.ytimg.com/vi/jF9v9olnyyI/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CityNews",
+      "url": "https://www.youtube.com/watch?v=niBCJOohMT8",
+      "title": "Indian PM Modi heads to Ottawa to talk trade Saturday",
+      "img": "https://i.ytimg.com/vi/niBCJOohMT8/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
@@ -2032,12 +2049,12 @@
   ],
   "passed_over": [
    {
-    "title": "Death toll rises to 13 after Serbian explosives factory blast, as rescuers find more bodies",
-    "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608"
-   },
-   {
     "title": "Russia's 'most powerful' missile Sarmat enters active service, Putin claims",
     "url": "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/"
+   },
+   {
+    "title": "Death toll rises to 13 after Serbian explosives factory blast, as rescuers find more bodies",
+    "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608"
    },
    {
     "title": "How X amplified Milwaukee mosque shooter’s video, manifesto",
@@ -2045,7 +2062,7 @@
    },
    {
     "title": "The deadly blast in Serbia follows fires and other incidents at European defense sites",
-    "url": "https://www.thestar.com/news/world/europe/the-deadly-blast-in-serbia-follows-fires-and-other-incidents-at-european-defense-sites/article_11015cd7-6bd9-559c-aa50-e69a6c77e97e.html"
+    "url": "https://www.winnipegfreepress.com/world/2026/12/13/the-deadly-blast-in-serbia-follows-fires-and-other-incidents-at-european-defense-sites"
    }
   ]
  },
@@ -2138,7 +2155,7 @@
    "id": "snUejc9RRss",
    "r": "ca",
    "o": "Global News",
-   "t": "G20 Summit: Is progress likely on Canada-US trade as Carney travels to Miami",
+   "t": "Carney travels to US for G20 Summit in Miami",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=snUejc9RRss",
@@ -2222,7 +2239,7 @@
    "id": "OyeZME7d0RI",
    "r": "ca",
    "o": "Global News",
-   "t": "Why a super El Niño is raising concerns about another pine beetle outbreak",
+   "t": "How a super El Niño could put Canada’s forests at risk",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=OyeZME7d0RI",
@@ -2373,20 +2390,6 @@
    "geo": "unknown"
   },
   {
-   "id": "827jYp3SkhM",
-   "r": "us",
-   "o": "Bloomberg",
-   "t": "Disney’s Gaming Ambitions Raise Child Safety Concerns",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=827jYp3SkhM",
-   "img": "https://i.ytimg.com/vi/827jYp3SkhM/hqdefault.jpg",
-   "up": "2026-12-13",
-   "added": "2026-12-13T14:42:11.688654+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "r6TGfIDFHUc",
    "r": "us",
    "o": "NBC News",
@@ -2409,20 +2412,6 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=P4K_rNAseis",
    "img": "https://i.ytimg.com/vi/P4K_rNAseis/hqdefault.jpg",
-   "up": "2026-12-13",
-   "added": "2026-12-13T15:06:20.368354+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "gENyZWich6o",
-   "r": "us",
-   "o": "Bloomberg",
-   "t": "Why Holiday Spending Keeps Going Up",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=gENyZWich6o",
-   "img": "https://i.ytimg.com/vi/gENyZWich6o/hqdefault.jpg",
    "up": "2026-12-13",
    "added": "2026-12-13T15:06:20.368354+00:00",
    "pic": "globe",
@@ -2527,6 +2516,34 @@
    "geo": "unknown"
   },
   {
+   "id": "GAB21MQ9wPw",
+   "r": "us",
+   "o": "Bloomberg",
+   "t": "Rep Quigley Seeks Nvidia National Security Assessment",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=GAB21MQ9wPw",
+   "img": "https://i.ytimg.com/vi/GAB21MQ9wPw/hqdefault.jpg",
+   "up": "2026-12-13",
+   "added": "2026-12-13T15:42:19.589646+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "vfeoLPrw2k8",
+   "r": "us",
+   "o": "Bloomberg",
+   "t": "Vance’s Globalism Remarks Set Tone for G20 Summit",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=vfeoLPrw2k8",
+   "img": "https://i.ytimg.com/vi/vfeoLPrw2k8/hqdefault.jpg",
+   "up": "2026-12-13",
+   "added": "2026-12-13T15:42:19.589646+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "_fgVPaKy59E",
    "r": "world",
    "o": "Sky News",
@@ -2586,7 +2603,7 @@
    "id": "AlFMAt4iATI",
    "r": "world",
    "o": "DW News",
-   "t": "What German carmakers are learning from China | The Dip Podcast",
+   "t": "Chinese carmakers are coming to Europe | The Dip Podcast",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=AlFMAt4iATI",
@@ -2614,7 +2631,7 @@
    "id": "rwYxWYcXxDg",
    "r": "world",
    "o": "Al Jazeera",
-   "t": "Malcolm X: Justice by any means | Featured Documentary",
+   "t": "Malcolm X: The man behind the \"X\" | Featured Documentary",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=rwYxWYcXxDg",
@@ -2702,11 +2719,11 @@
   },
   {
    "o": "Fox News",
-   "h": "‘Tough and adversarial’: Rubio’s deputy brings courtroom grit to global free speech fight",
-   "u": "https://www.foxnews.com/politics/tough-adversarial-rubios-deputy-brings-courtroom-grit-global-free-speech-fight",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/free_speech.jpg",
-   "w": "Sun 10:00 a.m.",
-   "iso": "2026-12-13T15:00:22+00:00"
+   "h": "Honeymoon couple's nightmare sparks urgent warning for Americans planning bucket-list trips",
+   "u": "https://www.foxnews.com/travel/honeymoon-couples-nightmare-sparks-urgent-warning-americans-planning-bucket-list-trips",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Honeymoon-couple-stranded-urgent-warning.jpg",
+   "w": "Sun 10:40 a.m.",
+   "iso": "2026-12-13T15:40:24+00:00"
   },
   {
    "o": "NPR",
@@ -2919,6 +2936,13 @@
  ],
  "eds": [
   [
+   "Toronto Star",
+   "Opinion",
+   "In this Graeme MacKay cartoon, Hegseth berates an ally while America's enemies laugh",
+   "https://www.thestar.com/opinion/editorial-cartoons/in-this-graeme-mackay-cartoon-hegseth-berates-an-ally-while-america-s-enemies-laugh/article_c0ccc4b2-3f3f-4de4-8fec-fc416586d8b5.html",
+   "2026-12-13T11:00:00+00:00"
+  ],
+  [
    "Toronto Sun",
    "Editorial",
    "Bill C-39 flawed, but necessary",
@@ -3013,18 +3037,18 @@
     "url": "https://www.cbc.ca/player/play/video/9.7459398"
    },
    {
+    "t": "Sat 4:50 p.m.",
+    "iso": "2026-12-12T21:50:01+00:00",
+    "outlet": "Toronto Star",
+    "title": "Canada, India conclude trade talks, ink defence deal as Narendra Modi visits Ottawa",
+    "url": "https://www.thestar.com/politics/federal/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/article_57ba00c7-6927-57c1-815f-fdfcb0577861.html"
+   },
+   {
     "t": "Sat 3:08 p.m.",
     "iso": "2026-12-12T20:08:32+00:00",
     "outlet": "CTV News",
     "title": "Hoekstra pushes back on petition to remove him: ‘I deliver the Donald Trump message’",
     "url": "https://www.ctvnews.ca/politics/article/hoekstra-pushes-back-on-petition-to-remove-him-i-deliver-the-donald-trump-message/"
-   },
-   {
-    "t": "Sat 2:35 p.m.",
-    "iso": "2026-12-12T19:35:05+00:00",
-    "outlet": "CTV News",
-    "title": "Here’s what Canadian Border Services seized in Saskatchewan in 2026",
-    "url": "https://www.ctvnews.ca/regina/article/heres-what-canadian-border-services-seized-in-saskatchewan-in-2026/"
    }
   ],
   "usmedia": [
@@ -3059,7 +3083,7 @@
    "Montreal’s Asian community joins the global day of remembrance for Jacky Liang, The Canadian Press reports.",
    "Trump says Putin will join G20 via Zoom, The Hill reports.",
    "Police say it was a “targeted attack” on the Muslim community, carried out by a 19-year-old man armed with multiple weapons and wearing ballistic armor with a swastika on it, The Associated Press reports.",
-   "The deadly blast in Serbia follows fires and other incidents at European defense sites, The Associated Press reports.",
+   "The deadly blast in Serbia follows fires and other incidents at European defense sites, Toronto Star reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -3440,18 +3464,42 @@
    "tz": "America/Vancouver",
    "world": false,
    "w": "Kristen Campbell",
-   "label": "14 restaurants opening in and around Vancouver that we…",
-   "u": "https://dailyhive.com/vancouver/vancouver-restaurant-openings-december-2026",
-   "title": "14 restaurants opening in and around Vancouver that we can't wait to try",
-   "outlet": "Daily Hive",
-   "t": "Sun 10:00 a.m.",
-   "hot": false
+   "label": "Goaltender Kristen Campbell off to hot start for Vancouver…",
+   "u": "https://www.ctvnews.ca/vancouver/article/goaltender-kristen-campbell-off-to-hot-start-for-vancouver-goldeneyes/",
+   "title": "Goaltender Kristen Campbell off to hot start for Vancouver Goldeneyes",
+   "outlet": "CTV News",
+   "t": "Sun 10:38 a.m.",
+   "hot": true
   },
   {
    "city": "Washington",
    "tz": "America/New_York",
    "world": false,
-   "w": "Russia",
+   "w": "Labour",
+   "label": "Pelosi reveals she kept Trump’s torn State of the Union…",
+   "u": "https://thehill.com/homenews/house/6277285-nancy-pelosi-keeps-shredded-speech/",
+   "title": "Pelosi reveals she kept Trump’s torn State of the Union speech",
+   "outlet": "The Hill",
+   "t": "Sun 10:13 a.m.",
+   "hot": true
+  },
+  {
+   "city": "New Delhi",
+   "tz": "Asia/Kolkata",
+   "world": true,
+   "w": "Man-eater",
+   "label": "Rescuers capture an elusive tiger after frustrating 8-day…",
+   "u": "https://www.euronews.com/2026/12/13/rescuers-capture-an-elusive-tiger-after-frustrating-8-day-search-in-southern-india",
+   "title": "Rescuers capture an elusive tiger after frustrating 8-day search in southern India",
+   "outlet": "Euronews",
+   "t": "Sun 9:40 a.m.",
+   "hot": false
+  },
+  {
+   "city": "Kyiv",
+   "tz": "Europe/Kyiv",
+   "world": true,
+   "w": "Drone strikes",
    "label": "Trump pushes Zelenskyy to ‘make a deal’ as Russia hammers…",
    "u": "https://globalnews.ca/news/12190754/ukraine-zelenskyy-warning-putin-trump-urges-deal/",
    "title": "Trump pushes Zelenskyy to ‘make a deal’ as Russia hammers Ukraine",
@@ -3460,39 +3508,15 @@
    "hot": false
   },
   {
-   "city": "Beijing",
-   "tz": "Asia/Shanghai",
-   "world": true,
-   "w": "Jobs",
-   "label": "Raimondo: Lutnick ‘enabled China to gain ground on us’ in…",
-   "u": "https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963",
-   "title": "Raimondo: Lutnick ‘enabled China to gain ground on us’ in AI race",
-   "outlet": "ABC News",
-   "t": "Sun 10:05 a.m.",
-   "hot": true
-  },
-  {
-   "city": "New Delhi",
-   "tz": "Asia/Kolkata",
-   "world": true,
-   "w": "Trade",
-   "label": "PM Carney announces conclusion of Canada-India trade…",
-   "u": "https://www.ctvnews.ca/politics/article/pm-carney-announces-conclusion-of-canada-india-trade-negotiations/",
-   "title": "PM Carney announces conclusion of Canada-India trade negotiations",
-   "outlet": "CTV News",
-   "t": "Sat 9:59 p.m.",
-   "hot": false
-  },
-  {
    "city": "Jerusalem",
    "tz": "Asia/Jerusalem",
    "world": true,
-   "w": "Protests",
-   "label": "Eisenkot announces Israeli inquiry into Oct. 7 security…",
-   "u": "https://toronto.citynews.ca/2026/12/13/eisenkot-says-probe-into-oct-7-security-failures-to-launch-and-other-mideast-news/",
-   "title": "Eisenkot announces Israeli inquiry into Oct. 7 security failures, and other Mideast news",
-   "outlet": "CityNews",
-   "t": "Sun 7:41 a.m.",
+   "w": "Attacks",
+   "label": "Israel’s Eisenkot to establish inquiry into October 7…",
+   "u": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+   "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+   "outlet": "Al Jazeera",
+   "t": "Sun 9:13 a.m.",
    "hot": false
   }
  ],
@@ -3510,6 +3534,18 @@
    "url": "https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963",
    "img": "live/img/ca-fbd2e71bdc6e.jpg",
    "img_src": "https://i.abcnewsfe.com/a/048c6d56-08b6-42fb-a99e-2c868e832b3b/gina-raimondo-ap-jt-261212_1797111364831_hpMain_16x9.jpg?w=1600"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sun 10:13 a.m.",
+   "iso": "2026-12-13T15:13:00+00:00",
+   "title": "Pelosi reveals she kept Trump’s torn State of the Union speech",
+   "summary": "",
+   "outlet": "The Hill, Euronews, CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + CityNews Montreal + 3 more (AP), Fox News, Kyiv Independent",
+   "n": 5,
+   "url": "https://thehill.com/homenews/house/6277285-nancy-pelosi-keeps-shredded-speech/",
+   "img": ""
   },
   {
    "desk": "us",
@@ -3540,6 +3576,19 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Sun 9:13 a.m.",
+   "iso": "2026-12-13T14:13:37+00:00",
+   "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+   "summary": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
+   "outlet": "Al Jazeera, Toronto Star + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 5 more (AP), Euronews, Middle East Eye",
+   "n": 4,
+   "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+   "img": "live/img/ca-5485046207ca.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b013c0851-1795243016.jpg?resize=1920%2C1440"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Sun 10:31 a.m.",
    "iso": "2026-12-13T15:31:12+00:00",
    "title": "Lee Majors, ‘Six Million Dollar Man’ and ‘Fall Guy’ star, dies at 87",
@@ -3557,7 +3606,7 @@
    "iso": "2026-12-13T15:15:16+00:00",
    "title": "Israel's new foreign minister invites Ukrainian counterpart to visit, expresses condolences over Russian attacks",
    "summary": "\"I attach great importance to further strengthening the relations between our two countries,\" Israel's newly appointed Foreign Minister Yair Lapid said.",
-   "outlet": "Kyiv Independent, The Japan Times, CTV News (CP)",
+   "outlet": "Kyiv Independent, Euronews, CTV News (CP)",
    "n": 3,
    "url": "https://kyivindependent.com/israels-new-foreign-minister-invites-ukrainian-counterpart-to-visit-expresses-condolences-over-russian-attacks/",
    "img": "live/img/ca-2018bd646a34.jpg",
@@ -3569,12 +3618,11 @@
    "t": "Sun 10:03 a.m.",
    "iso": "2026-12-13T15:03:56+00:00",
    "title": "The deadly blast in Serbia follows fires and other incidents at European defense sites",
-   "summary": "LONDON (AP) — Investigators have not yet determined what caused Saturday’s devastating blasts at an explosives factory in Baric, Serbia, that killed at least 13 people and injured more than",
+   "summary": "",
    "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press), The Japan Times, BBC News",
    "n": 3,
    "url": "https://www.thestar.com/news/world/europe/the-deadly-blast-in-serbia-follows-fires-and-other-incidents-at-european-defense-sites/article_11015cd7-6bd9-559c-aa50-e69a6c77e97e.html",
-   "img": "live/img/ca-bca48274fabd.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/6f/26f4d096-2d2d-54ce-8c08-9d2275eb5cca/6b1eb548e0a1a.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+   "img": ""
   },
   {
    "desk": "world",
@@ -3603,6 +3651,19 @@
    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/49/849e89b3-8eba-57fe-b005-de559fa95d27/6b1e14829f496.image.jpg?crop=1763%2C926%2C0%2C125&resize=1200%2C630&order=crop%2Cresize"
   },
   {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sun 9:40 a.m.",
+   "iso": "2026-12-13T14:40:13+00:00",
+   "title": "Rescuers capture an elusive tiger after frustrating 8-day search in southern India",
+   "summary": "Authorities said rescue teams had tracked the tiger's movements for over a week and placed units at several points. A camera then spotted it early on Sunday, and a veterinarian fired what he called a \"perfect shot.\"",
+   "outlet": "Euronews + Toronto Star + CityNews + CTV News + 1 more (AP), CBS News, BBC News",
+   "n": 3,
+   "url": "https://www.euronews.com/2026/12/13/rescuers-capture-an-elusive-tiger-after-frustrating-8-day-search-in-southern-india",
+   "img": "live/img/ca-c00c0d40750b.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/03/25/68/1200x675_cmsv2_18d17555-7d82-5d6b-8d36-4321d92bfbc2-10032568.jpg"
+  },
+  {
    "desk": "us",
    "pic": "podium",
    "t": "Sun 9:30 a.m.",
@@ -3618,28 +3679,15 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sun 9:25 a.m.",
-   "iso": "2026-12-13T14:25:40+00:00",
-   "title": "Trump pushes Zelenskyy to ‘make a deal’ as Russia hammers Ukraine",
-   "summary": "Earlier short-term ceasefires proved fragile. Russia and Ukraine have repeatedly accused each other of violating agreed pauses in fighting.",
-   "outlet": "Global News + Toronto Star + CityNews Winnipeg + CityNews Vancouver + 6 more, Fox News, Kyiv Independent",
+   "t": "Sun 8:17 a.m.",
+   "iso": "2026-12-13T13:17:33+00:00",
+   "title": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
+   "summary": "Admirers of Japan’s Princess Aiko, the only child of the emperor, are known to cheer wildly for her whenever she appears in public, hoping to catch a glimpse of the woman they believe should succeed her father.",
+   "outlet": "CTV News + CP24 + Toronto Star (AP), The Japan Times (AFP), The Japan Times (Reuters)",
    "n": 3,
-   "url": "https://globalnews.ca/news/12190754/ukraine-zelenskyy-warning-putin-trump-urges-deal/",
-   "img": "live/img/ca-5d620420d775.jpg",
-   "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/ukraine-latest-dec-13.jpg?quality=65&strip=all&w=720&h=379&crop=1"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 8:52 a.m.",
-   "iso": "2026-12-13T13:52:02+00:00",
-   "title": "\"Man-eater\" tiger captured in India after 8-day search",
-   "summary": "The tiger, known by its tag as T37, escaped from the Arignar Anna Zoological Park in Vandalur, near the southern Indian city of Chennai, on Dec. 5.",
-   "outlet": "CBS News, Toronto Star + CityNews + CTV News + CP24 (AP), BBC News",
-   "n": 3,
-   "url": "https://www.cbsnews.com/news/man-eater-bengal-tiger-captured-india/",
-   "img": "live/img/ca-e1edfe8a2b6b.jpg",
-   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/13/9b3c16d0-feb6-47aa-a6d3-98e5e22b9a87/thumbnail/1200x630/0cc28050dff6342f1fa4517e61d8fc5e/ap26343334856124.jpg"
+   "url": "https://www.ctvnews.ca/world/article/new-law-bans-japanese-princess-from-becoming-empress-her-fans-are-taking-to-the-streets-to-protest/",
+   "img": "live/img/ca-9a3dbee4b87c.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/HRK5S63ED2YI2BKFFTAPPMMRDI.jpg?smart=true&auth=35525b18741911026d7a1fbe927a079eb0e7d87b76dd7c4dee6b37334ef59148&width=1200&height=630"
   },
   {
    "desk": "business",
@@ -3693,17 +3741,17 @@
    "img_src": "https://i.cbc.ca/ais/36ba61b3-a0f7-4bd5-bfd3-a4b151d5a464,1797085996961/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C476%2C7148%2C4020%29%3BResize%3D620"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 7:41 a.m.",
-   "iso": "2026-12-13T12:41:22+00:00",
-   "title": "Eisenkot says probe into Oct. 7 security failures to launch, and other Mideast news",
-   "summary": "Israeli Prime Minister Gadi Eisenkot said his new government will launch a long-sought inquiry this week into the security failures that preceded Hamas' Oct. 7, 2023, attack.",
-   "outlet": "CityNews Winnipeg + Toronto Star + CityNews Vancouver + CityNews Ottawa + 5 more (AP), Middle East Eye",
-   "n": 2,
-   "url": "https://winnipeg.citynews.ca/2026/12/13/eisenkot-says-probe-into-oct-7-security-failures-to-launch-and-other-mideast-news/",
-   "img": "live/img/ca-78a57bdad6ab.jpg",
-   "img_src": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/12/d12c361fdb265b77e1bbb5d4ffc381566297a9bad304973835a8ef247001c7f5-1.jpg"
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sun 10:40 a.m.",
+   "iso": "2026-12-13T15:40:49+00:00",
+   "title": "Raskin: Democrats will 'reassert congressional power immediately' in new year",
+   "summary": "Rep. Jamie Raskin, D-Md., incoming chair of the House Judiciary Committee, spoke on \"This Week\" about investigations Democrats will pursue upon taking the majority.",
+   "outlet": "ABC News",
+   "n": 1,
+   "url": "https://abcnews.com/Politics/raskin-democrats-reassert-congressional-power-immediately-taking-majority/story?id=138883959",
+   "img": "live/img/ca-692212ba3527.jpg",
+   "img_src": "https://i.abcnewsfe.com/a/e492714b-46d3-47c0-ae7d-3b5aec1b57e7/rep_jamie_raskin_gty_cw_20261213_1797172890024_hpMain_16x9.jpg?w=1600"
   },
   {
    "desk": "us",
@@ -3717,32 +3765,6 @@
    "url": "https://www.foxnews.com/politics/tough-adversarial-rubios-deputy-brings-courtroom-grit-global-free-speech-fight",
    "img": "live/img/ca-e934d2feeb4b.jpg",
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/free_speech.jpg"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sun 9:58 a.m.",
-   "iso": "2026-12-13T14:58:30+00:00",
-   "title": "Raskin: Democrats will 'reassert congressional power immediately' in new year",
-   "summary": "Rep. Jamie Raskin, D-Md., incoming chair of the House Judiciary Committee, spoke on \"This Week\" about investigations Democrats will pursue upon taking the majority.",
-   "outlet": "ABC News",
-   "n": 1,
-   "url": "https://abcnews.com/Politics/raskin-democrats-reassert-congressional-power-immediately-taking-majority/story?id=138883959",
-   "img": "live/img/ca-692212ba3527.jpg",
-   "img_src": "https://i.abcnewsfe.com/a/e492714b-46d3-47c0-ae7d-3b5aec1b57e7/rep_jamie_raskin_gty_cw_20261213_1797172890024_hpMain_16x9.jpg?w=1600"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sun 9:55 a.m.",
-   "iso": "2026-12-13T14:55:26+00:00",
-   "title": "Rewriting the rules: How a self-published author's novel became a New York Times bestseller",
-   "summary": "",
-   "outlet": "CBS News",
-   "n": 1,
-   "url": "https://www.cbsnews.com/news/theo-of-golden-how-a-self-published-authors-novel-became-a-new-york-times-bestseller/",
-   "img": "live/img/ca-9583261e1b1f.jpg",
-   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/12/2574b190-20bd-4014-97c1-b119b806cb33/thumbnail/1200x630/12075af504fc2e318ecf32dbd5446815/allen-levi-at-desk-1280.jpg"
   },
   {
    "desk": "business",
@@ -3769,6 +3791,19 @@
    "url": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
    "img": "live/img/ca-0a70133adf8d.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/4U0A3062-copy-1797154258.jpg?resize=1920%2C1440"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Sun 7:08 a.m.",
+   "iso": "2026-12-13T12:08:59+00:00",
+   "title": "“Shift” in nature of economic cooperation with US, says Azerbaijan, as deals signed ahead of G20",
+   "summary": "Azerbaijan and the US sign new energy and technology deals over the weekend ahead of the G20 summit, which officially starts on Monday 14 December. This shows a “shift in the nature of economic cooperation” between the two countries says Azerbaijan’s Economy Minister.",
+   "outlet": "Euronews",
+   "n": 1,
+   "url": "https://www.euronews.com/2026/12/13/shift-in-nature-of-economic-cooperation-with-us-says-azerbaijan-as-deals-signed-ahead-of-g",
+   "img": "live/img/ca-b99e96ba5818.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/03/24/22/1200x675_cmsv2_aee7d0c7-615d-56c5-b8c0-0b4d90e7b55b-10032422.jpg"
   },
   {
    "desk": "business",
@@ -3807,19 +3842,6 @@
    "n": 1,
    "url": "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/",
    "img": ""
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sat 6:28 p.m.",
-   "iso": "2026-12-12T23:28:34+00:00",
-   "title": "Pop-up winter market showcases immigrant entrepreneurs",
-   "summary": "A pop-up winter market showcased the work of immigrant entrepreneurs in Calgary on Saturday.",
-   "outlet": "CTV News (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/edmonton/article/pop-up-winter-market-showcases-immigrant-entrepreneurs/",
-   "img": "live/img/ca-53ab60d57472.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/5XME3PAEARC4JHMRR5CO5RSICU.png?smart=true&auth=59dfbbe81e1a7ae1032a047a6d0ffa024ac558a58fcfffed82a99931b934af56&width=1200&height=630"
   },
   {
    "desk": "politics",
@@ -4042,20 +4064,20 @@
    "o": "The Globe and Mail",
    "ca": true,
    "h": [
+    "Trump heads to Florida G20 in weakened state after series of setbacks",
+    "Lutnick berated Carney during trade meeting with Trump in China, sources say",
     "Canada, India conclude talks on free trade deal",
-    "Death toll from Serbian explosives factory blasts rises to 13",
     "Cancelled condo projects leave pockets of wasteland around Toronto, Vancouver in their wake",
-    "The Globe’s guide to the best Canadian credit cards in 2026",
-    "How the Big Guide to Canadian Credit Cards helps you find the right fit",
-    "How to make candied fruit – perfect for this stollen pound cake"
+    "Death toll from Serbian explosives factory blasts rises to 13",
+    "The Globe’s guide to the best Canadian credit cards in 2026"
    ],
    "u": [
+    "https://www.theglobeandmail.com/world/article-trump-florida-g20-trade/",
+    "https://www.theglobeandmail.com/politics/article-howard-lutnick-mark-carney-donald-trump-trade-meeting-china/",
     "https://www.theglobeandmail.com/politics/article-canada-india-security-defence-ties-modi-visit-ottawa/",
-    "https://www.theglobeandmail.com/world/article-serbia-factory-explosion-1213/",
     "https://www.theglobeandmail.com/business/article-condo-graveyard-cancelled-projects-vancouver-toronto/",
-    "https://www.theglobeandmail.com/business/article-best-credit-card-guide-canada-2026/",
-    "https://www.theglobeandmail.com/business/article-best-credit-card-canada-2026-methodology/",
-    "https://www.theglobeandmail.com/life/food-and-wine/article-stollen-pound-cake-recipe/"
+    "https://www.theglobeandmail.com/world/article-serbia-factory-explosion-1213/",
+    "https://www.theglobeandmail.com/business/article-best-credit-card-guide-canada-2026/"
    ]
   },
   {
@@ -4198,7 +4220,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "64"
+    "watching": "67"
    }
   ],
   "upcoming": [
@@ -4303,38 +4325,15 @@
    ],
    "stories": [
     {
-     "t": "Sat 4:37 p.m.",
-     "iso": "2026-12-12T21:37:11+00:00",
-     "outlet": "Prime Minister of Canada",
-     "title": "Factsheet on deliverables announced during the visit of Prime Minister Modi to Canada",
-     "url": "https://www.pm.gc.ca/en/news/backgrounders/2026/12/12/factsheet-deliverables-announced-during-visit-prime-minister-modi",
-     "tie": "Modi"
-    },
-    {
      "t": "Sat 9:37 a.m.",
      "iso": "2026-12-12T14:37:45+00:00",
      "outlet": "CTV News",
      "title": "Protesters expected as Indian PM Narendra Modi visits Ottawa",
      "url": "https://www.ctvnews.ca/ottawa/article/road-closures-expected-as-indian-prime-minister-narendra-modi-visits-ottawa/",
      "tie": "Modi"
-    },
-    {
-     "t": "Fri 2:46 p.m.",
-     "iso": "2026-12-11T19:46:12+00:00",
-     "outlet": "BNN Bloomberg",
-     "title": "From arms deals to interference: 7 things to watch for during Modi's visit to Canada",
-     "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/11/from-arms-deals-to-interference-7-things-to-watch-for-during-modis-visit-to-canada/",
-     "tie": "Modi"
     }
    ],
-   "views": [
-    {
-     "outlet": "Macdonald-Laurier Institute",
-     "kind": "Think tank",
-     "title": "Why Canada must use Modi’s visit to reset its Indo-Pacific strategy: Vijay Sappani in the Hamilton Spectator",
-     "url": "https://macdonaldlaurier.ca/why-canada-must-use-modis-visit-to-reset-its-indo-pacific-strategy-vijay-sappani-in-the-hamilton-spectator/"
-    }
-   ]
+   "views": []
   },
   "auto-9c934918": {
    "ties": [
@@ -4372,6 +4371,24 @@
   }
  },
  "canangle_live": {
+  "https://www.foxnews.com/travel/honeymoon-couples-nightmare-sparks-urgent-warning-americans-planning-bucket-list-trips": {
+   "story": "Honeymoon couple's nightmare sparks urgent warning for Americans planning bucket-list trips",
+   "us": false,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Fri 10:43 a.m.",
+     "iso": "2026-12-11T15:43:16+00:00",
+     "outlet": "Daily Hive",
+     "title": "Americans react to beloved Canadian T&T Supermarket's newest location",
+     "url": "https://dailyhive.com/canada/new-t-t-supermarket-chino-hills-california",
+     "ca": false,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
   "https://thehill.com/homenews/house/6277285-nancy-pelosi-keeps-shredded-speech/": {
    "story": "Pelosi reveals she kept Trump's torn State of the Union speech",
    "us": true,
@@ -4604,7 +4621,7 @@
     "iso": "2026-12-13T15:15:16+00:00",
     "title": "Israel's new foreign minister invites Ukrainian counterpart to visit, expresses condolences over Russian attacks",
     "summary": "\"I attach great importance to further strengthening the relations between our two countries,\" Israel's newly appointed Foreign Minister Yair Lapid said.",
-    "outlet": "Kyiv Independent, The Japan Times, CTV News (CP)",
+    "outlet": "Kyiv Independent, Euronews, CTV News (CP)",
     "n": 3,
     "url": "https://kyivindependent.com/israels-new-foreign-minister-invites-ukrainian-counterpart-to-visit-expresses-condolences-over-russian-attacks/",
     "img": "live/img/ca-2018bd646a34.jpg",
@@ -4740,8 +4757,8 @@
    "at": "2026-12-09T06:07:20.403225+00:00"
   },
   "0bLqaqPAt_k": {
-   "v": "ok",
-   "at": "2026-12-13T09:10:54.265502+00:00"
+   "v": "unplayable",
+   "at": "2026-12-13T15:42:19.589646+00:00"
   },
   "0tRhtNBdSb0": {
    "v": "unknown",
@@ -4928,8 +4945,8 @@
    "at": "2026-12-04T14:55:06.141515+00:00"
   },
   "FmTKu-95k2I": {
-   "v": "ok",
-   "at": "2026-12-13T09:10:54.265502+00:00"
+   "v": "unplayable",
+   "at": "2026-12-13T15:42:19.589646+00:00"
   },
   "Frbtm9UFO9w": {
    "v": "unknown",
@@ -5441,16 +5458,9 @@
   }
  },
  "geo_blocked": [
-  "-NabWfv-VdA"
- ],
- "noembed": [
+  "-NabWfv-VdA",
   "0bLqaqPAt_k",
-  "FmTKu-95k2I",
-  "J3FV4iY8p5w",
-  "L6qtnHZxwEw",
-  "NuEr0Q_AS6U",
-  "ldElU-Q5Qyo",
-  "pQJ7sPBBecA",
-  "t_HBrWb84eY"
- ]
+  "FmTKu-95k2I"
+ ],
+ "noembed": []
 }
