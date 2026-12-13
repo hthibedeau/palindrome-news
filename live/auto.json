@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-13T00:45:28.929175+00:00",
- "checkedLabel": "Sat 7:45 p.m.",
+ "checked": "2026-12-13T00:55:29.322102+00:00",
+ "checkedLabel": "Sat 7:55 p.m.",
  "stories": [
   {
    "key": "top",
@@ -46,6 +46,15 @@
    "CBC News",
    "https://www.cbc.ca/news/canada/power-outage-yellowknife-9.7459454?cmp=rss",
    "2026-12-13T00:34:14+00:00",
+   1
+  ],
+  [
+   "Sat 7:33 p.m.",
+   "World",
+   "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+   "BBC News",
+   "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+   "2026-12-13T00:33:20+00:00",
    1
   ],
   [
@@ -211,15 +220,6 @@
    1
   ],
   [
-   "Sat 6:44 p.m.",
-   "Canada",
-   "Animal specialist worried for wellbeing of African cat roaming Halifax",
-   "Global News",
-   "https://globalnews.ca/news/12190517/lost-serval-cat-halifax/",
-   "2026-12-12T23:44:52+00:00",
-   2
-  ],
-  [
    "Sat 6:35 p.m.",
    "U.S.",
    "Trump condemns Milwaukee mosque shooting",
@@ -295,6 +295,7 @@
     "CBC News front #1",
     "National Newswatch #3",
     "National Newswatch #10",
+    "National Newswatch #11",
     "National Newswatch #12",
     "National Newswatch #15",
     "National Newswatch #13"
@@ -327,28 +328,18 @@
   },
   {
    "score": 10,
+   "title": "Lutnick berated Carney during trade meeting with Trump in China, sources say",
+   "url": "https://www.theglobeandmail.com/politics/article-howard-lutnick-mark-carney-donald-trump-trade-meeting-china/",
+   "outlets": 8,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 10,
    "title": "Booking.com: Customer service accused of wearing down customers seeking refunds",
    "url": "https://www.narcity.com/booking-com-a-hassle-to-get-a-refund",
    "outlets": 10,
    "why": [],
-   "theme": ""
-  },
-  {
-   "score": 9,
-   "title": "Lutnick berated Carney during trade meeting with Trump in China, sources say",
-   "url": "https://www.theglobeandmail.com/politics/article-howard-lutnick-mark-carney-donald-trump-trade-meeting-china/",
-   "outlets": 7,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 9,
-   "title": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
-   "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927",
-   "outlets": 4,
-   "why": [
-    "CBC News front #3"
-   ],
    "theme": ""
   },
   {
@@ -368,6 +359,16 @@
    "outlets": 3,
    "why": [
     "CBC News front #2"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 8,
+   "title": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
+   "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927",
+   "outlets": 3,
+   "why": [
+    "CBC News front #3"
    ],
    "theme": ""
   },
@@ -846,10 +847,10 @@
     "key": "auto-e9467de0",
     "words": [
      "conclude",
-     "narendra",
-     "india",
-     "talks",
+     "defence",
      "trade",
+     "talks",
+     "india",
      "modi"
     ],
     "score": 29,
@@ -1123,19 +1124,18 @@
     "incoherent": false,
     "popular": 0,
     "us_election": false,
-    "fronts": 6,
-    "fronts_ca": 6,
+    "fronts": 5,
+    "fronts_ca": 5,
     "fronts_who": [
      "CBC News",
      "CTV News",
-     "Toronto Star",
      "National Post",
      "The Globe and Mail",
      "CP24"
     ],
     "leads_ca": true,
     "judgment": "national",
-    "judgment_why": "National: leading 6 front pages (CBC News, CTV News, Toronto Star, National Post, The Globe and Mail, CP24).",
+    "judgment_why": "National: affects many people; carried across the country (national desks).",
     "weight": 60.5,
     "videos": [
      {
@@ -1171,6 +1171,332 @@
       "up": ""
      }
     ]
+   },
+   {
+    "key": "auto-3206771e",
+    "words": [
+     "jacky",
+     "asian",
+     "liang"
+    ],
+    "score": 15,
+    "outlets": 8,
+    "carriers": 9,
+    "tag": "Breaking",
+    "title": "‘We cannot stay silent’: Asian communities gather following death of Jacky Liang",
+    "url": "https://globalnews.ca/news/12190474/jacky-liang-death-canada-vigils/",
+    "outlet": "Global News",
+    "t": "Sat 5:46 p.m.",
+    "iso": "2026-12-12T22:46:56+00:00",
+    "summary": "Jacky Jie Cali Liang died in hospital on Dec. 4, a little over a week after he was attacked and beaten on a New York City subway platform.",
+    "first": {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/homenews/state-watch/6276855-liang-jie-cai-fundraiser-surpasses-record/",
+     "t": "Sat 2:36 p.m.",
+     "title": "Jacky Liang GoFundMe passes $12M, becoming site’s largest fundraiser this year",
+     "iso": "2026-12-12T19:36:32+00:00"
+    },
+    "newest": "2026-12-13T00:13:23+00:00",
+    "photo": {
+     "src": "live/img/auto-3206771e-e8e9e5e49a.jpg",
+     "orig": "https://globalnews.ca/wp-content/uploads/2026/12/SA_RAW-CHINESE-CHEF-HALIFAX-VIGIL-MURDOCK_subclip-e1797113729432.jpg?quality=65&strip=all&w=720&h=379&crop=1",
+     "caption": "Signs wiht the phrase \"Justice for Jacky\" are seen at a vigil in Halifax on Dec. 12, 2026. — via Global News",
+     "alt": "Signs wiht the phrase \"Justice for Jacky\" are seen at a vigil in Halifax on Dec. 12, 2026.",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12190474/jacky-liang-death-canada-vigils/",
+     "since": "2026-12-13T00:57:25.150950+00:00"
+    },
+    "photo_seen": [
+     "https://globalnews.ca/wp-content/uploads/2026/12/SA_RAW-CHINESE-CHEF-HALIFAX-VIGIL-MURDOCK_subclip-e1797113729432.jpg?quality=65&strip=all&w=720&h=379&crop=1"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-3206771e-e8e9e5e49a.jpg",
+      "orig": "https://globalnews.ca/wp-content/uploads/2026/12/SA_RAW-CHINESE-CHEF-HALIFAX-VIGIL-MURDOCK_subclip-e1797113729432.jpg?quality=65&strip=all&w=720&h=379&crop=1",
+      "caption": "Signs wiht the phrase \"Justice for Jacky\" are seen at a vigil in Halifax on Dec. 12, 2026. — via Global News",
+      "alt": "Signs wiht the phrase \"Justice for Jacky\" are seen at a vigil in Halifax on Dec. 12, 2026.",
+      "outlet": "Global News",
+      "url": "https://globalnews.ca/news/12190474/jacky-liang-death-canada-vigils/"
+     },
+     {
+      "src": "live/img/auto-3206771e-a4798c3aaa.jpg",
+      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
+      "caption": "People attend a protest in memory of \"Jacky\" Jie Cai Liang, a 42-year-old chef, who died from injuries sustained in an assault on 25 November on a New York City subway platform. A large photo of Liang stands behind several protestores who carry signs that say \"Old Enough to Kill Old Enough to Jail,\" \"We stand with Jacky Liang,\" \"Asian Lives Matter\" and \"Unity over division. — via BBC News",
+      "alt": "People attend a protest in memory of \"Jacky\" Jie Cai Liang, a 42-year-old chef, who died from injuries sustained in an assault on 25 November on a New York City",
+      "outlet": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "src": "live/img/auto-3206771e-eeaa180208.jpg",
+      "orig": "https://static.foxnews.com/foxnews.com/content/uploads/2026/03/olympics-eileen-gu-030826-2.jpg",
+      "caption": "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response. — via Fox News",
+      "alt": "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response",
+      "outlet": "Fox News",
+      "url": "https://www.foxnews.com/outkick-sports/eileen-gu-accuses-influencer-bullying-harassment-backlash-delayed-jacky-liang-response"
+     },
+     {
+      "src": "live/img/auto-3206771e-7f6b4622dc.jpg",
+      "orig": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-11T041511Z_1024768817_RC265PA45YDB_RTRMADP_3_USA-CRIME-NEW-YORK-1797023597.jpg?resize=1920%2C1440",
+      "caption": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means. — via Al Jazeera",
+      "alt": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss"
+     }
+    ],
+    "independent": 8,
+    "reports": [
+     {
+      "t": "Sat 7:13 p.m.",
+      "iso": "2026-12-13T00:13:23+00:00",
+      "outlet": "BBC News",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "desc": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+     },
+     {
+      "t": "Sat 6:11 p.m.",
+      "iso": "2026-12-12T23:11:21+00:00",
+      "outlet": "CityNews",
+      "title": "Hundreds gather in Toronto to remember Jacky Liang, Chinese chef killed in New York subway attack",
+      "url": "https://toronto.citynews.ca/2026/12/12/hundreds-gather-in-toronto-to-remember-jacky-liang-chinese-chef-killed-in-new-york-subway-attack/",
+      "desc": "Toronto joined dozens of cities around the world over the weekend by holding a peaceful rally in honour of Jacky Liang"
+     },
+     {
+      "t": "Sat 5:46 p.m.",
+      "iso": "2026-12-12T22:46:56+00:00",
+      "outlet": "Global News",
+      "title": "‘We cannot stay silent’: Asian communities gather following death of Jacky Liang",
+      "url": "https://globalnews.ca/news/12190474/jacky-liang-death-canada-vigils/",
+      "desc": "Jacky Jie Cali Liang died in hospital on Dec. 4, a little over a week after he was attacked and beaten on a New York City subway platform."
+     },
+     {
+      "t": "Sat 4:55 p.m.",
+      "iso": "2026-12-12T21:55:32+00:00",
+      "outlet": "Fox News",
+      "title": "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response",
+      "url": "https://www.foxnews.com/outkick-sports/eileen-gu-accuses-influencer-bullying-harassment-backlash-delayed-jacky-liang-response",
+      "desc": "Eileen Gu accused influencer Cruz Sun of bullying Chinese people over his criticism of her delayed response to chef Jacky Liang's fatal NYC subway attack."
+     },
+     {
+      "t": "Sat 4:40 p.m.",
+      "iso": "2026-12-12T21:40:38+00:00",
+      "outlet": "CityNews Winnipeg",
+      "title": "Winnipeg Chinese community comes together to honour and remember Jacky Liang killed in New York",
+      "url": "https://winnipeg.citynews.ca/2026/12/12/winnipeg-chinese-community-comes-together-to-honour-and-remember-jacky-liang-killed-in-new-york/",
+      "desc": "Winnipeg Chinese community came together Saturday afternoon to honour and remember Jacky Jie Cai Liang, a 42-year-old immigrant from China who was killed on the subway in New York. People left notes on a memorial board and brought flowers. “It’s a tragedy. I feel like the whole community is…"
+     },
+     {
+      "t": "Sat 4:05 p.m.",
+      "iso": "2026-12-12T21:05:31+00:00",
+      "outlet": "CTV News",
+      "title": "Montreal’s Asian community joins the global day of remembrance for Jacky Liang",
+      "url": "https://www.ctvnews.ca/montreal/article/montreals-asian-community-joins-the-global-day-of-remembrance-for-jacky-liang/",
+      "desc": "Montreal’s Asian community came together, and hundreds gathered downtown near Concordia University in solidarity with gatherings around the world to remember Jacky Liang, the Chinese immigrant beaten to death on the New York City subway."
+     },
+     {
+      "t": "Sat 3:28 p.m.",
+      "iso": "2026-12-12T20:28:26+00:00",
+      "outlet": "Al Jazeera",
+      "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+      "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+      "desc": "Community leaders warn that Liang Jie Cai's death should not be used to fuel anti-Black sentiment."
+     },
+     {
+      "t": "Sat 3:00 p.m.",
+      "iso": "2026-12-12T20:00:15+00:00",
+      "outlet": "PBS NewsHour",
+      "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai's killing has muted the celebration",
+      "url": "https://www.pbs.org/newshour/nation/nyc-is-on-pace-for-its-fewest-murders-since-1944-liang-jiecais-killing-has-muted-the-celebration",
+      "desc": "Liang's death after nine days at the hospital has drawn widespread outrage, and vigils and marches were planned in cities across the U.S. on Saturday in his memory."
+     },
+     {
+      "t": "Sat 2:36 p.m.",
+      "iso": "2026-12-12T19:36:32+00:00",
+      "outlet": "The Hill",
+      "title": "Jacky Liang GoFundMe passes $12M, becoming site’s largest fundraiser this year",
+      "url": "https://thehill.com/homenews/state-watch/6276855-liang-jie-cai-fundraiser-surpasses-record/",
+      "desc": ""
+     }
+    ],
+    "sources": [
+     {
+      "t": "Sat 7:13 p.m.",
+      "primary": false,
+      "outlet": "BBC News",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "desc": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "BBC News",
+        "src": "BBC News",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Nardine Saad\"}] https://www.facebook.com/bbcnews"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 4:40 p.m.",
+      "primary": false,
+      "outlet": "CityNews Winnipeg",
+      "title": "Winnipeg Chinese community comes together to honour and remember Jacky Liang killed in New York",
+      "url": "https://winnipeg.citynews.ca/2026/12/12/winnipeg-chinese-community-comes-together-to-honour-and-remember-jacky-liang-killed-in-new-york/",
+      "desc": "Winnipeg Chinese community came together Saturday afternoon to honour and remember Jacky Jie Cai Liang, a 42-year-old immigrant from China who was killed on the subway in New York. People left notes on a memorial board and brought flowers. “It’s a tragedy. I feel like the whole community is…",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CityNews Winnipeg",
+        "src": "Rogers",
+        "byline": "[{\"@id\":\"https://winnipeg.citynews.ca/#/schema/person/image/7c7aeaefe938c4aa3b2ba52580a7c73b\"}] \"sofia-frolova\" Sofia Fr"
+       },
+       {
+        "outlet": "CityNews",
+        "src": "Rogers",
+        "byline": ""
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CityNews",
+        "url": "https://toronto.citynews.ca/2026/12/12/hundreds-gather-in-toronto-to-remember-jacky-liang-chinese-chef-killed-in-new-york-subway-attack/"
+       }
+      ]
+     },
+     {
+      "t": "Sat 5:46 p.m.",
+      "primary": false,
+      "outlet": "Global News",
+      "title": "‘We cannot stay silent’: Asian communities gather following death of Jacky Liang",
+      "url": "https://globalnews.ca/news/12190474/jacky-liang-death-canada-vigils/",
+      "desc": "Jacky Jie Cali Liang died in hospital on Dec. 4, a little over a week after he was attacked and beaten on a New York City subway platform.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Global News",
+        "src": "Corus",
+        "byline": "{\"@type\":\"Person\",\"name\":\"Rachel Morgan\",} Name Justice William Anon By Rachel Morgan Global News Posted December 12, 20"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 4:55 p.m.",
+      "primary": false,
+      "outlet": "Fox News",
+      "title": "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response",
+      "url": "https://www.foxnews.com/outkick-sports/eileen-gu-accuses-influencer-bullying-harassment-backlash-delayed-jacky-liang-response",
+      "desc": "Eileen Gu accused influencer Cruz Sun of bullying Chinese people over his criticism of her delayed response to chef Jacky Liang's fatal NYC subway attack.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Fox News",
+        "src": "Fox News",
+        "byline": "own staff: reporter"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 4:05 p.m.",
+      "primary": false,
+      "outlet": "CTV News",
+      "title": "Montreal’s Asian community joins the global day of remembrance for Jacky Liang",
+      "url": "https://www.ctvnews.ca/montreal/article/montreals-asian-community-joins-the-global-day-of-remembrance-for-jacky-liang/",
+      "desc": "Montreal’s Asian community came together, and hundreds gathered downtown near Concordia University in solidarity with gatherings around the world to remember Jacky Liang, the Chinese immigrant beaten to death on the New York City subway.",
+      "wire": "The Canadian Press",
+      "by": [
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "Rassy\" \"Swidda Rassy\" \"Bryann Aguilar\" \"The Canadian Press\" \"Kevin Charach\" \"I"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 3:28 p.m.",
+      "primary": false,
+      "outlet": "Al Jazeera",
+      "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+      "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+      "desc": "Community leaders warn that Liang Jie Cai's death should not be used to fuel anti-Black sentiment.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Al Jazeera",
+        "src": "Al Jazeera",
+        "byline": "{\"@type\":\"Person\",\"name\":\"Catherine Nouhan\",} Catherine Nouhan Add Al Jazeera on Google By "
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 3:00 p.m.",
+      "primary": false,
+      "outlet": "PBS NewsHour",
+      "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai's killing has muted the celebration",
+      "url": "https://www.pbs.org/newshour/nation/nyc-is-on-pace-for-its-fewest-murders-since-1944-liang-jiecais-killing-has-muted-the-celebration",
+      "desc": "Liang's death after nine days at the hospital has drawn widespread outrage, and vigils and marches were planned in cities across the U.S. on Saturday in his memory.",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "PBS NewsHour",
+        "src": "The Associated Press",
+        "byline": "Michael R. Sisak, Associated Press"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 2:36 p.m.",
+      "primary": false,
+      "outlet": "The Hill",
+      "title": "Jacky Liang GoFundMe passes $12M, becoming site’s largest fundraiser this year",
+      "url": "https://thehill.com/homenews/state-watch/6276855-liang-jie-cai-fundraiser-surpasses-record/",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "The Hill",
+        "src": "The Hill",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "ca_angle": {
+     "specific": 2,
+     "official": 0
+    },
+    "canada": "tie",
+    "canus": true,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 1,
+    "fronts_ca": 0,
+    "fronts_who": [
+     "CBS News"
+    ],
+    "outled_ca": 5,
+    "judgment": "national",
+    "judgment_why": "National: affects some people; carried across the country (3 cities).",
+    "weight": 41.5,
+    "videos": [
+     {
+      "net": "ABC News",
+      "url": "https://www.youtube.com/watch?v=i1Y-q6v9Ddc",
+      "title": "Judge delays fact-finding hearing for 15-year-old accused in death of Jacky Liang",
+      "img": "https://i.ytimg.com/vi/i1Y-q6v9Ddc/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     }
+    ]
    }
   ],
   "considered": [
@@ -1186,27 +1512,47 @@
     "canada": "canadian",
     "theme": "Canada and the U.S.",
     "top": true,
-    "fronts": 6,
+    "fronts": 5,
     "fronts_who": [
      "CBC News",
      "CTV News",
-     "Toronto Star",
      "National Post",
      "The Globe and Mail",
      "CP24"
     ],
-    "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
+    "rule": "Canadian and breaking",
     "carriers": 9,
     "judgment": "national",
-    "why_judged": "National: leading 6 front pages (CBC News, CTV News, Toronto Star, National Post, The Globe and Mail, CP24)."
+    "why_judged": "National: affects many people; carried across the country (national desks)."
+   },
+   {
+    "title": "‘We cannot stay silent’: Asian communities gather following death of Jacky Liang",
+    "url": "https://globalnews.ca/news/12190474/jacky-liang-death-canada-vigils/",
+    "rank": 2,
+    "live": "",
+    "weight": 41.5,
+    "score": 15,
+    "independent": 8,
+    "most_read": 0,
+    "canada": "tie",
+    "theme": "",
+    "top": true,
+    "fronts": 1,
+    "fronts_who": [
+     "CBS News"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 9,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (3 cities)."
    },
    {
     "title": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
     "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
-    "rank": 2,
+    "rank": 3,
     "live": "",
-    "weight": 28.0,
-    "score": 9,
+    "weight": 26.5,
+    "score": 8,
     "independent": 3,
     "most_read": 0,
     "canada": "none",
@@ -1219,30 +1565,9 @@
      "BBC News"
     ],
     "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 4,
+    "carriers": 3,
     "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (national desks)."
-   },
-   {
-    "title": "‘We cannot stay silent’: Asian communities gather following death of Jacky Liang",
-    "url": "https://globalnews.ca/news/12190474/jacky-liang-death-canada-vigils/",
-    "rank": 3,
-    "live": "",
-    "weight": 41.5,
-    "score": 15,
-    "independent": 8,
-    "most_read": 0,
-    "canada": "tie",
-    "theme": "",
-    "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "CBS News"
-    ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 9,
-    "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (3 cities)."
+    "why_judged": "National: affects many people; carried beyond one city."
    },
    {
     "title": "Canada, India announce deal to reduce or eliminate nearly all tariffs",
@@ -1265,14 +1590,14 @@
     "why": "not built: only 1 independent report(s) (8 sites)"
    },
    {
+    "title": "Lutnick berated Carney during trade meeting with Trump in China, sources say",
+    "score": 10,
+    "why": "not built: only 2 independent report(s) (2 sites)"
+   },
+   {
     "title": "Booking.com: Customer service accused of wearing down customers seeking refunds",
     "score": 10,
     "why": "not built: only 1 independent report(s) (10 sites)"
-   },
-   {
-    "title": "Lutnick berated Carney during trade meeting with Trump in China, sources say",
-    "score": 9,
-    "why": "not built: only 2 independent report(s) (2 sites)"
    },
    {
     "title": "Hoekstra pushes back on petition to remove him: ‘I deliver the Donald Trump message’",
@@ -1280,14 +1605,14 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "GOLDSTEIN: Canadian taxpayers mugged on Stellantis deal",
-    "score": 8,
-    "why": "not built: only 1 independent report(s) (1 sites)"
-   },
-   {
     "title": "Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion",
     "score": 8,
     "why": "not built: only 2 independent report(s) (3 sites)"
+   },
+   {
+    "title": "GOLDSTEIN: Canadian taxpayers mugged on Stellantis deal",
+    "score": 8,
+    "why": "not built: only 1 independent report(s) (1 sites)"
    },
    {
     "title": "Animal specialist worried for wellbeing of African cat roaming Halifax",
@@ -1315,27 +1640,13 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives",
+    "title": "Ontario’s consumption site buffer deemed unconstitutional, province to appeal",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
-  "moved": [
-   {
-    "to": "canangle",
-    "key": "auto-3206771e",
-    "title": "‘We cannot stay silent’: Asian communities gather following death of Jacky Liang",
-    "url": "https://globalnews.ca/news/12190474/jacky-liang-death-canada-vigils/",
-    "outlet": "Global News",
-    "t": "Sat 5:46 p.m.",
-    "iso": "2026-12-12T22:46:56+00:00",
-    "summary": "Jacky Jie Cali Liang died in hospital on Dec. 4, a little over a week after he was attacked and beaten on a New York City subway platform.",
-    "img": "https://globalnews.ca/wp-content/uploads/2026/12/SA_RAW-CHINESE-CHEF-HALIFAX-VIGIL-MURDOCK_subclip-e1797113729432.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-    "scoop": false,
-    "into": "auto-e9467de0"
-   }
-  ],
-  "top_n": 1,
+  "moved": [],
+  "top_n": 2,
   "more": [],
   "passed_over": [
    {
@@ -1461,27 +1772,13 @@
    "id": "As4-MkHqoZg",
    "r": "ca",
    "o": "Global News",
-   "t": "Montreal teacher considers leaving Quebec after quitting job over hijab ban",
+   "t": "Quebec teacher forced to choose between her hijab and her career under Bill 21",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=As4-MkHqoZg",
    "img": "https://i.ytimg.com/vi/As4-MkHqoZg/hqdefault.jpg",
    "up": "2026-12-12",
    "added": "2026-12-12T22:41:48.290821+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "n-qdS5Fnq8w",
-   "r": "ca",
-   "o": "CityNews",
-   "t": "Rainy weather coming soon to Toronto",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=n-qdS5Fnq8w",
-   "img": "https://i.ytimg.com/vi/n-qdS5Fnq8w/hqdefault.jpg",
-   "up": "2026-12-12",
-   "added": "2026-12-13T00:10:35.700321+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1500,44 +1797,58 @@
    "geo": "unknown"
   },
   {
-   "id": "dHYyjaC7Jds",
+   "id": "qO6Io6ueBCg",
    "r": "ca",
    "o": "CTV News",
-   "t": "Robot arm gives wheelchair users reach",
+   "t": "Cyber threats grow: Companies urged to scale back data",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=dHYyjaC7Jds",
-   "img": "https://i.ytimg.com/vi/dHYyjaC7Jds/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=qO6Io6ueBCg",
+   "img": "https://i.ytimg.com/vi/qO6Io6ueBCg/hqdefault.jpg",
    "up": "2026-12-12",
-   "added": "2026-12-13T00:45:28.929175+00:00",
+   "added": "2026-12-13T00:55:29.322102+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
   {
-   "id": "-gEFpbnNG8g",
+   "id": "HemtbCI338E",
    "r": "ca",
    "o": "CTV News",
-   "t": "Chemical blasts: Over 1,700 hurt, homes ruined in Serbia",
+   "t": "Monday at G20: Canada pushes international AI cooperation",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=-gEFpbnNG8g",
-   "img": "https://i.ytimg.com/vi/-gEFpbnNG8g/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=HemtbCI338E",
+   "img": "https://i.ytimg.com/vi/HemtbCI338E/hqdefault.jpg",
    "up": "2026-12-12",
-   "added": "2026-12-13T00:45:28.929175+00:00",
+   "added": "2026-12-13T00:55:29.322102+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
   {
-   "id": "LAhX2tCqWLA",
+   "id": "pcBelJN8VyQ",
    "r": "ca",
    "o": "CityNews",
-   "t": "Some Calgarians thrifting holiday gifts to meet their budget",
+   "t": "Two young women dead after late-night crash in Okotoks",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=LAhX2tCqWLA",
-   "img": "https://i.ytimg.com/vi/LAhX2tCqWLA/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=pcBelJN8VyQ",
+   "img": "https://i.ytimg.com/vi/pcBelJN8VyQ/hqdefault.jpg",
    "up": "2026-12-12",
-   "added": "2026-12-13T00:45:28.929175+00:00",
+   "added": "2026-12-13T00:55:29.322102+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "IpCA4tzXENc",
+   "r": "ca",
+   "o": "CityNews",
+   "t": "Newcomers to Canada create new opportunities through entrepreneurship",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=IpCA4tzXENc",
+   "img": "https://i.ytimg.com/vi/IpCA4tzXENc/hqdefault.jpg",
+   "up": "2026-12-12",
+   "added": "2026-12-13T00:55:29.322102+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1752,20 +2063,6 @@
    "geo": "unknown"
   },
   {
-   "id": "aev7GvgJoKQ",
-   "r": "us",
-   "o": "Fox News",
-   "t": "Vance: This is the ‘GREAT ECONOMIC CHALLENGE’ of our time",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=aev7GvgJoKQ",
-   "img": "https://i.ytimg.com/vi/aev7GvgJoKQ/hqdefault.jpg",
-   "up": "2026-12-12",
-   "added": "2026-12-12T23:36:12.875240+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "hhL3kFwde0g",
    "r": "us",
    "o": "PBS NewsHour",
@@ -1802,20 +2099,6 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=wRkxNGONvjM",
    "img": "https://i.ytimg.com/vi/wRkxNGONvjM/hqdefault.jpg",
-   "up": "2026-12-12",
-   "added": "2026-12-13T00:30:35.985878+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "KeA2Mi2EcM0",
-   "r": "us",
-   "o": "Fox News",
-   "t": "Hugh Hewitt: The US-Israel alliance will stay 'VERY STRONG'",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=KeA2Mi2EcM0",
-   "img": "https://i.ytimg.com/vi/KeA2Mi2EcM0/hqdefault.jpg",
    "up": "2026-12-12",
    "added": "2026-12-13T00:30:35.985878+00:00",
    "pic": "globe",
@@ -2205,13 +2488,6 @@
   }
  ],
  "eds": [
-  [
-   "Toronto Star",
-   "Opinion",
-   "Toronto has hit the brakes on data centres. Here’s how we can put that pause to good use",
-   "https://www.thestar.com/opinion/contributors/toronto-has-hit-the-brakes-on-data-centres-here-s-how-we-can-put-that-pause-to-good-use/article_87ceb866-f556-436d-a57d-8ca9763aab2e.html",
-   "2026-12-12T12:00:00+00:00"
-  ],
   [
    "Toronto Sun",
    "Editorial",
@@ -2774,8 +3050,8 @@
    "iso": "2026-12-12T22:59:55+00:00",
    "title": "500 applications and no luck: A top student's battle to find a job in China",
    "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-   "outlet": "BBC News, Kyiv Independent, CKOM / PAnow (CP), CBC News, CBS News, The Hill",
-   "n": 6,
+   "outlet": "BBC News, Kyiv Independent, CKOM / PAnow (CP), CBC News, CBS News, The Hill, Euronews",
+   "n": 7,
    "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
    "img": "live/img/ca-799f0fffbde3.jpg",
    "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg"
@@ -2826,7 +3102,7 @@
    "iso": "2026-12-13T00:09:10+00:00",
    "title": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
    "summary": "The blast occurred at an explosives factory 18 miles southwest of the Serbian capital city of Belgrade.",
-   "outlet": "ABC News, Toronto Star + CBC News (AP)",
+   "outlet": "ABC News, CBC News (AP)",
    "n": 2,
    "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
    "img": "live/img/ca-c2721d19f884.jpg",
@@ -2865,7 +3141,7 @@
    "iso": "2026-12-13T00:23:13+00:00",
    "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives",
    "summary": "Leaders of the Milwaukee mosque where a 19-year-old man carried out a “targeted attack” on the Muslim community, killing one person and injuring another, praised the selflessness of the volunteer security guard who was killed, saying his sacrifice saved lives.",
-   "outlet": "CTV News + Toronto Star + CP24 (AP)",
+   "outlet": "CTV News + CP24 (CP)",
    "n": 1,
    "url": "https://www.ctvnews.ca/world/article/milwaukee-mosque-leaders-praise-sacrifice-of-man-killed-by-gunman-saying-he-saved-lives/",
    "img": "live/img/ca-a102b71162dc.jpg",
@@ -3054,11 +3330,12 @@
    "t": "Sat 1:45 p.m.",
    "iso": "2026-12-12T18:45:00+00:00",
    "title": "Mark Carney announces ‘historic’ free trade deal with India during Narendra Modi’s visit to Ottawa",
-   "summary": "",
+   "summary": "As Narendra Modi visits Ottawa, Carney promised the deal will deepen relations to new levels in a display of cooperation that extends to military and advanced technology.",
    "outlet": "Toronto Star",
    "n": 1,
    "url": "https://www.thestar.com/news/canada/modi-s-canada-visit-draws-cheering-crowds-and-protesters-with-a-landmark-trade-deal-in-the-balance/article_4b1427a2-16ab-46c9-92d8-cc3a20491d54.html",
-   "img": ""
+   "img": "live/img/ca-8b5d12de7858.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/ac/eac5153a-7554-5415-958d-431ea063502b/6b1db0e6b6eb2.image.jpg?crop=1639%2C860%2C0%2C202&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -3315,26 +3592,6 @@
    ]
   },
   {
-   "o": "Toronto Star",
-   "ca": true,
-   "h": [
-    "Toronto Star News - Breaking News Stories",
-    "Mark Carney announces ‘historic’ free trade deal with India during Narendra Modi’s visit to Ottawa",
-    "Residents in this Toronto condo pushed back after a new member joined the board. The issue: he didn’t own or live there",
-    "Adam Radwanski: The Stellantis deal is deeply weird — and hard to defend",
-    "New three-year deal keeps idled Brampton Stellantis plant with automaker, days before sale to Roshel",
-    "Internal TTC documents raise questions about board’s role in controversial consultant contract"
-   ],
-   "u": [
-    "",
-    "https://www.thestar.com/news/canada/modi-s-canada-visit-draws-cheering-crowds-and-protesters-with-a-landmark-trade-deal-in-the-balance/article_4b1427a2-16ab-46c9-92d8-cc3a20491d54.html",
-    "https://www.thestar.com/real-estate/hos-condo-board-votes/article_958507b6-7870-466c-a690-1e22304f53dd.html",
-    "https://www.thestar.com/business/the-stellantis-deal-is-deeply-weird-and-hard-to-defend/article_9787221a-2a0a-404c-b14b-3ee6e613e077.html",
-    "https://www.thestar.com/business/new-three-year-deal-keeps-idled-brampton-stellantis-plant-with-automaker-days-before-sale-to-roshel/article_f05a5638-b1e4-4cb8-acca-9f305cd1bcd1.html",
-    "https://www.thestar.com/news/gta/internal-ttc-documents-raise-questions-about-board-s-role-in-controversial-consultant-contract/article_4480a8ce-e195-4f9f-aa47-3d44ef2129ca.html"
-   ]
-  },
-  {
    "o": "National Post",
    "ca": true,
    "h": [
@@ -3514,7 +3771,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "54"
+    "watching": "56"
    },
    {
     "net": "Sky News",
@@ -3523,7 +3780,7 @@
     "url": "https://www.youtube.com/watch?v=nzF_vff7x-U",
     "img": "https://i.ytimg.com/vi/nzF_vff7x-U/hqdefault.jpg",
     "story": "In full",
-    "watching": "118"
+    "watching": "105"
    }
   ],
   "upcoming": [],
@@ -3594,7 +3851,7 @@
    "story": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaz",
    "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
-   "updated": "2026-12-13T00:45:00+00:00",
+   "updated": "2026-12-13T00:53:48+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T164728Z_294923593_RC2ORNAJ8CJC_RTRMADP_3_IRAN-CRISIS-KHAMENEI-1797119561.jpg?resize=1920%2C1440"
   },
@@ -3629,7 +3886,8 @@
  "related": {
   "auto-e9467de0": {
    "ties": [
-    "modi"
+    "modi",
+    "narendra"
    ],
    "stories": [
     {
@@ -3644,7 +3902,35 @@
    "views": []
   }
  },
- "canangle": {},
+ "canangle": {
+  "auto-3206771e": {
+   "story": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "us": true,
+   "specific": 2,
+   "stories": [
+    {
+     "t": "Sat 6:11 p.m.",
+     "iso": "2026-12-12T23:11:21+00:00",
+     "outlet": "CityNews",
+     "title": "Hundreds gather in Toronto to remember Jacky Liang, Chinese chef killed in New York subway attack",
+     "url": "https://toronto.citynews.ca/2026/12/12/hundreds-gather-in-toronto-to-remember-jacky-liang-chinese-chef-killed-in-new-york-subway-attack/",
+     "ca": true,
+     "tie": ""
+    },
+    {
+     "t": "Sat 4:05 p.m.",
+     "iso": "2026-12-12T21:05:31+00:00",
+     "outlet": "CTV News",
+     "title": "Montreal’s Asian community joins the global day of remembrance for Jacky Liang",
+     "url": "https://www.ctvnews.ca/montreal/article/montreals-asian-community-joins-the-global-day-of-remembrance-for-jacky-liang/",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  }
+ },
  "canangle_live": {},
  "hill": {
   "house": {
@@ -3842,8 +4128,8 @@
     "iso": "2026-12-12T22:59:55+00:00",
     "title": "500 applications and no luck: A top student's battle to find a job in China",
     "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-    "outlet": "BBC News, Kyiv Independent, CKOM / PAnow (CP), CBC News, CBS News, The Hill",
-    "n": 6,
+    "outlet": "BBC News, Kyiv Independent, CKOM / PAnow (CP), CBC News, CBS News, The Hill, Euronews",
+    "n": 7,
     "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
     "img": "live/img/ca-799f0fffbde3.jpg",
     "level": "provincial",
@@ -3940,114 +4226,7 @@
    }
   ]
  },
- "bds": [
-  {
-   "id": "bd-auto-3206771e",
-   "auto": true,
-   "desk": "Canada",
-   "status": "Developing",
-   "at": "2026-12-13T00:13:23+00:00",
-   "exact": true,
-   "img": "live/img/auto-3206771e-e8e9e5e49a.jpg",
-   "credit": "via Global News",
-   "pic": "globe",
-   "h": "‘We cannot stay silent’: Asian communities gather following death of Jacky Liang",
-   "lede": "Jacky Jie Cali Liang died in hospital on Dec. 4, a little over a week after he was attacked and beaten on a New York City subway platform.",
-   "newl": "Now carried by 8 independent newsrooms.",
-   "rows": [
-    [
-     "BBC News",
-     "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-     [
-      1
-     ]
-    ],
-    [
-     "CityNews",
-     "Toronto joined dozens of cities around the world over the weekend by holding a peaceful rally in honour of Jacky Liang",
-     [
-      2
-     ]
-    ],
-    [
-     "Global News",
-     "Jacky Jie Cali Liang died in hospital on Dec. 4, a little over a week after he was attacked and beaten on a New York City subway platform.",
-     [
-      3
-     ]
-    ],
-    [
-     "Fox News",
-     "Eileen Gu accused influencer Cruz Sun of bullying Chinese people over his criticism of her delayed response to chef Jacky Liang's fatal NYC subway attack.",
-     [
-      4
-     ]
-    ],
-    [
-     "CityNews Winnipeg",
-     "Winnipeg Chinese community came together Saturday afternoon to honour and remember Jacky Jie Cai Liang, a 42-year-old immigrant from China who was killed on the subway in New York. People left notes on a memorial board and brought flowers. “It’s a tragedy. I feel like the whole community is…",
-     [
-      5
-     ]
-    ],
-    [
-     "CTV News",
-     "Montreal’s Asian community came together, and hundreds gathered downtown near Concordia University in solidarity with gatherings around the world to remember Jacky Liang, the Chinese immigrant beaten to death on the New York City subway.",
-     [
-      6
-     ]
-    ]
-   ],
-   "src": [
-    [
-     "BBC News",
-     "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-     "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "CityNews",
-     "Hundreds gather in Toronto to remember Jacky Liang, Chinese chef killed in New York subway attack",
-     "https://toronto.citynews.ca/2026/12/12/hundreds-gather-in-toronto-to-remember-jacky-liang-chinese-chef-killed-in-new-york-subway-attack/"
-    ],
-    [
-     "Global News",
-     "‘We cannot stay silent’: Asian communities gather following death of Jacky Liang",
-     "https://globalnews.ca/news/12190474/jacky-liang-death-canada-vigils/"
-    ],
-    [
-     "Fox News",
-     "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response",
-     "https://www.foxnews.com/outkick-sports/eileen-gu-accuses-influencer-bullying-harassment-backlash-delayed-jacky-liang-response"
-    ],
-    [
-     "CityNews Winnipeg",
-     "Winnipeg Chinese community comes together to honour and remember Jacky Liang killed in New York",
-     "https://winnipeg.citynews.ca/2026/12/12/winnipeg-chinese-community-comes-together-to-honour-and-remember-jacky-liang-killed-in-new-york/"
-    ],
-    [
-     "CTV News",
-     "Montreal’s Asian community joins the global day of remembrance for Jacky Liang",
-     "https://www.ctvnews.ca/montreal/article/montreals-asian-community-joins-the-global-day-of-remembrance-for-jacky-liang/"
-    ],
-    [
-     "Al Jazeera",
-     "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
-     "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss"
-    ],
-    [
-     "PBS NewsHour",
-     "NYC is on pace for its fewest murders since 1944. Liang Jiecai's killing has muted the celebration",
-     "https://www.pbs.org/newshour/nation/nyc-is-on-pace-for-its-fewest-murders-since-1944-liang-jiecais-killing-has-muted-the-celebration"
-    ],
-    [
-     "The Hill",
-     "Jacky Liang GoFundMe passes $12M, becoming site’s largest fundraiser this year",
-     "https://thehill.com/homenews/state-watch/6276855-liang-jie-cai-fundraiser-surpasses-record/"
-    ]
-   ],
-   "lead": 3
-  }
- ],
+ "bds": [],
  "geo": {
   "-YVOgH-f4qQ": {
    "v": "unknown",
@@ -4066,8 +4245,8 @@
    "at": "2026-12-09T06:07:20.403225+00:00"
   },
   "0SpwTqUbhVE": {
-   "v": "ok",
-   "at": "2026-12-12T18:45:33.403991+00:00"
+   "v": "unknown",
+   "at": "2026-12-13T00:55:29.322102+00:00"
   },
   "0bKeCnfY6YI": {
    "v": "unknown",
@@ -4078,8 +4257,8 @@
    "at": "2026-12-12T18:55:32.531081+00:00"
   },
   "0tRhtNBdSb0": {
-   "v": "ok",
-   "at": "2026-12-12T18:45:33.403991+00:00"
+   "v": "unknown",
+   "at": "2026-12-13T00:55:29.322102+00:00"
   },
   "0ycIXKaM9_s": {
    "v": "unknown",
