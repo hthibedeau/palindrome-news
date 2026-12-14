@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-14T07:45:43.930142+00:00",
- "checkedLabel": "Mon 2:45 a.m.",
+ "checked": "2026-12-14T07:55:43.880167+00:00",
+ "checkedLabel": "Mon 2:55 a.m.",
  "stories": [
   {
    "key": "top",
@@ -31,11 +31,20 @@
  ],
  "wire": [
   [
+   "Mon 2:45 a.m.",
+   "World",
+   "‘Killing’ of students in farm marks another grim year for Indian Muslims",
+   "Al Jazeera",
+   "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
+   "2026-12-14T07:45:38+00:00",
+   1
+  ],
+  [
    "Mon 2:41 a.m.",
    "World",
    "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/world/2026/12/14/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/middle-east/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/article_cd70ce60-1080-5756-ba6b-8f7aaf6b4151.html",
    "2026-12-14T07:41:22+00:00",
    3
   ],
@@ -681,18 +690,6 @@
    "url": "https://www.cbc.ca/news/canada/saskatchewan/power-outages-cancelled-flights-after-blizzard-hits-saskatoon-9.7459057",
    "img": "live/img/ca-84901bc23e2d.jpg",
    "img_src": "https://i.cbc.ca/ais/5271e985-35cf-4c78-b198-1a8f272bd1c8,1797087145552/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3BResize%3D620"
-  },
-  {
-   "t": "Sun 8:54 a.m.",
-   "iso": "2026-12-13T13:54:00+00:00",
-   "region": "New Brunswick",
-   "title": "Youth arrested when dirt bike crashes after fleeing from Fredericton police",
-   "summary": "The Fredericton Police Force arrested and charged a youth for fleeing from police on a dirt bike.",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/new-brunswick/fredericton-dirt-bike-crash-arrest-9.7456450",
-   "img": "live/img/ca-8c0314298d18.jpg",
-   "img_src": "https://i.cbc.ca/ais/924350fb-2a20-4d7c-8d37-d9e3303ed5d7,1796937567062/full/max/0/default.jpg?im=Crop%2Crect%3D%2891%2C0%2C1194%2C671%29%3BResize%3D620"
   }
  ],
  "auto": {
@@ -1076,19 +1073,20 @@
     "incoherent": false,
     "popular": 9,
     "us_election": false,
-    "fronts": 6,
-    "fronts_ca": 6,
+    "fronts": 7,
+    "fronts_ca": 7,
     "fronts_who": [
      "CBC News",
      "CTV News",
      "Global News",
+     "Toronto Star",
      "National Post",
      "The Globe and Mail",
      "CP24"
     ],
     "leads_ca": true,
     "judgment": "national",
-    "judgment_why": "National: leading 6 front pages (CBC News, CTV News, Global News, National Post, The Globe and Mail, CP24).",
+    "judgment_why": "National: leading 7 front pages (CBC News, CTV News, Global News, Toronto Star, National Post, The Globe and Mail).",
     "weight": 57,
     "videos": [
      {
@@ -1108,18 +1106,18 @@
       "up": ""
      },
      {
-      "net": "CTV News",
-      "url": "https://www.youtube.com/watch?v=TbWOV4Nfkb0",
-      "title": "Reflecting on the legacy of former prime minister Paul Martin | CTV National News for Dec. 13, 2026",
-      "img": "https://i.ytimg.com/vi/TbWOV4Nfkb0/hqdefault.jpg",
+      "net": "CityNews",
+      "url": "https://www.youtube.com/watch?v=tzkzl_p1AjE",
+      "title": "Paul Martin, Canada’s 21st prime minister, is dead at 88",
+      "img": "https://i.ytimg.com/vi/tzkzl_p1AjE/hqdefault.jpg",
       "rec": false,
       "up": ""
      },
      {
-      "net": "CTV News",
-      "url": "https://www.youtube.com/watch?v=KmxXhFseILQ",
-      "title": "Former prime minister Paul Martin dead at 88 | CTV News Toronto at Six for Dec. 13, 2026",
-      "img": "https://i.ytimg.com/vi/KmxXhFseILQ/hqdefault.jpg",
+      "net": "Global News",
+      "url": "https://www.youtube.com/watch?v=8JVPgfDPSDI",
+      "title": "Global National: Dec. 13, 2026 | Former prime minister Paul Martin dead at 88",
+      "img": "https://i.ytimg.com/vi/8JVPgfDPSDI/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
@@ -1139,11 +1137,12 @@
     "canada": "canadian",
     "theme": "",
     "top": true,
-    "fronts": 6,
+    "fronts": 7,
     "fronts_who": [
      "CBC News",
      "CTV News",
      "Global News",
+     "Toronto Star",
      "National Post",
      "The Globe and Mail",
      "CP24"
@@ -1151,31 +1150,12 @@
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
     "carriers": 27,
     "judgment": "national",
-    "why_judged": "National: leading 6 front pages (CBC News, CTV News, Global News, National Post, The Globe and Mail, CP24)."
-   },
-   {
-    "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
-    "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/ukraine-battlefield-russian-strikes/",
-    "rank": 2,
-    "live": "",
-    "weight": 19.5,
-    "score": 7,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "No Canadian tie",
-    "carriers": 3,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried by a few newsrooms."
+    "why_judged": "National: leading 7 front pages (CBC News, CTV News, Global News, Toronto Star, National Post, The Globe and Mail)."
    },
    {
     "title": "A year on from Bondi shootings, Australia vows to ‘stamp out’ antisemitism",
     "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/",
-    "rank": 3,
+    "rank": 2,
     "live": "",
     "weight": 17.0,
     "score": 8,
@@ -1190,6 +1170,25 @@
     "carriers": 4,
     "judgment": "regional",
     "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
+    "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+    "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/ukraine-battlefield-russian-strikes/",
+    "rank": 3,
+    "live": "",
+    "weight": 15.5,
+    "score": 7,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "No Canadian tie",
+    "carriers": 3,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried by a few newsrooms."
    },
    {
     "title": "A 17-year-old faces arraignment on murder charges in Chinese immigrant’s NYC subway beating death",
@@ -1330,7 +1329,7 @@
      "alt": "Sask. pulse growers welcome Canada-India free-trade deal",
      "outlet": "CKOM / PAnow",
      "url": "https://www.ckom.com/2026/12/13/sask-pulse-growers-welcome-canada-india-free-trade-deal/",
-     "since": "2026-12-14T07:47:39.524296+00:00"
+     "since": "2026-12-14T07:57:17.190167+00:00"
     },
     "photo_seen": [
      "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/648/files/2026/12/modi-2-cp-121326.jpg"
@@ -1511,18 +1510,10 @@
       "up": ""
      },
      {
-      "net": "Global News",
-      "url": "https://www.youtube.com/watch?v=snUejc9RRss",
-      "title": "G20 Summit: Canada-US trade tensions loom as Carney travels to Miami",
-      "img": "https://i.ytimg.com/vi/snUejc9RRss/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "Global News",
-      "url": "https://www.youtube.com/watch?v=FghlEtutMm8",
-      "title": "Carney, Modi expected to announce major development in Canada-India trade talks",
-      "img": "https://i.ytimg.com/vi/FghlEtutMm8/hqdefault.jpg",
+      "net": "Bloomberg",
+      "url": "https://www.youtube.com/watch?v=Jmr7b0sEh4s",
+      "title": "India Secures Canada Trade Pact, Hopes Fade for US Deal at G20",
+      "img": "https://i.ytimg.com/vi/Jmr7b0sEh4s/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
@@ -1577,7 +1568,7 @@
    "id": "00mWPOor6m0",
    "r": "ca",
    "o": "APTN News",
-   "t": "Why does it seem like nothing is improving for First Nations people?",
+   "t": "Déjà vu: Why are First Nations still battling the same issues?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=00mWPOor6m0",
@@ -1689,7 +1680,7 @@
    "id": "kuP1jruOlRE",
    "r": "ca",
    "o": "Global News",
-   "t": "Billing changes leave veterans without transportation as rate dispute drags on",
+   "t": "Veterans left without transportation alternatives amid rate dispute",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=kuP1jruOlRE",
@@ -1885,7 +1876,7 @@
    "id": "tD6pem0fkf8",
    "r": "us",
    "o": "Fox News",
-   "t": "Peter Doocy: This is NO surprise",
+   "t": "'PERFECT STORM': Grave warnings issued on AI developments",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=tD6pem0fkf8",
@@ -1966,30 +1957,30 @@
    "geo": "unknown"
   },
   {
-   "id": "YFnts188nKk",
+   "id": "Jmr7b0sEh4s",
    "r": "us",
    "o": "Bloomberg",
-   "t": "Modi, Carney Reset India-Canada Ties with Trade, Defense Pacts",
+   "t": "India Secures Canada Trade Pact, Hopes Fade for US Deal at G20",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=YFnts188nKk",
-   "img": "https://i.ytimg.com/vi/YFnts188nKk/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=Jmr7b0sEh4s",
+   "img": "https://i.ytimg.com/vi/Jmr7b0sEh4s/hqdefault.jpg",
    "up": "2026-12-14",
-   "added": "2026-12-14T07:45:43.930142+00:00",
+   "added": "2026-12-14T07:55:43.880167+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
   {
-   "id": "SRZKjn6_a18",
+   "id": "0XkS2jnh2tA",
    "r": "us",
    "o": "Bloomberg",
-   "t": "China's Xi Talks With EU, Merz as Trump Hosts G20",
+   "t": "Trump May Act Over Houthi Attacks on Saudi, Netanyahu Vows to Fight On Amid Israel Protests",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=SRZKjn6_a18",
-   "img": "https://i.ytimg.com/vi/SRZKjn6_a18/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=0XkS2jnh2tA",
+   "img": "https://i.ytimg.com/vi/0XkS2jnh2tA/hqdefault.jpg",
    "up": "2026-12-14",
-   "added": "2026-12-14T07:45:43.930142+00:00",
+   "added": "2026-12-14T07:55:43.880167+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2018,20 +2009,6 @@
    "img": "https://i.ytimg.com/vi/eXKyJHsT9mo/hqdefault.jpg",
    "up": "2026-12-13",
    "added": "2026-12-13T18:37:00.746247+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "nNqHRxTPSOc",
-   "r": "world",
-   "o": "BBC News",
-   "t": "Serbia investigates possible sabotage and tightens security after massive munitions blast | BBC News",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=nNqHRxTPSOc",
-   "img": "https://i.ytimg.com/vi/nNqHRxTPSOc/hqdefault.jpg",
-   "up": "2026-12-13",
-   "added": "2026-12-13T22:57:47.680051+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2067,7 +2044,7 @@
    "id": "VhE7EOSFRDw",
    "r": "world",
    "o": "DW News",
-   "t": "What global aid cuts mean for LGBTQ organizations | DW News",
+   "t": "Decades of progress lost as aid cuts hit LGBTQ groups | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=VhE7EOSFRDw",
@@ -2095,7 +2072,7 @@
    "id": "LHTmxeoBB0U",
    "r": "world",
    "o": "BBC News",
-   "t": "'I could have died' - Joanne Young: The Newsnight Interview",
+   "t": "Joanne Young: The Newsnight Interview",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=LHTmxeoBB0U",
@@ -2123,13 +2100,27 @@
    "id": "OSRym291NHs",
    "r": "world",
    "o": "Sky News",
-   "t": "Moscow 'almost certainly' behind UK cyber attack, Andy Burnham says | Sky News coverage",
+   "t": "PM: Moscow 'almost certainly' behind cyber attack on UK energy sector | Sky News coverage",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=OSRym291NHs",
    "img": "https://i.ytimg.com/vi/OSRym291NHs/hqdefault.jpg",
    "up": "2026-12-14",
    "added": "2026-12-14T07:35:44.183306+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "u56_4WK3CEw",
+   "r": "world",
+   "o": "BBC News",
+   "t": "Facebook, Instagram and WhatsApp outages reported as 'high disruptions' hit Meta | BBC News",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=u56_4WK3CEw",
+   "img": "https://i.ytimg.com/vi/u56_4WK3CEw/hqdefault.jpg",
+   "up": "2026-12-14",
+   "added": "2026-12-14T07:55:43.880167+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -2385,6 +2376,13 @@
   }
  ],
  "eds": [
+  [
+   "Toronto Star",
+   "Opinion",
+   "Paul Martin, a most decent prime minister, remembered",
+   "https://www.thestar.com/opinion/star-columnists/paul-martin-a-most-decent-prime-minister-remembered/article_7bc4d09e-c7d8-4189-a241-f529104d9052.html",
+   "2026-12-13T21:48:00+00:00"
+  ],
   [
    "Toronto Sun",
    "Editorial",
@@ -2874,12 +2872,12 @@
    "city": "Edmonton",
    "tz": "America/Edmonton",
    "world": false,
-   "w": "Jobs",
-   "label": "Punches, kicks, spits and stitches",
-   "u": "https://www.ctvnews.ca/calgary/article/punches-kicks-spits-and-stitches-calgary-chief-says-danger-on-rise-for-officers/",
-   "title": "Punches, kicks, spits and stitches: Calgary chief says danger on rise for officers",
+   "w": "Transportation",
+   "label": "Advocates call for transit safety",
+   "u": "https://www.ctvnews.ca/edmonton/article/advocates-call-for-transit-safety-amid-killing-of-jacky-liang/",
+   "title": "Advocates call for transit safety amid killing of Jacky Liang",
    "outlet": "CTV News",
-   "t": "Sun 2:31 p.m.",
+   "t": "Sun 5:17 p.m.",
    "hot": false
   },
   {
@@ -3028,11 +3026,12 @@
    "t": "Mon 2:41 a.m.",
    "iso": "2026-12-14T07:41:22+00:00",
    "title": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news",
-   "summary": "Iran claimed a drone attack on an air base in Kuwait used by the U.S. military Monday, the latest in a string of attacks against Gulf nations allied with the United States since the U.S.-Israel war against Iran began in February.",
-   "outlet": "The Canadian Press (via Winnipeg Free Press) + Toronto Star, Al Jazeera",
+   "summary": "Iran claimed a drone attack on an air base in Kuwait used by the U.S. military Monday, the latest in a string of attacks against Gulf nations allied with the",
+   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press), Al Jazeera",
    "n": 2,
-   "url": "https://www.winnipegfreepress.com/world/2026/12/14/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news",
-   "img": ""
+   "url": "https://www.thestar.com/news/world/middle-east/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/article_cd70ce60-1080-5756-ba6b-8f7aaf6b4151.html",
+   "img": "live/img/ca-e62f67d5a7b8.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/dd/1dd1b542-1333-5f08-b389-0f50ac619299/6b1f9e7cdff8d.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "world",
@@ -3415,6 +3414,26 @@
    ]
   },
   {
+   "o": "Toronto Star",
+   "ca": true,
+   "h": [
+    "Toronto Star News - Breaking News Stories",
+    "Paul Martin, Canada’s 21st prime minister, left ‘extraordinary legacy’",
+    "Susan Delacourt: Paul Martin, a most decent prime minister, remembered",
+    "One night at the Flamingo: The Canadian, the exotic bird and the crime that shocked Las Vegas",
+    "‘He is just a gentle spirit’: U.S. student Allen Bethea was fatally shot in Toronto on his birthday",
+    "He just got Canadian citizenship. Now he’s going to court for the right to vote"
+   ],
+   "u": [
+    "",
+    "https://www.thestar.com/politics/federal/paul-martin-canada-s-21st-prime-minister-is-dead-at-88/article_6ec4dd96-f5f4-11ee-a6ee-4b996acb6167.html",
+    "https://www.thestar.com/opinion/star-columnists/paul-martin-a-most-decent-prime-minister-remembered/article_7bc4d09e-c7d8-4189-a241-f529104d9052.html",
+    "https://www.thestar.com/news/insight/one-night-at-the-flamingo-the-canadian-the-exotic-bird-and-the-crime-that-shocked-las-vegas/article_a06e28e4-26fd-42f4-b70d-666ff7c847d2.html",
+    "https://www.thestar.com/news/gta/he-is-just-a-gentle-spirit-u-s-student-allen-bethea-was-fatally-shot-in-toronto-on-his-birthday/article_72e0b0c2-427a-481e-9a76-89543bb6cec4.html",
+    "https://www.thestar.com/news/canada/he-just-got-canadian-citizenship-now-he-s-going-to-court-for-the-right-to-vote/article_0e8c8487-4390-4a7d-a0f8-3531bcc84646.html"
+   ]
+  },
+  {
    "o": "National Post",
    "ca": true,
    "h": [
@@ -3594,7 +3613,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "38"
+    "watching": "42"
    },
    {
     "net": "Associated Press",
@@ -3612,7 +3631,7 @@
     "url": "https://www.youtube.com/watch?v=HbtqrkSMq3Q",
     "img": "https://i.ytimg.com/vi/HbtqrkSMq3Q/hqdefault.jpg",
     "story": "Aftermath of a deadly explosives factory blast in Serbia",
-    "watching": "109",
+    "watching": "147",
     "reports": [
      {
       "outlet": "CBS News",
@@ -3644,7 +3663,7 @@
     "url": "https://www.youtube.com/watch?v=gfk805nvRoo",
     "img": "https://i.ytimg.com/vi/gfk805nvRoo/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "212",
+    "watching": "215",
     "rolling": true
    },
    {
@@ -3654,7 +3673,7 @@
     "url": "https://www.youtube.com/watch?v=cF7YUqLrLzA",
     "img": "https://i.ytimg.com/vi/cF7YUqLrLzA/hqdefault.jpg",
     "story": "Australia marks Bondi Beach shooting anniversary",
-    "watching": "30",
+    "watching": "14",
     "reports": [
      {
       "outlet": "CTV News",
@@ -3700,7 +3719,7 @@
     "url": "https://www.youtube.com/watch?v=Ce-WMoQPKuo",
     "img": "https://i.ytimg.com/vi/Ce-WMoQPKuo/hqdefault.jpg",
     "story": "Russia behind cyber attack on UK energy sector, says PM",
-    "watching": "817",
+    "watching": "815",
     "reports": [
      {
       "outlet": "Times Colonist",
@@ -3805,10 +3824,6 @@
     "url": "https://www.youtube.com/watch?v=5vfaDsMhCF4"
    },
    {
-    "net": "NBC News",
-    "url": "https://www.youtube.com/watch?v=_JtO0FyJJE8"
-   },
-   {
     "net": "ABC News",
     "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8"
    },
@@ -3839,12 +3854,31 @@
    {
     "net": "FRANCE 24 English",
     "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg"
+   },
+   {
+    "net": "euronews",
+    "url": "https://www.youtube.com/watch?v=pykpO5kQJ98"
    }
   ]
  },
  "pm": [],
  "blogs_auto": [],
- "related": {},
+ "related": {
+  "auto-d33de5a7": {
+   "ties": [
+    "paul"
+   ],
+   "stories": [],
+   "views": [
+    {
+     "outlet": "Toronto Star",
+     "kind": "Opinion",
+     "title": "Paul Martin, a most decent prime minister, remembered",
+     "url": "https://www.thestar.com/opinion/star-columnists/paul-martin-a-most-decent-prime-minister-remembered/article_7bc4d09e-c7d8-4189-a241-f529104d9052.html"
+    }
+   ]
+  }
+ },
  "canangle": {},
  "canangle_live": {
   "https://www.youtube.com/watch?v=cF7YUqLrLzA": {
