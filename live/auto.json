@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-16T02:40:52.380318+00:00",
- "checkedLabel": "Tue 9:40 p.m.",
+ "checked": "2026-12-16T02:50:52.602665+00:00",
+ "checkedLabel": "Tue 9:50 p.m.",
  "stories": [
   {
    "key": "top",
@@ -94,6 +94,15 @@
  ],
  "wire": [
   [
+   "Tue 9:40 p.m.",
+   "Latest",
+   "'A devastating setback': B.C. sawmill shuts down 2 weeks after restarting",
+   "CTV News",
+   "https://www.ctvnews.ca/vancouver/article/a-devastating-setback-bc-sawmill-shuts-down-2-weeks-after-restarting/",
+   "2026-12-16T02:40:44+00:00",
+   4
+  ],
+  [
    "Tue 9:37 p.m.",
    "Latest",
    "Baye Ndongo, Naithan George propel Pittsburgh to 93-67 victory over Drexel",
@@ -101,6 +110,15 @@
    "https://www.winnipegfreepress.com/uncategorized/2026/12/15/baye-ndongo-naithan-george-propel-pittsburgh-to-93-67-victory-over-drexel",
    "2026-12-16T02:37:25+00:00",
    1
+  ],
+  [
+   "Tue 9:34 p.m.",
+   "U.S.",
+   "Trump closes G20 summit by defending relationship with Putin",
+   "BBC News",
+   "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "2026-12-16T02:34:59+00:00",
+   7
   ],
   [
    "Tue 9:27 p.m.",
@@ -145,7 +163,7 @@
    "Toronto Star",
    "https://www.thestar.com/news/world/united-states/house-passes-revised-college-sports-bill-with-limits-on-international-athletes-and-coaches-buyouts/article_4ffd13a5-56c6-5a8b-b198-ca17238ff4f7.html",
    "2026-12-16T02:18:02+00:00",
-   4
+   5
   ],
   [
    "Tue 9:17 p.m.",
@@ -157,30 +175,12 @@
    1
   ],
   [
-   "Tue 9:15 p.m.",
-   "U.S.",
-   "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-   "ABC News",
-   "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
-   "2026-12-16T02:15:57+00:00",
-   6
-  ],
-  [
    "Tue 9:14 p.m.",
    "World",
    "Two LaGuardia air traffic controllers fired after Air Canada crash killed two pilots",
    "CTV News",
    "https://www.ctvnews.ca/world/article/2-laguardia-controllers-were-fired-for-leaving-early-on-night-jet-struck-truck-memo-shows/",
    "2026-12-16T02:14:34+00:00",
-   4
-  ],
-  [
-   "Tue 9:11 p.m.",
-   "Latest",
-   "'A devastating setback': B.C. sawmill shuts down 2 weeks after restarting",
-   "Toronto Star",
-   "https://www.thestar.com/news/canada/british-columbia/a-devastating-setback-b-c-sawmill-shuts-down-2-weeks-after-restarting/article_5ed85c47-db70-5310-bf1c-da85bb31a2af.html",
-   "2026-12-16T02:11:46+00:00",
    4
   ],
   [
@@ -226,7 +226,7 @@
    "CBS News",
    "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
    "2026-12-16T02:01:01+00:00",
-   5
+   4
   ],
   [
    "Tue 9:00 p.m.",
@@ -363,23 +363,23 @@
    "theme": "Canada and the U.S."
   },
   {
-   "score": 17,
+   "score": 16,
    "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
    "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546",
-   "outlets": 15,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 16,
-   "title": "Russian firm used AI to lure foreign recruits into war against Ukraine, tech companies say",
-   "url": "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/",
    "outlets": 14,
    "why": [],
    "theme": ""
   },
   {
    "score": 16,
+   "title": "Trump closes G20 summit by defending relationship with Putin",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "outlets": 14,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 14,
    "title": "Federal 'lawful access' bill clears final legislative hurdle, awaits royal assent",
    "url": "https://www.ctvnews.ca/politics/article/federal-lawful-access-bill-clears-final-legislative-hurdle-awaits-royal-assent/",
    "outlets": 14,
@@ -1048,13 +1048,277 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
+    "key": "auto-f8eabc1c",
+    "words": [
+     "zelenskyy",
+     "zelensky",
+     "putin"
+    ],
+    "score": 16,
+    "outlets": 6,
+    "carriers": 7,
+    "tag": "Breaking",
+    "title": "Trump closes G20 summit by defending relationship with Putin",
+    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+    "outlet": "BBC News",
+    "t": "Tue 9:34 p.m.",
+    "iso": "2026-12-16T02:34:59+00:00",
+    "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+    "first": {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769",
+     "t": "Tue 4:35 p.m.",
+     "title": "U.K. investigates leaked memo saying Trump’s ‘friendship’ with Putin is blocking Ukraine peace",
+     "iso": "2026-12-15T21:35:20+00:00"
+    },
+    "newest": "2026-12-16T02:34:59+00:00",
+    "photo": {
+     "src": "live/img/auto-f8eabc1c-7b5d9692bc.jpg",
+     "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+     "caption": "Leaders pose for a family photo during the 2026 G20 Leaders' Summit at Trump National Doral Miami on December 14, 2026 in Doral, Florida. — via BBC News",
+     "alt": "Leaders pose for a family photo during the 2026 G20 Leaders' Summit at Trump National Doral Miami on December 14, 2026 in Doral, Florida.",
+     "outlet": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+     "since": "2026-12-16T02:53:49.269963+00:00"
+    },
+    "photo_seen": [
+     "https://i.abcnewsfe.com/a/a4039cf9-5e9a-42ee-99b4-3ae95f36c2ee/g20-summit-39-gty-gmh-261215_1797373609506_hpMain_16x9.jpg?w=1600"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-f8eabc1c-7b5d9692bc.jpg",
+      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+      "caption": "Leaders pose for a family photo during the 2026 G20 Leaders' Summit at Trump National Doral Miami on December 14, 2026 in Doral, Florida. — via BBC News",
+      "alt": "Leaders pose for a family photo during the 2026 G20 Leaders' Summit at Trump National Doral Miami on December 14, 2026 in Doral, Florida.",
+      "outlet": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "src": "live/img/auto-f8eabc1c-b72289021f.jpg",
+      "orig": "https://i.abcnewsfe.com/a/a4039cf9-5e9a-42ee-99b4-3ae95f36c2ee/g20-summit-39-gty-gmh-261215_1797373609506_hpMain_16x9.jpg?w=1600",
+      "caption": "From: Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't. — via ABC News",
+      "alt": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
+      "outlet": "ABC News",
+      "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
+     },
+     {
+      "src": "live/img/auto-f8eabc1c-7f35d640e5.jpg",
+      "orig": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/5fe2b2250936716bfa3b5770280473cb9489731e70fec7c64e6e555184c1c122.jpg",
+      "caption": "From: Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does. — via CityNews",
+      "alt": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
+      "outlet": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/15/trump-says-his-gut-tells-him-zelenskyy-doesnt-want-a-deal-to-end-the-war-but-putin-does/"
+     },
+     {
+      "src": "live/img/auto-f8eabc1c-92e4c47dd6.jpg",
+      "orig": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2310076409_20261215-232100_20261216-000116.jpg",
+      "caption": "From: Trump claims Putin wants peace deal to end Russia's war, Zelensky does not as G20 summit concludes. — via Kyiv Independent",
+      "alt": "Trump claims Putin wants peace deal to end Russia's war, Zelensky does not as G20 summit concludes",
+      "outlet": "Kyiv Independent",
+      "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
+     }
+    ],
+    "independent": 6,
+    "reports": [
+     {
+      "t": "Tue 9:34 p.m.",
+      "iso": "2026-12-16T02:34:59+00:00",
+      "outlet": "BBC News",
+      "title": "Trump closes G20 summit by defending relationship with Putin",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "desc": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering."
+     },
+     {
+      "t": "Tue 9:15 p.m.",
+      "iso": "2026-12-16T02:15:57+00:00",
+      "outlet": "ABC News",
+      "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
+      "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
+      "desc": "Trump said at the end of the G20 Summit that he believes Putin wants to make a deal to end the war in Ukraine but Zelenskyy doesn't."
+     },
+     {
+      "t": "Tue 8:39 p.m.",
+      "iso": "2026-12-16T01:39:00+00:00",
+      "outlet": "Toronto Star",
+      "title": "Trump says his 'gut' tells him Zelenskyy doesn't want a deal to end the war but Putin does",
+      "url": "https://www.thestar.com/news/world/united-states/trump-says-his-gut-tells-him-zelenskyy-doesn-t-want-a-deal-to-end-the-war-but-putin-does/article_5d09b245-d32b-5360-af3d-4c78466793f2.html",
+      "desc": ""
+     },
+     {
+      "t": "Tue 8:39 p.m.",
+      "iso": "2026-12-16T01:39:00+00:00",
+      "outlet": "CityNews",
+      "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
+      "url": "https://toronto.citynews.ca/2026/12/15/trump-says-his-gut-tells-him-zelenskyy-doesnt-want-a-deal-to-end-the-war-but-putin-does/",
+      "desc": "DORAL, Fla. (AP) — President Donald Trump said Tuesday that his “gut” tells him that Ukrainian President Volodymyr Zelenskyy does not want a deal to end the nearly 5-year-long war with Moscow while he believes Russian leader Vladimir Putin does."
+     },
+     {
+      "t": "Tue 7:26 p.m.",
+      "iso": "2026-12-16T00:26:43+00:00",
+      "outlet": "Kyiv Independent",
+      "title": "Trump claims Putin wants peace deal to end Russia's war, Zelensky does not as G20 summit concludes",
+      "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/",
+      "desc": "\"I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal,\" U.S. President Donald Trump said."
+     },
+     {
+      "t": "Tue 6:44 p.m.",
+      "iso": "2026-12-15T23:44:17+00:00",
+      "outlet": "The Hill",
+      "title": "Trump says Putin wants to make a deal, Zelensky doesn’t",
+      "url": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/",
+      "desc": ""
+     },
+     {
+      "t": "Tue 5:47 p.m.",
+      "iso": "2026-12-15T22:47:44+00:00",
+      "outlet": "NBC News",
+      "title": "Trump says his relationship with Putin is a 'positive' for geopolitics",
+      "url": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
+      "desc": "President Trump says his relationship with Russia's President Vladimir Putin is a \"positive\" for geopolitics, and that there could be \"a WWIII\" if it wasn't for him. Trump says Putin has the capacity to do \"really terrible\" things to Ukraine, and touts the positive impact of his mediation in the…"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Tue 9:34 p.m.",
+      "primary": false,
+      "outlet": "BBC News",
+      "title": "Trump closes G20 summit by defending relationship with Putin",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "desc": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "BBC News",
+        "src": "BBC News",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Sareen Habeshian\"}] https://www.facebook.com/bbcnews"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 9:15 p.m.",
+      "primary": false,
+      "outlet": "ABC News",
+      "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
+      "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
+      "desc": "Trump said at the end of the G20 Summit that he believes Putin wants to make a deal to end the war in Ukraine but Zelenskyy doesn't.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "ABC News",
+        "src": "ABC News",
+        "byline": "[{\"name\":\"Isabella Murray\",,\"@type\":\"Person\"},{\"name\":\"Nicholas Kerr\",,\"@type\":\"Person\"},{\"name\":\"Emily Chang\",,\"@type\":"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 8:39 p.m.",
+      "primary": false,
+      "outlet": "Toronto Star",
+      "title": "Trump says his 'gut' tells him Zelenskyy doesn't want a deal to end the war but Putin does",
+      "url": "https://www.thestar.com/news/world/united-states/trump-says-his-gut-tells-him-zelenskyy-doesn-t-want-a-deal-to-end-the-war-but-putin-does/article_5d09b245-d32b-5360-af3d-4c78466793f2.html",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Toronto Star",
+        "src": "Torstar",
+        "byline": ""
+       },
+       {
+        "outlet": "CityNews",
+        "src": "The Associated Press",
+        "byline": "558ebed7c4ad73d\"}] \"Farnoush Amiri, The Associated Press,\" News Staff \n\t\t\tBy"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CityNews",
+        "url": "https://toronto.citynews.ca/2026/12/15/trump-says-his-gut-tells-him-zelenskyy-doesnt-want-a-deal-to-end-the-war-but-putin-does/"
+       }
+      ]
+     },
+     {
+      "t": "Tue 7:26 p.m.",
+      "primary": false,
+      "outlet": "Kyiv Independent",
+      "title": "Trump claims Putin wants peace deal to end Russia's war, Zelensky does not as G20 summit concludes",
+      "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/",
+      "desc": "\"I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal,\" U.S. President Donald Trump said.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Kyiv Independent",
+        "src": "Kyiv Independent",
+        "byline": "own staff: Editor"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 6:44 p.m.",
+      "primary": false,
+      "outlet": "The Hill",
+      "title": "Trump says Putin wants to make a deal, Zelensky doesn’t",
+      "url": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "The Hill",
+        "src": "The Hill",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 5:47 p.m.",
+      "primary": false,
+      "outlet": "NBC News",
+      "title": "Trump says his relationship with Putin is a 'positive' for geopolitics",
+      "url": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
+      "desc": "President Trump says his relationship with Russia's President Vladimir Putin is a \"positive\" for geopolitics, and that there could be \"a WWIII\" if it wasn't for him. Trump says Putin has the capacity to do \"really terrible\" things to Ukraine, and touts the positive impact of his mediation in the…",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "NBC News",
+        "src": "NBC News",
+        "byline": "\"NBCNews.com\" [{\"@context\":\"https://schema.org/\",\"@type\":\"NewsMediaOrganization\",\"name\":\"NBC News\",}] \"mps\" "
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "none",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 4,
+    "fronts_ca": 0,
+    "fronts_who": [
+     "NBC News",
+     "CBS News",
+     "ABC News",
+     "BBC News"
+    ],
+    "judgment": "national",
+    "judgment_why": "National: affects many people; carried beyond one city.",
+    "weight": 39.5
+   },
+   {
     "key": "auto-cb6bfe31",
     "words": [
-     "stellantis",
      "production",
+     "stellantis",
      "preserves",
-     "windsor",
      "despite",
+     "windsor",
      "pause"
     ],
     "score": 10,
@@ -1082,10 +1346,11 @@
      "alt": "Motor City Chrysler on Dec. 15, 2026. (Sanjay Maru/CTV News Windsor)",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/windsor/article/windsor-dealership-packed-with-vehicles-as-stellantis-prepares-for-eight-weeks-of-downtime/",
-     "since": "2026-12-16T02:18:09.753530+00:00"
+     "since": "2026-12-16T02:53:52.222692+00:00"
     },
     "photo_seen": [
-     "https://www.ctvnews.ca/resizer/v2/A3RV5CW6LVD3DFWWO4CB6JWBFU.jpg?smart=true&auth=4319b3b6f34bc909dbca25bb7cebb562e16b8acfb28eece111dc6297faf8ff29&width=1200&height=630"
+     "https://www.ctvnews.ca/resizer/v2/A3RV5CW6LVD3DFWWO4CB6JWBFU.jpg?smart=true&auth=4319b3b6f34bc909dbca25bb7cebb562e16b8acfb28eece111dc6297faf8ff29&width=1200&height=630",
+     "https://globalnews.ca/wp-content/uploads/2026/12/24477691f5294c550d2a5f5e0ba981c9551fce980bb1562ada778510fdb5a92a.jpg?quality=65&strip=all&w=720&h=379&crop=1"
     ],
     "photos": [
      {
@@ -1251,16 +1516,8 @@
     "fronts_who": [],
     "judgment": "national",
     "judgment_why": "National: affects many people; carried across the country (national desks).",
-    "weight": 34.0,
+    "weight": 31.0,
     "videos": [
-     {
-      "net": "CBC News",
-      "url": "https://www.youtube.com/watch?v=8u36D4b9a0w",
-      "title": "Stellantis shutting down Windsor plant from January to March",
-      "img": "https://i.ytimg.com/vi/8u36D4b9a0w/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
      {
       "net": "CTV News",
       "url": "https://www.youtube.com/watch?v=9JgPT4n_SuU",
@@ -1268,247 +1525,16 @@
       "img": "https://i.ytimg.com/vi/9JgPT4n_SuU/hqdefault.jpg",
       "rec": false,
       "up": ""
+     },
+     {
+      "net": "CBC News",
+      "url": "https://www.youtube.com/watch?v=8u36D4b9a0w",
+      "title": "Stellantis shutting down Windsor plant from January to March",
+      "img": "https://i.ytimg.com/vi/8u36D4b9a0w/hqdefault.jpg",
+      "rec": false,
+      "up": ""
      }
     ]
-   },
-   {
-    "key": "auto-f8eabc1c",
-    "words": [
-     "zelenskyy",
-     "zelensky",
-     "putin"
-    ],
-    "score": 16,
-    "outlets": 5,
-    "carriers": 6,
-    "tag": "Breaking",
-    "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-    "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
-    "outlet": "ABC News",
-    "t": "Tue 9:15 p.m.",
-    "iso": "2026-12-16T02:15:57+00:00",
-    "summary": "Trump said at the end of the G20 Summit that he believes Putin wants to make a deal to end the war in Ukraine but Zelenskyy doesn't.",
-    "first": {
-     "outlet": "NBC News",
-     "url": "https://www.nbcnews.com/world/united-kingdom/trump-angry-bird-leaked-memo-uk-ambassador-christian-turner-says-putin-rcna614769",
-     "t": "Tue 4:35 p.m.",
-     "title": "U.K. investigates leaked memo saying Trump’s ‘friendship’ with Putin is blocking Ukraine peace",
-     "iso": "2026-12-15T21:35:20+00:00"
-    },
-    "newest": "2026-12-16T02:15:57+00:00",
-    "photo": {
-     "src": "live/img/auto-f8eabc1c-b72289021f.jpg",
-     "orig": "https://i.abcnewsfe.com/a/a4039cf9-5e9a-42ee-99b4-3ae95f36c2ee/g20-summit-39-gty-gmh-261215_1797373609506_hpMain_16x9.jpg?w=1600",
-     "caption": "From: Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't. — via ABC News",
-     "alt": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-     "outlet": "ABC News",
-     "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
-     "since": "2026-12-16T02:33:22.077137+00:00"
-    },
-    "photo_seen": [
-     "https://i.abcnewsfe.com/a/a4039cf9-5e9a-42ee-99b4-3ae95f36c2ee/g20-summit-39-gty-gmh-261215_1797373609506_hpMain_16x9.jpg?w=1600"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-f8eabc1c-b72289021f.jpg",
-      "orig": "https://i.abcnewsfe.com/a/a4039cf9-5e9a-42ee-99b4-3ae95f36c2ee/g20-summit-39-gty-gmh-261215_1797373609506_hpMain_16x9.jpg?w=1600",
-      "caption": "From: Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't. — via ABC News",
-      "alt": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-      "outlet": "ABC News",
-      "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
-     },
-     {
-      "src": "live/img/auto-f8eabc1c-bfe4b869cd.jpg",
-      "orig": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/59/65950590-8728-5c7a-bcc1-ed5bdfaf6fa3/6b21ed1ce2e3f.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
-      "caption": "From: Trump says his 'gut' tells him Zelenskyy doesn't want a deal to end the war but Putin does. — via Toronto Star",
-      "alt": "Trump says his 'gut' tells him Zelenskyy doesn't want a deal to end the war but Putin does",
-      "outlet": "Toronto Star",
-      "url": "https://www.thestar.com/news/world/united-states/trump-says-his-gut-tells-him-zelenskyy-doesn-t-want-a-deal-to-end-the-war-but-putin-does/article_5d09b245-d32b-5360-af3d-4c78466793f2.html"
-     },
-     {
-      "src": "live/img/auto-f8eabc1c-7f35d640e5.jpg",
-      "orig": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/5fe2b2250936716bfa3b5770280473cb9489731e70fec7c64e6e555184c1c122.jpg",
-      "caption": "From: Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does. — via CityNews",
-      "alt": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
-      "outlet": "CityNews",
-      "url": "https://toronto.citynews.ca/2026/12/15/trump-says-his-gut-tells-him-zelenskyy-doesnt-want-a-deal-to-end-the-war-but-putin-does/"
-     },
-     {
-      "src": "live/img/auto-f8eabc1c-92e4c47dd6.jpg",
-      "orig": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2310076409_20261215-232100_20261216-000116.jpg",
-      "caption": "From: Trump claims Putin wants peace deal to end Russia's war, Zelensky does not as G20 summit concludes. — via Kyiv Independent",
-      "alt": "Trump claims Putin wants peace deal to end Russia's war, Zelensky does not as G20 summit concludes",
-      "outlet": "Kyiv Independent",
-      "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
-     }
-    ],
-    "independent": 5,
-    "reports": [
-     {
-      "t": "Tue 9:15 p.m.",
-      "iso": "2026-12-16T02:15:57+00:00",
-      "outlet": "ABC News",
-      "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-      "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
-      "desc": "Trump said at the end of the G20 Summit that he believes Putin wants to make a deal to end the war in Ukraine but Zelenskyy doesn't."
-     },
-     {
-      "t": "Tue 8:39 p.m.",
-      "iso": "2026-12-16T01:39:00+00:00",
-      "outlet": "Toronto Star",
-      "title": "Trump says his 'gut' tells him Zelenskyy doesn't want a deal to end the war but Putin does",
-      "url": "https://www.thestar.com/news/world/united-states/trump-says-his-gut-tells-him-zelenskyy-doesn-t-want-a-deal-to-end-the-war-but-putin-does/article_5d09b245-d32b-5360-af3d-4c78466793f2.html",
-      "desc": "DORAL, Fla. (AP) — President Donald Trump said Tuesday that his “gut” tells him that Ukrainian President Volodymyr Zelenskyy does not want a deal to end the nearly 5-year-long war"
-     },
-     {
-      "t": "Tue 8:39 p.m.",
-      "iso": "2026-12-16T01:39:00+00:00",
-      "outlet": "CityNews",
-      "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
-      "url": "https://toronto.citynews.ca/2026/12/15/trump-says-his-gut-tells-him-zelenskyy-doesnt-want-a-deal-to-end-the-war-but-putin-does/",
-      "desc": ""
-     },
-     {
-      "t": "Tue 7:26 p.m.",
-      "iso": "2026-12-16T00:26:43+00:00",
-      "outlet": "Kyiv Independent",
-      "title": "Trump claims Putin wants peace deal to end Russia's war, Zelensky does not as G20 summit concludes",
-      "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/",
-      "desc": "\"I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal,\" U.S. President Donald Trump said."
-     },
-     {
-      "t": "Tue 6:44 p.m.",
-      "iso": "2026-12-15T23:44:17+00:00",
-      "outlet": "The Hill",
-      "title": "Trump says Putin wants to make a deal, Zelensky doesn’t",
-      "url": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/",
-      "desc": ""
-     },
-     {
-      "t": "Tue 5:47 p.m.",
-      "iso": "2026-12-15T22:47:44+00:00",
-      "outlet": "NBC News",
-      "title": "Trump says his relationship with Putin is a 'positive' for geopolitics",
-      "url": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
-      "desc": "President Trump says his relationship with Russia's President Vladimir Putin is a \"positive\" for geopolitics, and that there could be \"a WWIII\" if it wasn't for him. Trump says Putin has the capacity to do \"really terrible\" things to Ukraine, and touts the positive impact of his mediation in the…"
-     }
-    ],
-    "sources": [
-     {
-      "t": "Tue 9:15 p.m.",
-      "primary": false,
-      "outlet": "ABC News",
-      "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-      "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
-      "desc": "Trump said at the end of the G20 Summit that he believes Putin wants to make a deal to end the war in Ukraine but Zelenskyy doesn't.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "ABC News",
-        "src": "ABC News",
-        "byline": "[{\"name\":\"Isabella Murray\",,\"@type\":\"Person\"},{\"name\":\"Nicholas Kerr\",,\"@type\":\"Person\"},{\"name\":\"Emily Chang\",,\"@type\":"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Tue 8:39 p.m.",
-      "primary": false,
-      "outlet": "Toronto Star",
-      "title": "Trump says his 'gut' tells him Zelenskyy doesn't want a deal to end the war but Putin does",
-      "url": "https://www.thestar.com/news/world/united-states/trump-says-his-gut-tells-him-zelenskyy-doesn-t-want-a-deal-to-end-the-war-but-putin-does/article_5d09b245-d32b-5360-af3d-4c78466793f2.html",
-      "desc": "DORAL, Fla. (AP) — President Donald Trump said Tuesday that his “gut” tells him that Ukrainian President Volodymyr Zelenskyy does not want a deal to end the nearly 5-year-long war",
-      "wire": "The Associated Press",
-      "by": [
-       {
-        "outlet": "Toronto Star",
-        "src": "The Associated Press",
-        "byline": "\"Farnoush Amiri The Associated Press\" \"Farnoush Amiri Th"
-       },
-       {
-        "outlet": "CityNews",
-        "src": "The Associated Press",
-        "byline": "558ebed7c4ad73d\"}] \"Farnoush Amiri, The Associated Press,\" News Staff \n\t\t\tBy"
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CityNews",
-        "url": "https://toronto.citynews.ca/2026/12/15/trump-says-his-gut-tells-him-zelenskyy-doesnt-want-a-deal-to-end-the-war-but-putin-does/"
-       }
-      ]
-     },
-     {
-      "t": "Tue 7:26 p.m.",
-      "primary": false,
-      "outlet": "Kyiv Independent",
-      "title": "Trump claims Putin wants peace deal to end Russia's war, Zelensky does not as G20 summit concludes",
-      "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/",
-      "desc": "\"I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal,\" U.S. President Donald Trump said.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Kyiv Independent",
-        "src": "Kyiv Independent",
-        "byline": "own staff: Editor"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Tue 6:44 p.m.",
-      "primary": false,
-      "outlet": "The Hill",
-      "title": "Trump says Putin wants to make a deal, Zelensky doesn’t",
-      "url": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/",
-      "desc": "",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "The Hill",
-        "src": "The Hill",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Tue 5:47 p.m.",
-      "primary": false,
-      "outlet": "NBC News",
-      "title": "Trump says his relationship with Putin is a 'positive' for geopolitics",
-      "url": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
-      "desc": "President Trump says his relationship with Russia's President Vladimir Putin is a \"positive\" for geopolitics, and that there could be \"a WWIII\" if it wasn't for him. Trump says Putin has the capacity to do \"really terrible\" things to Ukraine, and touts the positive impact of his mediation in the…",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "NBC News",
-        "src": "NBC News",
-        "byline": "\"NBCNews.com\" [{\"@context\":\"https://schema.org/\",\"@type\":\"NewsMediaOrganization\",\"name\":\"NBC News\",}] \"mps\" "
-       }
-      ],
-      "copies": []
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "canada": "none",
-    "canus": false,
-    "incoherent": false,
-    "popular": 0,
-    "us_election": false,
-    "fronts": 4,
-    "fronts_ca": 0,
-    "fronts_who": [
-     "NBC News",
-     "CBS News",
-     "ABC News",
-     "BBC News"
-    ],
-    "judgment": "national",
-    "judgment_why": "National: affects many people; carried beyond one city.",
-    "weight": 38.0
    },
    {
     "key": "auto-0d98a388",
@@ -1770,32 +1796,13 @@
   ],
   "considered": [
    {
-    "title": "Windsor dealership packed with vehicles as Stellantis prepares for eight weeks of downtime",
-    "url": "https://www.ctvnews.ca/windsor/article/windsor-dealership-packed-with-vehicles-as-stellantis-prepares-for-eight-weeks-of-downtime/",
+    "title": "Trump closes G20 summit by defending relationship with Putin",
+    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
     "rank": 1,
     "live": "",
-    "weight": 34.0,
-    "score": 10,
-    "independent": 2,
-    "most_read": 0,
-    "canada": "canadian",
-    "theme": "Canadian auto jobs",
-    "top": true,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "Canadian, still developing",
-    "carriers": 6,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (national desks)."
-   },
-   {
-    "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-    "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
-    "rank": 2,
-    "live": "",
-    "weight": 38.0,
+    "weight": 39.5,
     "score": 16,
-    "independent": 5,
+    "independent": 6,
     "most_read": 0,
     "canada": "none",
     "theme": "",
@@ -1808,9 +1815,28 @@
      "BBC News"
     ],
     "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 6,
+    "carriers": 7,
     "judgment": "national",
     "why_judged": "National: affects many people; carried beyond one city."
+   },
+   {
+    "title": "Windsor dealership packed with vehicles as Stellantis prepares for eight weeks of downtime",
+    "url": "https://www.ctvnews.ca/windsor/article/windsor-dealership-packed-with-vehicles-as-stellantis-prepares-for-eight-weeks-of-downtime/",
+    "rank": 2,
+    "live": "",
+    "weight": 31.0,
+    "score": 10,
+    "independent": 2,
+    "most_read": 0,
+    "canada": "canadian",
+    "theme": "Canadian auto jobs",
+    "top": true,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "Canadian, still developing",
+    "carriers": 6,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
    },
    {
     "title": "Border Patrol agent charged with murder in Alex Pretti's death",
@@ -1862,7 +1888,7 @@
     "url": "https://www.ctvnews.ca/vancouver/article/bc-premier-says-hell-change-the-law-to-ensure-sogi-is-eliminated-from-schools/",
     "rank": 5,
     "live": "",
-    "weight": 15.5,
+    "weight": 12.5,
     "score": 0,
     "independent": 1,
     "most_read": 0,
@@ -1893,12 +1919,12 @@
    },
    {
     "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
-    "score": 17,
+    "score": 16,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Federal 'lawful access' bill clears final legislative hurdle, awaits royal assent",
-    "score": 16,
+    "score": 14,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
@@ -1937,12 +1963,12 @@
     "why": "not built: only 2 independent report(s) (2 sites)"
    },
    {
-    "title": "Supreme Court declines to intervene in Washington state girl’s lawsuit over trans athlete rules",
+    "title": "Left for dead, Protect College Sports Act passes house vote and sets up Senate showdown as the clock ticks",
     "score": 8,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "From B.C. wildfires to Toronto snow: Canada's wildest weather of 2026",
+    "title": "Supreme Court declines to intervene in Washington state girl’s lawsuit over trans athlete rules",
     "score": 8,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
@@ -2024,7 +2050,7 @@
     "fronts_who": [],
     "judgment": "regional",
     "judgment_why": "Regional: affects many people; carried only by Vancouver desks.",
-    "weight": 15.5
+    "weight": 12.5
    }
   ],
   "passed_over": [
@@ -2204,20 +2230,6 @@
    "geo": "unknown"
   },
   {
-   "id": "qMimOGLUk9s",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "61% of Canadians 18-34 feel holiday spending pressure: poll",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=qMimOGLUk9s",
-   "img": "https://i.ytimg.com/vi/qMimOGLUk9s/hqdefault.jpg",
-   "up": "2026-12-15",
-   "added": "2026-12-16T02:30:52.490896+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "Fkre8ZodbQQ",
    "r": "ca",
    "o": "CityNews",
@@ -2228,6 +2240,20 @@
    "img": "https://i.ytimg.com/vi/Fkre8ZodbQQ/hqdefault.jpg",
    "up": "2026-12-15",
    "added": "2026-12-16T02:30:52.490896+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "zE5tNIruG9M",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "Pedestrian hit in Guelph and L.A. Franks up for sale | CTV News Kitchener at 6 for Dec. 15, 2026",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=zE5tNIruG9M",
+   "img": "https://i.ytimg.com/vi/zE5tNIruG9M/hqdefault.jpg",
+   "up": "2026-12-15",
+   "added": "2026-12-16T02:50:52.602665+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2358,20 +2384,6 @@
    "geo": "unknown"
   },
   {
-   "id": "4g3a4GPgiJ0",
-   "r": "us",
-   "o": "CNN",
-   "t": "GOP senator breaks with Trump on Russia: ‘Russia is the aggressor’",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=4g3a4GPgiJ0",
-   "img": "https://i.ytimg.com/vi/4g3a4GPgiJ0/hqdefault.jpg",
-   "up": "2026-12-15",
-   "added": "2026-12-16T01:35:38.240767+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "itjRkBnwU_I",
    "r": "us",
    "o": "Fox News",
@@ -2396,20 +2408,6 @@
    "img": "https://i.ytimg.com/vi/ZO8I458VKwM/hqdefault.jpg",
    "up": "2026-12-15",
    "added": "2026-12-16T01:45:37.498506+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "2zubSNepVCA",
-   "r": "us",
-   "o": "ABC News",
-   "t": "Border patrol agent charged with murder in deadly shooting of ICU nurse Alex Pretti",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=2zubSNepVCA",
-   "img": "https://i.ytimg.com/vi/2zubSNepVCA/hqdefault.jpg",
-   "up": "2026-12-15",
-   "added": "2026-12-16T02:05:37.814672+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2459,7 +2457,7 @@
    "id": "oIIOgdHRs9I",
    "r": "us",
    "o": "CNN",
-   "t": "Murder charge for ICE agent, Trump echoes Putin & more | CNN Primetime Roundup",
+   "t": "Trump sides with Putin, Huang’s surprising admission & more | CNN Primetime Roundup",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=oIIOgdHRs9I",
@@ -2480,6 +2478,62 @@
    "img": "https://i.ytimg.com/vi/EmaXD4R5Jas/hqdefault.jpg",
    "up": "2026-12-15",
    "added": "2026-12-16T02:30:52.490896+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "NFQDjCYEOLA",
+   "r": "us",
+   "o": "ABC News",
+   "t": "How a family reunited with their enslaved ancestor's priceless art",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=NFQDjCYEOLA",
+   "img": "https://i.ytimg.com/vi/NFQDjCYEOLA/hqdefault.jpg",
+   "up": "2026-12-15",
+   "added": "2026-12-16T02:50:52.602665+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "5HAMk3ti3C0",
+   "r": "us",
+   "o": "CNN",
+   "t": "NYT: Huang Admitted to Having Sex With More Foreign Women",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=5HAMk3ti3C0",
+   "img": "https://i.ytimg.com/vi/5HAMk3ti3C0/hqdefault.jpg",
+   "up": "2026-12-15",
+   "added": "2026-12-16T02:50:52.602665+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "7IW06Wh1E8c",
+   "r": "us",
+   "o": "CNBC",
+   "t": "Cramer's Exclusives with Starbucks & Macy's, Plus Cramer’s Take on Oracle's Earnings Beat 12/15/26",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=7IW06Wh1E8c",
+   "img": "https://i.ytimg.com/vi/7IW06Wh1E8c/hqdefault.jpg",
+   "up": "2026-12-15",
+   "added": "2026-12-16T02:50:52.602665+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "yr7lmBN1Zxc",
+   "r": "us",
+   "o": "CNBC",
+   "t": "Investor optimism hits 12-month low, according to new Investopedia survey",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=yr7lmBN1Zxc",
+   "img": "https://i.ytimg.com/vi/yr7lmBN1Zxc/hqdefault.jpg",
+   "up": "2026-12-15",
+   "added": "2026-12-16T02:50:52.602665+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2659,11 +2713,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Trent Williams offers reality check, warns 49ers against embracing 'unstoppable' label",
-   "u": "https://www.foxnews.com/outkick-sports/trent-williams-offers-reality-check-warns-49ers-against-embracing-unstoppable-label",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Trent-Williams-Niners-Rams.jpg",
-   "w": "Tue 9:03 p.m.",
-   "iso": "2026-12-16T02:03:22+00:00"
+   "h": "Left for dead, Protect College Sports Act passes house vote and sets up Senate showdown as the clock ticks",
+   "u": "https://www.foxnews.com/outkick-sports/left-dead-protect-college-sports-act-passes-house-vote-sets-senate-showdown-clock-ticks",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/john-calipari-ted-cruz-maria-cantwell-college-sports.jpg",
+   "w": "Tue 9:35 p.m.",
+   "iso": "2026-12-16T02:35:29+00:00"
   },
   {
    "o": "NPR",
@@ -2876,13 +2930,6 @@
  ],
  "eds": [
   [
-   "Toronto Star",
-   "Opinion",
-   "In this Theo Moudakis cartoon, Psst! Canada gets a spy agency",
-   "https://www.thestar.com/opinion/editorial-cartoons/in-this-theo-moudakis-cartoon-psst-canada-gets-a-spy-agency/article_6fe0e77f-f763-443f-ba48-dae065dccb10.html",
-   "2026-12-15T11:00:00+00:00"
-  ],
-  [
    "Toronto Sun",
    "Editorial",
    "A necessary check on judicial power",
@@ -3034,7 +3081,7 @@
   "lines": [
    "Good evening. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "Trump says Canada ‘ripping us off,’ but predicts U.S. will make trade deal, The Canadian Press reports.",
-   "President Donald Trump said Tuesday that his “gut” tells him that Ukrainian President Volodymyr Zelenskyy does not want a deal to end the nearly 5-year-long war, The Associated Press reports.",
+   "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn’t, ABC News reports.",
    "A federal grand jury declined to return an indictment last week against former FBI Director James Comey, a prosecutor told a judge Tuesday, in yet another setback for President Donald Trump’s relentless pursuit of his longtime foe, The Associated Press reports.",
    "The January shooting death of the intensive care nurse during an immigration crackdown shook Minneapolis and sparked daily protests, The Associated Press reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
@@ -3424,11 +3471,11 @@
    "tz": "America/New_York",
    "world": false,
    "w": "Summit",
-   "label": "Trump claims Putin wants to end Ukraine war but Zelenskyy…",
-   "u": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
-   "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-   "outlet": "ABC News",
-   "t": "Tue 9:15 p.m.",
+   "label": "Trump closes G20 summit by defending relationship with…",
+   "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "title": "Trump closes G20 summit by defending relationship with Putin",
+   "outlet": "BBC News",
+   "t": "Tue 9:34 p.m.",
    "hot": true
   },
   {
@@ -3474,14 +3521,14 @@
    "desk": "world",
    "pic": "globe",
    "t": "Tue 9:34 p.m.",
-   "iso": "2026-12-16T02:34:56+00:00",
-   "title": "Russian firm used AI to lure foreign recruits into war against Ukraine, tech companies say",
-   "summary": "The operation targeted people looking for work abroad, primarily in Africa, promising jobs as drivers, plumbers, and technicians with Russia's Armed Forces, according to an investigation by Anthropic, the developer of the Claude AI model.",
-   "outlet": "Kyiv Independent, The Japan Times (AFP), ABC News, Fox News, Toronto Star + CityNews (AP), NBC News (Reuters), The Hill, PBS NewsHour",
-   "n": 8,
-   "url": "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/",
-   "img": "live/img/ca-c61433ced35b.jpg",
-   "img_src": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2274510438_20261216-022712_20261216-022857.jpg"
+   "iso": "2026-12-16T02:34:59+00:00",
+   "title": "Trump closes G20 summit by defending relationship with Putin",
+   "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+   "outlet": "BBC News, Kyiv Independent, The Japan Times (AFP), ABC News, Fox News, Toronto Star + CityNews, NBC News (Reuters), The Hill, PBS NewsHour",
+   "n": 9,
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "img": "live/img/ca-7b5d9692bc72.jpg",
+   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
   },
   {
    "desk": "world",
@@ -3507,6 +3554,19 @@
    "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-says-canada-ripping-us-off-but-predicts-us-will-make-trade-deal/",
    "img": "live/img/ca-fa514680682c.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/L3O5WY6RGFCKPJZMBFFIX476BE.png?smart=true&auth=03d0ba79478d650b8bfe79bb36ba5c5b4945d45aa83ba8926c260ceb775c08e5&width=1200&height=630"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Tue 9:35 p.m.",
+   "iso": "2026-12-16T02:35:29+00:00",
+   "title": "Left for dead, Protect College Sports Act passes house vote and sets up Senate showdown as the clock ticks",
+   "summary": "The Protect College Sports Act survived the House 218-205, adding transfer portal restrictions, a five-year eligibility rule and a federal NIL standard.",
+   "outlet": "Fox News, Toronto Star + The Canadian Press (via Winnipeg Free Press), CBS News, Politico",
+   "n": 4,
+   "url": "https://www.foxnews.com/outkick-sports/left-dead-protect-college-sports-act-passes-house-vote-sets-senate-showdown-clock-ticks",
+   "img": "live/img/ca-594eacd9fa13.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/john-calipari-ted-cruz-maria-cantwell-college-sports.jpg"
   },
   {
    "desk": "world",
@@ -3548,32 +3608,6 @@
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579343.jpg?v=3.1"
   },
   {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Tue 6:43 p.m.",
-   "iso": "2026-12-15T23:43:48+00:00",
-   "title": "Patriots' AJ Brown ineligible to return for regular season, ending disappointing first season in New England",
-   "summary": "A.J. Brown's hamstring injury will keep him out for the regular season as the New England Patriots used their last return spot on TreVeyon Henderson.",
-   "outlet": "Fox News, ABC News + Toronto Star (AP), CityNews, Toronto Star",
-   "n": 4,
-   "url": "https://www.foxnews.com/outkick-sports/patriots-aj-brown-ineligible-return-regular-season-ending-disappointing-first-season-new-england",
-   "img": "live/img/ca-5f86efc0d0de.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/aj-brown-injured-seahawks-patriots-fox-news_.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Tue 9:18 p.m.",
-   "iso": "2026-12-16T02:18:02+00:00",
-   "title": "House passes revised college sports bill with limits on international athletes and coaches’ buyouts",
-   "summary": "WASHINGTON (AP) — The House passed a revised version of a college sports bill late Tuesday that includes new limits on international athletes and coaches’ contract buyouts, as lawmakers race",
-   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press), CBS News, Politico",
-   "n": 3,
-   "url": "https://www.thestar.com/news/world/united-states/house-passes-revised-college-sports-bill-with-limits-on-international-athletes-and-coaches-buyouts/article_4ffd13a5-56c6-5a8b-b198-ca17238ff4f7.html",
-   "img": "live/img/ca-5eff3e4e05be.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/e1/3e13d4de-40a6-5dad-b2c1-14dfe55bf724/6b21f551b05a7.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
    "desk": "world",
    "pic": "globe",
    "t": "Tue 9:02 p.m.",
@@ -3613,6 +3647,19 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/A3RV5CW6LVD3DFWWO4CB6JWBFU.jpg?smart=true&auth=4319b3b6f34bc909dbca25bb7cebb562e16b8acfb28eece111dc6297faf8ff29&width=1200&height=630"
   },
   {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Tue 6:43 p.m.",
+   "iso": "2026-12-15T23:43:48+00:00",
+   "title": "Patriots' AJ Brown ineligible to return for regular season, ending disappointing first season in New England",
+   "summary": "A.J. Brown's hamstring injury will keep him out for the regular season as the New England Patriots used their last return spot on TreVeyon Henderson.",
+   "outlet": "Fox News, ABC News + Toronto Star (AP)",
+   "n": 2,
+   "url": "https://www.foxnews.com/outkick-sports/patriots-aj-brown-ineligible-return-regular-season-ending-disappointing-first-season-new-england",
+   "img": "live/img/ca-5f86efc0d0de.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/aj-brown-injured-seahawks-patriots-fox-news_.jpg"
+  },
+  {
    "desk": "us",
    "pic": "podium",
    "t": "Tue 6:21 p.m.",
@@ -3624,19 +3671,6 @@
    "url": "https://www.ctvnews.ca/world/article/trump-promises-turkiye-will-join-list-of-f-35-operations/",
    "img": "live/img/ca-970622f75fa1.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/QG2TMT3TKBHMJCOWHUMQRHUIKA.jpg?smart=true&auth=3954a1203e0dcc7d347d3fcc4567bd927896140093ad178173b403e57d2646c2&width=1200&height=630"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Tue 4:41 p.m.",
-   "iso": "2026-12-15T21:41:28+00:00",
-   "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
-   "summary": "Stocks added to their losses on Wall Street as trading for big technology companies remained unsteady amid worries about AI profits, inflation and interest rates.",
-   "outlet": "CP24 + BNN Bloomberg, CTV News (CP)",
-   "n": 2,
-   "url": "https://www.cp24.com/news/money/2026/12/15/wall-street-looking-to-bounce-back-as-oracle-and-cloudflare-lead-the-way-in-premarket/",
-   "img": "live/img/ca-2a0c07447eaa.jpg",
-   "img_src": "https://www.cp24.com/resizer/v2/TAO2ZBHYQHACVFLU6A2XOOIVHM.jpg?smart=true&auth=1ce44df98635e766a96e8f9361f56a314c258b8a0d892cd571bfff0d3dd609f1&width=1200&height=630"
   },
   {
    "desk": "world",
@@ -3689,19 +3723,6 @@
    "url": "https://www.ctvnews.ca/vancouver/article/bc-premier-says-hell-change-the-law-to-ensure-sogi-is-eliminated-from-schools/",
    "img": "live/img/ca-12ea7ec6f88c.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/SQX63E7QH7UESMHPNUSMZBXQUQ.jpg?smart=true&auth=cb891bb4fbf7c0ec0308c86623b1af9e42e2dc0c69fc4fd5afec3b7183e73477&width=1200&height=630"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Tue 8:40 p.m.",
-   "iso": "2026-12-16T01:40:58+00:00",
-   "title": "Democratic Gov JB Pritzker signs bill that could revive Bears stadium plans in Illinois",
-   "summary": "Illinois Gov. JB Pritzker signed a bill creating a stadium authority pathway for the Chicago Bears in Arlington Heights or Chicago, plus tax relief.",
-   "outlet": "Fox News",
-   "n": 1,
-   "url": "https://www.foxnews.com/outkick-sports/democratic-gov-jb-pritzker-signs-bills-revive-bears-stadium-plans-illinois",
-   "img": "live/img/ca-93a15caeb680.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/soldier-field-chicago-bears-burnham-harbor.jpg"
   },
   {
    "desk": "world",
@@ -3821,6 +3842,18 @@
    "img_src": "https://i.cbc.ca/ais/81c47d4c-01d2-4c75-977e-23063bde52a4,1797375455740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C404%2C7762%2C4366%29%3BResize%3D620"
   },
   {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Tue 6:13 p.m.",
+   "iso": "2026-12-15T23:13:00+00:00",
+   "title": "Yellowknife inflation remains among highest in Canada",
+   "summary": "",
+   "outlet": "Cabin Radio",
+   "n": 1,
+   "url": "https://cabinradio.ca/327185/news/yellowknife/yellowknife-inflation-remains-among-highest-in-canada/",
+   "img": ""
+  },
+  {
    "desk": "politics",
    "pic": "parliament",
    "t": "Tue 5:20 p.m.",
@@ -3858,6 +3891,19 @@
    "url": "https://www.ctvnews.ca/edmonton/article/meet-the-new-alberta-conservative-movement-looking-to-register-in-time-for-next-years-election/",
    "img": "live/img/ca-732089fb4499.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/6LWBPIEC2ZAM7HXJBA7EJHESYU.jpg?smart=true&auth=746699723135f0616c9de4d359965aa789bc725c148a65401f92322896bee2b2&width=1200&height=630"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Tue 3:11 p.m.",
+   "iso": "2026-12-15T20:11:15+00:00",
+   "title": "N.L. education minister launches online safety campaign, but admits he doesn't understand AI",
+   "summary": "At the launch of a new provincial campaign encouraging students to report suspicious online activity, Newfoundland and Labrador’s education minister admits the government is “just getting started” in understanding artificial intelligence.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/onilne-safety-campaign-ai-9.7462543?cmp=rss",
+   "img": "live/img/ca-deb3d484ed5a.jpg",
+   "img_src": "https://i.cbc.ca/ais/a0328e66-827f-4f1b-8be9-22f1dc0dfb48,1797356254834/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C196%2C4032%2C2268%29%3BResize%3D620"
   }
  ],
  "reads": [
@@ -4223,7 +4269,7 @@
     "url": "https://www.youtube.com/watch?v=rpqFZca18QU",
     "img": "https://i.ytimg.com/vi/rpqFZca18QU/hqdefault.jpg",
     "story": "House meets to work on defense policy and funding bill, FISA extension",
-    "watching": "20",
+    "watching": "15",
     "reports": [
      {
       "outlet": "ABC News",
@@ -4248,7 +4294,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "92"
+    "watching": "83"
    },
    {
     "net": "LiveNOW from FOX",
@@ -4257,7 +4303,7 @@
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60",
     "img": "https://i.ytimg.com/vi/erhqQ_V8v60/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "321",
+    "watching": "315",
     "rolling": true
    },
    {
@@ -4267,7 +4313,7 @@
     "url": "https://www.youtube.com/watch?v=usHAxjhGWoQ",
     "img": "https://i.ytimg.com/vi/usHAxjhGWoQ/hqdefault.jpg",
     "story": "Thailand holds royal cremation rites for Queen Mother Sirikit",
-    "watching": "24",
+    "watching": "30",
     "reports": [
      {
       "outlet": "CTV News",
@@ -4403,7 +4449,7 @@
    "story": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
    "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-   "updated": "2026-12-16T02:40:00+00:00",
+   "updated": "2026-12-16T02:51:56+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2KP3HA__v2__HighRes__TopshotIranUsIsraelWar-1797372511.jpg?resize=1920%2C1440"
   },
@@ -4463,24 +4509,6 @@
      "outlet": "CBC News",
      "title": "First Nations mother calls for apology, change after leg broken by RCMP",
      "url": "https://www.cbc.ca/news/indigenous/audrey-sanderson-rcmp-leg-injury-9.7406425?cmp=rss",
-     "ca": true,
-     "tie": ""
-    }
-   ],
-   "official": [],
-   "views": []
-  },
-  "https://www.youtube.com/watch?v=rIB5cRsxN6g": {
-   "story": "Senate Judiciary Committee Holds Hearing On Court Packing As 2026 Comes To A Close",
-   "us": true,
-   "specific": 1,
-   "stories": [
-    {
-     "t": "Tue 12:19 p.m.",
-     "iso": "2026-12-15T17:19:43.674000+00:00",
-     "outlet": "CBC News",
-     "title": "Alberta community of Coalhurst holds vigil for 2 boys killed by school bus",
-     "url": "https://www.cbc.ca/news/canada/calgary/vigil-held-monday-evening-for-two-boys-killed-thursday-in-coalhurst-9.7461148",
      "ca": true,
      "tie": ""
     }
@@ -4753,16 +4781,16 @@
    {
     "desk": "politics",
     "pic": "parliament",
-    "t": "Tue 6:43 p.m.",
-    "iso": "2026-12-15T23:43:48+00:00",
-    "title": "Patriots' AJ Brown ineligible to return for regular season, ending disappointing first season in New England",
-    "summary": "A.J. Brown's hamstring injury will keep him out for the regular season as the New England Patriots used their last return spot on TreVeyon Henderson.",
-    "outlet": "Fox News, ABC News + Toronto Star (AP), CityNews, Toronto Star",
-    "n": 4,
-    "url": "https://www.foxnews.com/outkick-sports/patriots-aj-brown-ineligible-return-regular-season-ending-disappointing-first-season-new-england",
-    "img": "live/img/ca-5f86efc0d0de.jpg",
-    "level": "provincial",
-    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/aj-brown-injured-seahawks-patriots-fox-news_.jpg"
+    "t": "Tue 3:11 p.m.",
+    "iso": "2026-12-15T20:11:15+00:00",
+    "title": "N.L. education minister launches online safety campaign, but admits he doesn't understand AI",
+    "summary": "At the launch of a new provincial campaign encouraging students to report suspicious online activity, Newfoundland and Labrador’s education minister admits the government is “just getting started” in understanding artificial intelligence.",
+    "outlet": "CBC News",
+    "n": 1,
+    "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/onilne-safety-campaign-ai-9.7462543?cmp=rss",
+    "img": "live/img/ca-deb3d484ed5a.jpg",
+    "level": "federal",
+    "img_src": "https://i.cbc.ca/ais/a0328e66-827f-4f1b-8be9-22f1dc0dfb48,1797356254834/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C196%2C4032%2C2268%29%3BResize%3D620"
    },
    {
     "desk": "politics",
