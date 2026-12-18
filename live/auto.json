@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-18T05:29:05.923750+00:00",
- "checkedLabel": "Fri 12:29 a.m.",
+ "checked": "2026-12-18T05:39:05.346590+00:00",
+ "checkedLabel": "Fri 12:39 a.m.",
  "stories": [
   {
    "key": "top",
@@ -31,6 +31,15 @@
  ],
  "wire": [
   [
+   "Fri 12:37 a.m.",
+   "World",
+   "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
+   "Al Jazeera",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
+   "2026-12-18T05:37:03+00:00",
+   1
+  ],
+  [
    "Fri 12:14 a.m.",
    "Latest",
    "Draisaitl gets to another 30-goal season quickly",
@@ -46,7 +55,7 @@
    "Toronto Star",
    "https://www.thestar.com/news/world/united-states/a-strong-rebuke-of-trump-s-epstein-veto-is-a-preview-how-his-influence-may-wane-as-a-lame-duck/article_1d8e7a65-97ee-58fd-887e-da2e111bc2b5.html",
    "2026-12-18T05:08:29+00:00",
-   5
+   4
   ],
   [
    "Fri 12:06 a.m.",
@@ -245,15 +254,6 @@
    "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
    "2026-12-18T03:11:46+00:00",
    1
-  ],
-  [
-   "Thu 10:07 p.m.",
-   "World",
-   "U.S. judge sentences Richard Glossip to time served and probation in 1997 motel killing",
-   "CTV News",
-   "https://www.ctvnews.ca/world/article/us-judge-sentences-richard-glossip-to-time-served-and-probation-in-1997-motel-killing/",
-   "2026-12-18T03:07:31+00:00",
-   2
   ]
  ],
  "blogs": [
@@ -336,6 +336,14 @@
   },
   {
    "score": 8,
+   "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+   "url": "https://www.timescolonist.com/world-news/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-shooting-13146255",
+   "outlets": 6,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 8,
    "title": "Alberta government asks province's top court to weigh in on constitutionality of new riding maps",
    "url": "https://www.cbc.ca/news/canada/edmonton/alberta-government-court-riding-maps-constitutionality-9.7466749",
    "outlets": 6,
@@ -366,14 +374,6 @@
    "why": [
     "CBC News front #2"
    ],
-   "theme": ""
-  },
-  {
-   "score": 7,
-   "title": "DC sues over Trump administration efforts to ease approval process for president's projects",
-   "url": "https://www.timescolonist.com/world-news/dc-sues-over-trump-administration-efforts-to-ease-approval-process-for-presidents-projects-13146444",
-   "outlets": 5,
-   "why": [],
    "theme": ""
   }
  ],
@@ -1462,7 +1462,7 @@
     "url": "https://www.ctvnews.ca/toronto/article/don-valley-parkway-on-ramp-shutting-down-for-a-year-for-critical-work-starting-in-january/",
     "rank": 3,
     "live": "",
-    "weight": 30.0,
+    "weight": 26.0,
     "score": 12,
     "independent": 4,
     "most_read": 0,
@@ -1479,11 +1479,11 @@
     "why_judged": "National: affects many people; carried across the country (8 cities)."
    },
    {
-    "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
-    "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+    "title": "Former CIA officer shares NYC subway safety playbook after fatal attack on Brooklyn chef Jacky Liang",
+    "url": "https://www.foxnews.com/us/former-cia-officer-shares-nyc-subway-safety-playbook-fatal-attack-brooklyn-chef-jacky-liang",
     "rank": 4,
     "live": "",
-    "weight": 26.5,
+    "weight": 23.5,
     "score": 7,
     "independent": 5,
     "most_read": 0,
@@ -1505,7 +1505,7 @@
     "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/17/pm-carney-says-telesat-ethics-breach-was-his-mistake/",
     "rank": 5,
     "live": "",
-    "weight": 17.5,
+    "weight": 13.5,
     "score": 0,
     "independent": 1,
     "most_read": 0,
@@ -1559,6 +1559,11 @@
     "why": "not built: only 1 independent report(s) (12 sites)"
    },
    {
+    "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+    "score": 8,
+    "why": "not built: only 2 independent report(s) (6 sites)"
+   },
+   {
     "title": "Alberta government asks province's top court to weigh in on constitutionality of new riding maps",
     "score": 8,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1579,19 +1584,14 @@
     "why": "not built: only 2 independent report(s) (4 sites)"
    },
    {
+    "title": "OPP close Highway 11 from North Bay to Temiskaming Shores",
+    "score": 7,
+    "why": "not built: only 2 independent report(s) (4 sites)"
+   },
+   {
     "title": "A good man in a nasty business - The sponsorship scandal, the Chretien-Martin feud and the nature of politics",
     "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Courtroom miracle: Thomas Castellanos wins TRO to start for Texas Tech against Miami in CFP",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
-    "score": 6,
-    "why": "not built: only 2 independent report(s) (6 sites)"
    },
    {
     "title": "Ottawa and Nova Scotia pledge $5.4M to ease unsheltered homelessness in Halifax",
@@ -1655,7 +1655,7 @@
      "alt": "Republican Rep. Thomas Massie, who introduced the new bill pertaining to Justice Department files involving Jeffrey Epstein, speaks during a news conference on ",
      "outlet": "CBC News",
      "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463",
-     "since": "2026-12-18T05:31:37.368602+00:00"
+     "since": "2026-12-18T05:41:08.603667+00:00"
     },
     "photo_seen": [
      "https://i.cbc.ca/ais/c8c2cf03-0de0-4c70-838a-a4f71b75b9a8,1797523172119/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4927%2C2771%29%3BResize%3D620"
@@ -1876,7 +1876,7 @@
      "alt": "An overhead view of the northbound on-ramp to the DVP from Eastern to Broadview avenues. (CP24 Chopper)",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/toronto/article/don-valley-parkway-on-ramp-shutting-down-for-a-year-for-critical-work-starting-in-january/",
-     "since": "2026-12-18T05:31:40.757831+00:00"
+     "since": "2026-12-18T05:41:12.040588+00:00"
     },
     "photo_seen": [
      "https://www.ctvnews.ca/resizer/v2/RIXFTX4HXZCQRLBSCWJK554DOI.jpeg?smart=true&auth=04d4f33f547c5ee939bc4691ef167ad458d8c757b2b7f4b527fb8164cd79fc04&width=1200&height=630"
@@ -2165,7 +2165,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: affects many people; carried across the country (8 cities).",
-    "weight": 30.0
+    "weight": 26.0
    },
    {
     "key": "scoop-c96a9826",
@@ -2242,7 +2242,7 @@
     "fronts_who": [],
     "judgment": "national",
     "judgment_why": "National: affects many people; carried beyond one city.",
-    "weight": 17.5,
+    "weight": 13.5,
     "videos": [
      {
       "net": "CBC News",
@@ -2257,8 +2257,8 @@
   ],
   "passed_over": [
    {
-    "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
-    "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss"
+    "title": "Former CIA officer shares NYC subway safety playbook after fatal attack on Brooklyn chef Jacky Liang",
+    "url": "https://www.foxnews.com/us/former-cia-officer-shares-nyc-subway-safety-playbook-fatal-attack-brooklyn-chef-jacky-liang"
    }
   ]
  },
@@ -2659,7 +2659,7 @@
    "id": "y69ErDKUrR8",
    "r": "us",
    "o": "ABC News",
-   "t": "ABC World News Tonight with David Muir Full Broadcast - Dec. 17, 2026",
+   "t": "Congress overrides Trump's Epstein veto: ABC World News Tonight with David Muir -Dec. 17, 2026",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=y69ErDKUrR8",
@@ -2771,7 +2771,7 @@
    "id": "2re_QdkPT2A",
    "r": "world",
    "o": "Sky News",
-   "t": "Russia's top banking boss warns sanctions will not stop Ukraine war",
+   "t": "Andrey Kostin discusses Russia's economy, sanctions and why the war in Ukraine is set to last",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=2re_QdkPT2A",
@@ -2785,7 +2785,7 @@
    "id": "3G1EdYpVth4",
    "r": "world",
    "o": "BBC News",
-   "t": "A look back at the Iran war so far and a discussion of what might happen in 2027 | BBC News",
+   "t": "Reflections on the US-Israel war with Iran and what might happen in 2027 | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=3G1EdYpVth4",
@@ -2915,11 +2915,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Courtroom miracle: Thomas Castellanos wins TRO to start for Texas Tech against Miami in CFP",
-   "u": "https://www.foxnews.com/outkick-sports/courtroom-miracle-thomas-castellanos-wins-tro-start-texas-tech-miami-cfp",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/thomas-castellanos-high-fives-fans-lubbock_002.jpg",
-   "w": "Thu 10:36 p.m.",
-   "iso": "2026-12-18T03:36:53+00:00"
+   "h": "49ers roll past Chargers, strengthen grip on NFC's top playoff seed",
+   "u": "https://www.foxnews.com/outkick-sports/49ers-roll-past-chargers-strengthen-grip-nfc-top-playoff-seed",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/NFL-game-Christian-McCaffrey-Niners-1.jpg",
+   "w": "Fri 12:20 a.m.",
+   "iso": "2026-12-18T05:20:35+00:00"
   },
   {
    "o": "NPR",
@@ -3123,13 +3123,6 @@
   }
  ],
  "eds": [
-  [
-   "Toronto Star",
-   "Opinion",
-   "Sports Correction for Dec. 17",
-   "https://www.thestar.com/opinion/corrections/sports-correction-for-dec-17/article_99597221-be6c-4cbb-b301-b45ef3fade6c.html",
-   "2026-12-17T19:27:00+00:00"
-  ],
   [
    "Toronto Sun",
    "Editorial",
@@ -3379,35 +3372,35 @@
    "auto": true
   },
   {
-   "cat": "pm",
+   "cat": "intl",
    "media": "none",
-   "initials": "MC",
-   "name": "Mark Carney",
-   "role": "Prime Minister of Canada",
-   "date": "Dec 16",
+   "initials": "UN",
+   "name": "United Nations",
+   "role": "UN News",
+   "date": "Dec 17",
    "platform": "Official statement",
-   "handle": "pm.gc.ca",
-   "hed": "Prime Minister Carney meets with Prime Minister of Singapore Lawrence Wong",
-   "summary": "Today, the Prime Minister, Mark Carney, met with the Prime Minister of Singapore, Lawrence Wong, during Prime Minister Wong’s visit to Canada – the first bilateral visit to Canada by a Singaporean Prime Minister since 1995. The leaders…",
-   "href": "https://www.pm.gc.ca/en/news/readouts/2026/12/16/prime-minister-carney-meets-prime-minister-singapore-lawrence-wong",
+   "handle": "news.un.org",
+   "hed": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+   "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months…",
+   "href": "https://news.un.org/feed/view/en/story/2026/12/1169024",
    "report": false,
-   "iso": "2026-12-17T01:37:25+00:00",
+   "iso": "2026-12-17T12:00:00+00:00",
    "auto": true
   },
   {
-   "cat": "premier",
+   "cat": "intl",
    "media": "none",
-   "initials": "BC",
-   "name": "Government of B.C.",
-   "role": "Provincial government news",
-   "date": "Dec 16",
+   "initials": "UN",
+   "name": "United Nations",
+   "role": "UN News",
+   "date": "Dec 17",
    "platform": "Official statement",
-   "handle": "news.gov.bc.ca",
-   "hed": "Growing deficit, sluggish economy highlight need to get B.C. moving",
-   "summary": "Economic, fiscal update underscores need for stronger growth, responsible fiscal management",
-   "href": "https://news.gov.bc.ca/releases/2026FIN0037-001191",
+   "handle": "news.un.org",
+   "hed": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+   "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence…",
+   "href": "https://news.un.org/feed/view/en/story/2026/12/1169023",
    "report": false,
-   "iso": "2026-12-16T20:08:00+00:00",
+   "iso": "2026-12-17T12:00:00+00:00",
    "auto": true
   }
  ],
@@ -3651,7 +3644,7 @@
    "title": "Alberta government asks province's top court to weigh in on constitutionality of new riding maps",
    "outlet": "CBC News",
    "t": "Thu 11:30 p.m.",
-   "hot": true
+   "hot": false
   },
   {
    "city": "Vancouver",
@@ -3686,8 +3679,8 @@
    "u": "https://www.timescolonist.com/world-news/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-shooting-13146255",
    "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
    "outlet": "Times Colonist",
-   "t": "Thu 10:26 p.m.",
-   "hot": false
+   "t": "Fri 12:09 a.m.",
+   "hot": true
   },
   {
    "city": "Beijing",
@@ -3723,8 +3716,8 @@
    "iso": "2026-12-18T04:27:32+00:00",
    "title": "House Ethics panel refers Ogles to DOJ for ‘misreporting’ campaign finances",
    "summary": "",
-   "outlet": "The Hill, CBS News, Al Jazeera, CBC News + Toronto Star (AP), Politico, Global News, PBS NewsHour",
-   "n": 7,
+   "outlet": "The Hill, CBS News, Al Jazeera, Toronto Star, Politico, Global News, CBC News (AP), PBS NewsHour",
+   "n": 8,
    "url": "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/",
    "img": ""
   },
@@ -3773,12 +3766,11 @@
    "t": "Thu 9:37 p.m.",
    "iso": "2026-12-18T02:37:58+00:00",
    "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
-   "summary": "Here is what to know about New York's juvenile justice laws and how they shape the cases of the three suspects.",
-   "outlet": "Al Jazeera, Fox News, Toronto Star + PBS NewsHour + CP24 (AP), NBC News",
+   "summary": "",
+   "outlet": "Al Jazeera, Fox News, Toronto Star + PBS NewsHour + CP24, NBC News",
    "n": 4,
    "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
-   "img": "live/img/ca-1686408678d9.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T000751Z_1757208233_RC2M6PAQEVDV_RTRMADP_3_USA-CRIME-NEW-YORK-1797548170.jpg?resize=1920%2C1440"
+   "img": ""
   },
   {
    "desk": "world",
@@ -3792,6 +3784,19 @@
    "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
    "img": "live/img/ca-8f1d8b8f10ba.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/03/WIDE-THUMB-Maduro-in-court-1774573579.jpg?resize=1920%2C1440"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Thu 7:59 p.m.",
+   "iso": "2026-12-18T00:59:25+00:00",
+   "title": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment",
+   "summary": "A judicial council has reprimanded a federal judge in Texas for abandoning her duties on the bench and says her conduct may warrant the rarely taken step of impeachment.",
+   "outlet": "Toronto Star (AP), Toronto Sun, Toronto Star, The Hill",
+   "n": 4,
+   "url": "https://www.thestar.com/news/world/united-states/judicial-council-reprimands-texas-federal-judge-and-says-her-conduct-may-warrant-impeachment/article_7a80766d-e09d-5bb2-8ea5-729071525929.html",
+   "img": "live/img/ca-3e312ce7e67a.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/cb/4cb608ea-32f9-570d-b3ca-fee1b9e6e016/6b2486c782881.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "world",
@@ -3813,7 +3818,7 @@
    "iso": "2026-12-18T05:07:24+00:00",
    "title": "Three people killed in latest US military strike on boat accused of smuggling drugs in the Caribbean Sea",
    "summary": "Trump vowed in the wake of his campaign trail to fight drug smugglers and cartels, particularly those trafficking fentanyl. Many have questioned however the legitimacy and effectiveness of his administration’s strikes in international waters.",
-   "outlet": "Euronews, CBS News, Toronto Star (AP)",
+   "outlet": "Euronews, CBS News, Toronto Star",
    "n": 3,
    "url": "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
    "img": "live/img/ca-c3563722cd0f.jpg",
@@ -3831,19 +3836,6 @@
    "url": "https://www.timescolonist.com/world-news/dc-sues-over-trump-administration-efforts-to-ease-approval-process-for-presidents-projects-13146444",
    "img": "live/img/ca-baf3ce61320c.jpg",
    "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/098de214cb56b5afe40a78ebcb83076a7807e198e9647029f157dcd2f8b6aac3.jpg;w=1200;h=800;mode=crop"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Thu 7:59 p.m.",
-   "iso": "2026-12-18T00:59:25+00:00",
-   "title": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment",
-   "summary": "A judicial council has reprimanded a federal judge in Texas for abandoning her duties on the bench and says her conduct may warrant the rarely taken step of impeachment.",
-   "outlet": "Toronto Star (AP), Toronto Sun, The Hill",
-   "n": 3,
-   "url": "https://www.thestar.com/news/world/united-states/judicial-council-reprimands-texas-federal-judge-and-says-her-conduct-may-warrant-impeachment/article_7a80766d-e09d-5bb2-8ea5-729071525929.html",
-   "img": "live/img/ca-3e312ce7e67a.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/cb/4cb608ea-32f9-570d-b3ca-fee1b9e6e016/6b2486c782881.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "politics",
@@ -3872,12 +3864,25 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/EDIV4D46YDYQFJKBQT5WFXAEAM.jpg?smart=true&auth=75102dee14b1e4eecdcadd645e427d25acc19c62bac3fb31a041df33a0aa3929&width=1200&height=630"
   },
   {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Fri 12:32 a.m.",
+   "iso": "2026-12-18T05:32:25+00:00",
+   "title": "Japan's central bank raises benchmark interest rate in bid to stabilise inflation marking new 31-year high",
+   "summary": "The Japanese yen has been in decline for months due to ongoing domestic economic pressures and external factors, chief among them, the war in Iran and its ensuing energy crisis.",
+   "outlet": "Euronews, Toronto Star + Times Colonist (AP)",
+   "n": 2,
+   "url": "https://www.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-bid-to-stabilise-inflation-marking-n",
+   "img": "live/img/ca-afdc838299e6.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/04/00/49/1200x675_cmsv2_10d14810-89ca-5a36-bb22-991866190ec7-10040049.jpg"
+  },
+  {
    "desk": "world",
    "pic": "globe",
-   "t": "Thu 10:26 p.m.",
-   "iso": "2026-12-18T03:26:23+00:00",
+   "t": "Fri 12:09 a.m.",
+   "iso": "2026-12-18T05:09:59+00:00",
    "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
-   "summary": "WELLINGTON, New Zealand (AP) — A major independent inquiry into antisemitism in Australia said in its final report that there was no intelligence failure among the country’s security and law enforcement agencies that might have kept them from preve",
+   "summary": "WELLINGTON, New Zealand (AP) — A royal commission into antisemitism in Australia said in its final report there were no intelligence failures before the deadly 2025 shooting at a Hanukkah celebration, but that sweeping changes touching almost eve",
    "outlet": "Times Colonist + Toronto Star + PBS NewsHour + CTV News + 1 more (AP), The Japan Times (AFP)",
    "n": 2,
    "url": "https://www.timescolonist.com/world-news/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-shooting-13146255",
@@ -3891,7 +3896,7 @@
    "iso": "2026-12-18T03:07:31+00:00",
    "title": "U.S. judge sentences Richard Glossip to time served and probation in 1997 motel killing",
    "summary": "Former Oklahoma death row prisoner Richard Glossip walked out of a courtroom free Thursday after a judge sentenced him to time served and probation over a 1997 killing.",
-   "outlet": "CTV News + PBS NewsHour + Times Colonist + CP24 (AP), CBS News",
+   "outlet": "CTV News + PBS NewsHour + CP24 (AP), CBS News",
    "n": 2,
    "url": "https://www.ctvnews.ca/world/article/us-judge-sentences-richard-glossip-to-time-served-and-probation-in-1997-motel-killing/",
    "img": "live/img/ca-3d96f169bea4.jpg",
@@ -3910,18 +3915,6 @@
    "img": ""
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Thu 7:35 p.m.",
-   "iso": "2026-12-18T00:35:11+00:00",
-   "title": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
-   "summary": "",
-   "outlet": "The Hill, CTV News + CP24 (CP)",
-   "n": 2,
-   "url": "https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/",
-   "img": ""
-  },
-  {
    "desk": "politics",
    "pic": "parliament",
    "t": "Thu 6:16 p.m.",
@@ -3933,6 +3926,19 @@
    "url": "https://www.cbc.ca/news/canada/manitoba/cancercare-mri-machine-delay-9.7466412?cmp=rss",
    "img": "live/img/ca-4c09e8406637.jpg",
    "img_src": "https://i.cbc.ca/ais/1.7415621,1734647141000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3BResize%3D620"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Fri 12:02 a.m.",
+   "iso": "2026-12-18T05:02:44+00:00",
+   "title": "Hundreds put on nightly holiday flashlight shows for pediatric patients at a Detroit-area hospital",
+   "summary": "ROYAL OAK, Mich. (AP) — Luciano Militello is spending a chunk of his holiday season in a hospital room. The 3-year-old has been undergoing chemotherapy to combat a rare, aggressive",
+   "outlet": "Toronto Star (AP)",
+   "n": 1,
+   "url": "https://www.thestar.com/news/world/united-states/hundreds-put-on-nightly-holiday-flashlight-shows-for-pediatric-patients-at-a-detroit-area-hospital/article_061c66af-4b7c-5d0c-a846-dd54d6986a00.html",
+   "img": "live/img/ca-69c71e8dc8a9.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/d5/ed5a3da4-47f8-5c83-b4c3-8010469aaced/6b24bf002be99.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -3953,23 +3959,12 @@
    "t": "Thu 11:25 p.m.",
    "iso": "2026-12-18T04:25:03+00:00",
    "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
-   "summary": "",
-   "outlet": "Toronto Star",
+   "summary": "TOKYO (AP) — Asian shares were mostly higher Friday following a sharp rally on Wall Street as prices for stock in Nvidia and other companies tied to the artificial intelligence",
+   "outlet": "Toronto Star (AP)",
    "n": 1,
    "url": "https://www.thestar.com/news/world/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/article_7b5a1294-2df9-5b50-b775-7623bd859149.html",
-   "img": ""
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Thu 10:41 p.m.",
-   "iso": "2026-12-18T03:41:26+00:00",
-   "title": "Japan's central bank raises its benchmark interest rate to around 1.5%",
-   "summary": "",
-   "outlet": "Times Colonist + Toronto Star (AP)",
-   "n": 1,
-   "url": "https://www.timescolonist.com/the-mix/japans-central-bank-raises-its-benchmark-interest-rate-to-around-15-13146524",
-   "img": ""
+   "img": "live/img/ca-c0843763ebf9.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/05/f053f5b1-7478-5aed-ae54-9fc2dbbcbd14/6b24b6c8ef18b.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -4244,6 +4239,26 @@
    ]
   },
   {
+   "o": "Toronto Star",
+   "ca": true,
+   "h": [
+    "Toronto Star News - Breaking News Stories",
+    "Willowdale ‘rapid housing’ site finally opens — $22 million over budget and four years late",
+    "Carney promised 4,500 Toronto rental starts by year end. Only two-thirds have shovels in the ground",
+    "Toronto teachers say new attendance monitoring program is riddled with errors",
+    "Why Ontario can’t say how fast police take to respond to 911 calls",
+    "Donald Trump could delay Jan. 1 deadline for 50% tariffs on Canada if trade deal is close, U.S. ambassador says"
+   ],
+   "u": [
+    "",
+    "https://www.thestar.com/news/gta/willowdale-rapid-housing-site-finally-opens-22-million-over-budget-and-four-years-late/article_659215da-2db5-481a-b417-4141fca1f80d.html",
+    "https://www.thestar.com/real-estate/carney-promised-4-500-toronto-rental-starts-by-year-end-only-two-thirds-have-shovels-in-the-ground/article_2fe0943f-4608-4e9b-b074-0dbc2cb3c4ab.html",
+    "https://www.thestar.com/news/gta/toronto-teachers-say-new-attendance-monitoring-program-is-riddled-with-errors/article_c488d0f2-c19e-4e90-b89f-16ae60eb3424.html",
+    "https://www.thestar.com/news/canada/why-ontario-can-t-say-how-fast-police-take-to-respond-to-911-calls/article_67293691-db91-4eca-a14f-dd8718538849.html",
+    "https://www.thestar.com/politics/federal/we-will-not-take-orders-from-the-united-states-mark-carney-says-as-trade-war-drags-on/article_5baead92-b60b-417e-9bc8-846f7fe4c9b2.html"
+   ]
+  },
+  {
    "o": "National Post",
    "ca": true,
    "h": [
@@ -4423,7 +4438,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "37"
+    "watching": "40"
    },
    {
     "net": "LiveNOW from FOX",
@@ -4432,7 +4447,7 @@
     "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8",
     "img": "https://i.ytimg.com/vi/f4e2wuqiOU8/hqdefault.jpg",
     "story": "Epstein act II becomes law, Turning Point USA kicks off AmericaFest 20",
-    "watching": "261",
+    "watching": "267",
     "reports": [
      {
       "outlet": "CTV News",
@@ -4474,11 +4489,11 @@
    {
     "net": "Reuters",
     "r": "world",
-    "title": "LIVE: Rescuers race to reach Indian miners",
-    "url": "https://www.youtube.com/watch?v=cEXHRlwsaRg",
-    "img": "https://i.ytimg.com/vi/cEXHRlwsaRg/hqdefault.jpg",
-    "story": "Rescuers race to reach Indian miners",
-    "watching": "13"
+    "title": "LIVE: Qatar celebrates its national day",
+    "url": "https://www.youtube.com/watch?v=GUeQVIgz-xs",
+    "img": "https://i.ytimg.com/vi/GUeQVIgz-xs/hqdefault.jpg",
+    "story": "Qatar celebrates its national day",
+    "watching": ""
    }
   ],
   "upcoming": [],
@@ -4516,12 +4531,12 @@
     "url": "https://www.youtube.com/watch?v=LuKwFajn37U"
    },
    {
-    "net": "LiveNOW from FOX",
-    "url": "https://www.youtube.com/watch?v=C96oohpWBGw"
+    "net": "Al Jazeera",
+    "url": "https://www.youtube.com/watch?v=gCNeDWCI0vo"
    },
    {
-    "net": "FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg"
+    "net": "LiveNOW from FOX",
+    "url": "https://www.youtube.com/watch?v=C96oohpWBGw"
    }
   ]
  },
@@ -4532,7 +4547,7 @@
    "story": "Iran war live: Eight oil tankers hit in Hormuz in record single-day to",
    "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-   "updated": "2026-12-18T05:30:00+00:00",
+   "updated": "2026-12-18T05:39:58+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1-1796420952.jpg?resize=1920%2C1440"
   }
