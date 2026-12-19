@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-19T10:30:51.142157+00:00",
- "checkedLabel": "Sat 5:30 a.m.",
+ "checked": "2026-12-19T10:40:50.504531+00:00",
+ "checkedLabel": "Sat 5:40 a.m.",
  "stories": [
   {
    "key": "top",
@@ -44,6 +44,24 @@
   }
  ],
  "wire": [
+  [
+   "Sat 5:38 a.m.",
+   "Latest",
+   "England extends lead to 409 as Root scores a half-century in 1st test against South Africa",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/uncategorized/2026/12/19/england-extends-lead-to-409-as-root-scores-a-half-century-in-1st-test-against-south-africa",
+   "2026-12-19T10:38:15+00:00",
+   1
+  ],
+  [
+   "Sat 5:36 a.m.",
+   "World",
+   "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/world/2026/12/19/ukraine-charges-suspect-in-kyiv-car-bomb-that-killed-a-military-commander",
+   "2026-12-19T10:36:37+00:00",
+   1
+  ],
   [
    "Sat 5:17 a.m.",
    "World",
@@ -222,7 +240,7 @@
    "BBC News",
    "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
    "2026-12-19T08:04:25+00:00",
-   1
+   2
   ],
   [
    "Sat 2:49 a.m.",
@@ -301,14 +319,6 @@
   },
   {
    "score": 12,
-   "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-   "outlets": 10,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 12,
    "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
    "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
    "outlets": 12,
@@ -349,6 +359,14 @@
    "why": [
     "CBC News front #4"
    ],
+   "theme": ""
+  },
+  {
+   "score": 10,
+   "title": "A look inside the Rhode Island factory that creates the White House ornament",
+   "url": "https://www.timescolonist.com/the-mix/a-look-inside-the-rhode-island-factory-that-creates-the-white-house-ornament-13151653",
+   "outlets": 10,
+   "why": [],
    "theme": ""
   }
  ],
@@ -1448,10 +1466,8 @@
     "canada": "none",
     "theme": "",
     "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "BBC News"
-    ],
+    "fronts": 0,
+    "fronts_who": [],
     "rule": "No Canadian tie",
     "carriers": 3,
     "judgment": "regional",
@@ -1479,30 +1495,9 @@
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
-    "title": "Gas and Diesel Prices up this Morning",
-    "url": "https://vocm.com/2026/12/19/gas-and-diesel-prices-up-this-morning/",
-    "rank": 7,
-    "live": "",
-    "weight": 17.5,
-    "score": 7,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "general",
-    "theme": "",
-    "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "CBC News"
-    ],
-    "rule": "From abroad, tied to Canada",
-    "carriers": 3,
-    "judgment": "regional",
-    "why_judged": "Regional: affects many people; carried only by London desks."
-   },
-   {
     "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
     "url": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064",
-    "rank": 8,
+    "rank": 7,
     "live": "",
     "weight": 26.5,
     "score": 10,
@@ -1529,11 +1524,6 @@
     "why": "not built: only 1 independent report(s) (12 sites)"
    },
    {
-    "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-    "score": 12,
-    "why": "not built: only 2 independent report(s) (7 sites)"
-   },
-   {
     "title": "TheraTears Lubricant Eye Drops recalled over infection risk",
     "score": 12,
     "why": "not built: only 1 independent report(s) (12 sites)"
@@ -1547,6 +1537,11 @@
     "title": "A look inside the Rhode Island factory that creates the White House ornament",
     "score": 10,
     "why": "not built: only 2 independent report(s) (6 sites)"
+   },
+   {
+    "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+    "score": 9,
+    "why": "not built: only 2 independent report(s) (7 sites)"
    },
    {
     "title": "Steel company used in federal photo-op feels betrayed after losing deal to Chinese imports",
@@ -1567,170 +1562,16 @@
     "title": "Lobby Wrap: Forestry company turns to Ottawa for help applying for tariff relief",
     "score": 8,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "On the Street: Victoria firm gets $1M federal investment; more changes for Accent Inns and Hotel Zed",
+    "score": 7,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
   "top_n": 2,
-  "more": [
-   {
-    "key": "auto-ef776f21",
-    "words": [
-     "morning"
-    ],
-    "score": 7,
-    "outlets": 3,
-    "carriers": 3,
-    "tag": "Developing",
-    "title": "Gas and Diesel Prices up this Morning",
-    "url": "https://vocm.com/2026/12/19/gas-and-diesel-prices-up-this-morning/",
-    "outlet": "VOCM",
-    "t": "Sat 4:50 a.m.",
-    "iso": "2026-12-19T09:50:13+00:00",
-    "summary": "Fuel that heats the home or powers the vehicle costs more this morning. Gas is up by 2.3 cents per liter while...",
-    "first": {
-     "outlet": "CTV News",
-     "url": "https://www.ctvnews.ca/london/article/london-has-come-through-business-cares-food-drive-wraps-with-morning-of-magic/",
-     "t": "Fri 3:26 p.m.",
-     "title": "‘London has come through:’ Business Cares Food Drive wraps with Morning of Magic",
-     "iso": "2026-12-18T20:26:57+00:00"
-    },
-    "newest": "2026-12-19T09:50:13+00:00",
-    "photo": {
-     "src": "live/img/auto-ef776f21-ddf7700ea9.jpg",
-     "orig": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/gas-prices.jpg",
-     "caption": "From: Gas and Diesel Prices up this Morning. — via VOCM",
-     "alt": "Gas and Diesel Prices up this Morning",
-     "outlet": "VOCM",
-     "url": "https://vocm.com/2026/12/19/gas-and-diesel-prices-up-this-morning/",
-     "since": "2026-12-19T10:33:11.284082+00:00"
-    },
-    "photo_seen": [
-     "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/gas-prices.jpg"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-ef776f21-ddf7700ea9.jpg",
-      "orig": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/gas-prices.jpg",
-      "caption": "From: Gas and Diesel Prices up this Morning. — via VOCM",
-      "alt": "Gas and Diesel Prices up this Morning",
-      "outlet": "VOCM",
-      "url": "https://vocm.com/2026/12/19/gas-and-diesel-prices-up-this-morning/"
-     },
-     {
-      "src": "live/img/auto-ef776f21-e033439ebc.jpg",
-      "orig": "https://images.euronews.com/articles/stories/10/04/15/62/1200x675_cmsv2_72889798-4d97-5c7a-8028-ddaf87664c23-10041562.jpg",
-      "caption": "Latest news bulletin | December 19th, 2026 – Morning. — via Euronews",
-      "alt": "Latest news bulletin | December 19th, 2026 – Morning",
-      "outlet": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-morning"
-     },
-     {
-      "src": "live/img/auto-ef776f21-e5c2364604.jpg",
-      "orig": "https://www.ctvnews.ca/resizer/v2/HUCKYIXOZRGNXPGDRW4IBCCOHY.jpg?smart=true&auth=1fdb3a16825efeded849ee724ca2f584e159b153bb3feff8897845c80f851db9&width=1200&height=630",
-      "caption": "Business Cares Food Drive Morning of Magic, J-AAR Expo Centre, on Friday, Dec. 18, 2026. (Bryan Bicknell/CTV News London). — via CTV News",
-      "alt": "Business Cares Food Drive Morning of Magic, J-AAR Expo Centre, on Friday, Dec. 18, 2026. (Bryan Bicknell/CTV News London)",
-      "outlet": "CTV News",
-      "url": "https://www.ctvnews.ca/london/article/london-has-come-through-business-cares-food-drive-wraps-with-morning-of-magic/"
-     }
-    ],
-    "independent": 3,
-    "reports": [
-     {
-      "t": "Sat 4:50 a.m.",
-      "iso": "2026-12-19T09:50:13+00:00",
-      "outlet": "VOCM",
-      "title": "Gas and Diesel Prices up this Morning",
-      "url": "https://vocm.com/2026/12/19/gas-and-diesel-prices-up-this-morning/",
-      "desc": "Fuel that heats the home or powers the vehicle costs more this morning. Gas is up by 2.3 cents per liter while..."
-     },
-     {
-      "t": "Sat 1:00 a.m.",
-      "iso": "2026-12-19T06:00:32+00:00",
-      "outlet": "Euronews",
-      "title": "Latest news bulletin | December 19th, 2026 – Morning",
-      "url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-morning",
-      "desc": "Video. Catch up with the most important stories from around Europe and beyond this December 19th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
-     },
-     {
-      "t": "Fri 3:26 p.m.",
-      "iso": "2026-12-18T20:26:57+00:00",
-      "outlet": "CTV News",
-      "title": "‘London has come through:’ Business Cares Food Drive wraps with Morning of Magic",
-      "url": "https://www.ctvnews.ca/london/article/london-has-come-through-business-cares-food-drive-wraps-with-morning-of-magic/",
-      "desc": "The London Business Cares Food Drive held its Morning of Magic celebration Friday, marking the end of a massive campaign to help put food on the table for families in need."
-     }
-    ],
-    "sources": [
-     {
-      "t": "Sat 4:50 a.m.",
-      "primary": false,
-      "outlet": "VOCM",
-      "title": "Gas and Diesel Prices up this Morning",
-      "url": "https://vocm.com/2026/12/19/gas-and-diesel-prices-up-this-morning/",
-      "desc": "Fuel that heats the home or powers the vehicle costs more this morning. Gas is up by 2.3 cents per liter while...",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "VOCM",
-        "src": "VOCM",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"Mahalia Ardis\"}] \"Mahalia Ardis\" Mahalia Ardis "
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 1:00 a.m.",
-      "primary": false,
-      "outlet": "Euronews",
-      "title": "Latest news bulletin | December 19th, 2026 – Morning",
-      "url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-morning",
-      "desc": "Video. Catch up with the most important stories from around Europe and beyond this December 19th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Euronews",
-        "src": "Euronews",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Fri 3:26 p.m.",
-      "primary": false,
-      "outlet": "CTV News",
-      "title": "‘London has come through:’ Business Cares Food Drive wraps with Morning of Magic",
-      "url": "https://www.ctvnews.ca/london/article/london-has-come-through-business-cares-food-drive-wraps-with-morning-of-magic/",
-      "desc": "The London Business Cares Food Drive held its Morning of Magic celebration Friday, marking the end of a massive campaign to help put food on the table for families in need.",
-      "wire": "The Canadian Press",
-      "by": [
-       {
-        "outlet": "CTV News",
-        "src": "The Canadian Press",
-        "byline": "r\" \"Joe Van Wonderen\" \"Andrew Weichel\" \"The Canadian Press\" \"Danielle Savoni\""
-       }
-      ],
-      "copies": []
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "canada": "general",
-    "canus": false,
-    "incoherent": true,
-    "popular": 0,
-    "us_election": false,
-    "fronts": 1,
-    "fronts_ca": 1,
-    "fronts_who": [
-     "CBC News"
-    ],
-    "judgment": "regional",
-    "judgment_why": "Regional: affects many people; carried only by London desks.",
-    "weight": 17.5
-   }
-  ],
+  "more": [],
   "passed_over": [
    {
     "title": "Trump administration gears up for a legal fight over new Epstein files law",
@@ -1829,7 +1670,7 @@
    "id": "YoWVJ_iS7E8",
    "r": "ca",
    "o": "CTV News",
-   "t": "Need To Feed Christmas dinner giveaway returns",
+   "t": "Need To Feed provides Christmas dinners to families in need",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=YoWVJ_iS7E8",
@@ -1857,7 +1698,7 @@
    "id": "i2i-SQTTkVo",
    "r": "ca",
    "o": "APTN News",
-   "t": "Indian status: Is Ottawa passing the buck to First Nations?",
+   "t": "Indian Act changes: A step toward self-determination or legal issues?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=i2i-SQTTkVo",
@@ -2151,7 +1992,7 @@
    "id": "ebYPQbmrP6E",
    "r": "us",
    "o": "Bloomberg",
-   "t": "Why America’s Housing Market Is Stuck",
+   "t": "Why the US Housing Market Is Split",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ebYPQbmrP6E",
@@ -3073,12 +2914,12 @@
    "city": "Halifax",
    "tz": "America/Halifax",
    "world": false,
-   "w": "Space",
-   "label": "Jeremy Hansen trained at this Atlantic Canadian base…",
-   "u": "https://www.ctvnews.ca/atlantic/nova-scotia/article/jeremy-hansen-trained-at-this-atlantic-canadian-base-before-the-artemis-ii-mission/",
-   "title": "Jeremy Hansen trained at this Atlantic Canadian base before the Artemis II mission",
-   "outlet": "CTV News",
-   "t": "Sat 5:00 a.m.",
+   "w": "Police",
+   "label": "N.B. pair 'missing' for 3 years arrested in Florida",
+   "u": "https://www.cbc.ca/news/canada/new-brunswick/missing-new-brunswick-pair-firearms-arrest-florida-9.7467852?cmp=rss",
+   "title": "N.B. pair 'missing' for 3 years arrested in Florida, police say",
+   "outlet": "CBC News",
+   "t": "Fri 3:10 p.m.",
    "hot": false
   },
   {
@@ -3245,19 +3086,6 @@
    "img": ""
   },
   {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sat 3:55 a.m.",
-   "iso": "2026-12-19T08:55:02+00:00",
-   "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-   "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
-   "outlet": "Al Jazeera + The Japan Times + Fox News, Toronto Star + CityNews + CTV News + CP24 (AP), CityNews Winnipeg, CBC News",
-   "n": 4,
-   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-   "img": "live/img/ca-d20bbcd33017.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26352775202731-1797662067.jpg?resize=1920%2C1440"
-  },
-  {
    "desk": "world",
    "pic": "globe",
    "t": "Sat 3:00 a.m.",
@@ -3350,15 +3178,15 @@
   {
    "desk": "business",
    "pic": "chart",
-   "t": "Sat 12:00 a.m.",
-   "iso": "2026-12-19T05:00:40+00:00",
-   "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
-   "summary": "Long before CEO Jensen Huang 's extramarital affair with a suspected Chinese spy put him in the spotlight on both Capitol Hill and “Saturday Night Live,” his tech firm, Nvidia,",
-   "outlet": "Toronto Star + CP24 (AP), Daily Hive",
+   "t": "Sat 3:55 a.m.",
+   "iso": "2026-12-19T08:55:02+00:00",
+   "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+   "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+   "outlet": "Al Jazeera + The Japan Times + Fox News, Toronto Star + CityNews + CTV News + CP24",
    "n": 2,
-   "url": "https://www.thestar.com/news/world/united-states/why-does-nvidia-matter-it-s-a-pillar-of-the-ai-industry-wall-street-and-the-us-economy/article_6e90c111-94cb-5aef-ba7e-92303145b6c2.html",
-   "img": "live/img/ca-055998ea4a93.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/a1/fa1e3035-8fc7-57a9-b8a7-3c131eff8e3b/6b11cdc733fcc.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+   "img": "live/img/ca-d20bbcd33017.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26352775202731-1797662067.jpg?resize=1920%2C1440"
   },
   {
    "desk": "us",
@@ -3367,7 +3195,7 @@
    "iso": "2026-12-19T02:49:19+00:00",
    "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
    "summary": "Two Bay County Sheriff's Office deputies are in critical condition after a Bay City welfare check shooting, and Michigan State Police lead the probe.",
-   "outlet": "Fox News, Toronto Star",
+   "outlet": "Fox News, Toronto Star (AP)",
    "n": 2,
    "url": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response",
    "img": "live/img/ca-6cc22111d4c4.jpg",
@@ -3430,12 +3258,11 @@
    "t": "Sat 4:00 a.m.",
    "iso": "2026-12-19T09:00:40+00:00",
    "title": "Inflation and how consumers feel about the economy remain the big focus this week",
-   "summary": "NEW YORK (AP) — Stubbornly high prices and how consumers feel about them will top the list of updates this week.",
+   "summary": "",
    "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press)",
    "n": 1,
    "url": "https://www.thestar.com/news/world/inflation-and-how-consumers-feel-about-the-economy-remain-the-big-focus-this-week/article_5613e664-9c16-55e0-9ad4-39c455ae5945.html",
-   "img": "live/img/ca-c87f2fb4c864.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/c5/cc5a505c-4da2-52a6-97fa-a81fc4fcf419/6b1ab18e3a6ad.image.jpg?crop=1440%2C756%2C0%2C162&resize=1200%2C630&order=crop%2Cresize"
+   "img": ""
   },
   {
    "desk": "politics",
@@ -3513,6 +3340,19 @@
    "url": "https://www.cbc.ca/news/canada/montreal/quebec-ai-minister-anne-nguyen-suspended-9.7466933",
    "img": "live/img/ca-ae303ac795b7.jpg",
    "img_src": "https://i.cbc.ca/ais/50ce49f6-bc79-46c4-a0d9-bab32ebf51de,1797631050900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5128%2C2884%29%3BResize%3D620"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Fri 5:37 p.m.",
+   "iso": "2026-12-18T22:37:06+00:00",
+   "title": "This TSX stock may have 75% upside despite a recent rocky run, analyst says",
+   "summary": "The Week in Stocks: What's in store for AI stocks and gold in 2027, which companies could be Bill C-39 winners and more",
+   "outlet": "Financial Post",
+   "n": 1,
+   "url": "https://financialpost.com/investing/tsx-stock-75-upside-despite-rocky-run/",
+   "img": "live/img/ca-f7e751f2d7eb.jpg",
+   "img_src": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/celestica-gs1218.jpg"
   },
   {
    "desk": "politics",
@@ -3824,19 +3664,19 @@
    "ca": false,
    "h": [
     "Luigi Mangione sentenced to more than 35 years in killing of UnitedHealthcare CEO",
-    "Judge orders Trump administration to reinstate grants targeting blue state",
+    "Judge orders Trump administration to reinstate grants in blue state",
     "Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
     "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
-    "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
-    "‘We are Jacky’: Mourners pay tribute to immigrant chef beaten in NYC subway attack"
+    "Germany’s first far-right state premier since Nazi era sets out hard-line plans",
+    "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz"
    ],
    "u": [
     "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
     "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
     "https://www.nbcnews.com/politics/2026-election/focus-groups-voters-explain-democratic-wins-south-carolina-kansas-want-rcna614917",
     "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
-    "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
-    "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181"
+    "https://www.nbcnews.com/world/germany/germanys-first-far-right-state-premier-nazi-era-sets-hardline-plans-rcna614696",
+    "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228"
    ]
   },
   {
@@ -3885,16 +3725,16 @@
    "h": [
     "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
     "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-    "Cambridge chancellor denies misconduct towards students after university investigation",
-    "Ukraine strikes Russian bridge to Crimea, Russia says",
     "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "Cambridge chancellor denies misconduct towards students after university investigation",
+    "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
     "Our activist friend got 10 more years in jail and now he's scared we'll forget him"
    ],
    "u": [
     "https://www.bbc.com/news/articles/ck1l00re22gyo",
     "",
+    "https://www.bbc.com/news/articles/cwkgrrjdgek1o",
     "https://www.bbc.com/news/articles/c60747znxpkro",
-    "https://www.bbc.com/news/articles/cvglrr7804rro",
     "",
     ""
    ]
@@ -3909,7 +3749,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "38"
+    "watching": "39"
    }
   ],
   "upcoming": [],
