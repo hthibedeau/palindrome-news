@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-19T19:33:16.459575+00:00",
- "checkedLabel": "Sat 2:33 p.m.",
+ "checked": "2026-12-19T19:38:12.502254+00:00",
+ "checkedLabel": "Sat 2:38 p.m.",
  "stories": [
   {
    "key": "top",
@@ -53,7 +53,7 @@
    "Toronto Star",
    "https://www.thestar.com/news/makeshift-shelters-deemed-to-be-buildings-in-city-encampment-dismantling-operations/article_328af384-e38c-5af9-8ffe-f7f46c65a725.html",
    "2026-12-19T19:21:06+00:00",
-   4
+   5
   ],
   [
    "Sat 2:13 p.m.",
@@ -265,6 +265,11 @@
  ],
  "blogs": [
   {
+   "url": "https://www.thestar.com/news/gta/toronto-election-results-live/article_3ec1c84c-3d92-4440-b764-ac02c6602fb0.html",
+   "updated": "2026-12-19T13:53:41+00:00",
+   "ended": true
+  },
+  {
    "url": "https://www.aljazeera.com/news/liveblog/2026/10/27/israel-election-results-live-exit-polls-soon-as-netanyahu-faces-tight-race",
    "updated": "2026-10-28T22:40:53+00:00",
    "ended": true
@@ -321,12 +326,10 @@
   },
   {
    "score": 7,
-   "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
-   "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800",
-   "outlets": 2,
-   "why": [
-    "CBC News front #6"
-   ],
+   "title": "Makeshift shelters deemed to be ‘buildings’ in city encampment dismantling operations",
+   "url": "https://montreal.citynews.ca/2026/12/19/makeshift-shelters-deemed-to-be-buildings-in-city-encampment-dismantling-operations/",
+   "outlets": 5,
+   "why": [],
    "theme": ""
   },
   {
@@ -367,8 +370,8 @@
   },
   {
    "score": 6,
-   "title": "Makeshift shelters deemed to be ‘buildings’ in city encampment dismantling operations",
-   "url": "https://montreal.citynews.ca/2026/12/19/makeshift-shelters-deemed-to-be-buildings-in-city-encampment-dismantling-operations/",
+   "title": "Fire breaks out at major aviation, defense company in France",
+   "url": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
    "outlets": 4,
    "why": [],
    "theme": ""
@@ -839,6 +842,14 @@
       "alt": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
       "outlet": "ABC News",
       "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
+     },
+     {
+      "src": "live/img/auto-a04c74e3-2bc9d48c71.jpg",
+      "orig": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/d3/ad3eed68-f30c-5a88-9ae7-c9a8a9f9bb4d/6b26903900c23.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
+      "caption": "From: Romanian president blames Russia for drone attacks on 3 ships in Black Sea. — via Toronto Star",
+      "alt": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+      "outlet": "Toronto Star",
+      "url": "https://www.thestar.com/news/world/europe/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article_94a56914-553b-5a0b-897c-69a78286269b.html"
      }
     ],
     "independent": 3,
@@ -873,7 +884,7 @@
       "outlet": "Toronto Star",
       "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
       "url": "https://www.thestar.com/news/world/europe/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article_94a56914-553b-5a0b-897c-69a78286269b.html",
-      "desc": ""
+      "desc": "BUCHAREST, Romania (AP) — Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow"
      }
     ],
     "sources": [
@@ -883,13 +894,13 @@
       "outlet": "Toronto Star",
       "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
       "url": "https://www.thestar.com/news/world/europe/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article_94a56914-553b-5a0b-897c-69a78286269b.html",
-      "desc": "",
-      "wire": "",
+      "desc": "BUCHAREST, Romania (AP) — Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow",
+      "wire": "The Associated Press",
       "by": [
        {
         "outlet": "Toronto Star",
-        "src": "Torstar",
-        "byline": ""
+        "src": "The Associated Press",
+        "byline": "\"Stephen Mcgrath And Vadim Ghirda The Associated Press\" \"Stephen Mcgrath A"
        },
        {
         "outlet": "ABC News",
@@ -1007,6 +1018,25 @@
     "why_judged": "National: affects many people; carried beyond one city."
    },
    {
+    "title": "Fire breaks out at major aviation, defense company in France",
+    "url": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
+    "rank": 3,
+    "live": "",
+    "weight": 25.0,
+    "score": 6,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "tie",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 4,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
+   },
+   {
     "title": "Government of Canada to cover full cost of trauma-related care for CFB Wainwright firefighters: Defence Minister McGuinty",
     "score": 15,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1022,7 +1052,7 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+    "title": "Makeshift shelters deemed to be ‘buildings’ in city encampment dismantling operations",
     "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1047,11 +1077,6 @@
     "why": "not built: only 1 independent report(s) (3 sites)"
    },
    {
-    "title": "Makeshift shelters deemed to be ‘buildings’ in city encampment dismantling operations",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "Thousands are expected in Israel's biggest protest yet since Eisenkot took office",
     "score": 6,
     "why": "not built: only 1 independent report(s) (3 sites)"
@@ -1072,14 +1097,14 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+    "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
     "score": 5,
-    "why": "not built: only 1 independent report(s) (3 sites)"
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
     "score": 5,
-    "why": "not built: only 2 independent report(s) (3 sites)"
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
@@ -1164,6 +1189,177 @@
     "judgment": "national",
     "judgment_why": "National: affects many people; carried beyond one city.",
     "weight": 25.5
+   },
+   {
+    "key": "auto-837e6a72",
+    "words": [
+     "france"
+    ],
+    "score": 6,
+    "outlets": 3,
+    "carriers": 4,
+    "tag": "Developing",
+    "title": "Fire breaks out at major aviation, defense company in France",
+    "url": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
+    "outlet": "Kyiv Independent",
+    "t": "Sat 2:30 p.m.",
+    "iso": "2026-12-19T19:30:45+00:00",
+    "summary": "A fire broke out at a high-risk industrial facility of the French aerospace and defense company Safran in Molsheim the morning of Dec. 19. The blaze has been contained and the cause of the fire is being investigated.",
+    "first": {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/19/air-france-flight-from-paris-to-miami-diverted-to-iceland-after-cargo-hold-alarm",
+     "t": "Sat 9:54 a.m.",
+     "title": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm",
+     "iso": "2026-12-19T14:54:44+00:00"
+    },
+    "newest": "2026-12-19T19:30:45+00:00",
+    "photo": {
+     "src": "live/img/auto-837e6a72-1f41ec0c4a.jpg",
+     "orig": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2309905147_20261219-185806_20261219-193010-16x9.jpg",
+     "caption": "From: Fire breaks out at major aviation, defense company in France. — via Kyiv Independent",
+     "alt": "Fire breaks out at major aviation, defense company in France",
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
+     "since": "2026-12-19T19:40:19.905442+00:00"
+    },
+    "photo_seen": [
+     "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2309905147_20261219-185806_20261219-193010-16x9.jpg"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-837e6a72-1f41ec0c4a.jpg",
+      "orig": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2309905147_20261219-185806_20261219-193010-16x9.jpg",
+      "caption": "From: Fire breaks out at major aviation, defense company in France. — via Kyiv Independent",
+      "alt": "Fire breaks out at major aviation, defense company in France",
+      "outlet": "Kyiv Independent",
+      "url": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/"
+     },
+     {
+      "src": "live/img/auto-837e6a72-fbdf4cd1e9.jpg",
+      "orig": "https://www.ctvnews.ca/resizer/v2/MW252CTPOEXMXWRWXGFMSL3HJM.jpg?smart=true&auth=bbe9517583f62f228d1e779e31b8e2fd3b2a3909a25b63f707b462228cf5f4e6&width=1200&height=630",
+      "caption": "Police patrol the Republique square before a demonstration against rising living costs in Paris, Saturday, Dec. 19, 2026. (AP Photo/Teresa Suarez). — via CTV News",
+      "alt": "Police patrol the Republique square before a demonstration against rising living costs in Paris, Saturday, Dec. 19, 2026. (AP Photo/Teresa Suarez)",
+      "outlet": "CTV News",
+      "url": "https://www.ctvnews.ca/world/article/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/"
+     }
+    ],
+    "independent": 3,
+    "reports": [
+     {
+      "t": "Sat 2:30 p.m.",
+      "iso": "2026-12-19T19:30:45+00:00",
+      "outlet": "Kyiv Independent",
+      "title": "Fire breaks out at major aviation, defense company in France",
+      "url": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
+      "desc": "A fire broke out at a high-risk industrial facility of the French aerospace and defense company Safran in Molsheim the morning of Dec. 19. The blaze has been contained and the cause of the fire is being investigated."
+     },
+     {
+      "t": "Sat 1:13 p.m.",
+      "iso": "2026-12-19T18:13:48+00:00",
+      "outlet": "CTV News",
+      "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+      "url": "https://www.ctvnews.ca/world/article/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+      "desc": "French authorities deployed 70,000 police officers, banned demonstrations and dispersed small crowds that gathered in city centers Saturday after labor unions, students and other activists called for new protests over the cost of living and other grievances."
+     },
+     {
+      "t": "Sat 1:13 p.m.",
+      "iso": "2026-12-19T18:13:48+00:00",
+      "outlet": "CP24",
+      "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+      "url": "https://www.cp24.com/news/world/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+      "desc": ""
+     },
+     {
+      "t": "Sat 9:54 a.m.",
+      "iso": "2026-12-19T14:54:44+00:00",
+      "outlet": "Euronews",
+      "title": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm",
+      "url": "https://www.euronews.com/2026/12/19/air-france-flight-from-paris-to-miami-diverted-to-iceland-after-cargo-hold-alarm",
+      "desc": ""
+     }
+    ],
+    "sources": [
+     {
+      "t": "Sat 2:30 p.m.",
+      "primary": false,
+      "outlet": "Kyiv Independent",
+      "title": "Fire breaks out at major aviation, defense company in France",
+      "url": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
+      "desc": "A fire broke out at a high-risk industrial facility of the French aerospace and defense company Safran in Molsheim the morning of Dec. 19. The blaze has been contained and the cause of the fire is being investigated.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Kyiv Independent",
+        "src": "Kyiv Independent",
+        "byline": "own staff: Editor"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 1:13 p.m.",
+      "primary": false,
+      "outlet": "CTV News",
+      "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+      "url": "https://www.ctvnews.ca/world/article/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+      "desc": "French authorities deployed 70,000 police officers, banned demonstrations and dispersed small crowds that gathered in city centers Saturday after labor unions, students and other activists called for new protests over the cost of living and other grievances.",
+      "wire": "The Canadian Press",
+      "by": [
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "hin\" \"Fruzsina De Cloedt\" \"Mick Favel\" \"The Canadian Press\" \"Jennifer K. Baker"
+       },
+       {
+        "outlet": "CP24",
+        "src": "The Associated Press",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/"
+       }
+      ]
+     },
+     {
+      "t": "Sat 9:54 a.m.",
+      "primary": false,
+      "outlet": "Euronews",
+      "title": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm",
+      "url": "https://www.euronews.com/2026/12/19/air-france-flight-from-paris-to-miami-diverted-to-iceland-after-cargo-hold-alarm",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Euronews",
+        "src": "Euronews",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "ca_angle": {
+     "specific": 1,
+     "official": 0
+    },
+    "canada": "tie",
+    "canus": false,
+    "incoherent": true,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 0,
+    "fronts_ca": 0,
+    "fronts_who": [],
+    "outled_ca": 1,
+    "judgment": "national",
+    "judgment_why": "National: affects many people; carried across the country (national desks).",
+    "weight": 25.0
    }
   ],
   "passed_over": []
@@ -1313,7 +1509,7 @@
    "id": "_mp1EFjykDs",
    "r": "ca",
    "o": "Global News",
-   "t": "Landmark Ontario ban on animal testing to go into effect January 1",
+   "t": "Toronto lab challenges Ontario’s landmark ban on invasive testing on cats, dogs",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=_mp1EFjykDs",
@@ -1551,7 +1747,7 @@
    "id": "KCIfANQT4D8",
    "r": "us",
    "o": "CNN",
-   "t": "China pulls CNN off air during this Nvidia report",
+   "t": "China pulls CNN off air during this Nvidia report; Ex-CIA Beijing chief reacts",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=KCIfANQT4D8",
@@ -1677,7 +1873,7 @@
    "id": "CuR54N3wCxo",
    "r": "world",
    "o": "Al Jazeera",
-   "t": "From boom to ban - Inside Georgia's surrogacy industry | People & Power Documentary",
+   "t": "The rise and fall of Georgia's surrogacy business | People & Power Documentary",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=CuR54N3wCxo",
@@ -1691,7 +1887,7 @@
    "id": "X1CvpHZYORc",
    "r": "world",
    "o": "Sky News",
-   "t": "Luigi Mangione sentenced to more than 35 years in prison but still faces murder trial",
+   "t": "Luigi Mangione jailed for more than 35 years over charges related to killing of healthcare CEO",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=X1CvpHZYORc",
@@ -1705,7 +1901,7 @@
    "id": "5vacPEWuidM",
    "r": "world",
    "o": "DW News",
-   "t": "The rebirth of the world's riskiest nukes | DW News",
+   "t": "The dangerous rebirth of theater nukes | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=5vacPEWuidM",
@@ -1719,7 +1915,7 @@
    "id": "DwsKuZsFT-w",
    "r": "world",
    "o": "BBC News",
-   "t": "Safety or Surveillance? The backlash against Flock cameras | Behind The Investigation",
+   "t": "How Houston's surveillance network was uncovered | Behind The Investigation",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=DwsKuZsFT-w",
@@ -1775,7 +1971,7 @@
    "id": "w8vGrLv74eQ",
    "r": "world",
    "o": "Sky News",
-   "t": "Sir Ranulph Fiennes' family relieved after wife's power of attorney suspended",
+   "t": "Sir Ranulph Fiennes' stepson 'elated' after court suspends wife's power of attorney",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=w8vGrLv74eQ",
@@ -1854,6 +2050,19 @@
  ],
  "papers": [
   {
+   "inst": "Frontier Centre for Public Policy",
+   "place": "Winnipeg",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 19, 2026",
+   "d": "2026-12-19",
+   "pic": "chart",
+   "u": "https://frontiercentre.org/2026/12/19/canada-cannot-afford-to-turn-its-back-on-coal/?utm_source=rss&utm_medium=rss&utm_campaign=canada-cannot-afford-to-turn-its-back-on-coal",
+   "t": "Canada cannot afford to turn its back on coal",
+   "g": "Canada sold nearly $9 billion of steelmaking coal in 2024, mostly to Asia, while Ottawa deems new thermal mines unacceptable. With global coal use at a record, Joseph Fournier argues for a cost-benefit policy.",
+   "auto": true
+  },
+  {
    "inst": "Pew Research Center",
    "place": "Washington",
    "kind": "Publication",
@@ -1867,29 +2076,16 @@
    "auto": true
   },
   {
-   "inst": "C.D. Howe Institute",
-   "place": "Toronto",
+   "inst": "Fraser Institute",
+   "place": "Vancouver",
    "kind": "Publication",
    "by": "",
    "date": "Dec. 18, 2026",
    "d": "2026-12-18",
    "pic": "chart",
-   "u": "https://cdhowe.org/publication/even-life-insurers-need-living-wills/",
-   "t": "Even Life Insurers Need Living Wills",
-   "g": "Canada’s behemoth life insurers are governed by outdated rules that may not account for their recent global reach. This could be a big problem in the event of any failure, say Peter MacKenzie and Mawakina Bafale. From: Peter MacKenzie and Mawakina Bafale December 18, 2026 For an industry built around mortality, there…",
-   "auto": true
-  },
-  {
-   "inst": "C.D. Howe Institute",
-   "place": "Toronto",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 18, 2026",
-   "d": "2026-12-18",
-   "pic": "chart",
-   "u": "https://cdhowe.org/publication/banks-can-handle-a-private-credit-shock-business-lending-not-so-much/",
-   "t": "Banks Can Handle a Private Credit Shock. Business Lending Not so Much",
-   "g": "Canadian banks have $180 billion invested in largely US private credit funds. What happens when those loans crumble? Peter MacKenzie and Mark Zelmer have looked. From: Peter MacKenzie and Mark Zelmer Date: December 18, 2026 Earlier this year, investors rushed out of some of the largest US private credit funds as more…",
+   "u": "https://www.fraserinstitute.org/commentary/affordable-energy-can-save-lives-warming-canada",
+   "t": "Affordable energy can save lives in a warming Canada",
+   "g": "Affordable energy can save lives in a warming Canada beng Fri, 12/18/2026 - 08:23 EST. READ TIME 3 MIN. The federal government’s “ National Adaptation Strategy ” sets an ambitious goal of eliminating all deaths due to extreme heatwaves by 2040. While measures to protect Canadians from excessive heat exposure are…",
    "auto": true
   },
   {
@@ -1916,6 +2112,32 @@
    "u": "https://macdonaldlaurier.ca/betting-on-indigenous-business-tabatha-bull-and-karen-restoule-for-breakthrough-nation/",
    "t": "Betting on Indigenous Business: Tabatha Bull and Karen Restoule for Breakthrough Nation",
    "g": "The post Betting on Indigenous Business: Tabatha Bull and Karen Restoule for Breakthrough Nation appeared first on Macdonald-Laurier Institute .",
+   "auto": true
+  },
+  {
+   "inst": "AEI",
+   "place": "Washington",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 18, 2026",
+   "d": "2026-12-18",
+   "pic": "chart",
+   "u": "https://www.aei.org/foreign-and-defense-policy/congresss-constitutional-case-for-intervention-in-ukraine/",
+   "t": "Congress’s Constitutional Case for Intervention in Ukraine",
+   "g": "The framers anticipated a chief executive that would corrupt American diplomacy. They left Congress the constitutional tools to check and balance the president. Now Congress must show the will and the restraint to use them. The post Congress’s Constitutional Case for Intervention in Ukraine appeared first on American…",
+   "auto": true
+  },
+  {
+   "inst": "AEI",
+   "place": "Washington",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 18, 2026",
+   "d": "2026-12-18",
+   "pic": "chart",
+   "u": "https://www.aei.org/domestic-policy/2026-tech-year-in-review/",
+   "t": "2026 Tech Year in Review",
+   "g": "As 2026 comes to a close, we’re looking back at the biggest developments in tech policy. Here’s the technology and innovation team’s year in review. The post 2026 Tech Year in Review appeared first on American Enterprise Institute - AEI .",
    "auto": true
   },
   {
@@ -1997,42 +2219,16 @@
    "auto": true
   },
   {
-   "inst": "Heritage Foundation",
-   "place": "Washington",
+   "inst": "Fraser Institute",
+   "place": "Vancouver",
    "kind": "Publication",
    "by": "",
    "date": "Dec. 17, 2026",
    "d": "2026-12-17",
    "pic": "chart",
-   "u": "https://www.heritage.org/markets-and-finance/commentary/congress-not-warsh-raised-interest-rates",
-   "t": "Congress, Not Warsh, Raised Interest Rates",
-   "g": "Much ink has been spilled on whether the Federal Reserve was correct in raising interest rates earlier this week, but those pontifications from armchair central bankers largely missed the whole point. The Fed was largely painted into a corner by a spendthrift Congress, and that’s who Americans should blame for higher…",
-   "auto": true
-  },
-  {
-   "inst": "Lowy Institute",
-   "place": "Sydney",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 17, 2026",
-   "d": "2026-12-17",
-   "pic": "chart",
-   "u": "https://www.lowyinstitute.org/the-interpreter/icj-ruling-on-rohingya-puts-asean-s-relevance-at-stake",
-   "t": "ICJ ruling on Rohingya puts ASEAN’s relevance at stake",
-   "g": "ASEAN’s non-interference instinct now collides with a genocide verdict it cannot wish away.",
-   "auto": true
-  },
-  {
-   "inst": "Lowy Institute",
-   "place": "Sydney",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 17, 2026",
-   "d": "2026-12-17",
-   "pic": "chart",
-   "u": "https://www.lowyinstitute.org/the-interpreter/south-koreans-learn-to-live-without-the-north-maybe-against-it",
-   "t": "South Koreans learn to live without the North – maybe against it",
-   "g": "As younger South Koreans stop seeing the North as family, the psychological guardrails against conflict might be weakening.",
+   "u": "https://www.fraserinstitute.org/commentary/crop-data-reveal-good-news-climate-story",
+   "t": "Crop data reveal good-news ‘climate’ story",
+   "g": "Crop data reveal good-news ‘climate’ story beng Thu, 12/17/2026 - 07:40 EST. READ TIME 12 MIN. This Christmas season is a fine time to contemplate, or at least appreciate, impressive harvests. As the always entertaining Grain Farmers of Ontario put it in their current report , “It is that time of year when we are…",
    "auto": true
   }
  ],
@@ -2109,6 +2305,13 @@
     "outlet": "BNN Bloomberg",
     "title": "Canada to commit $250 billion in India investments under trade deal, minister says",
     "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/18/canada-to-commit-250-billion-in-india-investments-under-trade-deal-minister-says/"
+   },
+   {
+    "t": "Fri 5:00 a.m.",
+    "iso": "2026-12-18T10:00:00+00:00",
+    "outlet": "Toronto Star",
+    "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
+    "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html"
    },
    {
     "t": "Thu 7:34 p.m.",
@@ -2262,7 +2465,6 @@
    "Toronto Star",
    "Winnipeg Free Press",
    "Global News",
-   "Nunatsiaq News",
    "Daily Hive",
    "Calgary Herald",
    "Edmonton Journal",
@@ -2299,17 +2501,6 @@
       "Global News",
       1,
       "https://globalnews.ca/news/12199637/cfb-wainwright-firefighters-trauma-care/"
-     ]
-    ]
-   },
-   {
-    "h": "Iqaluit audience puts defence officials on the defensive",
-    "u": "https://nunatsiaq.com/stories/article/iqaluit-audience-puts-defence-officials-on-the-defensive/",
-    "o": [
-     [
-      "Nunatsiaq News",
-      1,
-      "https://nunatsiaq.com/stories/article/iqaluit-audience-puts-defence-officials-on-the-defensive/"
      ]
     ]
    },
@@ -2378,6 +2569,17 @@
       "https://www.winnipegfreepress.com/opinion/analysis/2026/12/18/stellantis-plant-could-become-vertical-farm"
      ]
     ]
+   },
+   {
+    "h": "DH NEWS What the next three months of winter weather look like in Vancouver",
+    "u": "https://dailyhive.com/vancouver/vancouver-bc-weather-winter-forecast-outlook",
+    "o": [
+     [
+      "Daily Hive",
+      2,
+      "https://dailyhive.com/vancouver/vancouver-bc-weather-winter-forecast-outlook"
+     ]
+    ]
    }
   ]
  },
@@ -2393,16 +2595,6 @@
    "img": ""
   },
   {
-   "o": "Nunatsiaq News",
-   "region": "Nunavut",
-   "arctic": true,
-   "h": "What a ‘heck of a year’ 2026 was",
-   "u": "https://nunatsiaq.com/stories/article/what-a-heck-of-a-year-2026-was/",
-   "t": "Sat 10:50 a.m.",
-   "desc": "As we put the last print edition of 2026 to bed on Thursday, I was reminded of something I said back in September — “This has been a heck of a year for Nunatsiaq News.",
-   "img": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/12/Greenland-David-Joanasie-1200x630.jpg"
-  },
-  {
    "o": "Yukon News",
    "region": "Yukon",
    "arctic": true,
@@ -2411,6 +2603,16 @@
    "t": "Fri 6:00 p.m.",
    "desc": "Airlines say national regulations too strict for northern operations as pilots union accuses regulator of rolling over to corporate interests",
    "img": "https://yukon-news.com/wp-content/uploads/sites/7/2026/12/Screenshot202026-12-1820at2015.37.24.jpg?w=1024"
+  },
+  {
+   "o": "Yellowknifer (NNSL)",
+   "region": "N.W.T.",
+   "arctic": true,
+   "h": "RCMP cracking down on drinking and driving during holidays",
+   "u": "https://yellowknifer.com/2026/12/18/rcmp-cracking-down-on-drinking-and-driving-during-holidays/",
+   "t": "Fri 4:33 p.m.",
+   "desc": "Number of alcohol-related collisions declined last year compared to 2024",
+   "img": "https://yellowknifer.com/wp-content/uploads/sites/55/2026/12/compagnons.jpg?w=1024"
   },
   {
    "o": "TimminsToday",
@@ -2546,13 +2748,13 @@
    "city": "Paris",
    "tz": "Europe/Paris",
    "world": true,
-   "w": "Police",
-   "label": "Small crowds in France defy bans on cost of living…",
-   "u": "https://www.ctvnews.ca/world/article/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
-   "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
-   "outlet": "CTV News",
-   "t": "Sat 1:13 p.m.",
-   "hot": false
+   "w": "Fire",
+   "label": "Fire breaks out at major aviation",
+   "u": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
+   "title": "Fire breaks out at major aviation, defense company in France",
+   "outlet": "Kyiv Independent",
+   "t": "Sat 2:30 p.m.",
+   "hot": true
   }
  ],
  "bigweek": [],
@@ -2564,11 +2766,24 @@
    "iso": "2026-12-19T18:02:27+00:00",
    "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
    "summary": "Romanian President Nicusor Dan says Russia is responsible for drone attacks on three commercial vessels in the Black Sea",
-   "outlet": "ABC News + Toronto Star, Fox News, BBC News, Kyiv Independent",
+   "outlet": "ABC News + Toronto Star (AP), Fox News, BBC News, Kyiv Independent",
    "n": 4,
    "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
    "img": "live/img/ca-2c37183ca73a.jpg",
    "img_src": "https://i.abcnewsfe.com/a/b13e830b-0e61-43f8-ad30-e4ca34571409/wirestory_1f1bd3bebc6cd421f1bbafe7d17d3b2b_16x9.jpg?w=1600"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 2:30 p.m.",
+   "iso": "2026-12-19T19:30:45+00:00",
+   "title": "Fire breaks out at major aviation, defense company in France",
+   "summary": "A fire broke out at a high-risk industrial facility of the French aerospace and defense company Safran in Molsheim the morning of Dec. 19. The blaze has been contained and the cause of the fire is being investigated.",
+   "outlet": "Kyiv Independent, CTV News + CP24 (CP), Euronews",
+   "n": 3,
+   "url": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
+   "img": "live/img/ca-1f41ec0c4af5.jpg",
+   "img_src": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2309905147_20261219-185806_20261219-193010-16x9.jpg"
   },
   {
    "desk": "world",
@@ -2584,6 +2799,19 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/SW6VQ5K2F5EGZBPUXO7UOOA36M.jpg?smart=true&auth=62c6c3e640578352ec08b00f21a8f4ab4e0b4ad30a5e5fa0cc8736f30f97ddf7&width=1200&height=630"
   },
   {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 2:12 p.m.",
+   "iso": "2026-12-19T19:12:38+00:00",
+   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+   "outlet": "BBC News, The Hill",
+   "n": 2,
+   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "img": "live/img/ca-eb68b88cd3c9.jpg",
+   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
+  },
+  {
    "desk": "us",
    "pic": "podium",
    "t": "Sat 1:48 p.m.",
@@ -2595,19 +2823,6 @@
    "url": "https://www.foxnews.com/us/national-guard-member-injured-dc-metro-fight-mass-transit-safety-5-juveniles-arrested",
    "img": "live/img/ca-291b4b718dc1.jpg",
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/national-guard-members-dc-2026-1.png"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 1:13 p.m.",
-   "iso": "2026-12-19T18:13:48+00:00",
-   "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
-   "summary": "French authorities deployed 70,000 police officers, banned demonstrations and dispersed small crowds that gathered in city centers Saturday after labor unions, students and other activists called for new protests over the cost of living and other grievances.",
-   "outlet": "CTV News + CP24 (CP), Euronews",
-   "n": 2,
-   "url": "https://www.ctvnews.ca/world/article/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
-   "img": "live/img/ca-fbdf4cd1e9a5.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/MW252CTPOEXMXWRWXGFMSL3HJM.jpg?smart=true&auth=bbe9517583f62f228d1e779e31b8e2fd3b2a3909a25b63f707b462228cf5f4e6&width=1200&height=630"
   },
   {
    "desk": "us",
@@ -2678,7 +2893,7 @@
    "iso": "2026-12-19T19:31:12+00:00",
    "title": "Makeshift shelters deemed to be ‘buildings’ in city encampment dismantling operations",
    "summary": "Internal documents from the city of Montreal show that improvised wood and tarp shelters in homeless encampments are being considered as formal buildings, allowing the fire department to intervene and dismantle the structures. The city has said it has no plans to dismantle tents on public property and a court injunction protects the city’s largest […]",
-   "outlet": "CityNews Montreal + Toronto Star + The Canadian Press (via Winnipeg Free Press) + Narcity",
+   "outlet": "CityNews Montreal + Toronto Star + Times Colonist + The Canadian Press (via Winnipeg Free Press) + 1 more",
    "n": 1,
    "url": "https://montreal.citynews.ca/2026/12/19/makeshift-shelters-deemed-to-be-buildings-in-city-encampment-dismantling-operations/",
    "img": "live/img/ca-906d0f100f2e.jpg",
@@ -2722,19 +2937,6 @@
    "url": "https://www.ctvnews.ca/world/article/she-didnt-abandon-me-52-years-after-she-vanished-son-learns-mother-was-florida-jane-doe/",
    "img": "live/img/ca-7d6250550b9b.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/7LKKT6AOIZDJTBC2LVP4KD7474.JPG?smart=true&auth=b9bf5dd05119ff2517ea9dd6d62af400548025fbcb1e92207f57f7631684c008&width=1200&height=630"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 2:06 p.m.",
-   "iso": "2026-12-19T19:06:56+00:00",
-   "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-   "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as the massive storm system still carries some uncertainty around the timing and magnitude of rainfall or snowfall.",
-   "outlet": "PBS NewsHour + Toronto Star + The Canadian Press (via Winnipeg Free Press)",
-   "n": 1,
-   "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
-   "img": "live/img/ca-d630e04f3f63.jpg",
-   "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26349745623930-2-1024x683.jpg"
   },
   {
    "desk": "us",
@@ -2845,12 +3047,11 @@
    "t": "Sat 4:00 a.m.",
    "iso": "2026-12-19T09:00:40+00:00",
    "title": "Inflation and how consumers feel about the economy remain the big focus this week",
-   "summary": "NEW YORK (AP) — Stubbornly high prices and how consumers feel about them will top the list of updates this week.",
-   "outlet": "Toronto Star (AP)",
+   "summary": "",
+   "outlet": "Toronto Star",
    "n": 1,
    "url": "https://www.thestar.com/news/world/inflation-and-how-consumers-feel-about-the-economy-remain-the-big-focus-this-week/article_5613e664-9c16-55e0-9ad4-39c455ae5945.html",
-   "img": "live/img/ca-c87f2fb4c864.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/c5/cc5a505c-4da2-52a6-97fa-a81fc4fcf419/6b1ab18e3a6ad.image.jpg?crop=1440%2C756%2C0%2C162&resize=1200%2C630&order=crop%2Cresize"
+   "img": ""
   },
   {
    "desk": "politics",
@@ -3268,19 +3469,33 @@
     "",
     ""
    ]
+  },
+  {
+   "o": "Fox News",
+   "ca": false,
+   "h": [
+    "HAPPENING NOW: VP JD Vance speaks at Turning Point USA’s AmericaFest"
+   ],
+   "u": [
+    "https://www.foxnews.com/video/6409938033112"
+   ]
   }
  ],
  "live": {
   "now": [
    {
-    "net": "Fox News",
+    "net": "PBS NewsHour",
     "r": "us",
-    "title": "WATCH: JD Vance speaks at Turning Point USA's AmericaFest in Phoenix",
-    "url": "https://www.youtube.com/watch?v=B9ImZR-mPFM",
-    "img": "https://i.ytimg.com/vi/B9ImZR-mPFM/hqdefault.jpg",
-    "story": "WATCH: JD Vance speaks at Turning Point USA's AmericaFest in Phoenix",
-    "watching": "277",
+    "title": "WATCH LIVE: Vance speaks at Turning Point USA’s AmericaFest conference in Phoenix",
+    "url": "https://www.youtube.com/watch?v=ebcCmwmmNpk",
+    "img": "https://i.ytimg.com/vi/ebcCmwmmNpk/hqdefault.jpg",
+    "story": "Vance speaks at Turning Point USA’s AmericaFest conference in Phoenix",
+    "watching": "34",
     "also": [
+     {
+      "net": "Fox News",
+      "url": "https://www.youtube.com/watch?v=B9ImZR-mPFM"
+     },
      {
       "net": "The White House",
       "url": "https://www.youtube.com/watch?v=bdLEd1SactE"
@@ -3303,7 +3518,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "32"
+    "watching": "29"
    },
    {
     "net": "Forbes Breaking News",
@@ -3312,7 +3527,7 @@
     "url": "https://www.youtube.com/watch?v=Mt9Rtlls6lM",
     "img": "https://i.ytimg.com/vi/Mt9Rtlls6lM/hqdefault.jpg",
     "story": "Senate Debates Slate Of Trump Noms In Final Hours Of GOP Majority Befo",
-    "watching": "181"
+    "watching": "180"
    },
    {
     "net": "Forbes Breaking News",
@@ -3321,7 +3536,7 @@
     "url": "https://www.youtube.com/watch?v=J1UZ77TMeik",
     "img": "https://i.ytimg.com/vi/J1UZ77TMeik/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "110",
+    "watching": "145",
     "rolling": true
    }
   ],
@@ -3330,10 +3545,6 @@
    {
     "net": "CBC News",
     "url": "https://www.youtube.com/watch?v=GTaENpC2aF0"
-   },
-   {
-    "net": "NBC News",
-    "url": "https://www.youtube.com/watch?v=UcCVR3sMY24"
    },
    {
     "net": "ABC News",
@@ -3366,27 +3577,16 @@
    {
     "net": "FRANCE 24 English",
     "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg"
+   },
+   {
+    "net": "euronews",
+    "url": "https://www.youtube.com/watch?v=pykpO5kQJ98"
    }
   ]
  },
  "pm": [],
  "blogs_auto": [],
- "related": {
-  "auto-a04c74e3": {
-   "ties": [
-    "russia"
-   ],
-   "stories": [],
-   "views": [
-    {
-     "outlet": "Lowy Institute",
-     "kind": "Think tank",
-     "title": "ICJ ruling on Rohingya puts ASEAN’s relevance at stake",
-     "url": "https://www.lowyinstitute.org/the-interpreter/icj-ruling-on-rohingya-puts-asean-s-relevance-at-stake"
-    }
-   ]
-  }
- },
+ "related": {},
  "canangle": {
   "auto-a04c74e3": {
    "story": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
@@ -3423,29 +3623,65 @@
    ],
    "official": [],
    "views": []
+  },
+  "auto-837e6a72": {
+   "story": "Fire breaks out at major aviation, defense company in France",
+   "us": false,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Fri 4:14 p.m.",
+     "iso": "2026-12-18T21:14:23+00:00",
+     "outlet": "CBC News",
+     "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
+     "url": "https://www.cbc.ca/news/canada/ottawa/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing-9.7468037?cmp=rss",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
   }
  },
  "canangle_live": {
+  "https://www.youtube.com/watch?v=ebcCmwmmNpk": {
+   "story": "Vance speaks at Turning Point USA’s AmericaFest conference in Phoenix",
+   "us": true,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Fri 5:00 a.m.",
+     "iso": "2026-12-18T10:00:00+00:00",
+     "outlet": "Toronto Star",
+     "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
+     "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
   "https://www.youtube.com/watch?v=Mt9Rtlls6lM": {
    "story": "Senate Debates Slate Of Trump Noms In Final Hours Of GOP Majority Before Dems Take Power",
    "us": true,
-   "specific": 3,
+   "specific": 4,
    "stories": [
     {
-     "t": "Sat 2:11 p.m.",
-     "iso": "2026-12-19T19:11:35.443000+00:00",
+     "t": "Sat 12:49 p.m.",
+     "iso": "2026-12-19T17:49:14+00:00",
      "outlet": "CBC News",
-     "title": "B.C.'s Coquihalla Highway reopens after more than 12 hours, Highway 1 closed for avalanche control",
-     "url": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610",
+     "title": "Flight headed to Aklavik, N.W.T., to fix power after 2-day outage",
+     "url": "https://www.cbc.ca/news/canada/aklavik-nwt-power-outage-9.7468831?cmp=rss",
      "ca": true,
      "tie": ""
     },
     {
-     "t": "Sat 9:00 a.m.",
-     "iso": "2026-12-19T14:00:03+00:00",
-     "outlet": "Daily Hive",
-     "title": "West Edmonton Mall will be open with adjusted hours this holiday season",
-     "url": "https://dailyhive.com/edmonton/west-edmonton-mall-holiday-hours-adjusted",
+     "t": "Fri 9:26 a.m.",
+     "iso": "2026-12-18T14:26:40+00:00",
+     "outlet": "Halifax Examiner",
+     "title": "Wildlife, salty fog, and a child’s balloon: Nova Scotia Power’s excuses for power failures can’t stand up to scrutiny",
+     "url": "https://www.halifaxexaminer.ca/morning-file/wildlife-salty-fog-and-a-childs-balloon-nova-scotia-powers-excuses-for-power-failures-cant-stand-up-to-scrutiny/",
      "ca": false,
      "tie": ""
     },
@@ -3456,6 +3692,15 @@
      "title": "Newfoundland and Labrador premier promises vote on a final Quebec energy agreement",
      "url": "https://www.nationalobserver.com/2026/12/18/news/newfoundland-labrador-premier-promises-vote-final-quebec-energy-agreement",
      "ca": false,
+     "tie": ""
+    },
+    {
+     "t": "Fri 5:21 a.m.",
+     "iso": "2026-12-18T10:21:47+00:00",
+     "outlet": "iPolitics",
+     "title": "Rabble, Ricochet reveal plan to ‘speak truth to power together’ as progressive outlets weigh in on NDP, Carney",
+     "url": "https://ipolitics.ca/2026/12/18/rabble-ricochet-reveal-plan-to-speak-truth-to-power-together-as-progressive-outlets-weigh-in-on-ndp-carney/",
+     "ca": true,
      "tie": ""
     }
    ],
