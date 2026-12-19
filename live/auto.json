@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-19T15:08:09.105048+00:00",
- "checkedLabel": "Sat 10:08 a.m.",
+ "checked": "2026-12-19T15:18:09.181816+00:00",
+ "checkedLabel": "Sat 10:18 a.m.",
  "stories": [
   {
    "key": "top",
@@ -37,6 +37,24 @@
   }
  ],
  "wire": [
+  [
+   "Sat 10:13 a.m.",
+   "Latest",
+   "Increased police presence at Yorkdale mall this weekend due to ‘Yorkdale Jam Day’",
+   "CTV News",
+   "https://www.ctvnews.ca/toronto/article/police-say-they-are-aware-of-planned-disruptive-behaviour-at-yorkdale-mall-this-weekend/",
+   "2026-12-19T15:13:29+00:00",
+   2
+  ],
+  [
+   "Sat 10:08 a.m.",
+   "Latest",
+   "To brie or not to brie? With all the recent cheese recalls, that is the question",
+   "CBC News",
+   "https://www.cbc.ca/news/canada/cheese-recalls-canada-listeria-9.7465352",
+   "2026-12-19T15:08:20.448000+00:00",
+   1
+  ],
   [
    "Sat 10:05 a.m.",
    "World",
@@ -155,15 +173,6 @@
    1
   ],
   [
-   "Sat 8:59 a.m.",
-   "Latest",
-   "To brie or not to brie? With all the recent cheese recalls, that is the question",
-   "CBC News",
-   "https://www.cbc.ca/news/canada/cheese-recalls-canada-listeria-9.7465352",
-   "2026-12-19T13:59:21.053000+00:00",
-   1
-  ],
-  [
    "Sat 8:58 a.m.",
    "Canada",
    "2 women seriously injured after shooting in downtown Toronto: paramedics",
@@ -252,15 +261,6 @@
    "https://www.thestar.com/news/world/united-states/scallops-are-in-sharks-are-out-why-trump-can-t-stop-talking-about-the-water/article_3115fbe1-dbd9-590b-b1df-5d28e6b1ad10.html",
    "2026-12-19T13:25:19+00:00",
    1
-  ],
-  [
-   "Sat 8:18 a.m.",
-   "U.S.",
-   "Trump vetoes Epstein files bill minutes before midnight deadline",
-   "CBS News",
-   "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
-   "2026-12-19T13:18:24+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -328,11 +328,22 @@
    "theme": ""
   },
   {
-   "score": 12,
+   "score": 13,
    "title": "As Canada works on industrial carbon pricing, it can draw lessons from other markets",
    "url": "https://www.ctvnews.ca/politics/article/as-canada-works-on-industrial-carbon-pricing-it-can-draw-lessons-from-other-markets/",
-   "outlets": 12,
+   "outlets": 13,
    "why": [],
+   "theme": ""
+  },
+  {
+   "score": 12,
+   "title": "CFB Wainwright firefighters paying out of pocket for trauma care after rescue efforts in deadly fire",
+   "url": "https://www.cbc.ca/news/politics/cfb-wainwright-firefighters-rescue-mission-9.7466384",
+   "outlets": 2,
+   "why": [
+    "National Newswatch #2",
+    "CBC News front #2"
+   ],
    "theme": ""
   },
   {
@@ -368,17 +379,6 @@
    "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
    "outlets": 9,
    "why": [],
-   "theme": ""
-  },
-  {
-   "score": 10,
-   "title": "CFB Wainwright firefighters paying out of pocket for trauma care after rescue efforts in deadly fire",
-   "url": "https://www.cbc.ca/news/politics/cfb-wainwright-firefighters-rescue-mission-9.7466384",
-   "outlets": 2,
-   "why": [
-    "National Newswatch #2",
-    "CBC News front #1"
-   ],
    "theme": ""
   }
  ],
@@ -1316,8 +1316,10 @@
     "canada": "none",
     "theme": "",
     "top": false,
-    "fronts": 0,
-    "fronts_who": [],
+    "fronts": 1,
+    "fronts_who": [
+     "CBC News"
+    ],
     "rule": "No Canadian tie",
     "carriers": 5,
     "judgment": "national",
@@ -1340,6 +1342,11 @@
    },
    {
     "title": "As Canada works on industrial carbon pricing, it can draw lessons from other markets",
+    "score": 13,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "CFB Wainwright firefighters paying out of pocket for trauma care after rescue efforts in deadly fire",
     "score": 12,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1354,13 +1361,8 @@
     "why": "not built: only 1 independent report(s) (3 sites)"
    },
    {
-    "title": "CFB Wainwright firefighters paying out of pocket for trauma care after rescue efforts in deadly fire",
-    "score": 10,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "Vance faces his biggest stage yet as he weighs 2028 White House run",
-    "score": 9,
+    "score": 10,
     "why": "not built: only 2 independent report(s) (5 sites)"
    },
    {
@@ -1482,7 +1484,7 @@
    "id": "i2i-SQTTkVo",
    "r": "ca",
    "o": "APTN News",
-   "t": "Indian Act changes: A step toward self-determination or legal issues?",
+   "t": "Indian status: Is Ottawa passing the buck to First Nations?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=i2i-SQTTkVo",
@@ -1580,7 +1582,7 @@
    "id": "_mp1EFjykDs",
    "r": "ca",
    "o": "Global News",
-   "t": "Toronto lab seeks to overturn landmark ban on animal testing",
+   "t": "Landmark Ontario ban on animal testing to go into effect January 1",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=_mp1EFjykDs",
@@ -1776,7 +1778,7 @@
    "id": "bOZDYUIcA-8",
    "r": "us",
    "o": "CNN",
-   "t": "Trump defends Putin, senate grills Lutnick & more | Erin Burnett OutFront this week",
+   "t": "Trump cashes in on G20, MTG reacts to Epstein vote & more | Erin Burnett OutFront this week",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=bOZDYUIcA-8",
@@ -1829,20 +1831,6 @@
    "geo": "unknown"
   },
   {
-   "id": "1iQtVJ7NikI",
-   "r": "us",
-   "o": "ABC News",
-   "t": "Questions raised over alleged Arkansas bar exam grade tampering",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=1iQtVJ7NikI",
-   "img": "https://i.ytimg.com/vi/1iQtVJ7NikI/hqdefault.jpg",
-   "up": "2026-12-19",
-   "added": "2026-12-19T14:42:28.480829+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "V53E6JyTWJs",
    "r": "us",
    "o": "Bloomberg",
@@ -1885,30 +1873,16 @@
    "geo": "unknown"
   },
   {
-   "id": "NjF8jNsuCS8",
-   "r": "world",
-   "o": "DW News",
-   "t": "Japan's military makeover: Drones, AI, submarines | DW News",
+   "id": "Cp-eqO2MwP8",
+   "r": "us",
+   "o": "ABC News",
+   "t": "Cuba calls for dialogue amid US pressure",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=NjF8jNsuCS8",
-   "img": "https://i.ytimg.com/vi/NjF8jNsuCS8/hqdefault.jpg",
-   "up": "2026-12-18",
-   "added": "2026-12-19T05:29:11.991959+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "pvz9s1ek5AU",
-   "r": "world",
-   "o": "Sky News",
-   "t": "'They're not worth it': Mum's warning to parents after teenage son dies in e-scooter crash",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=pvz9s1ek5AU",
-   "img": "https://i.ytimg.com/vi/pvz9s1ek5AU/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=Cp-eqO2MwP8",
+   "img": "https://i.ytimg.com/vi/Cp-eqO2MwP8/hqdefault.jpg",
    "up": "2026-12-19",
-   "added": "2026-12-19T10:00:50.915694+00:00",
+   "added": "2026-12-19T15:18:09.181816+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1969,34 +1943,6 @@
    "geo": "unknown"
   },
   {
-   "id": "rv_CpXU8lpk",
-   "r": "world",
-   "o": "Reuters",
-   "t": "What's next for Luigi Mangione after his sentencing? | Reuters World News",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=rv_CpXU8lpk",
-   "img": "https://i.ytimg.com/vi/rv_CpXU8lpk/hqdefault.jpg",
-   "up": "2026-12-19",
-   "added": "2026-12-19T14:42:28.480829+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "X9xdvtWtTws",
-   "r": "world",
-   "o": "Sky News",
-   "t": "A Sky reporter agreed to witness his friend's execution. This Is Why",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=X9xdvtWtTws",
-   "img": "https://i.ytimg.com/vi/X9xdvtWtTws/hqdefault.jpg",
-   "up": "2026-12-19",
-   "added": "2026-12-19T14:42:28.480829+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "N5zRxRniAvE",
    "r": "world",
    "o": "Reuters",
@@ -2014,13 +1960,69 @@
    "id": "CuR54N3wCxo",
    "r": "world",
    "o": "Al Jazeera",
-   "t": "The rise and fall of Georgia's surrogacy business | People & Power Documentary",
+   "t": "From boom to ban - Inside Georgia's surrogacy industry | People & Power Documentary",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=CuR54N3wCxo",
    "img": "https://i.ytimg.com/vi/CuR54N3wCxo/hqdefault.jpg",
    "up": "2026-12-19",
    "added": "2026-12-19T15:02:29.328143+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "xFAsjkP9-e8",
+   "r": "world",
+   "o": "Reuters",
+   "t": "Ballerina Luciana Savignano on being choreographer Béjart’s muse",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=xFAsjkP9-e8",
+   "img": "https://i.ytimg.com/vi/xFAsjkP9-e8/hqdefault.jpg",
+   "up": "2026-12-19",
+   "added": "2026-12-19T15:18:09.181816+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "X1CvpHZYORc",
+   "r": "world",
+   "o": "Sky News",
+   "t": "Luigi Mangione jailed for more than 35 years over charges related to killing of healthcare CEO",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=X1CvpHZYORc",
+   "img": "https://i.ytimg.com/vi/X1CvpHZYORc/hqdefault.jpg",
+   "up": "2026-12-19",
+   "added": "2026-12-19T15:18:09.181816+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "4t_qy6tlfnM",
+   "r": "world",
+   "o": "Sky News",
+   "t": "Some Russians say the war in Ukraine must continue despite calls for peace",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=4t_qy6tlfnM",
+   "img": "https://i.ytimg.com/vi/4t_qy6tlfnM/hqdefault.jpg",
+   "up": "2026-12-19",
+   "added": "2026-12-19T15:18:09.181816+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "5vacPEWuidM",
+   "r": "world",
+   "o": "DW News",
+   "t": "The rebirth of the world's riskiest nukes | DW News",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=5vacPEWuidM",
+   "img": "https://i.ytimg.com/vi/5vacPEWuidM/hqdefault.jpg",
+   "up": "2026-12-19",
+   "added": "2026-12-19T15:18:09.181816+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -2060,11 +2062,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash When Betting on Iowa vs Tennessee",
-   "u": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-when-betting-iowa-vs-tennessee",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/Iowa-football-celebrates.jpg",
-   "w": "Sat 9:37 a.m.",
-   "iso": "2026-12-19T14:37:12+00:00"
+   "h": "Want thicker hair and glowing skin without a doctor's visit? These devices do it",
+   "u": "https://www.foxnews.com/deals/thicker-hair-glowing-skin-irestore",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/iRESTORE_Shot22_1280x720_crop-Lauren-Nguyen-1.jpg",
+   "w": "Sat 10:10 a.m.",
+   "iso": "2026-12-19T15:10:06+00:00"
   },
   {
    "o": "NPR",
@@ -2343,6 +2345,13 @@
     "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/18/canada-to-commit-250-billion-in-india-investments-under-trade-deal-minister-says/"
    },
    {
+    "t": "Fri 5:00 a.m.",
+    "iso": "2026-12-18T10:00:00+00:00",
+    "outlet": "Toronto Star",
+    "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
+    "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html"
+   },
+   {
     "t": "Thu 7:34 p.m.",
     "iso": "2026-12-18T00:34:10+00:00",
     "outlet": "BNN Bloomberg",
@@ -2362,6 +2371,13 @@
     "outlet": "Global News",
     "title": "Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says",
     "url": "https://globalnews.ca/news/12196470/trump-jan-1-tariff-hike-hoekstra/"
+   },
+   {
+    "t": "Wed 2:30 p.m.",
+    "iso": "2026-12-16T19:30:00+00:00",
+    "outlet": "Toronto Star",
+    "title": "Donald Trump could delay Jan. 1 deadline for 50% tariffs on Canada if trade deal is close, U.S. ambassador says",
+    "url": "https://www.thestar.com/politics/federal/we-will-not-take-orders-from-the-united-states-mark-carney-says-as-trade-war-drags-on/article_5baead92-b60b-417e-9bc8-846f7fe4c9b2.html"
    }
   ],
   "usmedia": [
@@ -2687,12 +2703,12 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "Health",
-   "label": "N.L. health authority halts $1M lawsuit over COVID-19 care…",
-   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-eastern-health-lawsuit-discontinued-covid-costs-portuguese-ships-9.7467845?cmp=rss",
-   "title": "N.L. health authority halts $1M lawsuit over COVID-19 care costs for Portuguese ships",
-   "outlet": "CBC News",
-   "t": "Sat 4:30 a.m.",
+   "w": "Power grid",
+   "label": "Energy Minister says Churchill Falls Development Will Help…",
+   "u": "https://vocm.com/2026/12/19/minister-parrott-says-churchill-falls-development-will-help-nl-demographic-crunch/",
+   "title": "Energy Minister says Churchill Falls Development Will Help NL Demographic Crunch",
+   "outlet": "VOCM",
+   "t": "Sat 8:02 a.m.",
    "hot": false
   },
   {
@@ -2819,13 +2835,25 @@
    "img": ""
   },
   {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sat 7:00 a.m.",
+   "iso": "2026-12-19T12:00:00+00:00",
+   "title": "Vance faces his biggest stage yet as he weighs 2028 White House run",
+   "summary": "",
+   "outlet": "Politico, VOCM, Toronto Star, The Japan Times (AFP), CBS News, NBC News, Toronto Star + CityNews + CP24 + BNN Bloomberg",
+   "n": 7,
+   "url": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
+   "img": ""
+  },
+  {
    "desk": "world",
    "pic": "globe",
    "t": "Fri 8:30 p.m.",
    "iso": "2026-12-19T01:30:32+00:00",
    "title": "US soldier who bet $400K on Maduro’s capture found guilty of wire fraud",
    "summary": "",
-   "outlet": "The Hill, Toronto Star + PBS NewsHour + CP24 + CBC News (AP), BBC News, CBS News, NBC News, CBC News, Cabin Radio",
+   "outlet": "The Hill, Toronto Star + PBS NewsHour + CP24 + CBC News, BBC News, CBS News, NBC News, CBC News, Cabin Radio",
    "n": 7,
    "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
    "img": ""
@@ -2840,18 +2868,6 @@
    "outlet": "The Canadian Press (via Winnipeg Free Press) + Toronto Star + CityNews + CP24, The Japan Times + Al Jazeera, CityNews Winnipeg, CBC News, CTV News, Daily Hive",
    "n": 6,
    "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/19/joe-root-has-injury-scare-after-hitting-another-century-for-england-against-south-africa",
-   "img": ""
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sat 7:00 a.m.",
-   "iso": "2026-12-19T12:00:00+00:00",
-   "title": "Vance faces his biggest stage yet as he weighs 2028 White House run",
-   "summary": "",
-   "outlet": "Politico, Toronto Star + CityNews + CP24 + BNN Bloomberg, The Japan Times (AFP), CBS News, NBC News",
-   "n": 5,
-   "url": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
    "img": ""
   },
   {
@@ -2971,6 +2987,18 @@
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2674d30a74-1797682387.jpg?resize=1920%2C1440"
   },
   {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Sat 8:02 a.m.",
+   "iso": "2026-12-19T13:02:08+00:00",
+   "title": "Energy Minister says Churchill Falls Development Will Help NL Demographic Crunch",
+   "summary": "",
+   "outlet": "VOCM, CBC News",
+   "n": 2,
+   "url": "https://vocm.com/2026/12/19/minister-parrott-says-churchill-falls-development-will-help-nl-demographic-crunch/",
+   "img": ""
+  },
+  {
    "desk": "world",
    "pic": "globe",
    "t": "Sat 7:19 a.m.",
@@ -3067,7 +3095,7 @@
    "iso": "2026-12-19T11:14:02+00:00",
    "title": "As Canada works on industrial carbon pricing, it can draw lessons from other markets",
    "summary": "Nearly two years after Prime Minister Mark Carney campaigned on a pledge to strengthen Canada’s industrial carbon pricing system, it’s been a slow-moving work in progress.",
-   "outlet": "CTV News + Times Colonist + CityNews Winnipeg + CityNews Vancouver + 6 more",
+   "outlet": "CTV News + Toronto Star + Times Colonist + CityNews Winnipeg + 6 more (CP)",
    "n": 1,
    "url": "https://www.ctvnews.ca/politics/article/as-canada-works-on-industrial-carbon-pricing-it-can-draw-lessons-from-other-markets/",
    "img": "live/img/ca-b06ad4f16a64.jpg",
@@ -3123,19 +3151,6 @@
    "url": "https://calgary.citynews.ca/2026/12/18/calgary-gas-prices-below-dollar-christmas/",
    "img": "live/img/ca-854b3027c940.jpg",
    "img_src": "https://calgary.citynews.ca/wp-content/blogs.dir/sites/8/2026/09/22a3df1294ad100960223439b48126c2d1e94f3a517171848ca431f3be73a84f.jpg"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Fri 3:03 p.m.",
-   "iso": "2026-12-18T20:03:09+00:00",
-   "title": "N.L. Justice Minister 'very concerned' following report inmate was hospitalized over rat bites",
-   "summary": "N.L. Justice Minister says she ‘not happy’ with conditions inside Her Majesty’s Penitentiary after a mother said her son was hospitalized after being bitten by a rodent. She says her department is looking at ways to address conditions now while waiting for the facility to open.",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/hmp-conway-ottenheimer-9.7467436?cmp=rss",
-   "img": "live/img/ca-29843cac5e88.jpg",
-   "img_src": "https://i.cbc.ca/ais/b7ab7520-563d-4438-a1cd-bb91e9fd8c5d,1797612643987/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
   }
  ],
  "reads": [
@@ -3183,8 +3198,8 @@
    "iso": "2026-12-19T05:02:58+00:00",
    "hed": "A look inside the Rhode Island factory that creates the White House ornament",
    "href": "https://www.thestar.com/news/world/a-look-inside-the-rhode-island-factory-that-creates-the-white-house-ornament/article_1bfd9b73-1594-5f30-a55e-8a0c3e2bd342.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/bd/1bd194af-33cf-5b0b-a8e2-23e6fbf1436d/6b26107f61376.image.jpg?crop=1823%2C957%2C0%2C61&resize=1200%2C630&order=crop%2Cresize",
-   "dek": "LINCOLN, R.I. (AP) — With Christmas music playing over the warehouse floor as skilled workers put the final touches on assembling ornaments by hand, Hamilton Davison couldn't help but state",
+   "img": "",
+   "dek": "",
    "auto": true
   }
  ],
@@ -3246,19 +3261,19 @@
    "ca": true,
    "h": [
     "CBC News - Latest Canada, World, Entertainment and Business News",
+    "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
     "CFB Wainwright firefighters paying out of pocket for trauma care after rescue efforts in deadly fire",
-    "'It's honestly a disgrace,' says union representing Defence Department's civilian firefighters",
-    "Former Supreme Court justice to lead public inquiry into CFB Wainwright fire",
-    "Military commander 'appalled' at misinformation online about Wainwright tragedy",
-    "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin"
+    "MLS Cup final: Vancouver Whitecaps are MLS champions after beating New England Revolution 1-0",
+    "Fat squirrels are getting noticed across Canada. What's behind their size?",
+    "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages"
    ],
    "u": [
     "",
+    "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333",
     "https://www.cbc.ca/news/politics/cfb-wainwright-firefighters-rescue-mission-9.7466384",
-    "",
-    "https://www.cbc.ca/news/politics/cfb-wainwright-public-inquiry-9.7457633",
-    "https://www.cbc.ca/player/play/video/9.7457823",
-    "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333"
+    "https://www.cbc.ca/news/canada/british-columbia/livestory/mls-cup-final-vancouver-whitecaps-new-england-revolution-bc-place-live-updates-9.7464674",
+    "https://www.cbc.ca/news/canada/fat-squirrels-el-nino-masting-trees-9.7466193",
+    "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064"
    ]
   },
   {
@@ -3370,7 +3385,7 @@
     "What are taxpayers getting in return for funding Canada’s airlines?",
     "Provincial police seize more than $550K worth of illegal cannabis plants in Mississauga",
     "The picturesque community named best Christmas town in Canada",
-    "Police say they are aware of planned ‘disruptive behaviour’ at Yorkdale mall this weekend"
+    "Increased police presence at Yorkdale mall this weekend due to ‘Yorkdale Jam Day’"
    ],
    "u": [
     "https://www.cp24.com/local/toronto/2026/12/19/2-women-seriously-injured-after-shooting-in-downtown-toronto-paramedics/",
@@ -3475,15 +3490,15 @@
    "o": "BBC News",
    "ca": false,
    "h": [
+    "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
     "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
     "How Tulum's 'barefoot-luxury' tourism boom went bust",
     "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-    "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
     "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling"
    ],
    "u": [
-    "https://www.bbc.com/news/articles/ck1l00re22gyo",
+    "https://www.bbc.com/news/articles/ck1wrwzzd1vxo",
     "",
     "https://www.bbc.com/news/articles/c6x28qqjdpdwo",
     "https://www.bbc.com/news/articles/c6y80857zv9no",
@@ -3495,57 +3510,13 @@
  "live": {
   "now": [
    {
-    "net": "Bloomberg",
+    "net": "Fox News",
     "r": "us",
-    "title": "Trump Threatens to Withdraw Troops From Korea | Bloomberg This Weekend: Dec 19, 2026",
-    "url": "https://www.youtube.com/watch?v=GwR_81WbYxg",
-    "img": "https://i.ytimg.com/vi/GwR_81WbYxg/hqdefault.jpg",
-    "story": "Trump Threatens to Withdraw Troops From Korea",
-    "watching": "242",
-    "reports": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-      "t": "Sat 3:55 a.m.",
-      "iso": "2026-12-19T08:55:02+00:00"
-     },
-     {
-      "outlet": "The Japan Times",
-      "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
-      "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
-      "t": "Fri 11:30 p.m.",
-      "iso": "2026-12-19T04:30:00+00:00"
-     },
-     {
-      "outlet": "CP24",
-      "title": "Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-      "url": "https://www.cp24.com/news/world/2026/12/19/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea/",
-      "t": "Fri 7:25 p.m.",
-      "iso": "2026-12-19T00:25:33+00:00"
-     },
-     {
-      "outlet": "PBS NewsHour",
-      "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
-      "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
-      "t": "Fri 5:33 p.m.",
-      "iso": "2026-12-18T22:33:47+00:00"
-     },
-     {
-      "outlet": "CityNews",
-      "title": "Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-      "url": "https://toronto.citynews.ca/2026/12/18/trump-threatens-to-pull-us-troops-from-south-korea-unless-the-two-countries-reach-a-deal-on-trade/",
-      "t": "Fri 4:56 p.m.",
-      "iso": "2026-12-18T21:56:10+00:00"
-     },
-     {
-      "outlet": "Toronto Star",
-      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-      "url": "https://www.thestar.com/news/world/united-states/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-korea-s-kim-jong-un/article_31b5ecc0-eec2-5d6a-99a5-06b02851f900.html",
-      "t": "Fri 4:39 p.m.",
-      "iso": "2026-12-18T21:39:38+00:00"
-     }
-    ]
+    "title": "WATCH LIVE: Fox News' All-American Christmas tree",
+    "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
+    "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
+    "story": "Fox News' All-American Christmas tree",
+    "watching": "60"
    },
    {
     "net": "Sky News",
@@ -3554,7 +3525,7 @@
     "url": "https://www.youtube.com/watch?v=siU-aSSqtJk",
     "img": "https://i.ytimg.com/vi/siU-aSSqtJk/hqdefault.jpg",
     "story": "France protests",
-    "watching": "186"
+    "watching": "189"
    }
   ],
   "upcoming": [],
@@ -3833,6 +3804,19 @@
    {
     "desk": "politics",
     "pic": "parliament",
+    "t": "Sat 8:02 a.m.",
+    "iso": "2026-12-19T13:02:08+00:00",
+    "title": "Energy Minister says Churchill Falls Development Will Help NL Demographic Crunch",
+    "summary": "",
+    "outlet": "VOCM, CBC News",
+    "n": 2,
+    "url": "https://vocm.com/2026/12/19/minister-parrott-says-churchill-falls-development-will-help-nl-demographic-crunch/",
+    "img": "",
+    "level": "federal"
+   },
+   {
+    "desk": "politics",
+    "pic": "parliament",
     "t": "Fri 5:00 p.m.",
     "iso": "2026-12-18T22:00:00+00:00",
     "title": "Carney says he will be working on U.S. trade deal over the holidays",
@@ -3870,20 +3854,6 @@
     "url": "https://www.nationalobserver.com/2026/12/18/analysis/carney-economic-plan-canada",
     "img": "",
     "level": "federal"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
-    "t": "Fri 3:03 p.m.",
-    "iso": "2026-12-18T20:03:09+00:00",
-    "title": "N.L. Justice Minister 'very concerned' following report inmate was hospitalized over rat bites",
-    "summary": "N.L. Justice Minister says she ‘not happy’ with conditions inside Her Majesty’s Penitentiary after a mother said her son was hospitalized after being bitten by a rodent. She says her department is looking at ways to address conditions now while waiting for the facility to open.",
-    "outlet": "CBC News",
-    "n": 1,
-    "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/hmp-conway-ottenheimer-9.7467436?cmp=rss",
-    "img": "live/img/ca-29843cac5e88.jpg",
-    "level": "federal",
-    "img_src": "https://i.cbc.ca/ais/b7ab7520-563d-4438-a1cd-bb91e9fd8c5d,1797612643987/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
    }
   ],
   "leaders": [
@@ -4430,8 +4400,8 @@
    "at": "2026-12-16T16:13:05.486314+00:00"
   },
   "c9v26lW7-j4": {
-   "v": "unplayable",
-   "at": "2026-12-19T15:08:09.105048+00:00"
+   "v": "ok",
+   "at": "2026-12-19T15:18:09.181816+00:00"
   },
   "cXN5OV4NYhI": {
    "v": "unknown",
@@ -4542,8 +4512,8 @@
    "at": "2026-12-04T14:55:06.141515+00:00"
   },
   "nfy6JJILPJI": {
-   "v": "unplayable",
-   "at": "2026-12-19T15:08:09.105048+00:00"
+   "v": "ok",
+   "at": "2026-12-19T15:18:09.181816+00:00"
   },
   "p0SJIuzrM0A": {
    "v": "unknown",
@@ -4683,9 +4653,19 @@
   }
  },
  "geo_blocked": [
-  "-NabWfv-VdA",
-  "c9v26lW7-j4",
-  "nfy6JJILPJI"
+  "-NabWfv-VdA"
  ],
- "noembed": []
+ "noembed": [
+  "CK7Vv8uSNHE",
+  "EsXCkYE_q0w",
+  "J3FV4iY8p5w",
+  "L6qtnHZxwEw",
+  "NuEr0Q_AS6U",
+  "WtM1J61Z1lE",
+  "c9v26lW7-j4",
+  "jK9BDsPx-HA",
+  "ldElU-Q5Qyo",
+  "nfy6JJILPJI",
+  "t_HBrWb84eY"
+ ]
 }
