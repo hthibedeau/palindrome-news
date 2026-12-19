@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-19T17:19:07.152131+00:00",
- "checkedLabel": "Sat 12:19 p.m.",
+ "checked": "2026-12-19T17:23:48.091841+00:00",
+ "checkedLabel": "Sat 12:23 p.m.",
  "stories": [
   {
    "key": "top",
@@ -37,6 +37,15 @@
   }
  ],
  "wire": [
+  [
+   "Sat 12:22 p.m.",
+   "World",
+   "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "BBC News",
+   "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "2026-12-19T17:22:40+00:00",
+   1
+  ],
   [
    "Sat 12:07 p.m.",
    "Latest",
@@ -164,15 +173,6 @@
    2
   ],
   [
-   "Sat 11:20 a.m.",
-   "World",
-   "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "BBC News",
-   "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "2026-12-19T16:20:25+00:00",
-   1
-  ],
-  [
    "Sat 11:19 a.m.",
    "Latest",
    "N.J. grandfather indicted in deaths of two grandchildren after deadly boat crash",
@@ -224,7 +224,7 @@
    "CTV News",
    "https://www.ctvnews.ca/world/article/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/",
    "2026-12-19T16:08:37+00:00",
-   3
+   2
   ],
   [
    "Sat 11:05 a.m.",
@@ -292,6 +292,18 @@
  ],
  "leads": [
   {
+   "score": 12,
+   "title": "Government of Canada to cover full cost of trauma-related care for CFB Wainwright firefighters: Defence Minister McGuinty",
+   "url": "https://x.com/DavidMcGuinty/status/2134311992756170796",
+   "outlets": 1,
+   "why": [
+    "National Newswatch #2",
+    "National Newswatch #6",
+    "CBC News front #2"
+   ],
+   "theme": ""
+  },
+  {
    "score": 10,
    "title": "‘There are not guarantees in the economy’: PM Carney defends Stellantis bailout",
    "url": "https://www.ctvnews.ca/politics/article/there-are-not-guarantees-in-the-economy-pm-carney-defends-stellantis-bailout/",
@@ -309,17 +321,6 @@
    "outlets": 5,
    "why": [
     "CBC News front #6"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 9,
-   "title": "CFB Wainwright firefighters paying out of pocket for trauma care after rescue efforts in deadly fire",
-   "url": "https://www.cbc.ca/news/politics/cfb-wainwright-firefighters-rescue-mission-9.7466384",
-   "outlets": 1,
-   "why": [
-    "National Newswatch #2",
-    "CBC News front #2"
    ],
    "theme": ""
   },
@@ -353,21 +354,21 @@
    "theme": ""
   },
   {
-   "score": 7,
-   "title": "Shaheen condemns State Department’s over $6 billion weapons sale to Israel",
-   "url": "https://thehill.com/homenews/senate/6292644-shaheen-criticizes-israel-weapons-sales/",
-   "outlets": 5,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 6,
    "title": "Steel company used in federal photo-op feels betrayed after losing deal to Chinese imports",
    "url": "https://www.ctvnews.ca/politics/article/carneys-buy-canadian-policy-impacts-less-than-1-of-federal-contracts/",
    "outlets": 2,
    "why": [
-    "National Newswatch #16"
+    "National Newswatch #17"
    ],
+   "theme": ""
+  },
+  {
+   "score": 6,
+   "title": "Shaheen condemns State Department’s over $6 billion weapons sale to Israel",
+   "url": "https://thehill.com/homenews/senate/6292644-shaheen-criticizes-israel-weapons-sales/",
+   "outlets": 4,
+   "why": [],
    "theme": ""
   },
   {
@@ -382,14 +383,38 @@
   },
   {
    "score": 5,
-   "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-   "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
    "outlets": 3,
    "why": [],
    "theme": ""
   }
  ],
  "canada": [
+  {
+   "t": "Sat 12:20 p.m.",
+   "iso": "2026-12-19T17:20:13.919000+00:00",
+   "region": "Alberta",
+   "title": "These Albertans cut their own Christmas trees… on the middle of the prairie",
+   "summary": "Natural Christmas tree cutting has grown into an annual holiday tradition that bring joy and protects southern Alberta grasslands in the Cypress Hills.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/calgary/christmas-trees-cypress-hills-9.7462846",
+   "img": "live/img/ca-0b202518dbd2.jpg",
+   "img_src": "https://i.cbc.ca/ais/f9e0b307-101b-4fd3-8e18-f21824058f63,1797366839153/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C97%2C1737%2C977%29%3BResize%3D620"
+  },
+  {
+   "t": "Sat 12:19 p.m.",
+   "iso": "2026-12-19T17:19:00.602000+00:00",
+   "region": "B.C.",
+   "title": "Coquihalla Highway closed amid heavy snowfall, Highway 4 closed on Vancouver Island",
+   "summary": "The Coquihalla Highway (Highway 5) is closed in both directions between Hope and Merritt amid a snowfall warning for the stretch.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610",
+   "img": "live/img/ca-40f6d3cef083.jpg",
+   "img_src": "https://i.cbc.ca/ais/d84cc125-8ae5-4b35-a935-a333929ed90c,1797650189027/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C6%2C703%2C395%29%3BResize%3D620"
+  },
   {
    "t": "Sat 12:11 p.m.",
    "iso": "2026-12-19T17:11:31.943000+00:00",
@@ -598,18 +623,6 @@
    "t": "Sat 7:00 a.m.",
    "iso": "2026-12-19T12:00:00+00:00",
    "region": "Alberta",
-   "title": "These Albertans cut their own Christmas trees… for five bucks",
-   "summary": "Natural Christmas tree cutting has grown into an annual holiday tradition that bring joy and protects southern Alberta grasslands in the Cypress Hills.",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/calgary/christmas-trees-cypress-hills-9.7462846",
-   "img": "live/img/ca-0b202518dbd2.jpg",
-   "img_src": "https://i.cbc.ca/ais/f9e0b307-101b-4fd3-8e18-f21824058f63,1797366839153/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C97%2C1737%2C977%29%3BResize%3D620"
-  },
-  {
-   "t": "Sat 7:00 a.m.",
-   "iso": "2026-12-19T12:00:00+00:00",
-   "region": "Alberta",
    "title": "Q&A: Two Alberta MPs talk trade, tariffs and how to build Canada",
    "summary": "It’s been a big year for Canada’s members of Parliament. Conservative Shuvaloy Majumdar and Liberal Corey Hogan review the last year in politics on CBC’s West of Centre.",
    "outlet": "CBC News",
@@ -751,18 +764,6 @@
    "img_src": "https://i.cbc.ca/ais/9461eb78-d552-4a2f-a571-8d89336b5ca1,1795705019260/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C26%2C504%2C283%29%3BResize%3D620"
   },
   {
-   "t": "Sat 12:36 a.m.",
-   "iso": "2026-12-19T05:36:11.582000+00:00",
-   "region": "B.C.",
-   "title": "Coquihalla Highway closed amid heavy snowfall, Highway 4 closed on Vancouver Island",
-   "summary": "The Coquihalla Highway (Highway 5) is closed in both directions between Hope and Merritt amid a snowfall warning for the stretch.",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610",
-   "img": "live/img/ca-40f6d3cef083.jpg",
-   "img_src": "https://i.cbc.ca/ais/d84cc125-8ae5-4b35-a935-a333929ed90c,1797650189027/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C6%2C703%2C395%29%3BResize%3D620"
-  },
-  {
    "t": "Sat 12:24 a.m.",
    "iso": "2026-12-19T05:24:52.099000+00:00",
    "region": "B.C.",
@@ -780,143 +781,274 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
-    "key": "auto-2aac48b6",
+    "key": "auto-96983521",
     "words": [
-     "miami",
-     "tech"
+     "google",
+     "ai"
     ],
-    "score": 7,
-    "outlets": 3,
-    "carriers": 3,
-    "tag": "Developing",
-    "title": "A long, strange week for Texas Tech QB Thomas Castellanos leads him to Miami for CFP game",
-    "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/19/a-long-strange-week-for-texas-tech-qb-thomas-castellanos-leads-him-to-miami-for-cfp-game",
-    "outlet": "The Canadian Press (via Winnipeg Free Press)",
-    "t": "Sat 10:19 a.m.",
-    "iso": "2026-12-19T15:19:04+00:00",
-    "summary": "MIAMI GARDENS, Fla. (AP) — The way Texas Tech quarterback Thomas Castellanos sees it, the NCAA's try for a Hail Mary fell incomplete.",
+    "score": 9,
+    "outlets": 1,
+    "carriers": 4,
+    "tag": "Top story",
+    "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+    "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800",
+    "outlet": "CBC News",
+    "t": "Sat 12:04 p.m.",
+    "iso": "2026-12-19T17:04:40.071000+00:00",
+    "summary": "A second Google engineer has resigned because of concerns about artificial intelligence safety.",
     "first": {
-     "outlet": "Fox News",
-     "url": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-iowa-vs-tennessee-boise-state-vs-texas-miami-vs-texas-tech-claim-2000-bon",
-     "t": "Sat 9:35 a.m.",
-     "title": "Best Sportsbook Promos for Iowa vs Tennessee, Boise State vs Texas and Miami vs Texas Tech, Claim $2000 in Bon",
-     "iso": "2026-12-19T14:35:42+00:00"
+     "outlet": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/19/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+     "t": "Sat 8:03 a.m.",
+     "title": "Second Google engineer resigns publicly amid AI concerns",
+     "iso": "2026-12-19T13:03:16+00:00"
     },
-    "newest": "2026-12-19T15:19:04+00:00",
+    "newest": "2026-12-19T17:04:40.071000+00:00",
     "photo": {
-     "src": "live/img/auto-2aac48b6-38a09ae3f2.jpg",
-     "orig": "https://images.euronews.com/articles/stories/10/04/17/57/1200x675_cmsv2_781a3257-286e-5dec-bbbd-3a4a9057d5b1-10041757.jpg",
-     "caption": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm. — via Euronews",
-     "alt": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm",
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/19/air-france-flight-from-paris-to-miami-diverted-to-iceland-after-cargo-hold-alarm",
-     "since": "2026-12-19T17:10:50.752850+00:00"
+     "src": "live/img/auto-96983521-30213e0767.jpg",
+     "orig": "https://i.cbc.ca/ais/8e8af9e8-435a-43ad-ac44-de6c39087ad1,1797698306415/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C522%2C5000%2C2812%29%3BResize%3D620",
+     "caption": "A Google logo at a company research facility in Mountain View, Calif. Google engineer Neel Nanda has resigned because of concerns about AI safety. (Carlos Barria/Reuters) — via CBC News",
+     "alt": "A Google logo at a company research facility in Mountain View, Calif. Google engineer Neel Nanda has resigned because of concerns about AI safety.",
+     "outlet": "CBC News",
+     "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800",
+     "since": "2026-12-19T17:26:54.619800+00:00"
     },
     "photo_seen": [
-     "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/arch-manning-rushing-touchdown-texas-fox-news_.jpg",
-     "https://images.euronews.com/articles/stories/10/04/17/57/1200x675_cmsv2_781a3257-286e-5dec-bbbd-3a4a9057d5b1-10041757.jpg"
+     "https://i.cbc.ca/ais/8e8af9e8-435a-43ad-ac44-de6c39087ad1,1797698306415/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C522%2C5000%2C2812%29%3BResize%3D620"
     ],
     "photos": [
      {
-      "src": "live/img/auto-2aac48b6-38a09ae3f2.jpg",
-      "orig": "https://images.euronews.com/articles/stories/10/04/17/57/1200x675_cmsv2_781a3257-286e-5dec-bbbd-3a4a9057d5b1-10041757.jpg",
-      "caption": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm. — via Euronews",
-      "alt": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm",
-      "outlet": "Euronews",
-      "url": "https://www.euronews.com/2026/12/19/air-france-flight-from-paris-to-miami-diverted-to-iceland-after-cargo-hold-alarm"
-     },
-     {
-      "src": "live/img/auto-2aac48b6-a50dad2325.jpg",
-      "orig": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/arch-manning-rushing-touchdown-texas-fox-news_.jpg",
-      "caption": "Best Sportsbook Promos for Iowa vs Tennessee, Boise State vs Texas and Miami vs Texas Tech, Claim $2000 in Bon. — via Fox News",
-      "alt": "Best Sportsbook Promos for Iowa vs Tennessee, Boise State vs Texas and Miami vs Texas Tech, Claim $2000 in Bon",
-      "outlet": "Fox News",
-      "url": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-iowa-vs-tennessee-boise-state-vs-texas-miami-vs-texas-tech-claim-2000-bon"
+      "src": "live/img/auto-96983521-30213e0767.jpg",
+      "orig": "https://i.cbc.ca/ais/8e8af9e8-435a-43ad-ac44-de6c39087ad1,1797698306415/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C522%2C5000%2C2812%29%3BResize%3D620",
+      "caption": "A Google logo at a company research facility in Mountain View, Calif. Google engineer Neel Nanda has resigned because of concerns about AI safety. (Carlos Barria/Reuters) — via CBC News",
+      "alt": "A Google logo at a company research facility in Mountain View, Calif. Google engineer Neel Nanda has resigned because of concerns about AI safety.",
+      "outlet": "CBC News",
+      "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800"
      }
     ],
-    "independent": 3,
+    "independent": 1,
     "reports": [
      {
-      "t": "Sat 10:19 a.m.",
-      "iso": "2026-12-19T15:19:04+00:00",
-      "outlet": "The Canadian Press (via Winnipeg Free Press)",
-      "title": "A long, strange week for Texas Tech QB Thomas Castellanos leads him to Miami for CFP game",
-      "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/19/a-long-strange-week-for-texas-tech-qb-thomas-castellanos-leads-him-to-miami-for-cfp-game",
-      "desc": "MIAMI GARDENS, Fla. (AP) — The way Texas Tech quarterback Thomas Castellanos sees it, the NCAA's try for a Hail Mary fell incomplete."
+      "t": "Sat 12:04 p.m.",
+      "iso": "2026-12-19T17:04:40.071000+00:00",
+      "outlet": "CBC News",
+      "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+      "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800",
+      "desc": "A second Google engineer has resigned because of concerns about artificial intelligence safety."
      },
      {
-      "t": "Sat 9:54 a.m.",
-      "iso": "2026-12-19T14:54:44+00:00",
-      "outlet": "Euronews",
-      "title": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm",
-      "url": "https://www.euronews.com/2026/12/19/air-france-flight-from-paris-to-miami-diverted-to-iceland-after-cargo-hold-alarm",
-      "desc": "\"Crew members stayed calm and professional,\" one person identifying themselves as a passenger on the flight wrote on X, sharing footage of people disembarking from an Air France plane. \"We landed in Iceland without any issues.\" #EuropeNews"
+      "t": "Sat 8:03 a.m.",
+      "iso": "2026-12-19T13:03:16+00:00",
+      "outlet": "CTV News",
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "url": "https://www.ctvnews.ca/sci-tech/article/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+      "desc": ""
      },
      {
-      "t": "Sat 9:35 a.m.",
-      "iso": "2026-12-19T14:35:42+00:00",
-      "outlet": "Fox News",
-      "title": "Best Sportsbook Promos for Iowa vs Tennessee, Boise State vs Texas and Miami vs Texas Tech, Claim $2000 in Bon",
-      "url": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-iowa-vs-tennessee-boise-state-vs-texas-miami-vs-texas-tech-claim-2000-bon",
-      "desc": "he best sportsbook promos for Iowa vs Tennessee, Boise State vs Texas and Miami vs Texas Tech, with more than $2,000 in bonuses for the College Football Playoff first round."
+      "t": "Sat 8:03 a.m.",
+      "iso": "2026-12-19T13:03:16+00:00",
+      "outlet": "CP24",
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "url": "https://www.cp24.com/news/world/2026/12/19/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+      "desc": ""
+     },
+     {
+      "t": "Sat 8:03 a.m.",
+      "iso": "2026-12-19T13:03:16+00:00",
+      "outlet": "BNN Bloomberg",
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/19/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+      "desc": ""
      }
     ],
     "sources": [
      {
-      "t": "Sat 10:19 a.m.",
+      "t": "Sat 8:03 a.m.",
       "primary": false,
-      "outlet": "The Canadian Press (via Winnipeg Free Press)",
-      "title": "A long, strange week for Texas Tech QB Thomas Castellanos leads him to Miami for CFP game",
-      "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/19/a-long-strange-week-for-texas-tech-qb-thomas-castellanos-leads-him-to-miami-for-cfp-game",
-      "desc": "MIAMI GARDENS, Fla. (AP) — The way Texas Tech quarterback Thomas Castellanos sees it, the NCAA's try for a Hail Mary fell incomplete.",
-      "wire": "The Associated Press",
+      "outlet": "CTV News",
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "url": "https://www.ctvnews.ca/sci-tech/article/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+      "desc": "A second Google engineer has resigned because of concerns about artificial intelligence safety.",
+      "wire": "The Canadian Press",
       "by": [
        {
-        "outlet": "The Canadian Press (via Winnipeg Free Press)",
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "liam Eltherington\" \"Robin Della Corte\" \"The Canadian Press\" \"CTVNewsVancouver."
+       },
+       {
+        "outlet": "CP24",
         "src": "The Associated Press",
-        "byline": "Person\",\n\t\t\t\t\"name\": \"Tim Reynolds, The Associated Press\"\n\t\t\t} [{\"@type\":\"Pe"
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
+       },
+       {
+        "outlet": "BNN Bloomberg",
+        "src": "The Associated Press",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
+       },
+       {
+        "outlet": "CBC News",
+        "src": "The Associated Press",
+        "byline": "\"photoURL\":\"\"},\"recentContent\":{}} \"The Associated Press\" \"CBC News\" {\"name\""
        }
       ],
-      "copies": []
+      "copies": [
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/19/second-google-engineer-resigns-publicly-amid-ai-concerns/"
+       },
+       {
+        "outlet": "BNN Bloomberg",
+        "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/19/second-google-engineer-resigns-publicly-amid-ai-concerns/"
+       },
+       {
+        "outlet": "CBC News",
+        "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800"
+       }
+      ]
+     }
+    ],
+    "replaces_top": true,
+    "events": [],
+    "theme": "",
+    "fallback": true,
+    "canada": "none",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 1,
+    "fronts_ca": 1,
+    "fronts_who": [
+     "CBC News"
+    ],
+    "judgment": "national",
+    "judgment_why": "National: affects some people; carried across the country (national desks).",
+    "weight": 26.0
+   },
+   {
+    "key": "auto-98f61860",
+    "words": [
+     "nyt",
+     "ai"
+    ],
+    "score": 10,
+    "outlets": 2,
+    "carriers": 3,
+    "tag": "Top story",
+    "title": "U.S. federal aviation authority want to add AI in air traffic control: NYT",
+    "url": "https://www.ctvnews.ca/world/article/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/",
+    "outlet": "CTV News",
+    "t": "Sat 11:08 a.m.",
+    "iso": "2026-12-19T16:08:37+00:00",
+    "summary": "U.S. Federal Aviation Administration officials are pushing for artificial intelligence to take over some duties performed by human air traffic controllers, the New York Times reported, in a story that the FAA refuted Saturday.",
+    "first": {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/",
+     "t": "Sat 9:22 a.m.",
+     "title": "FAA officials advocate for AI to take over some air traffic control duties: Report",
+     "iso": "2026-12-19T14:22:31+00:00"
+    },
+    "newest": "2026-12-19T16:08:37+00:00",
+    "photo": {
+     "src": "live/img/auto-98f61860-4fa71acfb1.jpg",
+     "orig": "https://www.ctvnews.ca/resizer/v2/SNLHM57JNPBAA2VAY4DOMRIJIM.jpg?smart=true&auth=fc2bfe73c4bc67970481d6a6fc1988eda9a2a109136e0d6a59aae68b135b496b&width=1200&height=630",
+     "caption": "Dark skies are seen over the runways at John F. Kennedy Airport. (AP Photo/Seth Wenig, File). — via CTV News",
+     "alt": "Dark skies are seen over the runways at John F. Kennedy Airport. (AP Photo/Seth Wenig, File)",
+     "outlet": "CTV News",
+     "url": "https://www.ctvnews.ca/world/article/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/",
+     "since": "2026-12-19T17:26:54.450625+00:00"
+    },
+    "photo_seen": [
+     "https://www.ctvnews.ca/resizer/v2/SNLHM57JNPBAA2VAY4DOMRIJIM.jpg?smart=true&auth=fc2bfe73c4bc67970481d6a6fc1988eda9a2a109136e0d6a59aae68b135b496b&width=1200&height=630"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-98f61860-4fa71acfb1.jpg",
+      "orig": "https://www.ctvnews.ca/resizer/v2/SNLHM57JNPBAA2VAY4DOMRIJIM.jpg?smart=true&auth=fc2bfe73c4bc67970481d6a6fc1988eda9a2a109136e0d6a59aae68b135b496b&width=1200&height=630",
+      "caption": "Dark skies are seen over the runways at John F. Kennedy Airport. (AP Photo/Seth Wenig, File). — via CTV News",
+      "alt": "Dark skies are seen over the runways at John F. Kennedy Airport. (AP Photo/Seth Wenig, File)",
+      "outlet": "CTV News",
+      "url": "https://www.ctvnews.ca/world/article/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/"
+     }
+    ],
+    "independent": 2,
+    "reports": [
+     {
+      "t": "Sat 11:08 a.m.",
+      "iso": "2026-12-19T16:08:37+00:00",
+      "outlet": "CTV News",
+      "title": "U.S. federal aviation authority want to add AI in air traffic control: NYT",
+      "url": "https://www.ctvnews.ca/world/article/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/",
+      "desc": "U.S. Federal Aviation Administration officials are pushing for artificial intelligence to take over some duties performed by human air traffic controllers, the New York Times reported, in a story that the FAA refuted Saturday."
      },
      {
-      "t": "Sat 9:54 a.m.",
+      "t": "Sat 11:08 a.m.",
+      "iso": "2026-12-19T16:08:37+00:00",
+      "outlet": "CP24",
+      "title": "U.S. federal aviation authority want to add AI in air traffic control: NYT",
+      "url": "https://www.cp24.com/news/world/2026/12/19/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/",
+      "desc": ""
+     },
+     {
+      "t": "Sat 9:22 a.m.",
+      "iso": "2026-12-19T14:22:31+00:00",
+      "outlet": "The Hill",
+      "title": "FAA officials advocate for AI to take over some air traffic control duties: Report",
+      "url": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/",
+      "desc": ""
+     }
+    ],
+    "sources": [
+     {
+      "t": "Sat 11:08 a.m.",
       "primary": false,
-      "outlet": "Euronews",
-      "title": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm",
-      "url": "https://www.euronews.com/2026/12/19/air-france-flight-from-paris-to-miami-diverted-to-iceland-after-cargo-hold-alarm",
-      "desc": "\"Crew members stayed calm and professional,\" one person identifying themselves as a passenger on the flight wrote on X, sharing footage of people disembarking from an Air France plane. \"We landed in Iceland without any issues.\" #EuropeNews",
+      "outlet": "CTV News",
+      "title": "U.S. federal aviation authority want to add AI in air traffic control: NYT",
+      "url": "https://www.ctvnews.ca/world/article/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/",
+      "desc": "U.S. Federal Aviation Administration officials are pushing for artificial intelligence to take over some duties performed by human air traffic controllers, the New York Times reported, in a story that the FAA refuted Saturday.",
+      "wire": "The Canadian Press",
+      "by": [
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "liam Eltherington\" \"Robin Della Corte\" \"The Canadian Press\" \"CTVNewsVancouver."
+       },
+       {
+        "outlet": "CP24",
+        "src": "AFP",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"AFP Staff\","
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/19/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/"
+       }
+      ]
+     },
+     {
+      "t": "Sat 9:22 a.m.",
+      "primary": false,
+      "outlet": "The Hill",
+      "title": "FAA officials advocate for AI to take over some air traffic control duties: Report",
+      "url": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/",
+      "desc": "",
       "wire": "",
       "by": [
        {
-        "outlet": "Euronews",
-        "src": "Euronews",
-        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Kazakevich\", \"givenName\": \"Alexander\", \"name\": \"Alexander Kazakevich\", , \"worksFor"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 9:35 a.m.",
-      "primary": false,
-      "outlet": "Fox News",
-      "title": "Best Sportsbook Promos for Iowa vs Tennessee, Boise State vs Texas and Miami vs Texas Tech, Claim $2000 in Bon",
-      "url": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-iowa-vs-tennessee-boise-state-vs-texas-miami-vs-texas-tech-claim-2000-bon",
-      "desc": "he best sportsbook promos for Iowa vs Tennessee, Boise State vs Texas and Miami vs Texas Tech, with more than $2,000 in bonuses for the College Football Playoff first round.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Fox News",
-        "src": "Fox News",
-        "byline": " Fox News"
+        "outlet": "The Hill",
+        "src": "The Hill",
+        "byline": ""
        }
       ],
       "copies": []
      }
     ],
-    "replaces_top": false,
+    "replaces_top": true,
     "events": [],
     "theme": "",
+    "fallback": true,
     "canada": "none",
     "canus": false,
     "incoherent": false,
@@ -925,20 +1057,41 @@
     "fronts": 0,
     "fronts_ca": 0,
     "fronts_who": [],
-    "judgment": "regional",
-    "judgment_why": "Regional: affects some people; carried by a few newsrooms.",
-    "weight": 14.5
+    "judgment": "national",
+    "judgment_why": "National: affects many people; carried across the country (national desks).",
+    "weight": 24.5
    }
   ],
   "considered": [
    {
-    "title": "A long, strange week for Texas Tech QB Thomas Castellanos leads him to Miami for CFP game",
-    "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/19/a-long-strange-week-for-texas-tech-qb-thomas-castellanos-leads-him-to-miami-for-cfp-game",
+    "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+    "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800",
     "rank": 1,
     "live": "",
-    "weight": 14.5,
-    "score": 7,
-    "independent": 3,
+    "weight": 26.0,
+    "score": 9,
+    "independent": 1,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": true,
+    "fronts": 1,
+    "fronts_who": [
+     "CBC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 4,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
+    "title": "U.S. federal aviation authority want to add AI in air traffic control: NYT",
+    "url": "https://www.ctvnews.ca/world/article/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/",
+    "rank": 2,
+    "live": "",
+    "weight": 24.5,
+    "score": 10,
+    "independent": 2,
     "most_read": 0,
     "canada": "none",
     "theme": "",
@@ -947,8 +1100,13 @@
     "fronts_who": [],
     "rule": "No Canadian tie",
     "carriers": 3,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried by a few newsrooms."
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
+   },
+   {
+    "title": "Government of Canada to cover full cost of trauma-related care for CFB Wainwright firefighters: Defence Minister McGuinty",
+    "score": 12,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "‘There are not guarantees in the economy’: PM Carney defends Stellantis bailout",
@@ -959,11 +1117,6 @@
     "title": "What does the Supreme Court ruling for traffic stops in Quebec mean for Canada?",
     "score": 10,
     "why": "not built: only 2 independent report(s) (3 sites)"
-   },
-   {
-    "title": "CFB Wainwright firefighters paying out of pocket for trauma care after rescue efforts in deadly fire",
-    "score": 9,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
@@ -986,12 +1139,22 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
+    "title": "Shaheen condemns State Department’s over $6 billion weapons sale to Israel",
+    "score": 6,
+    "why": "not built: only 1 independent report(s) (1 sites)"
+   },
+   {
     "title": "‘There are not guarantees in the economy’: PM Carney defends Stellantis bailout",
     "score": 6,
     "why": "not built: only 1 independent report(s) (3 sites)"
    },
    {
     "title": "MLS Cup final: Vancouver Whitecaps are MLS champions after beating New England Revolution 1-0",
+    "score": 5,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1006,28 +1169,23 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Heavy snow and fog on World Cup ski circuit cancels a women's super-G and men's downhill",
-    "score": 5,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "score": 5,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "A look inside the Rhode Island factory that creates the White House ornament",
-    "score": 5,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "Canada’s military spent 2026 in ‘construction mode’: defence chief",
     "score": 5,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Carney says he will be working on U.S. trade deal over the holidays",
+    "score": 4,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Melanie Joly is trying to find Canada’s economic place in the world. Does she have a new philosophy to guide her?",
+    "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
-  "top_n": 1,
+  "top_n": 2,
   "more": [],
   "passed_over": []
  },
@@ -1064,7 +1222,7 @@
    "id": "i2i-SQTTkVo",
    "r": "ca",
    "o": "APTN News",
-   "t": "Who gets to decide who has Indian status?",
+   "t": "Indian status: Is Ottawa passing the buck to First Nations?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=i2i-SQTTkVo",
@@ -1383,20 +1541,6 @@
    "geo": "unknown"
   },
   {
-   "id": "Cp-eqO2MwP8",
-   "r": "us",
-   "o": "ABC News",
-   "t": "Cuba calls for dialogue amid US pressure",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=Cp-eqO2MwP8",
-   "img": "https://i.ytimg.com/vi/Cp-eqO2MwP8/hqdefault.jpg",
-   "up": "2026-12-19",
-   "added": "2026-12-19T15:18:09.181816+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "wjr6yX8j_7I",
    "r": "us",
    "o": "Fox News",
@@ -1509,6 +1653,20 @@
    "geo": "unknown"
   },
   {
+   "id": "olVvVR4gOvc",
+   "r": "us",
+   "o": "ABC News",
+   "t": "Don't Come Looking for Me",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=olVvVR4gOvc",
+   "img": "https://i.ytimg.com/vi/olVvVR4gOvc/hqdefault.jpg",
+   "up": "2026-12-19",
+   "added": "2026-12-19T17:23:48.091841+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "Jpuzb1DjUgg",
    "r": "world",
    "o": "Al Jazeera",
@@ -1568,7 +1726,7 @@
    "id": "X1CvpHZYORc",
    "r": "world",
    "o": "Sky News",
-   "t": "Luigi Mangione sentenced to more than 35 years in prison but still faces murder trial",
+   "t": "Luigi Mangione jailed for more than 35 years over charges related to killing of healthcare CEO",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=X1CvpHZYORc",
@@ -1582,7 +1740,7 @@
    "id": "4t_qy6tlfnM",
    "r": "world",
    "o": "Sky News",
-   "t": "What Russians think will happen if Putin stopped the war now",
+   "t": "Some Russians say the war in Ukraine must continue despite calls for peace",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=4t_qy6tlfnM",
@@ -1610,7 +1768,7 @@
    "id": "DwsKuZsFT-w",
    "r": "world",
    "o": "BBC News",
-   "t": "How Houston's surveillance network was uncovered | Behind The Investigation",
+   "t": "Why are Texans cutting down Flock cameras? | Behind The Investigation",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=DwsKuZsFT-w",
@@ -1650,6 +1808,14 @@
   }
  ],
  "ledes": [
+  {
+   "o": "CBS News",
+   "h": "Pride Night uniforms no longer allowed, MLB commissioner memo says",
+   "u": "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/",
+   "img": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/2759b540-f84b-45d2-9b48-f128e7c5a99c/thumbnail/1200x630/4f9354b5b29a9452466b2f32b7a59d9b/ap26353068022257.jpg",
+   "w": "Sat 12:23 p.m.",
+   "iso": "2026-12-19T17:23:17+00:00"
+  },
   {
    "o": "ABC News",
    "h": "Pentagon ramps up military planning for potential operation targeting Cuba: Officials",
@@ -1709,19 +1875,6 @@
  ],
  "papers": [
   {
-   "inst": "Frontier Centre for Public Policy",
-   "place": "Winnipeg",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 19, 2026",
-   "d": "2026-12-19",
-   "pic": "chart",
-   "u": "https://frontiercentre.org/2026/12/19/canada-cannot-afford-to-turn-its-back-on-coal/?utm_source=rss&utm_medium=rss&utm_campaign=canada-cannot-afford-to-turn-its-back-on-coal",
-   "t": "Canada cannot afford to turn its back on coal",
-   "g": "Canada sold nearly $9 billion of steelmaking coal in 2024, mostly to Asia, while Ottawa deems new thermal mines unacceptable. With global coal use at a record, Joseph Fournier argues for a cost-benefit policy.",
-   "auto": true
-  },
-  {
    "inst": "Pew Research Center",
    "place": "Washington",
    "kind": "Publication",
@@ -1735,16 +1888,29 @@
    "auto": true
   },
   {
-   "inst": "Fraser Institute",
-   "place": "Vancouver",
+   "inst": "C.D. Howe Institute",
+   "place": "Toronto",
    "kind": "Publication",
    "by": "",
    "date": "Dec. 18, 2026",
    "d": "2026-12-18",
    "pic": "chart",
-   "u": "https://www.fraserinstitute.org/commentary/affordable-energy-can-save-lives-warming-canada",
-   "t": "Affordable energy can save lives in a warming Canada",
-   "g": "Affordable energy can save lives in a warming Canada beng Fri, 12/18/2026 - 08:23 EST. READ TIME 3 MIN. The federal government’s “ National Adaptation Strategy ” sets an ambitious goal of eliminating all deaths due to extreme heatwaves by 2040. While measures to protect Canadians from excessive heat exposure are…",
+   "u": "https://cdhowe.org/publication/even-life-insurers-need-living-wills/",
+   "t": "Even Life Insurers Need Living Wills",
+   "g": "Canada’s behemoth life insurers are governed by outdated rules that may not account for their recent global reach. This could be a big problem in the event of any failure, say Peter MacKenzie and Mawakina Bafale. From: Peter MacKenzie and Mawakina Bafale December 18, 2026 For an industry built around mortality, there…",
+   "auto": true
+  },
+  {
+   "inst": "C.D. Howe Institute",
+   "place": "Toronto",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 18, 2026",
+   "d": "2026-12-18",
+   "pic": "chart",
+   "u": "https://cdhowe.org/publication/banks-can-handle-a-private-credit-shock-business-lending-not-so-much/",
+   "t": "Banks Can Handle a Private Credit Shock. Business Lending Not so Much",
+   "g": "Canadian banks have $180 billion invested in largely US private credit funds. What happens when those loans crumble? Peter MacKenzie and Mark Zelmer have looked. From: Peter MacKenzie and Mark Zelmer Date: December 18, 2026 Earlier this year, investors rushed out of some of the largest US private credit funds as more…",
    "auto": true
   },
   {
@@ -1771,32 +1937,6 @@
    "u": "https://macdonaldlaurier.ca/betting-on-indigenous-business-tabatha-bull-and-karen-restoule-for-breakthrough-nation/",
    "t": "Betting on Indigenous Business: Tabatha Bull and Karen Restoule for Breakthrough Nation",
    "g": "The post Betting on Indigenous Business: Tabatha Bull and Karen Restoule for Breakthrough Nation appeared first on Macdonald-Laurier Institute .",
-   "auto": true
-  },
-  {
-   "inst": "AEI",
-   "place": "Washington",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 18, 2026",
-   "d": "2026-12-18",
-   "pic": "chart",
-   "u": "https://www.aei.org/foreign-and-defense-policy/congresss-constitutional-case-for-intervention-in-ukraine/",
-   "t": "Congress’s Constitutional Case for Intervention in Ukraine",
-   "g": "The framers anticipated a chief executive that would corrupt American diplomacy. They left Congress the constitutional tools to check and balance the president. Now Congress must show the will and the restraint to use them. The post Congress’s Constitutional Case for Intervention in Ukraine appeared first on American…",
-   "auto": true
-  },
-  {
-   "inst": "AEI",
-   "place": "Washington",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 18, 2026",
-   "d": "2026-12-18",
-   "pic": "chart",
-   "u": "https://www.aei.org/domestic-policy/2026-tech-year-in-review/",
-   "t": "2026 Tech Year in Review",
-   "g": "As 2026 comes to a close, we’re looking back at the biggest developments in tech policy. Here’s the technology and innovation team’s year in review. The post 2026 Tech Year in Review appeared first on American Enterprise Institute - AEI .",
    "auto": true
   },
   {
@@ -1878,27 +2018,46 @@
    "auto": true
   },
   {
-   "inst": "Fraser Institute",
-   "place": "Vancouver",
+   "inst": "Heritage Foundation",
+   "place": "Washington",
    "kind": "Publication",
    "by": "",
    "date": "Dec. 17, 2026",
    "d": "2026-12-17",
    "pic": "chart",
-   "u": "https://www.fraserinstitute.org/commentary/more-canadian-oil-and-gas-could-mean-fewer-global-emissions",
-   "t": "More Canadian oil and gas could mean fewer global emissions",
-   "g": "More Canadian oil and gas could mean fewer global emissions beng Thu, 12/17/2026 - 07:29 EST. READ TIME 3 MIN. The Carney government recently designated the proposed Pacific Link pipeline—that would run from Alberta to the west coast—a \" project of national interest ,\" which means the project is now on the fast track…",
+   "u": "https://www.heritage.org/markets-and-finance/commentary/congress-not-warsh-raised-interest-rates",
+   "t": "Congress, Not Warsh, Raised Interest Rates",
+   "g": "Much ink has been spilled on whether the Federal Reserve was correct in raising interest rates earlier this week, but those pontifications from armchair central bankers largely missed the whole point. The Fed was largely painted into a corner by a spendthrift Congress, and that’s who Americans should blame for higher…",
+   "auto": true
+  },
+  {
+   "inst": "Lowy Institute",
+   "place": "Sydney",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 17, 2026",
+   "d": "2026-12-17",
+   "pic": "chart",
+   "u": "https://www.lowyinstitute.org/the-interpreter/icj-ruling-on-rohingya-puts-asean-s-relevance-at-stake",
+   "t": "ICJ ruling on Rohingya puts ASEAN’s relevance at stake",
+   "g": "ASEAN’s non-interference instinct now collides with a genocide verdict it cannot wish away.",
+   "auto": true
+  },
+  {
+   "inst": "Lowy Institute",
+   "place": "Sydney",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 17, 2026",
+   "d": "2026-12-17",
+   "pic": "chart",
+   "u": "https://www.lowyinstitute.org/the-interpreter/south-koreans-learn-to-live-without-the-north-maybe-against-it",
+   "t": "South Koreans learn to live without the North – maybe against it",
+   "g": "As younger South Koreans stop seeing the North as family, the psychological guardrails against conflict might be weakening.",
    "auto": true
   }
  ],
  "eds": [
-  [
-   "Toronto Star",
-   "Opinion",
-   "TTC CEO Mandeep Lali is gone. Now comes the hard part",
-   "https://www.thestar.com/news/gta/ttc-ceo-mandeep-lali-is-gone-now-comes-the-hard-part/article_01e2a90c-fe76-4530-938d-4bc4052b0341.html",
-   "2026-12-19T12:00:00+00:00"
-  ],
   [
    "The Globe and Mail (subscribers)",
    "Editorial",
@@ -2154,6 +2313,7 @@
    "Toronto Star",
    "Winnipeg Free Press",
    "Global News",
+   "Nunatsiaq News",
    "Daily Hive",
    "Calgary Herald",
    "Edmonton Journal",
@@ -2190,6 +2350,17 @@
       "Global News",
       1,
       "https://globalnews.ca/news/12198880/tiff-macklem-canada-banking-system-cyberattack-risk/"
+     ]
+    ]
+   },
+   {
+    "h": "Iqaluit audience puts defence officials on the defensive",
+    "u": "https://nunatsiaq.com/stories/article/iqaluit-audience-puts-defence-officials-on-the-defensive/",
+    "o": [
+     [
+      "Nunatsiaq News",
+      1,
+      "https://nunatsiaq.com/stories/article/iqaluit-audience-puts-defence-officials-on-the-defensive/"
      ]
     ]
    },
@@ -2258,17 +2429,6 @@
       "https://www.winnipegfreepress.com/opinion/analysis/2026/12/18/stellantis-plant-could-become-vertical-farm"
      ]
     ]
-   },
-   {
-    "h": "DH NEWS What the next three months of winter weather look like in Vancouver",
-    "u": "https://dailyhive.com/vancouver/vancouver-bc-weather-winter-forecast-outlook",
-    "o": [
-     [
-      "Daily Hive",
-      2,
-      "https://dailyhive.com/vancouver/vancouver-bc-weather-winter-forecast-outlook"
-     ]
-    ]
    }
   ]
  },
@@ -2284,6 +2444,16 @@
    "img": ""
   },
   {
+   "o": "Nunatsiaq News",
+   "region": "Nunavut",
+   "arctic": true,
+   "h": "What a ‘heck of a year’ 2026 was",
+   "u": "https://nunatsiaq.com/stories/article/what-a-heck-of-a-year-2026-was/",
+   "t": "Sat 10:50 a.m.",
+   "desc": "As we put the last print edition of 2026 to bed on Thursday, I was reminded of something I said back in September — “This has been a heck of a year for Nunatsiaq News.",
+   "img": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/12/Greenland-David-Joanasie-1200x630.jpg"
+  },
+  {
    "o": "Yukon News",
    "region": "Yukon",
    "arctic": true,
@@ -2292,16 +2462,6 @@
    "t": "Fri 6:00 p.m.",
    "desc": "Airlines say national regulations too strict for northern operations as pilots union accuses regulator of rolling over to corporate interests",
    "img": "https://yukon-news.com/wp-content/uploads/sites/7/2026/12/Screenshot202026-12-1820at2015.37.24.jpg?w=1024"
-  },
-  {
-   "o": "Yellowknifer (NNSL)",
-   "region": "N.W.T.",
-   "arctic": true,
-   "h": "RCMP cracking down on drinking and driving during holidays",
-   "u": "https://yellowknifer.com/2026/12/18/rcmp-cracking-down-on-drinking-and-driving-during-holidays/",
-   "t": "Fri 4:33 p.m.",
-   "desc": "Number of alcohol-related collisions declined last year compared to 2024",
-   "img": "https://yellowknifer.com/wp-content/uploads/sites/55/2026/12/compagnons.jpg?w=1024"
   },
   {
    "o": "BayToday",
@@ -2365,12 +2525,12 @@
    "city": "Winnipeg",
    "tz": "America/Winnipeg",
    "world": false,
-   "w": "Police",
-   "label": "Wanted in Saskatchewan: 10 people being hunted by RCMP in…",
-   "u": "https://www.ckom.com/2026/12/19/wanted-in-saskatchewan-10-people-being-hunted-by-rcmp-in-december/",
-   "title": "Wanted in Saskatchewan: 10 people being hunted by RCMP in December",
-   "outlet": "CKOM / PAnow",
-   "t": "Sat 10:00 a.m.",
+   "w": "Immigration",
+   "label": "Semi hit by train near Portage la Prairie got stuck on…",
+   "u": "https://www.cbc.ca/news/canada/manitoba/semi-train-crash-portage-la-prairie-9.7468767?cmp=rss",
+   "title": "Semi hit by train near Portage la Prairie got stuck on black ice, company owner says",
+   "outlet": "CBC News",
+   "t": "Sat 10:28 a.m.",
    "hot": false
   },
   {
@@ -2389,12 +2549,12 @@
    "city": "Vancouver",
    "tz": "America/Vancouver",
    "world": false,
-   "w": "Langford",
-   "label": "Woman missing from Langford for more than a week",
-   "u": "https://www.timescolonist.com/local-news/woman-missing-from-langford-for-more-than-a-week-13152026",
-   "title": "Woman missing from Langford for more than a week",
+   "w": "Christmas",
+   "label": "The Christmas story of Zechariah teaches important lessons",
+   "u": "https://www.timescolonist.com/blogs/spiritually-speaking/the-christmas-story-of-zechariah-teaches-important-lessons-13152086",
+   "title": "The Christmas story of Zechariah teaches important lessons",
    "outlet": "Times Colonist",
-   "t": "Sat 11:52 a.m.",
+   "t": "Sat 12:22 p.m.",
    "hot": false
   },
   {
@@ -2431,29 +2591,16 @@
    "iso": "2026-12-19T15:45:56+00:00",
    "title": "Shaheen condemns State Department’s over $6 billion weapons sale to Israel",
    "summary": "",
-   "outlet": "The Hill, The Canadian Press (via Winnipeg Free Press), Euronews, Fox News, Al Jazeera",
-   "n": 5,
+   "outlet": "The Hill, The Canadian Press (via Winnipeg Free Press), Fox News, Al Jazeera",
+   "n": 4,
    "url": "https://thehill.com/homenews/senate/6292644-shaheen-criticizes-israel-weapons-sales/",
    "img": ""
   },
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 11:31 a.m.",
-   "iso": "2026-12-19T16:31:46+00:00",
-   "title": "Heavy snow and fog on World Cup ski circuit cancels a women's super-G and men's downhill",
-   "summary": "VAL GARDENA, Italy (AP) — A women’s super-G race in Switzerland and a men’s downhill in Italy were canceled Saturday amid challenging weather in central Europe for the World Cup ski circuit. Organizers in St.",
-   "outlet": "Times Colonist (CP), Kyiv Independent, Euronews (AP)",
-   "n": 3,
-   "url": "https://www.timescolonist.com/national-sports/heavy-snow-and-fog-on-world-cup-ski-circuit-cancels-a-womens-super-g-and-mens-downhill-13152023",
-   "img": "live/img/ca-a84843fcef52.jpg",
-   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/26731d265436e2abe1b1d5c0d0270807ef0a6fa55567a5f1d666b137fb1b624d.jpg;w=1200;h=800;mode=crop"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 11:20 a.m.",
-   "iso": "2026-12-19T16:20:25+00:00",
+   "t": "Sat 12:22 p.m.",
+   "iso": "2026-12-19T17:22:40+00:00",
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
    "outlet": "BBC News, Toronto Star (AP), Kyiv Independent",
@@ -2461,18 +2608,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
    "img": "live/img/ca-e3212be12704.jpg",
    "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sat 11:11 a.m.",
-   "iso": "2026-12-19T16:11:44+00:00",
-   "title": "A look inside the Rhode Island factory that creates the White House ornament",
-   "summary": "",
-   "outlet": "Times Colonist, Euronews, VOCM",
-   "n": 3,
-   "url": "https://www.timescolonist.com/the-mix/a-look-inside-the-rhode-island-factory-that-creates-the-white-house-ornament-13151653",
-   "img": ""
   },
   {
    "desk": "world",
@@ -2486,6 +2621,19 @@
    "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
    "img": "live/img/ca-e7077ec268f4.jpg",
    "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 11:31 a.m.",
+   "iso": "2026-12-19T16:31:46+00:00",
+   "title": "Heavy snow and fog on World Cup ski circuit cancels a women's super-G and men's downhill",
+   "summary": "VAL GARDENA, Italy (AP) — A women’s super-G race in Switzerland and a men’s downhill in Italy were canceled Saturday amid challenging weather in central Europe for the World Cup ski circuit. Organizers in St.",
+   "outlet": "Times Colonist (CP), Kyiv Independent",
+   "n": 2,
+   "url": "https://www.timescolonist.com/national-sports/heavy-snow-and-fog-on-world-cup-ski-circuit-cancels-a-womens-super-g-and-mens-downhill-13152023",
+   "img": "live/img/ca-a84843fcef52.jpg",
+   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/26731d265436e2abe1b1d5c0d0270807ef0a6fa55567a5f1d666b137fb1b624d.jpg;w=1200;h=800;mode=crop"
   },
   {
    "desk": "us",
@@ -2574,6 +2722,18 @@
    "url": "https://www.ctvnews.ca/world/article/k-pop-band-bts-says-they-stand-with-those-mourning-chinese-chef-killing-in-new-york/",
    "img": "live/img/ca-ec5c653af5ae.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/ZAGM2TY7SF5TPX4GPXPHDNHAN4.jpg?smart=true&auth=c790a8c00510a091e080d4bc4d1e749ad1deabf2be66497db769bbb11d1fe4c8&width=1200&height=630"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sat 11:11 a.m.",
+   "iso": "2026-12-19T16:11:44+00:00",
+   "title": "A look inside the Rhode Island factory that creates the White House ornament",
+   "summary": "",
+   "outlet": "Times Colonist",
+   "n": 1,
+   "url": "https://www.timescolonist.com/the-mix/a-look-inside-the-rhode-island-factory-that-creates-the-white-house-ornament-13151653",
+   "img": ""
   },
   {
    "desk": "us",
@@ -2695,11 +2855,12 @@
    "t": "Sat 12:00 a.m.",
    "iso": "2026-12-19T05:00:40+00:00",
    "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
-   "summary": "",
-   "outlet": "Toronto Star",
+   "summary": "Long before CEO Jensen Huang 's extramarital affair with a suspected Chinese spy put him in the spotlight on both Capitol Hill and “Saturday Night Live,” his tech firm, Nvidia,",
+   "outlet": "Toronto Star (AP)",
    "n": 1,
    "url": "https://www.thestar.com/news/world/united-states/why-does-nvidia-matter-it-s-a-pillar-of-the-ai-industry-wall-street-and-the-us-economy/article_6e90c111-94cb-5aef-ba7e-92303145b6c2.html",
-   "img": ""
+   "img": "live/img/ca-055998ea4a93.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/a1/fa1e3035-8fc7-57a9-b8a7-3c131eff8e3b/6b11cdc733fcc.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -2917,10 +3078,30 @@
    ]
   },
   {
+   "o": "Toronto Star",
+   "ca": true,
+   "h": [
+    "Toronto Star News - Breaking News Stories",
+    "This U.S. ambulance service was in crisis. They made radical changes to stop ‘the bleed’",
+    "Watch: Why a U.S. ambulance service turned to radical ideas to cut wait times",
+    "Wasaga Beach’s $2-billion development plan threatens endangered bird and sets a ‘dangerous precedent,’ critics warn",
+    "Who is Fort Monaco, the man picked to ‘right the ship’ at the TTC?",
+    "TTC CEO Mandeep Lali fired following contract controversy"
+   ],
+   "u": [
+    "",
+    "https://www.thestar.com/news/investigations/this-u-s-ambulance-service-was-in-crisis-they-made-radical-changes-to-stop-the-bleed/article_96e87119-2bc8-4c4a-b4a6-4bc649849072.html",
+    "https://www.thestar.com/news/investigations/watch-why-a-u-s-ambulance-service-turned-to-radical-ideas-to-cut-wait-times/article_6e577893-bec9-4e33-94f0-448c690fa7f5.html",
+    "https://www.thestar.com/business/can-wasaga-transition-from-a-day-tripping-beach-town-to-a-four-season-destination-and-still-protect-an-endangered-shore-bird/article_b15e33f8-810c-4a25-b0dc-0dd1dee5c012.html",
+    "https://www.thestar.com/news/gta/who-is-fort-monaco-the-man-picked-to-right-the-ship-at-the-ttc/article_256f5598-b943-4f24-9d96-31876f602a5d.html",
+    "https://www.thestar.com/news/gta/ttc-board-to-meet-today-amid-ceo-s-contract-controversy/article_6e7119a5-f6d0-4e03-8f5f-dc5ac9605a2d.html"
+   ]
+  },
+  {
    "o": "National Post",
    "ca": true,
    "h": [
-    "How the Liberals became the party of big business",
+    "NP View: Ottawa should step in and honour our war heroes",
     "Three experts on cybersecurity say the key is to prepare, not panic",
     "Fugitive hacker who fled U.S. in small plane and landed in Quebec says he is now in Russia",
     "Canadian man pleads for return of wife detained in China",
@@ -2928,7 +3109,7 @@
     "Carney asked if he ‘stole a towel’ from Trump hotel during G20 after joking he couldn’t remember who owned it"
    ],
    "u": [
-    "https://nationalpost.com/news/canada/how-the-liberals-became-the-party-of-big-business/",
+    "https://nationalpost.com/opinion/ottawa-should-step-in-and-honour-our-war-heroes/",
     "https://nationalpost.com/news/canada/three-experts-on-cybersecurity-say-the-key-is-to-prepare-not-panic/",
     "https://nationalpost.com/news/fugitive-hacker-who-fled-u-s-in-small-plane-and-landed-in-quebec-says-he-is-now-in-russia/",
     "https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china/",
@@ -2961,19 +3142,19 @@
    "ca": true,
    "h": [
     "2 women injured, including 1 critically, following shooting in downtown Toronto",
-    "Ontario man guilty of ‘execution style’ murder of ex-wife who ‘dishonoured’ him",
-    "What are taxpayers getting in return for funding Canada’s airlines?",
-    "Provincial police seize more than $550K worth of illegal cannabis plants in Mississauga",
+    "Lotto Max jackpot prize grows to $80M in next week’s draw",
     "The picturesque community named best Christmas town in Canada",
-    "Increased police presence at Yorkdale mall this weekend due to ‘Yorkdale Jam Day’"
+    "What are taxpayers getting in return for funding Canada’s airlines?",
+    "Ontario man guilty of ‘execution style’ murder of ex-wife who ‘dishonoured’ him",
+    "Provincial police seize more than $550K worth of illegal cannabis plants in Mississauga"
    ],
    "u": [
     "https://www.cp24.com/local/toronto/2026/12/19/2-women-seriously-injured-after-shooting-in-downtown-toronto-paramedics/",
-    "https://www.cp24.com/news/canada/2026/12/18/ont-man-guilty-of-execution-style-murder-of-ex-wife-who-dishonoured-him/",
-    "https://www.cp24.com/news/canada/2026/12/19/should-taxpayer-dollars-be-going-to-save-canadas-airline-companies/",
-    "https://www.cp24.com/local/peel/2026/12/19/provincial-police-seize-more-than-550k-worth-of-illegal-cannabis-plants-in-mississauga/",
+    "https://www.cp24.com/local/toronto/2026/12/19/lotto-max-jackpot-prize-grows-to-80m-in-next-weeks-draw/",
     "https://www.cp24.com/news/canada/2026/12/19/like-the-hallmark-town-almonte-named-best-christmas-town-in-canada/",
-    "https://www.cp24.com/local/toronto/2026/12/18/police-say-they-are-aware-of-planned-disruptive-behaviour-at-yorkdale-mall-this-weekend/"
+    "https://www.cp24.com/news/canada/2026/12/19/should-taxpayer-dollars-be-going-to-save-canadas-airline-companies/",
+    "https://www.cp24.com/news/canada/2026/12/18/ont-man-guilty-of-execution-style-murder-of-ex-wife-who-dishonoured-him/",
+    "https://www.cp24.com/local/peel/2026/12/19/provincial-police-seize-more-than-550k-worth-of-illegal-cannabis-plants-in-mississauga/"
    ]
   },
   {
@@ -3092,11 +3273,29 @@
    {
     "net": "Fox News",
     "r": "us",
+    "title": "WATCH: JD Vance speaks at Turning Point USA's AmericaFest in Phoenix",
+    "url": "https://www.youtube.com/watch?v=B9ImZR-mPFM",
+    "img": "https://i.ytimg.com/vi/B9ImZR-mPFM/hqdefault.jpg",
+    "story": "WATCH: JD Vance speaks at Turning Point USA's AmericaFest in Phoenix",
+    "watching": "42",
+    "reports": [
+     {
+      "outlet": "Toronto Star",
+      "title": "Vance is taking center stage at the Turning Point conference as he considers a run for president",
+      "url": "https://www.thestar.com/news/world/united-states/vance-is-taking-center-stage-at-the-turning-point-conference-as-he-considers-a-run-for-president/article_8c0ab2ee-1e2d-58e1-9aaf-b7f78be22e53.html",
+      "t": "Sat 8:53 a.m.",
+      "iso": "2026-12-19T13:53:41+00:00"
+     }
+    ]
+   },
+   {
+    "net": "Fox News",
+    "r": "us",
     "title": "WATCH LIVE: Fox News' All-American Christmas tree",
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "70"
+    "watching": "49"
    },
    {
     "net": "Forbes Breaking News",
@@ -3105,7 +3304,7 @@
     "url": "https://www.youtube.com/watch?v=Mt9Rtlls6lM",
     "img": "https://i.ytimg.com/vi/Mt9Rtlls6lM/hqdefault.jpg",
     "story": "Senate Holds Final Hours Of GOP-Controlled Session Before Democrats Ta",
-    "watching": "405"
+    "watching": "420"
    },
    {
     "net": "Forbes Breaking News",
@@ -3114,7 +3313,7 @@
     "url": "https://www.youtube.com/watch?v=J1UZ77TMeik",
     "img": "https://i.ytimg.com/vi/J1UZ77TMeik/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "25",
+    "watching": "31",
     "rolling": true
    },
    {
@@ -3124,7 +3323,7 @@
     "url": "https://www.youtube.com/watch?v=siU-aSSqtJk",
     "img": "https://i.ytimg.com/vi/siU-aSSqtJk/hqdefault.jpg",
     "story": "Thousands protest in Paris as 70,000 officers deployed across country",
-    "watching": "391"
+    "watching": "399"
    }
   ],
   "upcoming": [],
@@ -3173,36 +3372,39 @@
  },
  "pm": [],
  "blogs_auto": [],
- "related": {
-  "auto-2aac48b6": {
-   "ties": [
-    "texas"
-   ],
-   "stories": [],
-   "views": [
-    {
-     "outlet": "AEI",
-     "kind": "Think tank",
-     "title": "2026 Tech Year in Review",
-     "url": "https://www.aei.org/domestic-policy/2026-tech-year-in-review/"
-    }
-   ]
-  }
- },
+ "related": {},
  "canangle": {},
  "canangle_live": {
-  "https://www.youtube.com/watch?v=siU-aSSqtJk": {
-   "story": "Thousands protest in Paris as 70,000 officers deployed across country",
-   "us": false,
+  "https://www.youtube.com/watch?v=B9ImZR-mPFM": {
+   "story": "WATCH: JD Vance speaks at Turning Point USA's AmericaFest in Phoenix",
+   "us": true,
    "specific": 1,
    "stories": [
     {
-     "t": "Thu 3:23 p.m.",
-     "iso": "2026-12-17T20:23:12+00:00",
-     "outlet": "CBC News",
-     "title": "Ottawa says Trump's Paris Agreement withdrawal is hindering Canada's climate goals",
-     "url": "https://www.cbc.ca/news/politics/trump-climate-paris-canada-emissions-9.7466111?cmp=rss",
+     "t": "Fri 5:00 a.m.",
+     "iso": "2026-12-18T10:00:00+00:00",
+     "outlet": "Toronto Star",
+     "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
+     "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html",
      "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
+  "https://www.youtube.com/watch?v=Mt9Rtlls6lM": {
+   "story": "Senate Holds Final Hours Of GOP-Controlled Session Before Democrats Take Over",
+   "us": true,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Fri 6:22 a.m.",
+     "iso": "2026-12-18T11:22:07+00:00",
+     "outlet": "Canada's National Observer",
+     "title": "Newfoundland and Labrador premier promises vote on a final Quebec energy agreement",
+     "url": "https://www.nationalobserver.com/2026/12/18/news/newfoundland-labrador-premier-promises-vote-final-quebec-energy-agreement",
+     "ca": false,
      "tie": ""
     }
    ],
@@ -4216,13 +4418,9 @@
  ],
  "noembed": [
   "0bLqaqPAt_k",
-  "CK7Vv8uSNHE",
-  "EsXCkYE_q0w",
   "J3FV4iY8p5w",
   "L6qtnHZxwEw",
   "NuEr0Q_AS6U",
-  "WtM1J61Z1lE",
-  "jK9BDsPx-HA",
   "ldElU-Q5Qyo",
   "t_HBrWb84eY"
  ]
