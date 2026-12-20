@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-20T15:33:17.335784+00:00",
- "checkedLabel": "Sun 10:33 a.m.",
+ "checked": "2026-12-20T15:43:16.875219+00:00",
+ "checkedLabel": "Sun 10:43 a.m.",
  "stories": [
   {
    "key": "top",
@@ -31,6 +31,24 @@
  ],
  "wire": [
   [
+   "Sun 10:38 a.m.",
+   "Canada",
+   "‘Happy hippo’: Toronto Zoo celebrates endangered pygmy hippo’s 32nd birthday",
+   "CTV News",
+   "https://www.ctvnews.ca/toronto/article/happy-hippo-toronto-zoo-celebrates-endangered-pygmy-hippos-32nd-birthday/",
+   "2026-12-20T15:38:14+00:00",
+   2
+  ],
+  [
+   "Sun 10:33 a.m.",
+   "Latest",
+   "This week on \"Sunday Morning\" (Dec. 20)",
+   "CBS News",
+   "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
+   "2026-12-20T15:33:55+00:00",
+   1
+  ],
+  [
    "Sun 10:30 a.m.",
    "Latest",
    "Nature: Snow geese and trumpeter swans",
@@ -55,16 +73,7 @@
    "CBS News",
    "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
    "2026-12-20T15:28:33+00:00",
-   3
-  ],
-  [
-   "Sun 10:27 a.m.",
-   "Latest",
-   "This week on \"Sunday Morning\" (Dec. 20)",
-   "CBS News",
-   "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
-   "2026-12-20T15:27:54+00:00",
-   1
+   2
   ],
   [
    "Sun 10:26 a.m.",
@@ -153,7 +162,7 @@
    "\"Dune: Part Three\" director Denis Villeneuve on becoming a filmmaker: \"It was not supposed to happen\"",
    "CBS News",
    "https://www.cbsnews.com/news/dune-part-three-director-denis-villeneuve/",
-   "2026-12-20T15:11:51+00:00",
+   "2026-12-20T15:11:00+00:00",
    1
   ],
   [
@@ -207,7 +216,7 @@
    "The power of Kirk Franklin's message",
    "CBS News",
    "https://www.cbsnews.com/news/the-power-of-kirk-franklins-message/",
-   "2026-12-20T14:55:33+00:00",
+   "2026-12-20T14:55:00+00:00",
    1
   ],
   [
@@ -245,15 +254,6 @@
    "https://www.cbsnews.com/news/when-it-comes-to-movies-how-long-is-too-long/",
    "2026-12-20T14:45:39+00:00",
    1
-  ],
-  [
-   "Sun 9:44 a.m.",
-   "Latest",
-   "When it comes to movies, how long is too long?",
-   "CBS News",
-   "https://www.cbsnews.com/video/when-it-comes-to-movies-how-long-is-too-long/",
-   "2026-12-20T14:44:01+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -285,10 +285,22 @@
  ],
  "leads": [
   {
-   "score": 17,
+   "score": 24,
+   "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
+   "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826",
+   "outlets": 16,
+   "why": [
+    "National Newswatch #8",
+    "National Newswatch #19",
+    "National Newswatch #20"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 20,
    "title": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
    "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151",
-   "outlets": 12,
+   "outlets": 21,
    "why": [
     "CBC News front #5"
    ],
@@ -312,18 +324,6 @@
     "National Newswatch #9",
     "National Newswatch #7",
     "National Newswatch #10"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 15,
-   "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
-   "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826",
-   "outlets": 8,
-   "why": [
-    "National Newswatch #8",
-    "National Newswatch #19",
-    "National Newswatch #20"
    ],
    "theme": ""
   },
@@ -354,14 +354,6 @@
    "theme": ""
   },
   {
-   "score": 13,
-   "title": "Israel’s PM condemns violence during recent anti-government protest",
-   "url": "https://globalnews.ca/news/12200181/israel-anti-government-protests-netanyahu-eisenkot/",
-   "outlets": 11,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 12,
    "title": "Luggage maker Heys says vendors, not Costco, bear cost of generous return policy",
    "url": "https://www.ctvnews.ca/business/article/luggage-maker-heys-says-vendors-not-costco-bear-cost-of-generous-return-policy/",
@@ -370,15 +362,61 @@
    "theme": ""
   },
   {
-   "score": 11,
-   "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
-   "url": "https://www.winnipegfreepress.com/business/2026/12/20/brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring",
+   "score": 9,
+   "title": "Free Brazilian gym offers workouts, whey protein and dignity for homeless and recovering addicts",
+   "url": "https://www.thestar.com/news/world/americas/free-brazilian-gym-offers-workouts-whey-protein-and-dignity-for-homeless-and-recovering-addicts/article_6730649d-ba59-5fcb-aca3-c8cd92c25bdd.html",
    "outlets": 9,
    "why": [],
+   "theme": ""
+  },
+  {
+   "score": 8,
+   "title": "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue",
+   "url": "https://www.cbc.ca/news/entertainment/chalamet-artificial-intelligence-guardrails-9.7469453",
+   "outlets": 3,
+   "why": [
+    "CBC News front #2"
+   ],
    "theme": ""
   }
  ],
  "canada": [
+  {
+   "t": "Sun 10:39 a.m.",
+   "iso": "2026-12-20T15:39:45.033000+00:00",
+   "region": "B.C.",
+   "title": "Nearly 12-week strike ends at Prince Rupert export terminal after deal with workers",
+   "summary": "A nearly 12-week long labour dispute at a major export terminal in northern British Columbia has come to an end.",
+   "outlet": "CBC News (CP)",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/british-columbia/prince-rupert-labour-dispute-to-end-9.7469374",
+   "img": "live/img/ca-a01942052bda.jpg",
+   "img_src": "https://i.cbc.ca/ais/b9d7c3b1-a891-48f9-9a1d-9a58d1a558d7,1797740599760/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C422%2C6500%2C3656%29%3BResize%3D620"
+  },
+  {
+   "t": "Sun 10:38 a.m.",
+   "iso": "2026-12-20T15:38:14+00:00",
+   "region": "Ontario",
+   "title": "‘Happy hippo’: Toronto Zoo celebrates endangered pygmy hippo’s 32nd birthday",
+   "summary": "The Toronto Zoo is celebrating one of their pygmy hippo’s birthdays on Sunday afternoon.",
+   "outlet": "CP24",
+   "n": 1,
+   "url": "https://www.cp24.com/local/toronto/2026/12/20/happy-hippo-toronto-zoo-celebrates-endangered-pygmy-hippos-32nd-birthday/",
+   "img": "live/img/ca-ac4a1de7069c.jpg",
+   "img_src": "https://www.cp24.com/resizer/v2/WKFCGXBNCFE7DFMIMMXNUB5ISA.png?smart=true&auth=7fed22c80b953bc9e8d6ce32844233bea34d1a437ba6c0708d6b0eb342587779&width=1200&height=630"
+  },
+  {
+   "t": "Sun 10:32 a.m.",
+   "iso": "2026-12-20T15:32:52.545000+00:00",
+   "region": "Nova Scotia",
+   "title": "This N.S. bridge was replaced in 3 months. It could last for decades",
+   "summary": "Motorists are back on the main route connecting communities on the North Shore, after a three-month detour through winding dirt roads. Last week, a new $2.6-million steel panel bridge opened to traffic in Bayhead, N.S.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/nova-scotia/bridge-replaced-decades-9.7464587",
+   "img": "live/img/ca-3cd472618ac5.jpg",
+   "img_src": "https://i.cbc.ca/ais/b86a0b75-7af5-4711-9c4a-6b3be99af1e9,1797455045894/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C67%2C1768%2C994%29%3BResize%3D620"
+  },
   {
    "t": "Sun 10:29 a.m.",
    "iso": "2026-12-20T15:29:28.072000+00:00",
@@ -450,18 +488,6 @@
    "url": "https://www.cbc.ca/news/canada/nova-scotia/snowfall-outlook-dec-20-9.7469412",
    "img": "live/img/ca-33939526b0fd.jpg",
    "img_src": "https://i.cbc.ca/ais/0044742b-d5c2-4275-a6a8-4b3b7b0a736c,1765199860740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3950%2C2221%29%3BResize%3D620"
-  },
-  {
-   "t": "Sun 9:01 a.m.",
-   "iso": "2026-12-20T14:01:48+00:00",
-   "region": "Ontario",
-   "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
-   "summary": "The stagnating job market has been especially treacherous for Black women, across all levels of education.",
-   "outlet": "CityNews (AP)",
-   "n": 1,
-   "url": "https://toronto.citynews.ca/2026/12/20/brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring/",
-   "img": "live/img/ca-1c35a710dc55.jpg",
-   "img_src": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/8a190074ab27c22580caaf35d4eea602515e045419cd0548f6caa384bff277fd.jpg"
   },
   {
    "t": "Sun 9:00 a.m.",
@@ -658,18 +684,6 @@
    "t": "Sun 5:00 a.m.",
    "iso": "2026-12-20T10:00:00+00:00",
    "region": "Nova Scotia",
-   "title": "This N.S. bridge was replaced in 3 months. It could last for decades",
-   "summary": "Motorists are back on the main route connecting communities on the North Shore, after a three-month detour through winding dirt roads. Last week, a new $2.6-million steel panel bridge opened to traffic in Bayhead, N.S.",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/nova-scotia/bridge-replaced-decades-9.7464587",
-   "img": "live/img/ca-3cd472618ac5.jpg",
-   "img_src": "https://i.cbc.ca/ais/b86a0b75-7af5-4711-9c4a-6b3be99af1e9,1797455045894/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C67%2C1768%2C994%29%3BResize%3D620"
-  },
-  {
-   "t": "Sun 5:00 a.m.",
-   "iso": "2026-12-20T10:00:00+00:00",
-   "region": "Nova Scotia",
    "title": "Halifax Mooseheads make first move at Christmas trade window, but eye more 'skill and grit'",
    "summary": "Less than a month after making a rare in-season coaching change, the Halifax Mooseheads enter the Christmas trade window with the forward position on their wish list.",
    "outlet": "CBC News",
@@ -720,914 +734,6 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
-    "key": "auto-fb278e6d",
-    "words": [
-     "wainwright",
-     "cfb"
-    ],
-    "score": 15,
-    "outlets": 4,
-    "carriers": 7,
-    "tag": "Developing",
-    "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
-    "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/",
-    "outlet": "CTV News",
-    "t": "Sat 7:33 p.m.",
-    "iso": "2026-12-20T00:33:54+00:00",
-    "summary": "After paying for their own trauma care for weeks, civilian firefighters who responded to the CFB Wainwright fire will now have their expenses covered by the federal government.",
-    "first": {
-     "outlet": "CBC News",
-     "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826?cmp=rss",
-     "t": "Sat 12:39 p.m.",
-     "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
-     "iso": "2026-12-19T17:39:58+00:00"
-    },
-    "newest": "2026-12-20T00:33:54+00:00",
-    "photo": {
-     "src": "live/img/auto-fb278e6d-e02eebb130.jpg",
-     "orig": "https://www.ctvnews.ca/resizer/v2/2X22DRFL25DOFOE3GZH7YEKHI4.JPG?smart=true&auth=7407ee13ad964663da30c6a9e3a08d2f4103d544d06952e24dc3255e48994e5a&width=1200&height=630",
-     "caption": "Fire smoke hangs over the hills at the burn area on CFB Wainwright south of the town where a training accident occurred earlier this week, in Wainwright, Alta., on Thursday, Oct. 22, 2026. THE CANADIAN PRESS/Christopher Katsarov. — via CTV News",
-     "alt": "Fire smoke hangs over the hills at the burn area on CFB Wainwright south of the town where a training accident occurred earlier this week, in Wainwright, Alta.,",
-     "outlet": "CTV News",
-     "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/",
-     "since": "2026-12-20T15:35:56.493117+00:00"
-    },
-    "photo_seen": [
-     "https://www.ctvnews.ca/resizer/v2/2X22DRFL25DOFOE3GZH7YEKHI4.JPG?smart=true&auth=7407ee13ad964663da30c6a9e3a08d2f4103d544d06952e24dc3255e48994e5a&width=1200&height=630"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-fb278e6d-e02eebb130.jpg",
-      "orig": "https://www.ctvnews.ca/resizer/v2/2X22DRFL25DOFOE3GZH7YEKHI4.JPG?smart=true&auth=7407ee13ad964663da30c6a9e3a08d2f4103d544d06952e24dc3255e48994e5a&width=1200&height=630",
-      "caption": "Fire smoke hangs over the hills at the burn area on CFB Wainwright south of the town where a training accident occurred earlier this week, in Wainwright, Alta., on Thursday, Oct. 22, 2026. THE CANADIAN PRESS/Christopher Katsarov. — via CTV News",
-      "alt": "Fire smoke hangs over the hills at the burn area on CFB Wainwright south of the town where a training accident occurred earlier this week, in Wainwright, Alta.,",
-      "outlet": "CTV News",
-      "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/"
-     },
-     {
-      "src": "live/img/auto-fb278e6d-0778d510d9.jpg",
-      "orig": "https://edmonton.citynews.ca/wp-content/blogs.dir/sites/15/2026/12/8b700b879b4b141b5c344e30ef35dcd8f37afabc656523b61fee78e8d939a1b4.jpg",
-      "caption": "From: Ottawa to cover therapy costs for civilian firefighters who responded to deadly Wainwright blaze. — via CityNews Edmonton",
-      "alt": "Ottawa to cover therapy costs for civilian firefighters who responded to deadly Wainwright blaze",
-      "outlet": "CityNews Edmonton",
-      "url": "https://edmonton.citynews.ca/2026/12/19/ottawa-to-cover-therapy-costs-for-civilian-firefighters-who-responded-to-deadly-wainwright-blaze/"
-     },
-     {
-      "src": "live/img/auto-fb278e6d-11ffa4e70e.jpg",
-      "orig": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/648/files/2026/10/wainwrightvigil.png",
-      "caption": "From: Ottawa to cover trauma therapy for Wainwright fire responders. — via CKOM / PAnow",
-      "alt": "Ottawa to cover trauma therapy for Wainwright fire responders",
-      "outlet": "CKOM / PAnow",
-      "url": "https://www.ckom.com/2026/12/19/ottawa-to-cover-trauma-therapy-for-wainwright-fire-responders/"
-     },
-     {
-      "src": "live/img/auto-fb278e6d-2ffab8c0bd.jpg",
-      "orig": "https://i.cbc.ca/ais/06d593f9-5c00-4704-a9ff-2059f6f8474d,1797709493741/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-      "caption": "From: Ottawa will pay for CFB Wainwright firefighters’ trauma care. — via CBC News",
-      "alt": "Ottawa will pay for CFB Wainwright firefighters’ trauma care",
-      "outlet": "CBC News",
-      "url": "https://www.cbc.ca/player/play/video/9.7468939"
-     }
-    ],
-    "independent": 4,
-    "reports": [
-     {
-      "outlet": "CBC News",
-      "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826",
-      "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
-      "t": "Sat 4:15 p.m.",
-      "iso": "2026-12-19T21:15:50.914000+00:00",
-      "exclusive": true
-     },
-     {
-      "t": "Sat 7:33 p.m.",
-      "iso": "2026-12-20T00:33:54+00:00",
-      "outlet": "CTV News",
-      "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
-      "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/",
-      "desc": "After paying for their own trauma care for weeks, civilian firefighters who responded to the CFB Wainwright fire will now have their expenses covered by the federal government."
-     },
-     {
-      "t": "Sat 7:33 p.m.",
-      "iso": "2026-12-20T00:33:54+00:00",
-      "outlet": "CP24",
-      "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
-      "url": "https://www.cp24.com/news/canada/2026/12/20/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/",
-      "desc": ""
-     },
-     {
-      "t": "Sat 4:53 p.m.",
-      "iso": "2026-12-19T21:53:02+00:00",
-      "outlet": "CityNews Edmonton",
-      "title": "Ottawa to cover therapy costs for civilian firefighters who responded to deadly Wainwright blaze",
-      "url": "https://edmonton.citynews.ca/2026/12/19/ottawa-to-cover-therapy-costs-for-civilian-firefighters-who-responded-to-deadly-wainwright-blaze/",
-      "desc": "Ottawa will cover all trauma therapy and medication costs for civilian firefighters who responded to October's deadly fire at CFB Wainwright."
-     },
-     {
-      "t": "Sat 4:53 p.m.",
-      "iso": "2026-12-19T21:53:02+00:00",
-      "outlet": "CityNews Calgary",
-      "title": "Ottawa to cover therapy costs for civilian firefighters who responded to deadly Wainwright blaze",
-      "url": "https://calgary.citynews.ca/2026/12/19/ottawa-to-cover-therapy-costs-for-civilian-firefighters-who-responded-to-deadly-wainwright-blaze/",
-      "desc": ""
-     },
-     {
-      "t": "Sat 4:00 p.m.",
-      "iso": "2026-12-19T21:00:50+00:00",
-      "outlet": "CKOM / PAnow",
-      "title": "Ottawa to cover trauma therapy for Wainwright fire responders",
-      "url": "https://www.ckom.com/2026/12/19/ottawa-to-cover-trauma-therapy-for-wainwright-fire-responders/",
-      "desc": "Defence Minister David McGuinty says the federal government will pay for psychological care, counselling and medication for civilian firefighters who battled October's deadly military base blaze."
-     },
-     {
-      "t": "Sat 3:17 p.m.",
-      "iso": "2026-12-19T20:17:59.126000+00:00",
-      "outlet": "CBC News",
-      "title": "Ottawa will pay for CFB Wainwright firefighters’ trauma care",
-      "url": "https://www.cbc.ca/player/play/video/9.7468939",
-      "desc": "Defence Minister David McGuinty says Ottawa will now cover the full cost of specialized trauma care for CFB Wainwright firefighters who have been paying out-of-pocket for two months since a deadly fire at the training base on Oct. 17."
-     },
-     {
-      "t": "Sat 1:07 p.m.",
-      "iso": "2026-12-19T18:07:46+00:00",
-      "outlet": "Global News",
-      "title": "Ottawa will now pay for CFB Wainwright firefighters’ trauma care: McGuinty",
-      "url": "https://globalnews.ca/news/12199637/cfb-wainwright-firefighters-trauma-care/",
-      "desc": "In a statement posted to social media Saturday, Defence Minister David McGuinty said anyone who has already paid for their care will be reimbursed in full."
-     }
-    ],
-    "sources": [
-     {
-      "t": "Sat 4:00 p.m.",
-      "primary": false,
-      "outlet": "CKOM / PAnow",
-      "title": "Ottawa to cover trauma therapy for Wainwright fire responders",
-      "url": "https://www.ckom.com/2026/12/19/ottawa-to-cover-trauma-therapy-for-wainwright-fire-responders/",
-      "desc": "Defence Minister David McGuinty says the federal government will pay for psychological care, counselling and medication for civilian firefighters who battled October's deadly military base blaze.",
-      "wire": "The Canadian Press",
-      "by": [
-       {
-        "outlet": "CKOM / PAnow",
-        "src": "The Canadian Press",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"The Canadian Press\"}] \"The Canadian Pr"
-       },
-       {
-        "outlet": "CTV News",
-        "src": "The Canadian Press",
-        "byline": "Raaj\" \"Vassy Kapelos\" \"Andrew Johnson\" \"The Canadian Press\" \"Stephen Hunt\" \"St"
-       },
-       {
-        "outlet": "CP24",
-        "src": "The Canadian Press",
-        "byline": "[ { \"@type\": \"Person\", \"name\": \"Michael Serapio\", } ] \"Michael Serapio\" \"Michael Serapio\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" "
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CTV News",
-        "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/"
-       },
-       {
-        "outlet": "CP24",
-        "url": "https://www.cp24.com/news/canada/2026/12/20/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/"
-       }
-      ]
-     },
-     {
-      "t": "Sat 4:53 p.m.",
-      "primary": false,
-      "outlet": "CityNews Edmonton",
-      "title": "Ottawa to cover therapy costs for civilian firefighters who responded to deadly Wainwright blaze",
-      "url": "https://edmonton.citynews.ca/2026/12/19/ottawa-to-cover-therapy-costs-for-civilian-firefighters-who-responded-to-deadly-wainwright-blaze/",
-      "desc": "Ottawa will cover all trauma therapy and medication costs for civilian firefighters who responded to October's deadly fire at CFB Wainwright.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "CityNews Edmonton",
-        "src": "Rogers",
-        "byline": "[{\"@id\":\"https://edmonton.citynews.ca/#/schema/person/fede01291c2e6f3f5fe805acc41a6fdf\"}] \"rdm_dev\" News Staff By News S"
-       },
-       {
-        "outlet": "CityNews Calgary",
-        "src": "Rogers",
-        "byline": "[{\"@id\":\"https://calgary.citynews.ca/#/schema/person/fede01291c2e6f3f5fe805acc41a6fdf\"}] \"rdm_dev\" News Staff By News St"
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CityNews Calgary",
-        "url": "https://calgary.citynews.ca/2026/12/19/ottawa-to-cover-therapy-costs-for-civilian-firefighters-who-responded-to-deadly-wainwright-blaze/"
-       }
-      ]
-     },
-     {
-      "t": "Sat 3:17 p.m.",
-      "primary": false,
-      "outlet": "CBC News",
-      "title": "Ottawa will pay for CFB Wainwright firefighters’ trauma care",
-      "url": "https://www.cbc.ca/player/play/video/9.7468939",
-      "desc": "Defence Minister David McGuinty says Ottawa will now cover the full cost of specialized trauma care for CFB Wainwright firefighters who have been paying out-of-pocket for two months since a deadly fire at the training base on Oct. 17.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "CBC News",
-        "src": "CBC",
-        "byline": "{\"profile\":{\"title\":\"\",\"name\":\"\",\"biography\":\"\",\"sourceId\":\"\",,\"links\":null,\"photoURL\":\"\"},\"recentContent\":{}} \"\" "
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 1:07 p.m.",
-      "primary": false,
-      "outlet": "Global News",
-      "title": "Ottawa will now pay for CFB Wainwright firefighters’ trauma care: McGuinty",
-      "url": "https://globalnews.ca/news/12199637/cfb-wainwright-firefighters-trauma-care/",
-      "desc": "In a statement posted to social media Saturday, Defence Minister David McGuinty said anyone who has already paid for their care will be reimbursed in full.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Global News",
-        "src": "Corus",
-        "byline": "{\"@type\":\"Person\",\"name\":\"Rachel Morgan\",} Name Jimbo Jones F*CK THE LIBERALS! MSGH MJG Shameful. Anonymous Neil Patrick"
-       }
-      ],
-      "copies": []
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "canada": "canadian",
-    "canus": false,
-    "incoherent": false,
-    "popular": 5,
-    "us_election": false,
-    "fronts": 0,
-    "fronts_ca": 0,
-    "fronts_who": [],
-    "judgment": "national",
-    "judgment_why": "National: affects many people; carried across the country (national desks).",
-    "weight": 39.5,
-    "exclusive": {
-     "outlet": "CBC News",
-     "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826",
-     "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
-     "t": "Sat 4:15 p.m.",
-     "iso": "2026-12-19T21:15:50.914000+00:00",
-     "confirmed_by": []
-    },
-    "scoop_outlet": "CBC News",
-    "scoop_why": "Exclusive credit kept: CBC News broke this story (Sat 4:15 p.m.).",
-    "videos": [
-     {
-      "net": "CBC News",
-      "url": "https://www.youtube.com/watch?v=VbhD_f5c0Ic",
-      "title": "Ottawa will pay for CFB Wainwright firefighters’ trauma care",
-      "img": "https://i.ytimg.com/vi/VbhD_f5c0Ic/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "Global News",
-      "url": "https://www.youtube.com/watch?v=o_fwiCNXd4Y",
-      "title": "Ottawa will pay for CFB Wainwright firefighters’ trauma care: minister",
-      "img": "https://i.ytimg.com/vi/o_fwiCNXd4Y/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "CTV News",
-      "url": "https://www.youtube.com/watch?v=dVgbJsRL0F4",
-      "title": "Ottawa announces new support package for civilian firefighters at CFB Wainwright",
-      "img": "https://i.ytimg.com/vi/dVgbJsRL0F4/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "CTV News",
-      "url": "https://www.youtube.com/watch?v=HLPg83-zrCs",
-      "title": "Ottawa to pay for psychological care of CFB Wainwright firefighters",
-      "img": "https://i.ytimg.com/vi/HLPg83-zrCs/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     }
-    ]
-   },
-   {
-    "key": "auto-a3dd06fd",
-    "words": [
-     "epstein"
-    ],
-    "score": 8,
-    "outlets": 5,
-    "carriers": 6,
-    "tag": "Breaking",
-    "title": "Melania Trump demands apology from lawmaker over Epstein comments",
-    "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
-    "outlet": "CTV News",
-    "t": "Sat 4:37 p.m.",
-    "iso": "2026-12-19T21:37:45+00:00",
-    "summary": "U.S. first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her.",
-    "first": {
-     "outlet": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-     "t": "Sat 3:38 p.m.",
-     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-     "iso": "2026-12-19T20:38:17+00:00"
-    },
-    "newest": "2026-12-20T15:25:30+00:00",
-    "photo": {
-     "src": "live/img/auto-a3dd06fd-f2a3904ff1.jpg",
-     "orig": "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630",
-     "caption": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Julia Demaree Nikhinson). — via CTV News",
-     "alt": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Jul",
-     "outlet": "CTV News",
-     "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
-     "since": "2026-12-20T15:36:05.711509+00:00"
-    },
-    "photo_seen": [
-     "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-a3dd06fd-f2a3904ff1.jpg",
-      "orig": "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630",
-      "caption": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Julia Demaree Nikhinson). — via CTV News",
-      "alt": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Jul",
-      "outlet": "CTV News",
-      "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/"
-     },
-     {
-      "src": "live/img/auto-a3dd06fd-187a40e7c6.jpg",
-      "orig": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3BResize%3D620",
-      "caption": "Melania Trump, wife of the U.S. president, left, blasted U.S. Rep. Thomas Massie of Kentucky, right, on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her. (Jeenah Moon, Annabelle Gordon/Reuters) — via CBC News",
-      "alt": "Melania Trump, wife of the U.S. president, left, blasted U.S. Rep. Thomas Massie of Kentucky, right, on Saturday for suggesting, without evidence, that the Jeff",
-      "outlet": "CBC News",
-      "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957"
-     },
-     {
-      "src": "live/img/auto-a3dd06fd-d3ae72acdc.jpg",
-      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-      "caption": "Melania Trump in a black and white striped blazer. — via BBC News",
-      "alt": "Melania Trump in a black and white striped blazer",
-      "outlet": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "src": "live/img/auto-a3dd06fd-63b09dcd43.jpg",
-      "orig": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797776213499_Mtp_clip_scottepstein_261220_S3_1920x1080-utbypq.jpg",
-      "caption": "From: Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill. — via NBC News",
-      "alt": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
-      "outlet": "NBC News",
-      "url": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942"
-     }
-    ],
-    "independent": 5,
-    "reports": [
-     {
-      "t": "Sun 10:25 a.m.",
-      "iso": "2026-12-20T15:25:30+00:00",
-      "outlet": "The Hill",
-      "title": "Johnson says he voted for Epstein bill in respect for ‘the equities of the House’",
-      "url": "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/",
-      "desc": ""
-     },
-     {
-      "t": "Sun 9:16 a.m.",
-      "iso": "2026-12-20T14:16:58+00:00",
-      "outlet": "NBC News",
-      "title": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
-      "url": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942",
-      "desc": "In an exclusive interview with Meet the Press, Sen. Tim Scott (R-S.C.) says his vote to override President Trump’s Epstein bill veto was about “restoring trust” and responding to his “bosses” in South Carolina."
-     },
-     {
-      "t": "Sat 4:37 p.m.",
-      "iso": "2026-12-19T21:37:45+00:00",
-      "outlet": "CTV News",
-      "title": "Melania Trump demands apology from lawmaker over Epstein comments",
-      "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
-      "desc": "U.S. first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her."
-     },
-     {
-      "t": "Sat 4:37 p.m.",
-      "iso": "2026-12-19T21:37:45+00:00",
-      "outlet": "CP24",
-      "title": "Melania Trump demands apology from lawmaker over Epstein comments",
-      "url": "https://www.cp24.com/news/world/2026/12/19/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
-      "desc": ""
-     },
-     {
-      "t": "Sat 3:53 p.m.",
-      "iso": "2026-12-19T20:53:14.197000+00:00",
-      "outlet": "CBC News",
-      "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
-      "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
-      "desc": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her."
-     },
-     {
-      "t": "Sat 3:38 p.m.",
-      "iso": "2026-12-19T20:38:17+00:00",
-      "outlet": "BBC News",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
-     }
-    ],
-    "sources": [
-     {
-      "t": "Sun 10:25 a.m.",
-      "primary": false,
-      "outlet": "The Hill",
-      "title": "Johnson says he voted for Epstein bill in respect for ‘the equities of the House’",
-      "url": "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/",
-      "desc": "",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "The Hill",
-        "src": "The Hill",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sun 9:16 a.m.",
-      "primary": false,
-      "outlet": "NBC News",
-      "title": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
-      "url": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942",
-      "desc": "In an exclusive interview with Meet the Press, Sen. Tim Scott (R-S.C.) says his vote to override President Trump’s Epstein bill veto was about “restoring trust” and responding to his “bosses” in South Carolina.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "NBC News",
-        "src": "NBC News",
-        "byline": "\"NBCNews.com\" [{\"@context\":\"https://schema.org/\",\"@type\":\"NewsMediaOrganization\",\"name\":\"NBC News\",}] \"mps\" "
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 4:37 p.m.",
-      "primary": false,
-      "outlet": "CTV News",
-      "title": "Melania Trump demands apology from lawmaker over Epstein comments",
-      "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
-      "desc": "U.S. first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her.",
-      "wire": "The Canadian Press",
-      "by": [
-       {
-        "outlet": "CTV News",
-        "src": "The Canadian Press",
-        "byline": "Raaj\" \"Vassy Kapelos\" \"Andrew Johnson\" \"The Canadian Press\" \"Stephen Hunt\" \"St"
-       },
-       {
-        "outlet": "CP24",
-        "src": "AFP",
-        "byline": "\"@type\": \"Person\",\n      \"name\": \"AFP Staff\","
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CP24",
-        "url": "https://www.cp24.com/news/world/2026/12/19/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/"
-       }
-      ]
-     },
-     {
-      "t": "Sat 3:53 p.m.",
-      "primary": false,
-      "outlet": "CBC News",
-      "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
-      "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
-      "desc": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her.",
-      "wire": "Reuters",
-      "by": [
-       {
-        "outlet": "CBC News",
-        "src": "Reuters",
-        "byline": "toURL\":\"\"},\"recentContent\":{}} \"Thomson Reuters\"  Thomson Reuters"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 3:38 p.m.",
-      "primary": false,
-      "outlet": "BBC News",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "BBC News",
-        "src": "BBC News",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"Ana Faguy\"}] https://www.facebook.com/bbcnews"
-       }
-      ],
-      "copies": []
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "canada": "none",
-    "canus": false,
-    "incoherent": false,
-    "popular": 0,
-    "us_election": false,
-    "fronts": 1,
-    "fronts_ca": 1,
-    "fronts_who": [
-     "CTV News"
-    ],
-    "judgment": "national",
-    "judgment_why": "National: affects some people; carried across the country (national desks).",
-    "weight": 30.0
-   },
-   {
-    "key": "auto-f4f11c8c",
-    "words": [
-     "serbian",
-     "russian"
-    ],
-    "score": 17,
-    "outlets": 4,
-    "carriers": 4,
-    "tag": "Breaking",
-    "title": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
-    "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151",
-    "outlet": "CBC News",
-    "t": "Sun 9:56 a.m.",
-    "iso": "2026-12-20T14:56:06.235000+00:00",
-    "summary": "CBC News was given access this month to a secretive command centre in Kyiv, Ukraine, where dozens of drone pilots scan the skies for Russian threats.",
-    "first": {
-     "outlet": "Kyiv Independent",
-     "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
-     "t": "Sat 12:53 p.m.",
-     "title": "US intelligence believes Russian spies behind massive blasts at Serbian defense plant, sources tell NYT",
-     "iso": "2026-12-19T17:53:53+00:00"
-    },
-    "newest": "2026-12-20T14:56:06.235000+00:00",
-    "photo": {
-     "src": "live/img/auto-f4f11c8c-0b52a6fbbe.jpg",
-     "orig": "https://i.cbc.ca/ais/619cb25a-2e6a-49ca-a19f-65f7ff2e3778,1797605843771/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C307%2C3920%2C2205%29%3BResize%3D620",
-     "caption": "A Ukrainian drone pilot, who goes by the call sign Racer, works to intercept Russian drones from a secretive command centre in Kyiv. (Briar Stewart/CBC) — via CBC News",
-     "alt": "A Ukrainian drone pilot, who goes by the call sign Racer, works to intercept Russian drones from a secretive command centre in Kyiv.",
-     "outlet": "CBC News",
-     "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151",
-     "since": "2026-12-20T15:35:52.605687+00:00"
-    },
-    "photo_seen": [
-     "https://i.cbc.ca/ais/619cb25a-2e6a-49ca-a19f-65f7ff2e3778,1797605843771/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C307%2C3920%2C2205%29%3BResize%3D620"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-f4f11c8c-0b52a6fbbe.jpg",
-      "orig": "https://i.cbc.ca/ais/619cb25a-2e6a-49ca-a19f-65f7ff2e3778,1797605843771/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C307%2C3920%2C2205%29%3BResize%3D620",
-      "caption": "A Ukrainian drone pilot, who goes by the call sign Racer, works to intercept Russian drones from a secretive command centre in Kyiv. (Briar Stewart/CBC) — via CBC News",
-      "alt": "A Ukrainian drone pilot, who goes by the call sign Racer, works to intercept Russian drones from a secretive command centre in Kyiv.",
-      "outlet": "CBC News",
-      "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151"
-     },
-     {
-      "src": "live/img/auto-f4f11c8c-9cdf9550b5.jpg",
-      "orig": "https://assets.kyivindependent.com/content/images/2026/12/upd_Christmas-Tree_Sloviansk_23_20261220-091114_20261220-092236-16x9.jpg",
-      "caption": "From: 'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations. — via Kyiv Independent",
-      "alt": "'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations",
-      "outlet": "Kyiv Independent",
-      "url": "https://kyivindependent.com/we-need-to-hope-for-the-best-as-russian-troops-approach-sloviansk-residents-cling-to-christmas-celebrations/"
-     }
-    ],
-    "independent": 4,
-    "reports": [
-     {
-      "t": "Sun 9:56 a.m.",
-      "iso": "2026-12-20T14:56:06.235000+00:00",
-      "outlet": "CBC News",
-      "title": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
-      "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151",
-      "desc": "CBC News was given access this month to a secretive command centre in Kyiv, Ukraine, where dozens of drone pilots scan the skies for Russian threats."
-     },
-     {
-      "t": "Sun 6:29 a.m.",
-      "iso": "2026-12-20T11:29:32+00:00",
-      "outlet": "Kyiv Independent",
-      "title": "'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations",
-      "url": "https://kyivindependent.com/we-need-to-hope-for-the-best-as-russian-troops-approach-sloviansk-residents-cling-to-christmas-celebrations/",
-      "desc": "Editor's note: This story contains graphic descriptions that some readers may find disturbing. SLOVIANSK, Donetsk Oblast — A tall man dressed elegantly in a long black overcoat walks through a neat line of Christmas trees in the battered city of Sloviansk, trying to pick which one to take home.…"
-     },
-     {
-      "t": "Sun 4:30 a.m.",
-      "iso": "2026-12-20T09:30:06+00:00",
-      "outlet": "Euronews",
-      "title": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
-      "url": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
-      "desc": ""
-     },
-     {
-      "t": "Sat 9:56 p.m.",
-      "iso": "2026-12-20T02:56:06+00:00",
-      "outlet": "The Hill",
-      "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
-      "url": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
-      "desc": ""
-     }
-    ],
-    "sources": [
-     {
-      "t": "Sun 9:56 a.m.",
-      "primary": false,
-      "outlet": "CBC News",
-      "title": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
-      "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151",
-      "desc": "CBC News was given access this month to a secretive command centre in Kyiv, Ukraine, where dozens of drone pilots scan the skies for Russian threats.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "CBC News",
-        "src": "CBC",
-        "byline": "own staff: Correspondent"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sun 6:29 a.m.",
-      "primary": false,
-      "outlet": "Kyiv Independent",
-      "title": "'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations",
-      "url": "https://kyivindependent.com/we-need-to-hope-for-the-best-as-russian-troops-approach-sloviansk-residents-cling-to-christmas-celebrations/",
-      "desc": "Editor's note: This story contains graphic descriptions that some readers may find disturbing. SLOVIANSK, Donetsk Oblast — A tall man dressed elegantly in a long black overcoat walks through a neat line of Christmas trees in the battered city of Sloviansk, trying to pick which one to take home.…",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Kyiv Independent",
-        "src": "Kyiv Independent",
-        "byline": "own staff: Reporter"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sun 4:30 a.m.",
-      "primary": false,
-      "outlet": "Euronews",
-      "title": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
-      "url": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
-      "desc": "",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Euronews",
-        "src": "Euronews",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 9:56 p.m.",
-      "primary": false,
-      "outlet": "The Hill",
-      "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
-      "url": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
-      "desc": "",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "The Hill",
-        "src": "The Hill",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "canada": "none",
-    "canus": false,
-    "incoherent": false,
-    "popular": 0,
-    "us_election": false,
-    "fronts": 2,
-    "fronts_ca": 1,
-    "fronts_who": [
-     "CBC News",
-     "BBC News"
-    ],
-    "judgment": "national",
-    "judgment_why": "National: affects many people; carried beyond one city.",
-    "weight": 37.0
-   }
-  ],
-  "considered": [
-   {
-    "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
-    "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/",
-    "rank": 1,
-    "live": "",
-    "weight": 39.5,
-    "score": 15,
-    "independent": 4,
-    "most_read": 5,
-    "canada": "canadian",
-    "theme": "",
-    "top": true,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "Canadian, older",
-    "carriers": 7,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (national desks)."
-   },
-   {
-    "title": "Melania Trump demands apology from lawmaker over Epstein comments",
-    "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
-    "rank": 2,
-    "live": "",
-    "weight": 30.0,
-    "score": 8,
-    "independent": 5,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": true,
-    "fronts": 1,
-    "fronts_who": [
-     "CTV News"
-    ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 6,
-    "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (national desks)."
-   },
-   {
-    "title": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
-    "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151",
-    "rank": 3,
-    "live": "",
-    "weight": 37.0,
-    "score": 17,
-    "independent": 4,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": true,
-    "fronts": 2,
-    "fronts_who": [
-     "CBC News",
-     "BBC News"
-    ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 4,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried beyond one city."
-   },
-   {
-    "title": "JD Vance booed, heckled while trying to rally crowd after midterm defeats",
-    "url": "https://www.cp24.com/news/world/2026/12/19/jd-vance-booed-heckled-while-trying-to-rally-crowd-after-midterm-defeats/",
-    "rank": 4,
-    "live": "",
-    "weight": 35.0,
-    "score": 14,
-    "independent": 6,
-    "most_read": 0,
-    "canada": "tie",
-    "theme": "",
-    "top": false,
-    "fronts": 4,
-    "fronts_who": [
-     "NBC News",
-     "CBS News",
-     "ABC News",
-     "BBC News"
-    ],
-    "rule": "From abroad, tied to Canada",
-    "carriers": 8,
-    "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (national desks)."
-   },
-   {
-    "title": "No respite for Palestine under Eisenkot as Israeli tanks advance into Gaza displacement areas",
-    "url": "https://www.middleeasteye.net/news/israeli-forces-enter-palestinian-areas-deir-al-balah-aid-groups-accuse-eisenkot-no-change-gaza",
-    "rank": 5,
-    "live": "",
-    "weight": 22.0,
-    "score": 13,
-    "independent": 4,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "The Globe and Mail"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 4,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried by a few newsrooms."
-   },
-   {
-    "title": "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue",
-    "url": "https://www.cbc.ca/news/entertainment/chalamet-artificial-intelligence-guardrails-9.7469453",
-    "rank": 6,
-    "live": "",
-    "weight": 18.5,
-    "score": 8,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 2,
-    "fronts_who": [
-     "CBC News",
-     "NBC News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 3,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried by a few newsrooms."
-   },
-   {
-    "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-    "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-    "rank": 7,
-    "live": "",
-    "weight": 17.5,
-    "score": 13,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "tie",
-    "theme": "",
-    "top": false,
-    "fronts": 2,
-    "fronts_who": [
-     "NBC News",
-     "CBS News"
-    ],
-    "rule": "From abroad, tied to Canada",
-    "carriers": 3,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried only by Vancouver desks."
-   },
-   {
-    "title": "Canada’s non-U.S. exports rise as work continues to diversify global trade",
-    "score": 17,
-    "why": "not built: only 1 independent report(s) (12 sites)"
-   },
-   {
-    "title": "PM Carney insists Canadians support C-39, points to byelection victories",
-    "score": 16,
-    "why": "not built: only 1 independent report(s) (3 sites)"
-   },
-   {
-    "title": "\"Dune: Part Three\" director Denis Villeneuve on becoming a filmmaker: \"It was not supposed to happen\"",
-    "score": 13,
-    "why": "not built: only 2 independent report(s) (10 sites)"
-   },
-   {
-    "title": "Luggage maker Heys says vendors, not Costco, bear cost of generous return policy",
-    "score": 12,
-    "why": "not built: only 1 independent report(s) (12 sites)"
-   },
-   {
-    "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
-    "score": 11,
-    "why": "not built: only 1 independent report(s) (9 sites)"
-   },
-   {
-    "title": "Antti Niemi, 1st Finland-born goalie to win Stanley Cup, dead at 43",
-    "score": 8,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Free Brazilian gym offers workouts, whey protein and dignity for homeless and recovering addicts",
-    "score": 8,
-    "why": "not built: only 1 independent report(s) (8 sites)"
-   },
-   {
-    "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
-    "score": 8,
-    "why": "not built: only 1 independent report(s) (8 sites)"
-   },
-   {
-    "title": "Carney was required to disclose friendship with Telesat CEO when he became PM: ethics watchdog",
-    "score": 7,
-    "why": "not built: only 1 independent report(s) (3 sites)"
-   }
-  ],
-  "moved": [],
-  "top_n": 3,
-  "more": [
-   {
     "key": "auto-f9270e43",
     "words": [
      "turning",
@@ -1660,11 +766,9 @@
      "alt": "U.S. Vice-President JD Vance speaks at Turning Point USA's AmericaFest 2026 in Phoenix, Saturday, Dec. 19, 2026. (AP Photo/Mark Schiefelbein)",
      "outlet": "CP24",
      "url": "https://www.cp24.com/news/world/2026/12/19/jd-vance-booed-heckled-while-trying-to-rally-crowd-after-midterm-defeats/",
-     "since": "2026-12-20T15:15:16.799380+00:00"
+     "since": "2026-12-20T15:45:24.539171+00:00"
     },
     "photo_seen": [
-     "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/spencer-pratt-amfest-1.jpg",
-     "https://i.abcnewsfe.com/a/3e151e81-3e0e-4cf9-b4ba-7e036f98cfd3/vance-gty-jt-261219_1797713657559_hpMain_16x9.jpg?w=1600",
      "https://www.cp24.com/resizer/v2/HSK3ISQOZ3OC7VOKPNRXQTAXKY.jpg?smart=true&auth=84fcfb1f23deb8a0d0c2b01abf9a45a5ef33a612317107d8004bc93bb14a1c4e&width=1200&height=630"
     ],
     "photos": [
@@ -1916,14 +1020,6 @@
     "weight": 35.0,
     "videos": [
      {
-      "net": "Associated Press",
-      "url": "https://www.youtube.com/watch?v=ObDpH0-AWKs",
-      "title": "JD Vance is booed and heckled at a Turning Point USA convention",
-      "img": "https://i.ytimg.com/vi/ObDpH0-AWKs/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
       "net": "Reuters",
       "url": "https://www.youtube.com/watch?v=VLiK9vU5jiI",
       "title": "Vance confronts heckler at Turning Point event",
@@ -1933,6 +1029,721 @@
      }
     ]
    },
+   {
+    "key": "auto-fb278e6d",
+    "words": [
+     "wainwright",
+     "cfb"
+    ],
+    "score": 24,
+    "outlets": 4,
+    "carriers": 8,
+    "tag": "Developing",
+    "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
+    "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/",
+    "outlet": "CTV News",
+    "t": "Sat 7:33 p.m.",
+    "iso": "2026-12-20T00:33:54+00:00",
+    "summary": "After paying for their own trauma care for weeks, civilian firefighters who responded to the CFB Wainwright fire will now have their expenses covered by the federal government.",
+    "first": {
+     "outlet": "CBC News",
+     "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826?cmp=rss",
+     "t": "Sat 12:39 p.m.",
+     "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
+     "iso": "2026-12-19T17:39:58+00:00"
+    },
+    "newest": "2026-12-20T00:33:54+00:00",
+    "photo": {
+     "src": "live/img/auto-fb278e6d-e02eebb130.jpg",
+     "orig": "https://www.ctvnews.ca/resizer/v2/2X22DRFL25DOFOE3GZH7YEKHI4.JPG?smart=true&auth=7407ee13ad964663da30c6a9e3a08d2f4103d544d06952e24dc3255e48994e5a&width=1200&height=630",
+     "caption": "Fire smoke hangs over the hills at the burn area on CFB Wainwright south of the town where a training accident occurred earlier this week, in Wainwright, Alta., on Thursday, Oct. 22, 2026. THE CANADIAN PRESS/Christopher Katsarov. — via CTV News",
+     "alt": "Fire smoke hangs over the hills at the burn area on CFB Wainwright south of the town where a training accident occurred earlier this week, in Wainwright, Alta.,",
+     "outlet": "CTV News",
+     "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/",
+     "since": "2026-12-20T15:35:56.493117+00:00"
+    },
+    "photo_seen": [
+     "https://www.ctvnews.ca/resizer/v2/2X22DRFL25DOFOE3GZH7YEKHI4.JPG?smart=true&auth=7407ee13ad964663da30c6a9e3a08d2f4103d544d06952e24dc3255e48994e5a&width=1200&height=630"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-fb278e6d-e02eebb130.jpg",
+      "orig": "https://www.ctvnews.ca/resizer/v2/2X22DRFL25DOFOE3GZH7YEKHI4.JPG?smart=true&auth=7407ee13ad964663da30c6a9e3a08d2f4103d544d06952e24dc3255e48994e5a&width=1200&height=630",
+      "caption": "Fire smoke hangs over the hills at the burn area on CFB Wainwright south of the town where a training accident occurred earlier this week, in Wainwright, Alta., on Thursday, Oct. 22, 2026. THE CANADIAN PRESS/Christopher Katsarov. — via CTV News",
+      "alt": "Fire smoke hangs over the hills at the burn area on CFB Wainwright south of the town where a training accident occurred earlier this week, in Wainwright, Alta.,",
+      "outlet": "CTV News",
+      "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/"
+     },
+     {
+      "src": "live/img/auto-fb278e6d-0778d510d9.jpg",
+      "orig": "https://edmonton.citynews.ca/wp-content/blogs.dir/sites/15/2026/12/8b700b879b4b141b5c344e30ef35dcd8f37afabc656523b61fee78e8d939a1b4.jpg",
+      "caption": "From: Ottawa to cover therapy costs for civilian firefighters who responded to deadly Wainwright blaze. — via CityNews Edmonton",
+      "alt": "Ottawa to cover therapy costs for civilian firefighters who responded to deadly Wainwright blaze",
+      "outlet": "CityNews Edmonton",
+      "url": "https://edmonton.citynews.ca/2026/12/19/ottawa-to-cover-therapy-costs-for-civilian-firefighters-who-responded-to-deadly-wainwright-blaze/"
+     },
+     {
+      "src": "live/img/auto-fb278e6d-a3b4cdf5a1.jpg",
+      "orig": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/94/094e743e-bc8f-5cdc-913a-5276d9f593bb/6b26f187d041d.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
+      "caption": "From: Ottawa to cover care for Wainwright civilian firefighters. — via Toronto Star",
+      "alt": "Ottawa to cover care for Wainwright civilian firefighters",
+      "outlet": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/alberta/ottawa-to-cover-care-for-wainwright-civilian-firefighters/article_488a7114-5ca3-5ddc-99d5-59a30fc46c8f.html"
+     },
+     {
+      "src": "live/img/auto-fb278e6d-11ffa4e70e.jpg",
+      "orig": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/648/files/2026/10/wainwrightvigil.png",
+      "caption": "From: Ottawa to cover trauma therapy for Wainwright fire responders. — via CKOM / PAnow",
+      "alt": "Ottawa to cover trauma therapy for Wainwright fire responders",
+      "outlet": "CKOM / PAnow",
+      "url": "https://www.ckom.com/2026/12/19/ottawa-to-cover-trauma-therapy-for-wainwright-fire-responders/"
+     }
+    ],
+    "independent": 4,
+    "reports": [
+     {
+      "outlet": "CBC News",
+      "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826",
+      "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
+      "t": "Sat 4:15 p.m.",
+      "iso": "2026-12-19T21:15:50.914000+00:00",
+      "exclusive": true
+     },
+     {
+      "t": "Sat 7:33 p.m.",
+      "iso": "2026-12-20T00:33:54+00:00",
+      "outlet": "CTV News",
+      "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
+      "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/",
+      "desc": "After paying for their own trauma care for weeks, civilian firefighters who responded to the CFB Wainwright fire will now have their expenses covered by the federal government."
+     },
+     {
+      "t": "Sat 7:33 p.m.",
+      "iso": "2026-12-20T00:33:54+00:00",
+      "outlet": "CP24",
+      "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
+      "url": "https://www.cp24.com/news/canada/2026/12/20/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/",
+      "desc": ""
+     },
+     {
+      "t": "Sat 4:53 p.m.",
+      "iso": "2026-12-19T21:53:02+00:00",
+      "outlet": "CityNews Edmonton",
+      "title": "Ottawa to cover therapy costs for civilian firefighters who responded to deadly Wainwright blaze",
+      "url": "https://edmonton.citynews.ca/2026/12/19/ottawa-to-cover-therapy-costs-for-civilian-firefighters-who-responded-to-deadly-wainwright-blaze/",
+      "desc": "Ottawa will cover all trauma therapy and medication costs for civilian firefighters who responded to October's deadly fire at CFB Wainwright."
+     },
+     {
+      "t": "Sat 4:53 p.m.",
+      "iso": "2026-12-19T21:53:02+00:00",
+      "outlet": "CityNews Calgary",
+      "title": "Ottawa to cover therapy costs for civilian firefighters who responded to deadly Wainwright blaze",
+      "url": "https://calgary.citynews.ca/2026/12/19/ottawa-to-cover-therapy-costs-for-civilian-firefighters-who-responded-to-deadly-wainwright-blaze/",
+      "desc": ""
+     },
+     {
+      "t": "Sat 4:00 p.m.",
+      "iso": "2026-12-19T21:00:50+00:00",
+      "outlet": "Toronto Star",
+      "title": "Ottawa to cover care for Wainwright civilian firefighters",
+      "url": "https://www.thestar.com/news/canada/alberta/ottawa-to-cover-care-for-wainwright-civilian-firefighters/article_488a7114-5ca3-5ddc-99d5-59a30fc46c8f.html",
+      "desc": "EDMONTON - The federal government will fully cover the costs of trauma-related therapy for civilian firefighters who responded to the deadly blaze at the Wainwright military training base last October,"
+     },
+     {
+      "t": "Sat 4:00 p.m.",
+      "iso": "2026-12-19T21:00:50+00:00",
+      "outlet": "CKOM / PAnow",
+      "title": "Ottawa to cover trauma therapy for Wainwright fire responders",
+      "url": "https://www.ckom.com/2026/12/19/ottawa-to-cover-trauma-therapy-for-wainwright-fire-responders/",
+      "desc": "Defence Minister David McGuinty says the federal government will pay for psychological care, counselling and medication for civilian firefighters who battled October's deadly military base blaze."
+     },
+     {
+      "t": "Sat 3:17 p.m.",
+      "iso": "2026-12-19T20:17:59.126000+00:00",
+      "outlet": "CBC News",
+      "title": "Ottawa will pay for CFB Wainwright firefighters’ trauma care",
+      "url": "https://www.cbc.ca/player/play/video/9.7468939",
+      "desc": "Defence Minister David McGuinty says Ottawa will now cover the full cost of specialized trauma care for CFB Wainwright firefighters who have been paying out-of-pocket for two months since a deadly fire at the training base on Oct. 17."
+     },
+     {
+      "t": "Sat 1:07 p.m.",
+      "iso": "2026-12-19T18:07:46+00:00",
+      "outlet": "Global News",
+      "title": "Ottawa will now pay for CFB Wainwright firefighters’ trauma care: McGuinty",
+      "url": "https://globalnews.ca/news/12199637/cfb-wainwright-firefighters-trauma-care/",
+      "desc": "In a statement posted to social media Saturday, Defence Minister David McGuinty said anyone who has already paid for their care will be reimbursed in full."
+     }
+    ],
+    "sources": [
+     {
+      "t": "Sat 4:00 p.m.",
+      "primary": false,
+      "outlet": "Toronto Star",
+      "title": "Ottawa to cover care for Wainwright civilian firefighters",
+      "url": "https://www.thestar.com/news/canada/alberta/ottawa-to-cover-care-for-wainwright-civilian-firefighters/article_488a7114-5ca3-5ddc-99d5-59a30fc46c8f.html",
+      "desc": "EDMONTON - The federal government will fully cover the costs of trauma-related therapy for civilian firefighters who responded to the deadly blaze at the Wainwright military training base last October,",
+      "wire": "The Canadian Press",
+      "by": [
+       {
+        "outlet": "Toronto Star",
+        "src": "The Canadian Press",
+        "byline": "\"The Canadian Press\" \"<span class=\\\"byl"
+       },
+       {
+        "outlet": "CKOM / PAnow",
+        "src": "The Canadian Press",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"The Canadian Press\"}] \"The Canadian Pr"
+       },
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "aj\" \"Spencer Van Dyk\" \"Andrew Johnson\" \"The Canadian Press\" \"Stephen Hunt\" \"Wi"
+       },
+       {
+        "outlet": "CP24",
+        "src": "The Canadian Press",
+        "byline": "[ { \"@type\": \"Person\", \"name\": \"Michael Serapio\", } ] \"Michael Serapio\" \"Michael Serapio\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" "
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CKOM / PAnow",
+        "url": "https://www.ckom.com/2026/12/19/ottawa-to-cover-trauma-therapy-for-wainwright-fire-responders/"
+       },
+       {
+        "outlet": "CTV News",
+        "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/"
+       },
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/canada/2026/12/20/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/"
+       }
+      ]
+     },
+     {
+      "t": "Sat 4:53 p.m.",
+      "primary": false,
+      "outlet": "CityNews Edmonton",
+      "title": "Ottawa to cover therapy costs for civilian firefighters who responded to deadly Wainwright blaze",
+      "url": "https://edmonton.citynews.ca/2026/12/19/ottawa-to-cover-therapy-costs-for-civilian-firefighters-who-responded-to-deadly-wainwright-blaze/",
+      "desc": "Ottawa will cover all trauma therapy and medication costs for civilian firefighters who responded to October's deadly fire at CFB Wainwright.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CityNews Edmonton",
+        "src": "Rogers",
+        "byline": "[{\"@id\":\"https://edmonton.citynews.ca/#/schema/person/fede01291c2e6f3f5fe805acc41a6fdf\"}] \"rdm_dev\" News Staff By News S"
+       },
+       {
+        "outlet": "CityNews Calgary",
+        "src": "Rogers",
+        "byline": "[{\"@id\":\"https://calgary.citynews.ca/#/schema/person/fede01291c2e6f3f5fe805acc41a6fdf\"}] \"rdm_dev\" News Staff By News St"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CityNews Calgary",
+        "url": "https://calgary.citynews.ca/2026/12/19/ottawa-to-cover-therapy-costs-for-civilian-firefighters-who-responded-to-deadly-wainwright-blaze/"
+       }
+      ]
+     },
+     {
+      "t": "Sat 3:17 p.m.",
+      "primary": false,
+      "outlet": "CBC News",
+      "title": "Ottawa will pay for CFB Wainwright firefighters’ trauma care",
+      "url": "https://www.cbc.ca/player/play/video/9.7468939",
+      "desc": "Defence Minister David McGuinty says Ottawa will now cover the full cost of specialized trauma care for CFB Wainwright firefighters who have been paying out-of-pocket for two months since a deadly fire at the training base on Oct. 17.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CBC News",
+        "src": "CBC",
+        "byline": "{\"profile\":{\"title\":\"\",\"name\":\"\",\"biography\":\"\",\"sourceId\":\"\",,\"links\":null,\"photoURL\":\"\"},\"recentContent\":{}} \"\" "
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 1:07 p.m.",
+      "primary": false,
+      "outlet": "Global News",
+      "title": "Ottawa will now pay for CFB Wainwright firefighters’ trauma care: McGuinty",
+      "url": "https://globalnews.ca/news/12199637/cfb-wainwright-firefighters-trauma-care/",
+      "desc": "In a statement posted to social media Saturday, Defence Minister David McGuinty said anyone who has already paid for their care will be reimbursed in full.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Global News",
+        "src": "Corus",
+        "byline": "{\"@type\":\"Person\",\"name\":\"Rachel Morgan\",} Name Jimbo Jones F*CK THE LIBERALS! MSGH MJG Shameful. Anonymous Neil Patrick"
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "canadian",
+    "canus": false,
+    "incoherent": false,
+    "popular": 5,
+    "us_election": false,
+    "fronts": 0,
+    "fronts_ca": 0,
+    "fronts_who": [],
+    "judgment": "national",
+    "judgment_why": "National: affects many people; carried across the country (national desks).",
+    "weight": 49.0,
+    "exclusive": {
+     "outlet": "CBC News",
+     "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826",
+     "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
+     "t": "Sat 4:15 p.m.",
+     "iso": "2026-12-19T21:15:50.914000+00:00",
+     "confirmed_by": []
+    },
+    "scoop_outlet": "CBC News",
+    "scoop_why": "Exclusive credit kept: CBC News broke this story (Sat 4:15 p.m.).",
+    "videos": [
+     {
+      "net": "CBC News",
+      "url": "https://www.youtube.com/watch?v=VbhD_f5c0Ic",
+      "title": "Ottawa will pay for CFB Wainwright firefighters’ trauma care",
+      "img": "https://i.ytimg.com/vi/VbhD_f5c0Ic/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "Global News",
+      "url": "https://www.youtube.com/watch?v=o_fwiCNXd4Y",
+      "title": "Ottawa will pay for CFB Wainwright firefighters’ trauma care: minister",
+      "img": "https://i.ytimg.com/vi/o_fwiCNXd4Y/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CTV News",
+      "url": "https://www.youtube.com/watch?v=dVgbJsRL0F4",
+      "title": "Ottawa announces new support package for civilian firefighters at CFB Wainwright",
+      "img": "https://i.ytimg.com/vi/dVgbJsRL0F4/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CTV News",
+      "url": "https://www.youtube.com/watch?v=HLPg83-zrCs",
+      "title": "Ottawa to pay for psychological care of CFB Wainwright firefighters",
+      "img": "https://i.ytimg.com/vi/HLPg83-zrCs/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     }
+    ]
+   },
+   {
+    "key": "auto-a3dd06fd",
+    "words": [
+     "epstein"
+    ],
+    "score": 8,
+    "outlets": 5,
+    "carriers": 6,
+    "tag": "Breaking",
+    "title": "Melania Trump demands apology from lawmaker over Epstein comments",
+    "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
+    "outlet": "CTV News",
+    "t": "Sat 4:37 p.m.",
+    "iso": "2026-12-19T21:37:45+00:00",
+    "summary": "U.S. first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her.",
+    "first": {
+     "outlet": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "t": "Sat 3:38 p.m.",
+     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+     "iso": "2026-12-19T20:38:17+00:00"
+    },
+    "newest": "2026-12-20T15:25:30+00:00",
+    "photo": {
+     "src": "live/img/auto-a3dd06fd-f2a3904ff1.jpg",
+     "orig": "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630",
+     "caption": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Julia Demaree Nikhinson). — via CTV News",
+     "alt": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Jul",
+     "outlet": "CTV News",
+     "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
+     "since": "2026-12-20T15:36:05.711509+00:00"
+    },
+    "photo_seen": [
+     "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-a3dd06fd-f2a3904ff1.jpg",
+      "orig": "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630",
+      "caption": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Julia Demaree Nikhinson). — via CTV News",
+      "alt": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Jul",
+      "outlet": "CTV News",
+      "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/"
+     },
+     {
+      "src": "live/img/auto-a3dd06fd-187a40e7c6.jpg",
+      "orig": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3BResize%3D620",
+      "caption": "Melania Trump, wife of the U.S. president, left, blasted U.S. Rep. Thomas Massie of Kentucky, right, on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her. (Jeenah Moon, Annabelle Gordon/Reuters) — via CBC News",
+      "alt": "Melania Trump, wife of the U.S. president, left, blasted U.S. Rep. Thomas Massie of Kentucky, right, on Saturday for suggesting, without evidence, that the Jeff",
+      "outlet": "CBC News",
+      "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957"
+     },
+     {
+      "src": "live/img/auto-a3dd06fd-d3ae72acdc.jpg",
+      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+      "caption": "Melania Trump in a black and white striped blazer. — via BBC News",
+      "alt": "Melania Trump in a black and white striped blazer",
+      "outlet": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "src": "live/img/auto-a3dd06fd-63b09dcd43.jpg",
+      "orig": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797776213499_Mtp_clip_scottepstein_261220_S3_1920x1080-utbypq.jpg",
+      "caption": "From: Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill. — via NBC News",
+      "alt": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
+      "outlet": "NBC News",
+      "url": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942"
+     }
+    ],
+    "independent": 5,
+    "reports": [
+     {
+      "t": "Sun 10:25 a.m.",
+      "iso": "2026-12-20T15:25:30+00:00",
+      "outlet": "The Hill",
+      "title": "Johnson says he voted for Epstein bill in respect for ‘the equities of the House’",
+      "url": "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/",
+      "desc": ""
+     },
+     {
+      "t": "Sun 9:16 a.m.",
+      "iso": "2026-12-20T14:16:58+00:00",
+      "outlet": "NBC News",
+      "title": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
+      "url": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942",
+      "desc": "In an exclusive interview with Meet the Press, Sen. Tim Scott (R-S.C.) says his vote to override President Trump’s Epstein bill veto was about “restoring trust” and responding to his “bosses” in South Carolina."
+     },
+     {
+      "t": "Sat 4:37 p.m.",
+      "iso": "2026-12-19T21:37:45+00:00",
+      "outlet": "CTV News",
+      "title": "Melania Trump demands apology from lawmaker over Epstein comments",
+      "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
+      "desc": "U.S. first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her."
+     },
+     {
+      "t": "Sat 4:37 p.m.",
+      "iso": "2026-12-19T21:37:45+00:00",
+      "outlet": "CP24",
+      "title": "Melania Trump demands apology from lawmaker over Epstein comments",
+      "url": "https://www.cp24.com/news/world/2026/12/19/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
+      "desc": ""
+     },
+     {
+      "t": "Sat 3:53 p.m.",
+      "iso": "2026-12-19T20:53:14.197000+00:00",
+      "outlet": "CBC News",
+      "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+      "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
+      "desc": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her."
+     },
+     {
+      "t": "Sat 3:38 p.m.",
+      "iso": "2026-12-19T20:38:17+00:00",
+      "outlet": "BBC News",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
+     }
+    ],
+    "sources": [
+     {
+      "t": "Sun 10:25 a.m.",
+      "primary": false,
+      "outlet": "The Hill",
+      "title": "Johnson says he voted for Epstein bill in respect for ‘the equities of the House’",
+      "url": "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "The Hill",
+        "src": "The Hill",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sun 9:16 a.m.",
+      "primary": false,
+      "outlet": "NBC News",
+      "title": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
+      "url": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942",
+      "desc": "In an exclusive interview with Meet the Press, Sen. Tim Scott (R-S.C.) says his vote to override President Trump’s Epstein bill veto was about “restoring trust” and responding to his “bosses” in South Carolina.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "NBC News",
+        "src": "NBC News",
+        "byline": "\"NBCNews.com\" [{\"@context\":\"https://schema.org/\",\"@type\":\"NewsMediaOrganization\",\"name\":\"NBC News\",}] \"mps\" "
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 4:37 p.m.",
+      "primary": false,
+      "outlet": "CTV News",
+      "title": "Melania Trump demands apology from lawmaker over Epstein comments",
+      "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
+      "desc": "U.S. first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her.",
+      "wire": "The Canadian Press",
+      "by": [
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "aj\" \"Spencer Van Dyk\" \"Andrew Johnson\" \"The Canadian Press\" \"Stephen Hunt\" \"Wi"
+       },
+       {
+        "outlet": "CP24",
+        "src": "AFP",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"AFP Staff\","
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/19/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/"
+       }
+      ]
+     },
+     {
+      "t": "Sat 3:53 p.m.",
+      "primary": false,
+      "outlet": "CBC News",
+      "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+      "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
+      "desc": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her.",
+      "wire": "Reuters",
+      "by": [
+       {
+        "outlet": "CBC News",
+        "src": "Reuters",
+        "byline": "toURL\":\"\"},\"recentContent\":{}} \"Thomson Reuters\"  Thomson Reuters"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 3:38 p.m.",
+      "primary": false,
+      "outlet": "BBC News",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "BBC News",
+        "src": "BBC News",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Ana Faguy\"}] https://www.facebook.com/bbcnews"
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "none",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 1,
+    "fronts_ca": 1,
+    "fronts_who": [
+     "CTV News"
+    ],
+    "judgment": "national",
+    "judgment_why": "National: affects some people; carried across the country (national desks).",
+    "weight": 30.0
+   }
+  ],
+  "considered": [
+   {
+    "title": "JD Vance booed, heckled while trying to rally crowd after midterm defeats",
+    "url": "https://www.cp24.com/news/world/2026/12/19/jd-vance-booed-heckled-while-trying-to-rally-crowd-after-midterm-defeats/",
+    "rank": 1,
+    "live": "",
+    "weight": 35.0,
+    "score": 14,
+    "independent": 6,
+    "most_read": 0,
+    "canada": "tie",
+    "theme": "",
+    "top": true,
+    "fronts": 4,
+    "fronts_who": [
+     "NBC News",
+     "CBS News",
+     "ABC News",
+     "BBC News"
+    ],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 8,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
+    "title": "Canada to cover costs of CFB Wainwright firefighters’ trauma care",
+    "url": "https://www.ctvnews.ca/politics/article/canada-to-cover-costs-of-cfb-wainwright-firefighters-trauma-care/",
+    "rank": 2,
+    "live": "",
+    "weight": 49.0,
+    "score": 24,
+    "independent": 4,
+    "most_read": 5,
+    "canada": "canadian",
+    "theme": "",
+    "top": true,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "Canadian, older",
+    "carriers": 8,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
+   },
+   {
+    "title": "Melania Trump demands apology from lawmaker over Epstein comments",
+    "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
+    "rank": 3,
+    "live": "",
+    "weight": 30.0,
+    "score": 8,
+    "independent": 5,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": true,
+    "fronts": 1,
+    "fronts_who": [
+     "CTV News"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 6,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
+    "title": "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue",
+    "url": "https://www.cbc.ca/news/entertainment/chalamet-artificial-intelligence-guardrails-9.7469453",
+    "rank": 4,
+    "live": "",
+    "weight": 18.5,
+    "score": 8,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 2,
+    "fronts_who": [
+     "CBC News",
+     "NBC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried by a few newsrooms."
+   },
+   {
+    "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
+    "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+    "rank": 5,
+    "live": "",
+    "weight": 17.5,
+    "score": 13,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "tie",
+    "theme": "",
+    "top": false,
+    "fronts": 2,
+    "fronts_who": [
+     "NBC News",
+     "CBS News"
+    ],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried only by Vancouver desks."
+   },
+   {
+    "title": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
+    "score": 20,
+    "why": "not built: only 2 independent report(s) (12 sites)"
+   },
+   {
+    "title": "Canada’s non-U.S. exports rise as work continues to diversify global trade",
+    "score": 17,
+    "why": "not built: only 1 independent report(s) (12 sites)"
+   },
+   {
+    "title": "PM Carney insists Canadians support C-39, points to byelection victories",
+    "score": 16,
+    "why": "not built: only 1 independent report(s) (3 sites)"
+   },
+   {
+    "title": "\"Dune: Part Three\" director Denis Villeneuve on becoming a filmmaker: \"It was not supposed to happen\"",
+    "score": 13,
+    "why": "not built: only 2 independent report(s) (10 sites)"
+   },
+   {
+    "title": "Luggage maker Heys says vendors, not Costco, bear cost of generous return policy",
+    "score": 12,
+    "why": "not built: only 1 independent report(s) (12 sites)"
+   },
+   {
+    "title": "Free Brazilian gym offers workouts, whey protein and dignity for homeless and recovering addicts",
+    "score": 9,
+    "why": "not built: only 1 independent report(s) (9 sites)"
+   },
+   {
+    "title": "Antti Niemi, 1st Finland-born goalie to win Stanley Cup, dead at 43",
+    "score": 8,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Israel's prime minister condemns anti-government protest that turned violent",
+    "score": 8,
+    "why": "not built: only 1 independent report(s) (7 sites)"
+   },
+   {
+    "title": "Jordan executes 9, including 3 convicted in church attack, and other Mideast news",
+    "score": 8,
+    "why": "not built: only 1 independent report(s) (7 sites)"
+   },
+   {
+    "title": "Carney was required to disclose friendship with Telesat CEO when he became PM: ethics watchdog",
+    "score": 7,
+    "why": "not built: only 1 independent report(s) (3 sites)"
+   },
+   {
+    "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
+    "score": 7,
+    "why": "not built: only 1 independent report(s) (7 sites)"
+   }
+  ],
+  "moved": [],
+  "top_n": 3,
+  "more": [
    {
     "key": "auto-43fe27e0",
     "words": [
@@ -1963,7 +1774,7 @@
      "alt": "Huge storm threatens US travel before Christmas: What to know",
      "outlet": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-     "since": "2026-12-20T15:35:58.588209+00:00"
+     "since": "2026-12-20T15:45:25.156379+00:00"
     },
     "photo_seen": [
      "https://www.aljazeera.com/wp-content/uploads/2026/03/AP26081489324932-1774206001.jpg?resize=1920%2C1440"
@@ -2060,7 +1871,7 @@
        {
         "outlet": "CTV News",
         "src": "The Canadian Press",
-        "byline": "The Associated Press\" \"Denise Roberts\" \"The Canadian Press\" \"The Canadian Pres"
+        "byline": "Raaj\" \"Vassy Kapelos\" \"Andrew Johnson\" \"The Canadian Press\" \"Stephen Hunt\" \"St"
        }
       ],
       "copies": []
@@ -2091,10 +1902,6 @@
   ],
   "passed_over": [
    {
-    "title": "No respite for Palestine under Eisenkot as Israeli tanks advance into Gaza displacement areas",
-    "url": "https://www.middleeasteye.net/news/israeli-forces-enter-palestinian-areas-deir-al-balah-aid-groups-accuse-eisenkot-no-change-gaza"
-   },
-   {
     "title": "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue",
     "url": "https://www.cbc.ca/news/entertainment/chalamet-artificial-intelligence-guardrails-9.7469453"
    }
@@ -2105,7 +1912,7 @@
    "id": "5qQhDUTMKBY",
    "r": "ca",
    "o": "CBC News",
-   "t": "Vancouver Whitecaps celebrate 1st MLS Cup championship",
+   "t": "Vancouver celebrates Whitecaps' MLS Cup championship",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=5qQhDUTMKBY",
@@ -2189,7 +1996,7 @@
    "id": "Bc7LEkBhqPw",
    "r": "ca",
    "o": "Global News",
-   "t": "Global National: Dec. 19, 2026 | Vancouver Whitecaps clinch first MLS Cup title with 1-0 win",
+   "t": "Global National: Dec. 19, 2026 | Vancouver Whitecaps go down in history with MLS Cup win",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=Bc7LEkBhqPw",
@@ -2210,20 +2017,6 @@
    "img": "https://i.ytimg.com/vi/-f1ND3x4v0s/hqdefault.jpg",
    "up": "2026-12-19",
    "added": "2026-12-20T12:15:02.166250+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "pT4uoyE2jaM",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "How to handle intrusive conversations at holiday functions",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=pT4uoyE2jaM",
-   "img": "https://i.ytimg.com/vi/pT4uoyE2jaM/hqdefault.jpg",
-   "up": "2026-12-20",
-   "added": "2026-12-20T14:04:21.400345+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2273,7 +2066,7 @@
    "id": "i2i-SQTTkVo",
    "r": "ca",
    "o": "APTN News",
-   "t": "Indian status: Is Ottawa passing the buck to First Nations?",
+   "t": "Who gets to decide who has Indian status?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=i2i-SQTTkVo",
@@ -2294,6 +2087,20 @@
    "img": "https://i.ytimg.com/vi/lZ1ZWodUB7A/hqdefault.jpg",
    "up": "2026-12-20",
    "added": "2026-12-20T15:03:17.172189+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "ZIDv3kA7Jbg",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "U.S. aviation authority wants to introduce AI in air traffic control, is it safe?",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=ZIDv3kA7Jbg",
+   "img": "https://i.ytimg.com/vi/ZIDv3kA7Jbg/hqdefault.jpg",
+   "up": "2026-12-20",
+   "added": "2026-12-20T15:43:16.875219+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2357,7 +2164,7 @@
    "id": "ynejeXPWK6U",
    "r": "us",
    "o": "CNN",
-   "t": "Pentagon reportedly plans Cuba operation; Trump teases 'toppling a regime'",
+   "t": "Trump teases regime change as Pentagon reportedly plans Cuba operation",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ynejeXPWK6U",
@@ -2396,20 +2203,6 @@
    "geo": "unknown"
   },
   {
-   "id": "01a3MiAp5WE",
-   "r": "us",
-   "o": "Associated Press",
-   "t": "US military video shows a strike that killed 4 on an alleged drug boat in the Caribbean",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=01a3MiAp5WE",
-   "img": "https://i.ytimg.com/vi/01a3MiAp5WE/hqdefault.jpg",
-   "up": "2026-12-20",
-   "added": "2026-12-20T12:45:01.858084+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "bGu3Yv6h8-0",
    "r": "us",
    "o": "Fox News",
@@ -2427,27 +2220,13 @@
    "id": "zziPATnW5SA",
    "r": "us",
    "o": "CNN",
-   "t": "From Emily Blunt to Seth Rogen: All Off the Set S3 moments | Variety & CNN Actors on Actors",
+   "t": "From Pedro Pascal to Amanda Seyfried: All Off the Set S3 moments | Variety & CNN Actors on Actors",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=zziPATnW5SA",
    "img": "https://i.ytimg.com/vi/zziPATnW5SA/hqdefault.jpg",
    "up": "2026-12-20",
    "added": "2026-12-20T14:04:21.400345+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "mMazG-a4GVs",
-   "r": "us",
-   "o": "Associated Press",
-   "t": "Holy Land’s top Catholic leader presides over Christmas Mass in Gaza City",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=mMazG-a4GVs",
-   "img": "https://i.ytimg.com/vi/mMazG-a4GVs/hqdefault.jpg",
-   "up": "2026-12-20",
-   "added": "2026-12-20T14:38:26.548604+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2483,7 +2262,7 @@
    "id": "BDUolT_D_As",
    "r": "us",
    "o": "Bloomberg",
-   "t": "Why 2027 Could Be AI’s Biggest Test Yet",
+   "t": "What We Learned About AI in 2026",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=BDUolT_D_As",
@@ -2581,7 +2360,7 @@
    "id": "FpAJpnQXlIM",
    "r": "world",
    "o": "Sky News",
-   "t": "What the UK's severe terror threat level means for Christmas events",
+   "t": "Counterterror police step up Christmas security as UK terror threat remains severe",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=FpAJpnQXlIM",
@@ -2679,7 +2458,7 @@
    "id": "AOOodxnD3Yk",
    "r": "world",
    "o": "Sky News",
-   "t": "World's largest wind farm goes online - but Britain's energy grid can't keep up",
+   "t": "The world's biggest wind farm is online - but can Britain handle the power?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=AOOodxnD3Yk",
@@ -2721,11 +2500,11 @@
  "ledes": [
   {
    "o": "CBS News",
-   "h": "This week on \"Sunday Morning\" (Dec. 20)",
-   "u": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
-   "img": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/ba45da90-8d18-48eb-bf96-45e8314ee9e8/thumbnail/1200x630/0ab7c9ec0b24ffdb999331a9baff455f/longevity-sun.jpg",
-   "w": "Sun 10:23 a.m.",
-   "iso": "2026-12-20T15:23:08+00:00"
+   "h": "Cross-country storm threatens holiday travel ahead of Christmas",
+   "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "img": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/30b22ecc-dcdf-4a85-b78e-c88d65a9fbf9/thumbnail/1200x630/75c97ffcccc889af16f8e02376b8a771/ap26349745623930.jpg",
+   "w": "Sun 10:44 a.m.",
+   "iso": "2026-12-20T15:44:20+00:00"
   },
   {
    "o": "ABC News",
@@ -2769,11 +2548,11 @@
   },
   {
    "o": "The Hill",
-   "h": "Johnson says he voted for Epstein bill in respect for ‘the equities of the House’",
-   "u": "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/",
+   "h": "Live updates: Lame-duck winds down after early Senate votes",
+   "u": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/",
    "img": "",
-   "w": "Sun 10:25 a.m.",
-   "iso": "2026-12-20T15:25:30+00:00"
+   "w": "Sun 10:39 a.m.",
+   "iso": "2026-12-20T15:39:05+00:00"
   },
   {
    "o": "Politico",
@@ -3072,9 +2851,9 @@
   "lines": [
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "After paying for their own trauma care for weeks, civilian firefighters who responded to the CFB Wainwright fire will now have their expenses covered by the federal government, The Canadian Press reports.",
-   "US intelligence sees Russian involvement in Serbian factory explosion: Report, The Hill reports.",
    "JD Vance booed and heckled at Turning Point conference, Politico reports.",
    "The B.C. government is warning drivers on B.C.’s South Coast of winter conditions expected to hit the roads as early as Saturday night, The Canadian Press reports.",
+   "Timothée Chalamet calls for AI guardrails on SNL appearance, CBS News reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -3357,12 +3136,12 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "Detailed",
-   "label": "Newfoundland Cemetery Preservation Work Detailed in New…",
-   "u": "https://vocm.com/2026/12/20/320304/",
-   "title": "Newfoundland Cemetery Preservation Work Detailed in New Book",
-   "outlet": "VOCM",
-   "t": "Sun 10:20 a.m.",
+   "w": "Storm",
+   "label": "Another big winter storm is headed for N.L. ahead of the…",
+   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/winter-storm-dec-20-9.7468896?cmp=rss",
+   "title": "Another big winter storm is headed for N.L. ahead of the holidays",
+   "outlet": "CBC News",
+   "t": "Sun 4:30 a.m.",
    "hot": false
   },
   {
@@ -3417,12 +3196,12 @@
    "city": "Vancouver",
    "tz": "America/Vancouver",
    "world": false,
-   "w": "Heys",
-   "label": "Luggage maker Heys says vendors, not Costco",
-   "u": "https://www.timescolonist.com/the-mix/luggage-maker-heys-says-vendors-not-costco-bear-cost-of-generous-return-policy-13152885",
-   "title": "Luggage maker Heys says vendors, not Costco, bear cost of generous return policy",
-   "outlet": "Times Colonist",
-   "t": "Sun 6:00 a.m.",
+   "w": "Jobs",
+   "label": "Trigon reaches deal with striking workers at Prince…",
+   "u": "https://www.thestar.com/news/canada/british-columbia/trigon-reaches-deal-with-striking-workers-at-prince-rupert-b-c-export-terminal/article_5e298774-71fb-5a46-af52-0f912abaca92.html",
+   "title": "Trigon reaches deal with striking workers at Prince Rupert, B.C., export terminal",
+   "outlet": "Toronto Star",
+   "t": "Sat 10:24 p.m.",
    "hot": false
   },
   {
@@ -3458,7 +3237,7 @@
    "u": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151",
    "title": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
    "outlet": "CBC News",
-   "t": "Sun 9:56 a.m.",
+   "t": "Sun 10:41 a.m.",
    "hot": true
   },
   {
@@ -3471,7 +3250,7 @@
    "title": "Israel’s PM condemns violence during recent anti-government protest",
    "outlet": "Global News",
    "t": "Sun 9:40 a.m.",
-   "hot": true
+   "hot": false
   }
  ],
  "bigweek": [],
@@ -3479,15 +3258,15 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sun 9:56 a.m.",
-   "iso": "2026-12-20T14:56:06.235000+00:00",
-   "title": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
-   "summary": "CBC News was given access this month to a secretive command centre in Kyiv, Ukraine, where dozens of drone pilots scan the skies for Russian threats.",
-   "outlet": "CBC News, BBC News, Al Jazeera, CityNews + CTV News + CP24 (AP), Kyiv Independent, Euronews",
+   "t": "Sun 9:40 a.m.",
+   "iso": "2026-12-20T14:40:19+00:00",
+   "title": "Israel’s PM condemns violence during recent anti-government protest",
+   "summary": "The Saturday night protest in Tel Aviv was the largest anti-government demonstration since Eisenkot took office earlier this month.",
+   "outlet": "Global News + CityNews (AP), Middle East Eye, BBC News, The Japan Times, Al Jazeera, Euronews",
    "n": 6,
-   "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151",
-   "img": "live/img/ca-0b52a6fbbe85.jpg",
-   "img_src": "https://i.cbc.ca/ais/619cb25a-2e6a-49ca-a19f-65f7ff2e3778,1797605843771/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C307%2C3920%2C2205%29%3BResize%3D620"
+   "url": "https://globalnews.ca/news/12200181/israel-anti-government-protests-netanyahu-eisenkot/",
+   "img": "live/img/ca-3dca45df1094.jpg",
+   "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/israel-violent-protest.jpg?quality=65&strip=all&w=720&h=379&crop=1"
   },
   {
    "desk": "us",
@@ -3505,32 +3284,6 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sun 9:40 a.m.",
-   "iso": "2026-12-20T14:40:19+00:00",
-   "title": "Israel’s PM condemns violence during recent anti-government protest",
-   "summary": "The Saturday night protest in Tel Aviv was the largest anti-government demonstration since Eisenkot took office earlier this month.",
-   "outlet": "Global News + CityNews (AP), Middle East Eye, BBC News, Al Jazeera, Euronews",
-   "n": 5,
-   "url": "https://globalnews.ca/news/12200181/israel-anti-government-protests-netanyahu-eisenkot/",
-   "img": "live/img/ca-3dca45df1094.jpg",
-   "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/israel-violent-protest.jpg?quality=65&strip=all&w=720&h=379&crop=1"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Sun 5:53 a.m.",
-   "iso": "2026-12-20T10:53:00+00:00",
-   "title": "Statue of ex-Japanese Prime Minister Abe unveiled in southern Taiwan city",
-   "summary": "The construction cost totaled about 1 million Taiwan dollars (¥4.9 million), with the expense covered by local donations.",
-   "outlet": "The Japan Times, CKOM / PAnow + CTV News + CP24 (CP), CityNews Edmonton + CityNews Calgary, Global News, CBC News",
-   "n": 5,
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/citing-profound-relations-between-taiwan-and-abe-the-mayor-said-that-the-friendship-between-taiwan-and-japan-will-continue-into-the-next-generation/",
-   "img": "live/img/ca-ad6c44cf6254.jpg",
-   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580152.jpg?v=3.1"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
    "t": "Sun 10:25 a.m.",
    "iso": "2026-12-20T15:25:30+00:00",
    "title": "Johnson says he voted for Epstein bill in respect for ‘the equities of the House’",
@@ -3543,8 +3296,21 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Sun 10:41 a.m.",
+   "iso": "2026-12-20T15:41:57.258000+00:00",
+   "title": "From a secret location in Kyiv, this unit targets Russian drones before they hit Ukrainian cities",
+   "summary": "CBC News was given access this month to a secretive command centre in Kyiv, Ukraine, where dozens of drone pilots scan the skies for Russian threats.",
+   "outlet": "CBC News, BBC News, Toronto Star + The Canadian Press (via Winnipeg Free Press) + CityNews Winnipeg + CityNews Vancouver + 4 more",
+   "n": 3,
+   "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151",
+   "img": "live/img/ca-0b52a6fbbe85.jpg",
+   "img_src": "https://i.cbc.ca/ais/619cb25a-2e6a-49ca-a19f-65f7ff2e3778,1797605843771/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C307%2C3920%2C2205%29%3BResize%3D620"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Sun 10:11 a.m.",
-   "iso": "2026-12-20T15:11:51+00:00",
+   "iso": "2026-12-20T15:11:00+00:00",
    "title": "\"Dune: Part Three\" director Denis Villeneuve on becoming a filmmaker: \"It was not supposed to happen\"",
    "summary": "Growing up in Quebec, Denis Villeneuve was a self-described \"nerd\" who dreamed of making science fiction films set on other worlds. He has now completed his third film in the blockbuster \"Dune\" trilogy based on Frank Herbert's classic books.",
    "outlet": "CBS News, Times Colonist + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 5 more, The Japan Times",
@@ -3556,14 +3322,15 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sun 9:20 a.m.",
-   "iso": "2026-12-20T14:20:52+00:00",
-   "title": "WHO chief visits Ebola-stricken eastern Congo as he calls for humanitarian truces",
-   "summary": "",
-   "outlet": "Euronews, PBS NewsHour + Global News (AP)",
-   "n": 2,
-   "url": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
-   "img": ""
+   "t": "Sun 8:14 a.m.",
+   "iso": "2026-12-20T13:14:56+00:00",
+   "title": "US kills four alleged narcoterrorists in strike on boat spotted on Caribbean trafficking route",
+   "summary": "Southern Command says a strike on a go-fast vessel in the Caribbean killed four alleged drug traffickers, pushing the campaign death toll to at least 257.",
+   "outlet": "Fox News, CTV News + CP24 (CP), Toronto Star",
+   "n": 3,
+   "url": "https://www.foxnews.com/us/us-kills-four-alleged-narcoterrorists-strike-boat-spotted-caribbean-trafficking-route",
+   "img": "live/img/ca-f4e2b4ca4268.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/southcom-vessel-strike-dec19-1.jpg"
   },
   {
    "desk": "us",
@@ -3579,17 +3346,29 @@
    "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/8aea84d5-a6fe-4b52-a445-7ddda13b005f/thumbnail/1200x630/8ef03aa02d3995d7b8ebd07ad78d68b9/gettyimages-2278429002.jpg"
   },
   {
-   "desk": "politics",
-   "pic": "parliament",
+   "desk": "us",
+   "pic": "podium",
    "t": "Sun 6:00 a.m.",
    "iso": "2026-12-20T11:00:00+00:00",
-   "title": "PM Carney insists Canadians support C-39, points to byelection victories",
-   "summary": "The Building Canada Strong Act, or Bill C-39, is designed to speed up federal reviews for major projects and revise federal labour laws. It received royal assent after it passed in the House and Senate earlier this week.",
-   "outlet": "CTV News + CP24 + BNN Bloomberg, Toronto Star",
+   "title": "Senate wraps up 2026 session with late-night votes to pass remaining Trump priorities",
+   "summary": "",
+   "outlet": "The Hill, Toronto Star (AP)",
    "n": 2,
-   "url": "https://www.ctvnews.ca/politics/article/pm-carney-insists-canadians-support-c-39-points-to-byelection-victories/",
-   "img": "live/img/ca-5cdc98724362.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/FQV64PZZDNDFZIRVUEXXTEYJBA.jpeg?smart=true&auth=4b78b895fedd7dd088d89aaf5d8a8f9e3eb29aca6b33da1757a35a9fa4b5ed3a&width=1200&height=630"
+   "url": "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
+   "img": ""
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sun 5:14 a.m.",
+   "iso": "2026-12-20T10:14:37+00:00",
+   "title": "Senate refuses to confirm Trump's nominee for critical watchdog agency",
+   "summary": "President Donald Trump’s pick to lead the Government Accountability Office, a critical watchdog agency that works for Congress, faltered without confirmation in the final days of the Republican-controlled Senate before",
+   "outlet": "Toronto Star (AP), Politico",
+   "n": 2,
+   "url": "https://www.thestar.com/news/world/united-states/senate-refuses-to-confirm-trump-s-nominee-for-critical-watchdog-agency/article_1a649369-6288-5482-aacc-1dc22afd9cf6.html",
+   "img": "live/img/ca-c5dd5be2746f.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/c2/6c203330-3a39-57a2-996b-d93f4367b170/6b27abd0e9fa6.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "world",
@@ -3597,12 +3376,12 @@
    "t": "Sun 4:05 a.m.",
    "iso": "2026-12-20T09:05:38+00:00",
    "title": "Jordan executes 9, including 3 convicted in church attack, and other Mideast news",
-   "summary": "Jordan executed 9 people convicted on charges of terrorism, including three men found responsible for a deadly attack on a church.",
-   "outlet": "CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + CityNews Montreal + 2 more (AP), Middle East Eye",
+   "summary": "Jordan executed nine people convicted on charges of terrorism, including three men found responsible for a deadly attack on a church that shook the country.",
+   "outlet": "Toronto Star + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 3 more (AP), Middle East Eye",
    "n": 2,
-   "url": "https://winnipeg.citynews.ca/2026/12/20/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/",
-   "img": "live/img/ca-72fb0ad74b34.jpg",
-   "img_src": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/12/80b4da85ad56aa6b3237304f4dd47283dd565ecdb8b2b38ce548489ac4080fb7.jpg"
+   "url": "https://www.thestar.com/news/world/middle-east/jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/article_de9baa87-0da3-5743-b58d-2e3d242238e3.html",
+   "img": "live/img/ca-a870fb53cc7d.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/df/fdf18e09-08a0-5ca8-9efd-fbf24a00ed07/6b270a191791f.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -3636,12 +3415,11 @@
    "t": "Sun 10:06 a.m.",
    "iso": "2026-12-20T15:06:00+00:00",
    "title": "French cities clean up after protests as shopkeepers report 50% drop in Christmas revenue",
-   "summary": "Store owners say they are the biggest victims of the demonstrations, with city centres relatively deserted and sales suffering in the run-up to Christmas. #EuropeNews",
+   "summary": "",
    "outlet": "Euronews",
    "n": 1,
    "url": "https://www.euronews.com/2026/12/20/french-cities-clean-up-after-protests-as-shopkeepers-report-50-drop-in-christmas-revenue",
-   "img": "live/img/ca-09dd6ab22dc0.jpg",
-   "img_src": "https://images.euronews.com/articles/stories/10/04/24/56/1200x675_cmsv2_1ed5dd0d-6998-525d-ad71-5dde50f5c36b-10042456.jpg"
+   "img": ""
   },
   {
    "desk": "us",
@@ -3656,68 +3434,17 @@
    "img": ""
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sun 9:55 a.m.",
-   "iso": "2026-12-20T14:55:34+00:00",
-   "title": "Canadiens win in Minnesota for the first time in 15 years, beating Wild 4-3 in OT",
-   "summary": "ST. PAUL, Minn. (AP) — Dylan Larkin scored 36 seconds into overtime, Jacob Fowler made 42 saves and the Montreal Canadiens won in Minnesota for the first time in 15 years, beating the Wild 4-3 on Saturday night.",
-   "outlet": "Times Colonist (AP)",
-   "n": 1,
-   "url": "https://www.timescolonist.com/national-sports/canadiens-win-in-minnesota-for-the-first-time-in-15-years-beating-wild-4-3-in-ot-13152729",
-   "img": "live/img/ca-17bf04b96672.jpg",
-   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/b167d21d83135cd5ea501fd1f5c6df03fff40c9b2f4130cefc55fa382e78b119.jpg;w=1200;h=800;mode=crop"
-  },
-  {
    "desk": "business",
    "pic": "chart",
    "t": "Sun 9:19 a.m.",
    "iso": "2026-12-20T14:19:08+00:00",
    "title": "Canada’s non-U.S. exports rise as work continues to diversify global trade",
    "summary": "Prime Minister Mark Carney said Wednesday that Canada's exports to countries other than the U.S. are at their highest level in over 40 years.",
-   "outlet": "Global News + Times Colonist + Medicine Hat News + Lethbridge Herald + 6 more",
+   "outlet": "Global News + Toronto Star + Times Colonist + Medicine Hat News + 6 more (CP)",
    "n": 1,
    "url": "https://globalnews.ca/news/12200167/canada-non-us-exports-partnerships/",
    "img": "live/img/ca-3bd7c8b11bb0.jpg",
    "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/167d881efe5164e45a1e0156222b51601cee0623c10b37129958b0bad84edf68.jpg?quality=65&strip=all&w=720&h=379&crop=1"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sun 9:08 a.m.",
-   "iso": "2026-12-20T14:08:54+00:00",
-   "title": "Senate approves spy authority while defense bill falls short",
-   "summary": "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to finalize their work for the year.",
-   "outlet": "CBS News",
-   "n": 1,
-   "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
-   "img": "live/img/ca-750f3cc70a34.jpg",
-   "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/99759679-93fc-4f22-b2d9-691dcdc7864f/thumbnail/1200x630/582fcd317cc3f16c1d725eee0f9231cb/gettyimages-2309956974.jpg"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sun 9:01 a.m.",
-   "iso": "2026-12-20T14:01:48+00:00",
-   "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
-   "summary": "Tristi Nichols' resume is nothing to sneeze at. As a strategist for humanitarian organizations, she has monitored polio in Pakistan and Afghanistan, written plans for child protection networks across East Asia, the Pacific and Papua New Guinea, and developed ways to detect risks in Yemen’s malnutrition crisis.",
-   "outlet": "The Canadian Press (via Winnipeg Free Press) + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 5 more",
-   "n": 1,
-   "url": "https://www.winnipegfreepress.com/business/2026/12/20/brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring",
-   "img": ""
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 7:11 a.m.",
-   "iso": "2026-12-20T12:11:46+00:00",
-   "title": "Israel’s prime minister condemns Tel Aviv protest that turned violent",
-   "summary": "Israel’s new PM, Gadi Eisenkot, on Sunday condemned the violence that erupted during a mass demonstration by supporters of his predecessor",
-   "outlet": "CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + CityNews Montreal + 3 more (AP)",
-   "n": 1,
-   "url": "https://winnipeg.citynews.ca/2026/12/20/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent/",
-   "img": "live/img/ca-a6be994232f0.jpg",
-   "img_src": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/12/c6cb53b9fa18a78b0cff86dfad17412799867a1ca1f3c4fa0102700688fa1931.jpg"
   },
   {
    "desk": "politics",
@@ -3757,6 +3484,32 @@
    "url": "https://www.ctvnews.ca/business/article/luggage-maker-heys-says-vendors-not-costco-bear-cost-of-generous-return-policy/",
    "img": "live/img/ca-4e53667b1e29.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/ILSBLTAB6FJD7UWU4E45MQJZ5E.jpg?smart=true&auth=6bb4a2944b9c5f5fec2d83447bf0c6494a815bb0b16c72b9dd476bc5b5c0b1b5&width=1200&height=630"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Sun 6:00 a.m.",
+   "iso": "2026-12-20T11:00:00+00:00",
+   "title": "PM Carney insists Canadians support C-39, points to byelection victories",
+   "summary": "The Building Canada Strong Act, or Bill C-39, is designed to speed up federal reviews for major projects and revise federal labour laws. It received royal assent after it passed in the House and Senate earlier this week.",
+   "outlet": "CTV News + Toronto Star + CP24 + BNN Bloomberg",
+   "n": 1,
+   "url": "https://www.ctvnews.ca/politics/article/pm-carney-insists-canadians-support-c-39-points-to-byelection-victories/",
+   "img": "live/img/ca-5cdc98724362.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/FQV64PZZDNDFZIRVUEXXTEYJBA.jpeg?smart=true&auth=4b78b895fedd7dd088d89aaf5d8a8f9e3eb29aca6b33da1757a35a9fa4b5ed3a&width=1200&height=630"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sun 5:10 a.m.",
+   "iso": "2026-12-20T10:10:27+00:00",
+   "title": "Free Brazilian gym offers workouts, whey protein and dignity for homeless and recovering addicts",
+   "summary": "SAO PAULO (AP) — In Brazil’s metropolis where nearly 100,000 people live on the streets, a gym is providing a way for them to see themselves differently — looking in",
+   "outlet": "Toronto Star + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 5 more (AP)",
+   "n": 1,
+   "url": "https://www.thestar.com/news/world/americas/free-brazilian-gym-offers-workouts-whey-protein-and-dignity-for-homeless-and-recovering-addicts/article_6730649d-ba59-5fcb-aca3-c8cd92c25bdd.html",
+   "img": "live/img/ca-3027e2818f9f.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/ec/2ec0c304-147b-5954-8550-f0cdc3482f55/6b27aaa4e5ba0.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -3809,18 +3562,31 @@
    "url": "https://ottawa.citynews.ca/2026/12/19/we-have-250-guelph-man-helps-spread-christmas-cheer-with-minions-street-takeover/",
    "img": "live/img/ca-a483849b62a4.jpg",
    "img_src": "https://ottawa.citynews.ca/wp-content/blogs.dir/sites/4/2026/12/19/minions.jpg"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Sat 2:43 p.m.",
+   "iso": "2026-12-19T19:43:59+00:00",
+   "title": "Steel company used in federal photo-op feels betrayed after losing deal to Chinese imports",
+   "summary": "Prime Minister Mark Carney’s 'Buy Canadian' policy to prioritize domestic suppliers in federal contracts has loopholes that could undermine its mission to protect businesses from U.S. trade war fallout.",
+   "outlet": "CP24 + BNN Bloomberg",
+   "n": 1,
+   "url": "https://www.cp24.com/news/canada/2026/12/18/steel-company-used-in-federal-photo-op-feels-betrayed-after-losing-deal-to-chinese-imports/",
+   "img": "live/img/ca-e7a57bcb3d76.jpg",
+   "img_src": "https://www.cp24.com/resizer/v2/SXXDFCWBZFHU7BVFVDXIGG4LL4.jpg?smart=true&auth=cda04370296ec5ac4f89a1cfa0477d079a3414d576e310dbbc7cf3b54a5d12b8&width=1200&height=630"
   }
  ],
  "reads": [
   {
    "pic": "city",
    "author": "",
-   "outlet": "The Canadian Press (via Winnipeg Free Press)",
+   "outlet": "Toronto Star",
    "date": "Sun 7:03 a.m.",
    "iso": "2026-12-20T12:03:14+00:00",
    "hed": "How taxpayer-funded scholarships became a saving grace for Catholic school decline",
-   "href": "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/20/how-taxpayer-funded-scholarships-became-a-saving-grace-for-catholic-school-decline",
-   "img": "",
+   "href": "https://www.thestar.com/news/world/united-states/how-taxpayer-funded-scholarships-became-a-saving-grace-for-catholic-school-decline/article_61e54b26-536b-570e-a456-02c885eb0dca.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/6d/46dab7da-0424-5b7a-a443-c2c98e5ee60a/6b27c59a05865.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
    "dek": "VENICE, Fla. (AP) — A Catholic school revival is underway in Florida.",
    "auto": true
   },
@@ -3998,20 +3764,20 @@
    "o": "National Post",
    "ca": true,
    "h": [
-    "Christianity is in decline in Canada as ‘cultural Christians’ are on the march",
-    "‘I deadlift 315 pounds.’ Confessions of a professional Santa Claus",
+    "Christianity is in decline in Canada as 'cultural Christians' are on the march",
+    "'I deadlift 315 pounds.' Confessions of a professional Santa Claus",
+    "J.D. Tuccille: U.S. looks to shoot itself in the foot with AI regulation, 'soft nationalization'",
     "Danielle Smith says she's not worried about Carney abandoning pro-energy policies",
     "How the Liberals became the party of big business",
-    "Three experts on cybersecurity say the key is to prepare, not panic",
-    "Fugitive hacker who fled U.S. in small plane and landed in Quebec says he is now in Russia"
+    "Three experts on cybersecurity say the key is to prepare, not panic"
    ],
    "u": [
     "https://nationalpost.com/news/christianity-is-in-decline-in-canada-as-cultural-christians-are-on-the-march/",
     "https://nationalpost.com/modern-life/confessions-of-a-professional-santa-claus/",
+    "https://nationalpost.com/opinion/u-s-looks-to-shoot-itself-in-the-foot-with-ai-regulation-soft-nationalization/",
     "https://nationalpost.com/news/canada/danielle-smith-says-shes-not-worried-about-carney-abandoning-pro-energy-policies/",
     "https://nationalpost.com/news/canada/how-the-liberals-became-the-party-of-big-business/",
-    "https://nationalpost.com/news/canada/three-experts-on-cybersecurity-say-the-key-is-to-prepare-not-panic/",
-    "https://nationalpost.com/news/fugitive-hacker-who-fled-u-s-in-small-plane-and-landed-in-quebec-says-he-is-now-in-russia/"
+    "https://nationalpost.com/news/canada/three-experts-on-cybersecurity-say-the-key-is-to-prepare-not-panic/"
    ]
   },
   {
@@ -4039,19 +3805,19 @@
    "ca": true,
    "h": [
     "Pedestrian sent to hospital with life-threatening injuries in Don Mills hit-and-run: police",
+    "‘Happy hippo’: Toronto Zoo celebrates endangered pygmy hippo’s 32nd birthday",
     "Neurological diseases the cause of around 1 in 6 deaths in Canada: research",
     "Analysis: What will this trade war cost Canadians?",
     "Pedestrian sent to hospital after hit-and-run in Mississauga",
-    "2 women injured, including 1 critically, following shooting in downtown Toronto",
-    "Woman standing through sunroof in high-speed Toronto crash dies days later: police"
+    "2 women injured, including 1 critically, following shooting in downtown Toronto"
    ],
    "u": [
     "https://www.cp24.com/local/toronto/2026/12/20/pedestrian-sent-to-hospital-with-life-threatening-injuries-in-don-mills-hit-and-run-police/",
+    "https://www.cp24.com/local/toronto/2026/12/20/happy-hippo-toronto-zoo-celebrates-endangered-pygmy-hippos-32nd-birthday/",
     "https://www.cp24.com/news/canada/2026/12/20/neurological-diseases-the-cause-of-around-1-in-6-deaths-in-canada-research/",
     "https://www.cp24.com/news/canada/2026/12/20/analysis-what-will-this-trade-war-cost-canadians/",
     "https://www.cp24.com/local/peel/2026/12/20/pedestrian-sent-to-hospital-after-hit-and-run-in-mississauga/",
-    "https://www.cp24.com/local/toronto/2026/12/19/2-women-seriously-injured-after-shooting-in-downtown-toronto-paramedics/",
-    "https://www.cp24.com/local/toronto/2026/12/19/woman-standing-through-sunroof-in-high-speed-toronto-crash-dies-days-later-police/"
+    "https://www.cp24.com/local/toronto/2026/12/19/2-women-seriously-injured-after-shooting-in-downtown-toronto-paramedics/"
    ]
   },
   {
@@ -4174,7 +3940,7 @@
     "url": "https://www.youtube.com/watch?v=KB_M9_X-6o4",
     "img": "https://i.ytimg.com/vi/KB_M9_X-6o4/hqdefault.jpg",
     "story": "TPUSA hosts final day of AmericaFest",
-    "watching": "212"
+    "watching": "213"
    },
    {
     "net": "Fox News",
@@ -4183,7 +3949,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "30"
+    "watching": "32"
    },
    {
     "net": "Bloomberg",
@@ -4192,7 +3958,7 @@
     "url": "https://www.youtube.com/watch?v=XxBKJB_8kYc",
     "img": "https://i.ytimg.com/vi/XxBKJB_8kYc/hqdefault.jpg",
     "story": "Commerce and Treasury Secretaries Feud Over Chip Exports",
-    "watching": "167"
+    "watching": "165"
    },
    {
     "net": "LiveNOW from FOX",
@@ -4201,7 +3967,7 @@
     "url": "https://www.youtube.com/watch?v=L3yA1U1bEuY",
     "img": "https://i.ytimg.com/vi/L3yA1U1bEuY/hqdefault.jpg",
     "story": "TOP STORIES: “Protect College Sports Act” passed, Epstein Files latest",
-    "watching": "499"
+    "watching": "516"
    },
    {
     "net": "Forbes Breaking News",
@@ -4209,8 +3975,8 @@
     "title": "LIVE: Turning Point USA Holds Day 4 Of AmericaFest 2026 In Phoenix, Arizona",
     "url": "https://www.youtube.com/watch?v=vYDqTJJf4No",
     "img": "https://i.ytimg.com/vi/vYDqTJJf4No/hqdefault.jpg",
-    "story": "Turning Point USA Holds Day 4 Of AmericaFest 2026 In Phoenix, Arizona",
-    "watching": "11",
+    "story": "JD Vance booed, heckled while trying to rally crowd after mi",
+    "watching": "27",
     "reports": [
      {
       "outlet": "ABC News",
@@ -4269,6 +4035,15 @@
  "pm": [],
  "blogs_auto": [
   {
+   "net": "The Hill",
+   "story": "Live updates: Lame-duck winds down after early Senate votes",
+   "title": "Live updates: Lame-duck winds down after early Senate votes",
+   "url": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/",
+   "updated": "2026-12-20T15:39:05+00:00",
+   "ended": false,
+   "img": ""
+  },
+  {
    "net": "Middle East Eye",
    "story": "Italy investigating whether Israeli scrap metal shipments came from Ga",
    "title": "Italy investigating whether Israeli scrap metal shipments came from Gaza",
@@ -4276,15 +4051,6 @@
    "updated": "2026-12-20T14:37:22+00:00",
    "ended": false,
    "img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E32F98T__v1__MidRes__YemenSaudiIranUsIsraelWar.jpg"
-  },
-  {
-   "net": "The Hill",
-   "story": "Live updates: Lame-duck winds down after early Senate votes",
-   "title": "Live updates: Lame-duck winds down after early Senate votes",
-   "url": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/",
-   "updated": "2026-12-20T14:16:32+00:00",
-   "ended": false,
-   "img": ""
   }
  ],
  "related": {},
@@ -4309,17 +4075,17 @@
   }
  },
  "canangle_live": {
-  "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/": {
-   "story": "This week on \"Sunday Morning\" (Dec. 20)",
+  "https://www.youtube.com/watch?v=L3yA1U1bEuY": {
+   "story": "TOP STORIES: “Protect College Sports Act” passed, Epstein Files latest, holiday travel weather",
    "us": false,
    "specific": 1,
    "stories": [
     {
-     "t": "Fri 6:24 p.m.",
-     "iso": "2026-12-18T23:24:41+00:00",
+     "t": "Fri 5:00 a.m.",
+     "iso": "2026-12-18T10:00:00+00:00",
      "outlet": "CBC News",
-     "title": "Southbound lane on Winnipeg's St. James Bridge to reopen Saturday morning after delay",
-     "url": "https://www.cbc.ca/news/canada/manitoba/southbound-st-james-bridge-reopening-9.7468224?cmp=rss",
+     "title": "To protect P.E.I.'s farmland, municipalities urged to build up and not out",
+     "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-farmland-protection-municipal-plans-density-9.7466516?cmp=rss",
      "ca": true,
      "tie": ""
     }
@@ -4552,34 +4318,6 @@
    {
     "desk": "politics",
     "pic": "parliament",
-    "t": "Sun 5:53 a.m.",
-    "iso": "2026-12-20T10:53:00+00:00",
-    "title": "Statue of ex-Japanese Prime Minister Abe unveiled in southern Taiwan city",
-    "summary": "The construction cost totaled about 1 million Taiwan dollars (¥4.9 million), with the expense covered by local donations.",
-    "outlet": "The Japan Times, CKOM / PAnow + CTV News + CP24 (CP), CityNews Edmonton + CityNews Calgary, Global News, CBC News",
-    "n": 5,
-    "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/citing-profound-relations-between-taiwan-and-abe-the-mayor-said-that-the-friendship-between-taiwan-and-japan-will-continue-into-the-next-generation/",
-    "img": "live/img/ca-ad6c44cf6254.jpg",
-    "level": "federal",
-    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580152.jpg?v=3.1"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
-    "t": "Sun 6:00 a.m.",
-    "iso": "2026-12-20T11:00:00+00:00",
-    "title": "PM Carney insists Canadians support C-39, points to byelection victories",
-    "summary": "The Building Canada Strong Act, or Bill C-39, is designed to speed up federal reviews for major projects and revise federal labour laws. It received royal assent after it passed in the House and Senate earlier this week.",
-    "outlet": "CTV News + CP24 + BNN Bloomberg, Toronto Star",
-    "n": 2,
-    "url": "https://www.ctvnews.ca/politics/article/pm-carney-insists-canadians-support-c-39-points-to-byelection-victories/",
-    "img": "live/img/ca-5cdc98724362.jpg",
-    "level": "federal",
-    "img_src": "https://www.ctvnews.ca/resizer/v2/FQV64PZZDNDFZIRVUEXXTEYJBA.jpeg?smart=true&auth=4b78b895fedd7dd088d89aaf5d8a8f9e3eb29aca6b33da1757a35a9fa4b5ed3a&width=1200&height=630"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
     "t": "Sun 7:06 a.m.",
     "iso": "2026-12-20T12:06:55+00:00",
     "title": "Carney was required to disclose friendship with Telesat CEO when he became PM: ethics watchdog",
@@ -4590,6 +4328,20 @@
     "img": "live/img/ca-a4a95b3737b7.jpg",
     "level": "federal",
     "img_src": "https://www.ctvnews.ca/resizer/v2/P7OHCOKC2VDKBIRD46TT45XGWI.jpg?smart=true&auth=ef7cd646fdc89834ea5a173ae015001a23bc09608b7fe354c0995c15b0bd0bfb&width=1200&height=630"
+   },
+   {
+    "desk": "politics",
+    "pic": "parliament",
+    "t": "Sun 6:00 a.m.",
+    "iso": "2026-12-20T11:00:00+00:00",
+    "title": "PM Carney insists Canadians support C-39, points to byelection victories",
+    "summary": "The Building Canada Strong Act, or Bill C-39, is designed to speed up federal reviews for major projects and revise federal labour laws. It received royal assent after it passed in the House and Senate earlier this week.",
+    "outlet": "CTV News + Toronto Star + CP24 + BNN Bloomberg",
+    "n": 1,
+    "url": "https://www.ctvnews.ca/politics/article/pm-carney-insists-canadians-support-c-39-points-to-byelection-victories/",
+    "img": "live/img/ca-5cdc98724362.jpg",
+    "level": "federal",
+    "img_src": "https://www.ctvnews.ca/resizer/v2/FQV64PZZDNDFZIRVUEXXTEYJBA.jpeg?smart=true&auth=4b78b895fedd7dd088d89aaf5d8a8f9e3eb29aca6b33da1757a35a9fa4b5ed3a&width=1200&height=630"
    },
    {
     "desk": "politics",
@@ -4629,11 +4381,11 @@
       "sub": false
      },
      {
-      "title": "‘There are not guarantees in the economy’: PM Carney defends Stellantis bailout",
-      "url": "https://www.cp24.com/politics/2026/12/19/there-are-not-guarantees-in-the-economy-pm-carney-defends-stellantis-bailout/",
-      "outlet": "CP24",
-      "t": "Sat 6:00 a.m.",
-      "iso": "2026-12-19T11:00:00+00:00",
+      "title": "Thousands protest in Tel Aviv in largest demonstration since Prime Minister Eisenkot took office",
+      "url": "https://www.thestar.com/news/world/middle-east/thousands-are-expected-in-israel-s-biggest-protest-yet-since-eisenkot-took-office/article_5b9c7a82-84d0-519f-b442-ceefe8bf7909.html",
+      "outlet": "Toronto Star",
+      "t": "Sat 2:13 p.m.",
+      "iso": "2026-12-19T19:13:00+00:00",
       "sub": false
      }
     ]
@@ -4665,102 +4417,7 @@
   ],
   "hill": []
  },
- "bds": [
-  {
-   "id": "bd-auto-f9270e43",
-   "auto": true,
-   "desk": "World",
-   "status": "Developing",
-   "at": "2026-12-20T14:16:40+00:00",
-   "exact": true,
-   "img": "live/img/auto-f9270e43-c273512843.jpg",
-   "credit": "via CP24",
-   "pic": "globe",
-   "h": "JD Vance booed, heckled while trying to rally crowd after midterm defeats",
-   "lede": "U.S. Vice-President JD Vance fought through boos and heckles on Saturday at Turning Point USA's annual convention as he acknowledged young conservatives' simmering disappointment, dismissed his critics as \"a few ankle biters\" and encouraged Republicans to confront corporate interests that he accused of taking advantage of Americans.",
-   "newl": "Now carried by 6 independent newsrooms.",
-   "rows": [
-    [
-     "NBC News",
-     "Vice President JD Vance, a potential candidate for the 2028 presidential nomination, confronted young voters that booed him at a Turning Point USA event in Phoenix on Saturday, acknowledging “there are people who wish we made even more progress over the last couple years.” The discontent comes as…",
-     [
-      1
-     ]
-    ],
-    [
-     "ABC News",
-     "A speech intended as a \"rallying cry for young Americans\" turned into chaos as soon as Vice President JD Vance went on stage at a Turning Point USA event Saturday.",
-     [
-      2
-     ]
-    ],
-    [
-     "Al Jazeera",
-     "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
-     [
-      3
-     ]
-    ],
-    [
-     "CTV News",
-     "U.S. Vice-President JD Vance fought through boos and heckles on Saturday at Turning Point USA's annual convention as he acknowledged young conservatives' simmering disappointment, dismissed his critics as \"a few ankle biters\" and encouraged Republicans to confront corporate interests that he…",
-     [
-      4
-     ]
-    ],
-    [
-     "PBS NewsHour",
-     "The raucous greeting for Vance, which included competing chants from his supporters and frequent interruptions from dissidents, was a sign of the deep divisions on the right as he contemplates running for president with the Republican Party reeling from heavy losses in November’s midterm elections.",
-     [
-      8
-     ]
-    ]
-   ],
-   "src": [
-    [
-     "NBC News",
-     "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
-     "https://www.today.com/video/jd-vance-heckled-during-speech-with-never-vance-chants-275611717931"
-    ],
-    [
-     "ABC News",
-     "Intended as rallying cry, Vance's Turning Point USA speech derailed by boos",
-     "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474"
-    ],
-    [
-     "Al Jazeera",
-     "JD Vance booed and heckled at conservative conference in Arizona",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss"
-    ],
-    [
-     "CTV News",
-     "JD Vance booed, heckled while trying to rally crowd after midterm defeats",
-     "https://www.ctvnews.ca/world/article/jd-vance-booed-heckled-while-trying-to-rally-crowd-after-midterm-defeats/"
-    ],
-    [
-     "CP24",
-     "JD Vance booed, heckled while trying to rally crowd after midterm defeats",
-     "https://www.cp24.com/news/world/2026/12/19/jd-vance-booed-heckled-while-trying-to-rally-crowd-after-midterm-defeats/"
-    ],
-    [
-     "Politico",
-     "JD Vance booed and heckled at Turning Point conference",
-     "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004"
-    ],
-    [
-     "The Hill",
-     "Vance confronts hecklers at Turning Point USA conference",
-     "https://thehill.com/homenews/administration/6292811-vance-confronts-turning-point-usa-hecklers/"
-    ],
-    [
-     "PBS NewsHour",
-     "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
-     "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix"
-    ]
-   ],
-   "lead": 5
-  }
- ],
+ "bds": [],
  "geo": {
   "-YVOgH-f4qQ": {
    "v": "unknown",
