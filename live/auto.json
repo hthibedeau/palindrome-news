@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-20T21:43:27.037270+00:00",
- "checkedLabel": "Sun 4:43 p.m.",
+ "checked": "2026-12-20T21:49:17.755795+00:00",
+ "checkedLabel": "Sun 4:49 p.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,15 @@
   }
  ],
  "wire": [
+  [
+   "Sun 4:39 p.m.",
+   "World",
+   "Iran to shut government on Tuesday to conserve fuel: state TV",
+   "CTV News",
+   "https://www.ctvnews.ca/world/mideast-conflict/article/iran-to-shut-government-on-tuesday-to-conserve-fuel-state-tv/",
+   "2026-12-20T21:39:05+00:00",
+   1
+  ],
   [
    "Sun 4:36 p.m.",
    "Latest",
@@ -109,7 +118,7 @@
    "CTV News",
    "https://www.ctvnews.ca/world/article/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
    "2026-12-20T21:18:56+00:00",
-   13
+   14
   ],
   [
    "Sun 4:16 p.m.",
@@ -245,15 +254,6 @@
    "https://www.thestar.com/news/world/americas/a-copper-mine-is-still-spilling-contaminated-water-into-a-chilean-river-official-says/article_f99e3578-a783-59a1-b152-eefdaad3a1bf.html",
    "2026-12-20T20:21:28+00:00",
    1
-  ],
-  [
-   "Sun 3:21 p.m.",
-   "Latest",
-   "Faster transfusions could save thousands of crash victims. Drones and refrigerated cars are helping",
-   "PBS NewsHour",
-   "https://www.pbs.org/newshour/health/faster-transfusions-could-save-thousands-of-crash-victims-drones-and-refrigerated-cars-are-helping",
-   "2026-12-20T20:21:14+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -286,6 +286,14 @@
  "leads": [
   {
    "score": 17,
+   "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+   "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+   "outlets": 19,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 17,
    "title": "Canadians ambivalent as Ottawa warns of cyber threats to daily life",
    "url": "https://www.ctvnews.ca/sci-tech/article/canadians-ambivalent-as-ottawa-warns-of-cyber-threats-to-daily-life/",
    "outlets": 15,
@@ -303,14 +311,6 @@
    "theme": ""
   },
   {
-   "score": 15,
-   "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-   "url": "https://www.ctvnews.ca/world/article/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-   "outlets": 13,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 13,
    "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
    "url": "https://www.ctvnews.ca/world/article/israeli-city-celebrates-interfaith-holiday-even-as-arab-jewish-tensions-escalate/",
@@ -325,9 +325,9 @@
    "outlets": 0,
    "why": [
     "National Newswatch #2",
-    "National Newswatch #9",
+    "National Newswatch #18",
     "National Newswatch #7",
-    "National Newswatch #10"
+    "National Newswatch #9"
    ],
    "theme": ""
   },
@@ -353,18 +353,6 @@
   },
   {
    "score": 9,
-   "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
-   "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826",
-   "outlets": 2,
-   "why": [
-    "National Newswatch #8",
-    "National Newswatch #19",
-    "National Newswatch #20"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 9,
    "title": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
    "url": "https://www.timescolonist.com/the-mix/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences-13153211",
    "outlets": 9,
@@ -373,14 +361,38 @@
   },
   {
    "score": 8,
-   "title": "Khyala Ngodu scores 21, Gia Cooke has 20 and No. 23 West Virginia women top UCF 79-68",
-   "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/20/khyala-ngodu-scores-21-gia-cooke-has-20-and-no-23-west-virginia-women-top-ucf-79-68",
+   "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
+   "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826",
+   "outlets": 1,
+   "why": [
+    "National Newswatch #8",
+    "National Newswatch #19",
+    "National Newswatch #20"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 8,
+   "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+   "url": "https://www.ctvnews.ca/world/article/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
    "outlets": 6,
    "why": [],
    "theme": ""
   }
  ],
  "canada": [
+  {
+   "t": "Sun 4:19 p.m.",
+   "iso": "2026-12-20T21:19:54+00:00",
+   "region": "Ontario",
+   "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+   "summary": "A fuel leak nixed SpaceX’s attempt to launch its Starship rocket on Sunday afternoon.",
+   "outlet": "CityNews + Winnipeg Free Press",
+   "n": 1,
+   "url": "https://toronto.citynews.ca/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
+   "img": "live/img/ca-72f7fe2bc8b9.jpg",
+   "img_src": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/9d33ea4ae5c55f91f7bcf6321fc4099ab28f7b4b86368abc33d10c76bed860e6.jpg"
+  },
   {
    "t": "Sun 4:06 p.m.",
    "iso": "2026-12-20T21:06:30+00:00",
@@ -500,18 +512,6 @@
    "url": "https://www.cp24.com/local/toronto/2026/12/20/second-teen-charged-with-second-degree-murder-after-toronto-musician-killed-in-casa-loma-home-invasion/",
    "img": "live/img/ca-f8f7e965c359.jpg",
    "img_src": "https://www.cp24.com/resizer/v2/Z2UKFS2LYVCIDBLJOW5ZLOHVKM.jpg?smart=true&auth=1043384d9ad81bda28dae7a8ff0740fdec9958a368f541ce52defda9db8f2d17&width=1200&height=630"
-  },
-  {
-   "t": "Sun 2:07 p.m.",
-   "iso": "2026-12-20T19:07:23+00:00",
-   "region": "Ontario",
-   "title": "Police identify ‘vehicle of interest’ after pedestrian critically injured in North York hit-and-run",
-   "summary": "A pedestrian has been taken to the hospital with life-threatening injuries following a hit-and-run in North York, Toronto police say.",
-   "outlet": "CP24, CityNews",
-   "n": 2,
-   "url": "https://www.cp24.com/local/toronto/2026/12/20/police-identify-vehicle-of-interest-after-pedestrian-critically-injured-in-north-york-hit-and-run/",
-   "img": "live/img/ca-92df84735ebb.jpg",
-   "img_src": "https://www.cp24.com/resizer/v2/ZEYIKGBOE5ASBKHSIK2BNCJEJI.jpg?smart=true&auth=a3d50a73e3ebc5d1075b9284176a0ff71033ef2683c9fdb535b344ccc8ab3dd9&width=1200&height=630"
   },
   {
    "t": "Sun 2:07 p.m.",
@@ -843,6 +843,338 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
+    "key": "auto-67c7080d",
+    "words": [
+     "congress",
+     "lutnick",
+     "kennedy",
+     "nvidia",
+     "ai"
+    ],
+    "score": 17,
+    "outlets": 4,
+    "carriers": 16,
+    "tag": "Breaking",
+    "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+    "url": "https://www.ctvnews.ca/world/article/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+    "outlet": "CTV News",
+    "t": "Sun 4:18 p.m.",
+    "iso": "2026-12-20T21:18:56+00:00",
+    "summary": "U.S. Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation designed to stem the flow of advanced artificial intelligence chips to foreign adversaries.",
+    "first": {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+     "t": "Sun 12:02 p.m.",
+     "title": "Senate unanimously passes chip bills amid Nvidia fallout",
+     "iso": "2026-12-20T17:02:11+00:00"
+    },
+    "newest": "2026-12-20T21:44:04+00:00",
+    "photo": {
+     "src": "live/img/auto-67c7080d-cf0680ae5e.jpg",
+     "orig": "https://www.ctvnews.ca/resizer/v2/XDPEZEK6X3OEKAOCE7IJKY7HMI.jpg?smart=true&auth=fbd1d2c2c59513853dc672efd4c5108f46826706baf785493ef879b08d069b59&width=1200&height=630",
+     "caption": "The Nvidia logo is seen on a corporate display at the Nvidia GTC conference, Wednesday, Dec. 2, 2026, in Washington. (AP Photo/Mark Schiefelbein). — via CTV News",
+     "alt": "The Nvidia logo is seen on a corporate display at the Nvidia GTC conference, Wednesday, Dec. 2, 2026, in Washington. (AP Photo/Mark Schiefelbein)",
+     "outlet": "CTV News",
+     "url": "https://www.ctvnews.ca/world/article/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+     "since": "2026-12-20T21:52:23.192093+00:00"
+    },
+    "photo_seen": [
+     "https://www.ctvnews.ca/resizer/v2/XDPEZEK6X3OEKAOCE7IJKY7HMI.jpg?smart=true&auth=fbd1d2c2c59513853dc672efd4c5108f46826706baf785493ef879b08d069b59&width=1200&height=630"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-67c7080d-cf0680ae5e.jpg",
+      "orig": "https://www.ctvnews.ca/resizer/v2/XDPEZEK6X3OEKAOCE7IJKY7HMI.jpg?smart=true&auth=fbd1d2c2c59513853dc672efd4c5108f46826706baf785493ef879b08d069b59&width=1200&height=630",
+      "caption": "The Nvidia logo is seen on a corporate display at the Nvidia GTC conference, Wednesday, Dec. 2, 2026, in Washington. (AP Photo/Mark Schiefelbein). — via CTV News",
+      "alt": "The Nvidia logo is seen on a corporate display at the Nvidia GTC conference, Wednesday, Dec. 2, 2026, in Washington. (AP Photo/Mark Schiefelbein)",
+      "outlet": "CTV News",
+      "url": "https://www.ctvnews.ca/world/article/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+     },
+     {
+      "src": "live/img/auto-67c7080d-29cb00925b.jpg",
+      "orig": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-10T052544Z_1842591600_RC2SKOAYZOF7_RTRMADP_3_NVIDIA-PROBE-CEO-1024x683.jpg",
+      "caption": "From: Congress rushes to tighten AI export controls in aftermath of Nvidia investigations. — via PBS NewsHour",
+      "alt": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "outlet": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations"
+     }
+    ],
+    "independent": 4,
+    "reports": [
+     {
+      "t": "Sun 4:44 p.m.",
+      "iso": "2026-12-20T21:44:04+00:00",
+      "outlet": "Euronews",
+      "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+      "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+      "desc": ""
+     },
+     {
+      "t": "Sun 4:18 p.m.",
+      "iso": "2026-12-20T21:18:56+00:00",
+      "outlet": "CTV News",
+      "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://www.ctvnews.ca/world/article/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "desc": "U.S. Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation designed to stem the flow of advanced artificial intelligence chips to foreign adversaries."
+     },
+     {
+      "t": "Sun 4:18 p.m.",
+      "iso": "2026-12-20T21:18:56+00:00",
+      "outlet": "CP24",
+      "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://www.cp24.com/news/world/2026/12/20/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "desc": ""
+     },
+     {
+      "t": "Sun 4:03 p.m.",
+      "iso": "2026-12-20T21:03:37+00:00",
+      "outlet": "PBS NewsHour",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
+      "desc": "The trio of bills had wide bipartisan support in the Senate and passed without objection early Sunday. The House, which plans a brief session Monday, is expected to approve similar legislation."
+     },
+     {
+      "t": "Sun 3:21 p.m.",
+      "iso": "2026-12-20T20:21:52+00:00",
+      "outlet": "ABC News",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299",
+      "desc": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China"
+     },
+     {
+      "t": "Sun 2:54 p.m.",
+      "iso": "2026-12-20T19:54:07+00:00",
+      "outlet": "CityNews Winnipeg",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://winnipeg.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "desc": "WASHINGTON (AP) — Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation designed to stem the flow of advanced artificial intelligence chips to foreign adversaries."
+     },
+     {
+      "t": "Sun 2:54 p.m.",
+      "iso": "2026-12-20T19:54:07+00:00",
+      "outlet": "CityNews Vancouver",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://vancouver.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "desc": ""
+     },
+     {
+      "t": "Sun 2:54 p.m.",
+      "iso": "2026-12-20T19:54:07+00:00",
+      "outlet": "CityNews Ottawa",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://ottawa.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "desc": ""
+     },
+     {
+      "t": "Sun 2:54 p.m.",
+      "iso": "2026-12-20T19:54:07+00:00",
+      "outlet": "CityNews Montreal",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://montreal.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "desc": ""
+     },
+     {
+      "t": "Sun 2:54 p.m.",
+      "iso": "2026-12-20T19:54:07+00:00",
+      "outlet": "CityNews Halifax",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://halifax.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "desc": ""
+     },
+     {
+      "t": "Sun 2:54 p.m.",
+      "iso": "2026-12-20T19:54:07+00:00",
+      "outlet": "CityNews Edmonton",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://edmonton.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "desc": ""
+     },
+     {
+      "t": "Sun 2:54 p.m.",
+      "iso": "2026-12-20T19:54:07+00:00",
+      "outlet": "CityNews Calgary",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://calgary.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "desc": ""
+     },
+     {
+      "t": "Sun 2:54 p.m.",
+      "iso": "2026-12-20T19:54:07+00:00",
+      "outlet": "CityNews",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://toronto.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "desc": ""
+     },
+     {
+      "t": "Sun 2:48 p.m.",
+      "iso": "2026-12-20T19:48:10+00:00",
+      "outlet": "Toronto Star",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://www.thestar.com/news/world/united-states/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/article_3835e5b0-7a6c-5c0e-8312-a789447a65a6.html",
+      "desc": ""
+     }
+    ],
+    "sources": [
+     {
+      "t": "Sun 4:44 p.m.",
+      "primary": false,
+      "outlet": "Euronews",
+      "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+      "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Euronews",
+        "src": "Euronews",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sun 2:48 p.m.",
+      "primary": false,
+      "outlet": "Toronto Star",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "url": "https://www.thestar.com/news/world/united-states/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/article_3835e5b0-7a6c-5c0e-8312-a789447a65a6.html",
+      "desc": "WASHINGTON (AP) — Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "Toronto Star",
+        "src": "The Associated Press",
+        "byline": "\"Lisa Mascaro The Associated Press\" \"Lisa Mascaro The"
+       },
+       {
+        "outlet": "CityNews Winnipeg",
+        "src": "The Associated Press",
+        "byline": "[] \"Lisa Mascaro, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Vancouver",
+        "src": "The Associated Press",
+        "byline": "f5fe805acc41a6fdf\"}] \"Lisa Mascaro, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Ottawa",
+        "src": "The Associated Press",
+        "byline": "[] \"Lisa Mascaro, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Montreal",
+        "src": "The Associated Press",
+        "byline": "f5fe805acc41a6fdf\"}] \"Lisa Mascaro, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Halifax",
+        "src": "The Associated Press",
+        "byline": "[] \"Lisa Mascaro, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Edmonton",
+        "src": "The Associated Press",
+        "byline": "[] \"Lisa Mascaro, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Calgary",
+        "src": "The Associated Press",
+        "byline": "[] \"Lisa Mascaro, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews",
+        "src": "The Associated Press",
+        "byline": "48558ebed7c4ad73d\"}] \"Lisa Mascaro, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "ABC News",
+        "src": "The Associated Press",
+        "byline": "own staff: correspondent"
+       },
+       {
+        "outlet": "PBS NewsHour",
+        "src": "The Associated Press",
+        "byline": "Lisa Mascaro, Associated Press"
+       },
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "nych\" \"Joanna Lavoie\" \"Kamil Karamali\" \"The Canadian Press\" \"The Canadian Pres"
+       },
+       {
+        "outlet": "CP24",
+        "src": "The Associated Press",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CityNews Winnipeg",
+        "url": "https://winnipeg.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+       },
+       {
+        "outlet": "CityNews Vancouver",
+        "url": "https://vancouver.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+       },
+       {
+        "outlet": "CityNews Ottawa",
+        "url": "https://ottawa.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+       },
+       {
+        "outlet": "CityNews Montreal",
+        "url": "https://montreal.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+       },
+       {
+        "outlet": "CityNews Halifax",
+        "url": "https://halifax.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+       },
+       {
+        "outlet": "CityNews Edmonton",
+        "url": "https://edmonton.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+       },
+       {
+        "outlet": "CityNews Calgary",
+        "url": "https://calgary.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+       },
+       {
+        "outlet": "CityNews",
+        "url": "https://toronto.citynews.ca/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+       },
+       {
+        "outlet": "ABC News",
+        "url": "https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299"
+       },
+       {
+        "outlet": "PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations"
+       },
+       {
+        "outlet": "CTV News",
+        "url": "https://www.ctvnews.ca/world/article/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+       },
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/20/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+       }
+      ]
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "none",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 0,
+    "fronts_ca": 0,
+    "fronts_who": [],
+    "judgment": "national",
+    "judgment_why": "National: affects some people; carried across the country (8 cities).",
+    "weight": 41
+   },
+   {
     "key": "auto-1fc2c78d",
     "words": [
      "hezbollah",
@@ -931,7 +1263,7 @@
       "outlet": "Euronews",
       "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
       "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
-      "desc": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group."
+      "desc": ""
      },
      {
       "t": "Sun 1:08 p.m.",
@@ -993,13 +1325,13 @@
       "outlet": "Euronews",
       "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
       "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
-      "desc": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.",
+      "desc": "",
       "wire": "",
       "by": [
        {
         "outlet": "Euronews",
         "src": "Euronews",
-        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"O'Donoghue\", \"givenName\": \"Saskia\", \"name\": \"Saskia O'Donoghue\", , \"worksFor\": { \""
+        "byline": ""
        }
       ],
       "copies": []
@@ -1042,9 +1374,28 @@
   ],
   "considered": [
    {
+    "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+    "url": "https://www.ctvnews.ca/world/article/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+    "rank": 1,
+    "live": "",
+    "weight": 41,
+    "score": 17,
+    "independent": 4,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": true,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 16,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (8 cities)."
+   },
+   {
     "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
     "url": "https://www.ctvnews.ca/world/article/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
-    "rank": 1,
+    "rank": 2,
     "live": "",
     "weight": 24.5,
     "score": 8,
@@ -1073,11 +1424,6 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-    "score": 15,
-    "why": "not built: only 1 independent report(s) (13 sites)"
-   },
-   {
     "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
     "score": 13,
     "why": "not built: only 1 independent report(s) (11 sites)"
@@ -1098,19 +1444,14 @@
     "why": "not built: only 1 independent report(s) (3 sites)"
    },
    {
-    "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
-    "score": 9,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
     "score": 9,
     "why": "not built: only 1 independent report(s) (8 sites)"
    },
    {
-    "title": "Khyala Ngodu scores 21, Gia Cooke has 20 and No. 23 West Virginia women top UCF 79-68",
+    "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
     "score": 8,
-    "why": "not built: only 1 independent report(s) (1 sites)"
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Melanie Joly is trying to find Canada’s economic place in the world. Does she have a new philosophy to guide her?",
@@ -1136,10 +1477,15 @@
     "title": "Cross Country Checkup: How do you entertain affordably over the holidays?",
     "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Avengers: Doomsday sets film box office record despite bad reviews",
+    "score": 6,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
-  "top_n": 1,
+  "top_n": 2,
   "more": [],
   "passed_over": []
  },
@@ -1257,24 +1603,10 @@
    "geo": "unknown"
   },
   {
-   "id": "VJfPbaTLGqg",
-   "r": "ca",
-   "o": "CityNews",
-   "t": "Making hot meals at Queens Harbour for those in need",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=VJfPbaTLGqg",
-   "img": "https://i.ytimg.com/vi/VJfPbaTLGqg/hqdefault.jpg",
-   "up": "2026-12-20",
-   "added": "2026-12-20T20:48:49.715266+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "PF-k6fORgOM",
    "r": "ca",
    "o": "CTV News",
-   "t": "Ottawa-area ski hills open for season",
+   "t": "Snowmaking fuels late start at Ontario, Quebec ski hills",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=PF-k6fORgOM",
@@ -1302,13 +1634,27 @@
    "id": "dOEnG_ohGeM",
    "r": "ca",
    "o": "CTV News",
-   "t": "Clinic hosts sensory-safe Christmas",
+   "t": "No naughty list: School hosts inclusive holiday event",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=dOEnG_ohGeM",
    "img": "https://i.ytimg.com/vi/dOEnG_ohGeM/hqdefault.jpg",
    "up": "2026-12-20",
    "added": "2026-12-20T21:33:26.658947+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "mqX1mg1uTzw",
+   "r": "ca",
+   "o": "CityNews",
+   "t": "Montreal braces for El Niño, expands pothole-filling fleet eightfold",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=mqX1mg1uTzw",
+   "img": "https://i.ytimg.com/vi/mqX1mg1uTzw/hqdefault.jpg",
+   "up": "2026-12-20",
+   "added": "2026-12-20T21:49:17.755795+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1621,20 +1967,6 @@
    "geo": "unknown"
   },
   {
-   "id": "jZxV_yTIglQ",
-   "r": "world",
-   "o": "DW News",
-   "t": "How Trump monetized the US Presidency | Business Beyond",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=jZxV_yTIglQ",
-   "img": "https://i.ytimg.com/vi/jZxV_yTIglQ/hqdefault.jpg",
-   "up": "2026-12-20",
-   "added": "2026-12-20T18:57:47.964984+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "IVMYLs6b3ds",
    "r": "world",
    "o": "Reuters",
@@ -1666,7 +1998,7 @@
    "id": "oHU-y4bTvZY",
    "r": "world",
    "o": "Sky News",
-   "t": "UK temperatures could hit 15C on Christmas Day in one of the warmest on record",
+   "t": "How warm will it be this Christmas? Met Office explains",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=oHU-y4bTvZY",
@@ -1722,13 +2054,27 @@
    "id": "bdqk_lFR4OE",
    "r": "world",
    "o": "Sky News",
-   "t": "US intelligence points to Russia over deadly Serbian factory explosion",
+   "t": "Was Russia behind the deadly explosion at a Serbian factory?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=bdqk_lFR4OE",
    "img": "https://i.ytimg.com/vi/bdqk_lFR4OE/hqdefault.jpg",
    "up": "2026-12-20",
    "added": "2026-12-20T21:03:27.106276+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "F8m1FUMif38",
+   "r": "world",
+   "o": "DW News",
+   "t": "JD Vance heckled by conservatives as Republican divisions surface | DW News",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=F8m1FUMif38",
+   "img": "https://i.ytimg.com/vi/F8m1FUMif38/hqdefault.jpg",
+   "up": "2026-12-20",
+   "added": "2026-12-20T21:49:17.755795+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -1784,11 +2130,11 @@
   },
   {
    "o": "The Hill",
-   "h": "Wisconsin health secretary says state's measles cases are undercounted, calls for more vaccinations",
-   "u": "https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-undercounted/",
+   "h": "Senate confirms Trump's pick as surgeon general after nearly two-year vacancy",
+   "u": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
    "img": "",
-   "w": "Sun 3:48 p.m.",
-   "iso": "2026-12-20T20:48:10+00:00"
+   "w": "Sun 4:35 p.m.",
+   "iso": "2026-12-20T21:35:59+00:00"
   }
  ],
  "papers": [
@@ -2007,9 +2353,9 @@
   [
    "The Wall Street Journal (subscribers)",
    "Opinion",
-   "Censoring Corporations Loses in Court",
-   "https://www.wsj.com/opinion/censoring-corporations-loses-in-court-0a081afe?mod=rss_opinion",
-   "2026-12-20T21:42:00+00:00"
+   "Primary Voting Reform, Anyone?",
+   "https://www.wsj.com/opinion/primary-voting-reform-anyone-8a626972?mod=rss_opinion",
+   "2026-12-20T21:47:00+00:00"
   ],
   [
    "Washington Examiner",
@@ -2318,6 +2664,16 @@
    "img": "https://cklbradio.com/wp-content/uploads/2026/12/Northern-Leadership-Development-Program-1000x600.jpeg"
   },
   {
+   "o": "CHEK News",
+   "region": "Vancouver Island",
+   "arctic": false,
+   "h": "MLA pitches Langford government office hub to ease return-to-office commutes",
+   "u": "https://cheknews.ca/mla-pitches-langford-government-office-hub-to-ease-return-to-office-commutes-1370624/",
+   "t": "Sun 4:47 p.m.",
+   "desc": "A Vancouver Island MLA is proposing a government office hub in Langford to ease commutes for public servants being called back to the office.",
+   "img": "https://i0.wp.com/cheknews.ca/wp-content/uploads/2022/06/placeholder-news-img.jpg?fit=468%2C263&ssl=1"
+  },
+  {
    "o": "SooToday",
    "region": "Sault Ste. Marie",
    "arctic": false,
@@ -2326,16 +2682,6 @@
    "t": "Sun 4:44 p.m.",
    "desc": "Carson Barnes was the youngest presenter at the Technology in Psychiatry Summit in Boston, where the 23-year-old discussed his research on AI in psychiatry",
    "img": "https://www.vmcdn.ca/f/files/sootoday/2026-12-20-barnes.jpeg;w=1200;h=800;mode=crop"
-  },
-  {
-   "o": "BayToday",
-   "region": "North Bay",
-   "arctic": false,
-   "h": "‘Bit out of whack’: How Toronto’s wildlife is being harmed — and helped — by warmer temps, no snowfall",
-   "u": "https://www.baytoday.ca/local-news/bit-out-of-whack-how-torontos-wildlife-harmed-helped-warmer-temps-snowfalls-13144013",
-   "t": "Sun 4:00 p.m.",
-   "desc": "‘Organisms are reacting to it in different ways. Some are benefiting from it. Some are losing out from it,’ a biology professor says of Toronto weather",
-   "img": "https://www.vmcdn.ca/f/files/torontotoday/images/parks/trinity-bellwoods/trinitybellwoodsparkfilephoto-af-02.JPG;w=1200;h=800;mode=crop"
   }
  ],
  "clocks": [
@@ -2416,11 +2762,11 @@
    "tz": "America/New_York",
    "world": false,
    "w": "Investigation",
-   "label": "U.S. Congress rushes to tighten AI export controls in…",
-   "u": "https://www.ctvnews.ca/world/article/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-   "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-   "outlet": "CTV News",
-   "t": "Sun 4:18 p.m.",
+   "label": "US Senate passes bills to tighten chip exports after…",
+   "u": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+   "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+   "outlet": "Euronews",
+   "t": "Sun 4:44 p.m.",
    "hot": true
   },
   {
@@ -2439,42 +2785,41 @@
    "city": "Kyiv",
    "tz": "Europe/Kyiv",
    "world": true,
-   "w": "Power grid",
-   "label": "U.S. Senate fails to pass national defense bill",
-   "u": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/",
-   "title": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
+   "w": "Budget",
+   "label": "Canada to provide $3.15 billion to help support Ukraine's…",
+   "u": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
+   "title": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
    "outlet": "Kyiv Independent",
-   "t": "Sun 3:48 p.m.",
+   "t": "Sun 4:47 p.m.",
    "hot": true
   }
  ],
  "bigweek": [],
  "desks": [
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 3:48 p.m.",
-   "iso": "2026-12-20T20:48:04+00:00",
-   "title": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
-   "summary": "In the latest Senate draft of the 2027 NDAA, lawmakers extended and boosted the Ukraine Security Initiative. Aiming to \"build Ukraine's capacity to defend its sovereignty and territorial integrity\", the initiative authorized up to 702.68 million euros ($750 million) for U.S. defense contractors to procure weapons, equipment, training, and military aid for Kyiv.",
+   "desk": "business",
+   "pic": "chart",
+   "t": "Sun 4:47 p.m.",
+   "iso": "2026-12-20T21:47:01+00:00",
+   "title": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
+   "summary": "Hours before, Zelensky also revealed that the European Union will disburse a further 9.85 billion euros ($10.5 billion) to Ukraine before the end of 2026.",
    "outlet": "Kyiv Independent, Al Jazeera, Euronews, BBC News",
    "n": 4,
-   "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/",
-   "img": "live/img/ca-d85e5e5cbfde.jpg",
-   "img_src": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2310023448_20261220-204413_20261220-204517-16x9.jpg"
+   "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
+   "img": "live/img/ca-5d80ea9e65bc.jpg",
+   "img_src": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-1683458350_20261220-214016_20261220-214156-16x9.jpg"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 3:04 p.m.",
-   "iso": "2026-12-20T20:04:17+00:00",
-   "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+   "desk": "business",
+   "pic": "chart",
+   "t": "Sun 4:44 p.m.",
+   "iso": "2026-12-20T21:44:04+00:00",
+   "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
    "summary": "",
-   "outlet": "CBS News, The Hill, Fox News, BBC News",
-   "n": 4,
-   "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/",
-   "img": "live/img/ca-e753ceabbe67.jpg",
-   "img_src": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/20/c9f18e0b-46eb-4079-a511-7f828ef87d01/thumbnail/1200x630/ad9a1bc19625e86ae95c9403df7b7c45/1797796994718.png"
+   "outlet": "Euronews, CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + CityNews Montreal + 6 more (AP), CBS News",
+   "n": 3,
+   "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+   "img": ""
   },
   {
    "desk": "us",
@@ -2503,6 +2848,18 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/PO6GAGFPSX4VNYOV6Q2EUFEWDE.jpg?smart=true&auth=66d64113607e780b3bc60deaa66db71e812d9e1c0836d8a678aa6f0601e7a1b0&width=1200&height=630"
   },
   {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sun 4:35 p.m.",
+   "iso": "2026-12-20T21:35:59+00:00",
+   "title": "Senate confirms Trump’s pick as surgeon general after nearly two-year vacancy",
+   "summary": "",
+   "outlet": "The Hill, Al Jazeera",
+   "n": 2,
+   "url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
+   "img": ""
+  },
+  {
    "desk": "world",
    "pic": "globe",
    "t": "Sun 3:53 p.m.",
@@ -2529,17 +2886,17 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/MZ7IE52DVNHEJNDEKCXVENHACU.png?smart=true&auth=e3c780244acbc0857dce4150207a6fda203efc2b6fe25159e431d77035224537&width=1200&height=630"
   },
   {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Sun 12:22 p.m.",
-   "iso": "2026-12-20T17:22:24+00:00",
-   "title": "Black Tickle to See New Rates for Mail-Order Food, says Minister for Labrador Affairs",
-   "summary": "The minister of Labrador affairs says new rates for mail-order food to Black Tickle will lower grocery costs i...",
-   "outlet": "VOCM, National Post",
-   "n": 2,
-   "url": "https://vocm.com/2026/12/20/320423/",
-   "img": "live/img/ca-ff874036f733.jpg",
-   "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/08/food-on-shelves-groceries-peanutbutter.jpg"
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sun 4:46 p.m.",
+   "iso": "2026-12-20T21:46:48+00:00",
+   "title": "Hanover man dies after smoke fills home following garage fire: police",
+   "summary": "Hanover police, firefighters and Grey County paramedics found significant smoke throughout a home on 6th Street in Hanover and located a 65-year-old man in medical distress.",
+   "outlet": "CTV News (CP)",
+   "n": 1,
+   "url": "https://www.ctvnews.ca/kitchener/article/hanover-man-dies-after-smoke-fills-home-following-garage-fire-police/",
+   "img": "live/img/ca-270863eeeda7.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/HXMWW7SSWNDALMGYTCB2BBRVUA.png?smart=true&auth=7c845181ae1b253f643a00fe428c0712c1f17d53112d8bf1033405c3a21fc4fc&width=1200&height=630"
   },
   {
    "desk": "us",
@@ -2579,19 +2936,6 @@
    "url": "https://www.thestar.com/news/world/united-states/fuel-leak-halts-launch-countdown-for-spacex-s-super-sized-starship/article_87560a7b-4b81-569b-a43c-9c9fb7ebdb32.html",
    "img": "live/img/ca-dcdb04766e39.jpg",
    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/08/5082ebcb-e81f-5908-94a1-25cdc08fba98/6b2847ad076a1.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sun 4:18 p.m.",
-   "iso": "2026-12-20T21:18:56+00:00",
-   "title": "U.S. Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-   "summary": "U.S. Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation designed to stem the flow of advanced artificial intelligence chips to foreign adversaries.",
-   "outlet": "CTV News + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 8 more (AP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/world/article/us-congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-   "img": "live/img/ca-cf0680ae5e8a.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/XDPEZEK6X3OEKAOCE7IJKY7HMI.jpg?smart=true&auth=fbd1d2c2c59513853dc672efd4c5108f46826706baf785493ef879b08d069b59&width=1200&height=630"
   },
   {
    "desk": "world",
@@ -2658,17 +3002,17 @@
    "img": ""
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sun 3:19 p.m.",
-   "iso": "2026-12-20T20:19:18+00:00",
-   "title": "Klobuchar says Minnesota ICE resistance will be one of the ‘top civil rights movements of our century’",
-   "summary": "Sen. Amy Klobuchar says Minnesota's upheaval over the Trump immigration crackdown will be remembered as a top civil rights moment of the 21st century.",
-   "outlet": "Fox News",
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sun 3:38 p.m.",
+   "iso": "2026-12-20T20:38:15+00:00",
+   "title": "‘The hardest thing I do mentally’: The challenge of performing ‘Home Alone’ live",
+   "summary": "As Kevin McCallister outsmarts the burglars, the music has to keep up.",
+   "outlet": "CTV News + CP24 (CP)",
    "n": 1,
-   "url": "https://www.foxnews.com/media/klobuchar-says-minnesota-ice-resistance-one-top-civil-rights-movements-our-century",
-   "img": "live/img/ca-44343e816249.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/01/amy-klobuchar-senator-minnesota.jpg"
+   "url": "https://www.ctvnews.ca/canada/article/the-hardest-thing-i-do-mentally-the-challenge-of-performing-home-alone-live/",
+   "img": "live/img/ca-b7baa6e0e5fd.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/HQYWGWAZN5EIDJJYBQGQ4S7UEU.png?smart=true&auth=464777a9bc3ad5dc5a0db9313aebf9c0ef069932d196b32eaf461fdde7441547&width=1200&height=630"
   },
   {
    "desk": "politics",
@@ -2741,7 +3085,7 @@
    "iso": "2026-12-20T14:19:08+00:00",
    "title": "Canada’s non-U.S. exports rise as work continues to diversify global trade",
    "summary": "Prime Minister Mark Carney said Wednesday that Canada's exports to countries other than the U.S. are at their highest level in over 40 years.",
-   "outlet": "Global News (CP)",
+   "outlet": "Global News",
    "n": 1,
    "url": "https://globalnews.ca/news/12200167/canada-non-us-exports-partnerships/",
    "img": "live/img/ca-3bd7c8b11bb0.jpg",
@@ -2811,19 +3155,6 @@
    "url": "https://www.thestar.com/politics/political-opinion/five-ways-mark-carney-made-his-mark-during-a-year-that-made-marks-on-him/article_160ea67f-58f6-438f-8fa7-4d0d98e3c3e5.html",
    "img": "live/img/ca-2dfbb33e315a.jpg",
    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/e8/8e822e25-a8eb-551a-bcef-610df43863ce/6b2430ba01158.image.jpg?crop=1802%2C946%2C0%2C101&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Sun 5:00 a.m.",
-   "iso": "2026-12-20T10:00:00+00:00",
-   "title": "Analysis: What will this trade war cost Canadians?",
-   "summary": "Prime Minister Mark Carney is defending his government’s decision to provide $423 million in taxpayer money to Stellantis — a company he had accused of betraying Canadian workers just a month before the funding announcement.",
-   "outlet": "CTV News (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/politics/article/analysis-what-will-this-trade-war-cost-canadians/",
-   "img": "live/img/ca-598b3d1b771e.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/NK3ALBYIT6ZHLTHCHC44233HUM.jpg?smart=true&auth=8551d634af7e95faf25ae984f89a9df5c00ab81be3c535578566d6beefde365d&width=1200&height=630"
   }
  ],
  "reads": [
@@ -2835,8 +3166,8 @@
    "iso": "2026-12-20T12:03:14+00:00",
    "hed": "How taxpayer-funded scholarships became a saving grace for Catholic school decline",
    "href": "https://www.thestar.com/news/world/united-states/how-taxpayer-funded-scholarships-became-a-saving-grace-for-catholic-school-decline/article_61e54b26-536b-570e-a456-02c885eb0dca.html",
-   "img": "",
-   "dek": "",
+   "img": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/6d/46dab7da-0424-5b7a-a443-c2c98e5ee60a/6b27c59a05865.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
+   "dek": "VENICE, Fla. (AP) — A Catholic school revival is underway in Florida.",
    "auto": true
   },
   {
@@ -3120,6 +3451,26 @@
    ]
   },
   {
+   "o": "CBS News",
+   "ca": false,
+   "h": [
+    "Senate approves spy authority while defense bill falls short",
+    "Congress approves sweeping overhaul of college sports",
+    "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+    "ICE prepares for arrests of Somali refugees after Rubio directive",
+    "Republicans divided on Vance at Turning Point USA's AmericaFest",
+    "Cross-country storm threatens holiday travel ahead of Christmas"
+   ],
+   "u": [
+    "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
+    "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
+    "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
+    "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+    "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
+    "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+   ]
+  },
+  {
    "o": "ABC News",
    "ca": false,
    "h": [
@@ -3128,7 +3479,7 @@
     "Intended as rallying cry, Vance's Turning Point USA speech derailed by boos",
     "Minnesota Gov.-elect Klobuchar vows to work with the Trump administration",
     "'Violent' protests in Israel as anti-government demonstrators take to streets",
-    "Cross-country storm expected to affect holiday travel for millions this week"
+    "Cross-country storm could make holiday travel dicey this week"
    ],
    "u": [
     "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938",
@@ -3169,7 +3520,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "38"
+    "watching": "39"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3178,7 +3529,7 @@
     "url": "https://www.youtube.com/watch?v=L3yA1U1bEuY",
     "img": "https://i.ytimg.com/vi/L3yA1U1bEuY/hqdefault.jpg",
     "story": "TOP STORIES: “Protect College Sports Act” passed, Epstein Files latest",
-    "watching": "419"
+    "watching": "430"
    }
   ],
   "upcoming": [],
@@ -3227,7 +3578,22 @@
  },
  "pm": [],
  "blogs_auto": [],
- "related": {},
+ "related": {
+  "auto-67c7080d": {
+   "ties": [
+    "nvidia"
+   ],
+   "stories": [],
+   "views": [
+    {
+     "outlet": "Heritage Foundation",
+     "kind": "Think tank",
+     "title": "Congress, Not Warsh, Raised Interest Rates",
+     "url": "https://www.heritage.org/markets-and-finance/commentary/congress-not-warsh-raised-interest-rates"
+    }
+   ]
+  }
+ },
  "canangle": {},
  "canangle_live": {
   "https://www.youtube.com/watch?v=L3yA1U1bEuY": {
@@ -3287,6 +3653,24 @@
      "title": "Canada-Brazil-Mexico partnership puts very different players on 1 team",
      "url": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437?cmp=rss",
      "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
+  "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/": {
+   "story": "Senate confirms Trump's pick as surgeon general after nearly two-year vacancy",
+   "us": true,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Sun 3:40 p.m.",
+     "iso": "2026-12-20T20:40:02+00:00",
+     "outlet": "Al Jazeera",
+     "title": "Local New York governments sue Trump over Lake Ontario name change",
+     "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+     "ca": false,
      "tie": ""
     }
    ],
@@ -3428,20 +3812,6 @@
    {
     "desk": "politics",
     "pic": "parliament",
-    "t": "Sun 12:22 p.m.",
-    "iso": "2026-12-20T17:22:24+00:00",
-    "title": "Black Tickle to See New Rates for Mail-Order Food, says Minister for Labrador Affairs",
-    "summary": "The minister of Labrador affairs says new rates for mail-order food to Black Tickle will lower grocery costs i...",
-    "outlet": "VOCM, National Post",
-    "n": 2,
-    "url": "https://vocm.com/2026/12/20/320423/",
-    "img": "live/img/ca-ff874036f733.jpg",
-    "level": "federal",
-    "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/08/food-on-shelves-groceries-peanutbutter.jpg"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
     "t": "Sun 4:09 p.m.",
     "iso": "2026-12-20T21:09:25+00:00",
     "title": "Alberta minister addresses motorcycle insurance rate concerns ahead of care-first launch",
@@ -3530,14 +3900,6 @@
     "leader": "Mark Carney",
     "role": "Prime Minister",
     "reports": [
-     {
-      "title": "PM Promises Access to ‘Trusted’ AI Agent for Every Post-Secondary Student in Canada",
-      "url": "https://vocm.com/2026/12/20/320427/",
-      "outlet": "VOCM",
-      "t": "Sun 12:39 p.m.",
-      "iso": "2026-12-20T17:39:56+00:00",
-      "sub": false
-     },
      {
       "title": "Israel’s PM condemns violence during recent anti-government protest",
       "url": "https://globalnews.ca/news/12200181/israel-anti-government-protests-netanyahu-eisenkot/",
@@ -4038,8 +4400,8 @@
    "at": "2026-12-20T10:00:16.663168+00:00"
   },
   "_uHb9SsdN1E": {
-   "v": "unknown",
-   "at": "2026-12-20T21:03:27.106276+00:00"
+   "v": "ok",
+   "at": "2026-12-20T21:49:17.755795+00:00"
   },
   "a7HiUHeX7lA": {
    "v": "unknown",
@@ -4316,12 +4678,5 @@
   "Ka-_-2F_QTo",
   "STYNz1-m_Fk"
  ],
- "noembed": [
-  "CK7Vv8uSNHE",
-  "J3FV4iY8p5w",
-  "L6qtnHZxwEw",
-  "NuEr0Q_AS6U",
-  "ldElU-Q5Qyo",
-  "t_HBrWb84eY"
- ]
+ "noembed": []
 }
