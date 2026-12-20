@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-20T01:22:43.310257+00:00",
- "checkedLabel": "Sat 8:22 p.m.",
+ "checked": "2026-12-20T01:32:44.151423+00:00",
+ "checkedLabel": "Sat 8:32 p.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,24 @@
   }
  ],
  "wire": [
+  [
+   "Sat 8:29 p.m.",
+   "Latest",
+   "This week on \"Sunday Morning\" (Dec. 20)",
+   "CBS News",
+   "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
+   "2026-12-20T01:29:57+00:00",
+   1
+  ],
+  [
+   "Sat 8:29 p.m.",
+   "Latest",
+   "Daniel Jacobsen posts 16 points, 10 rebounds to lead Purdue to 77-70 victory over Colorado",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/uncategorized/2026/12/19/daniel-jacobsen-posts-16-points-10-rebounds-to-lead-purdue-to-77-70-victory-over-colorado",
+   "2026-12-20T01:29:48+00:00",
+   1
+  ],
   [
    "Sat 8:15 p.m.",
    "World",
@@ -73,7 +91,7 @@
    "CTV News",
    "https://www.ctvnews.ca/toronto/article/toronto-police-arrest-man-accused-of-harassing-victim-and-making-death-threats/",
    "2026-12-20T00:57:46+00:00",
-   4
+   3
   ],
   [
    "Sat 7:55 p.m.",
@@ -236,24 +254,6 @@
    "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
    "2026-12-19T23:46:30+00:00",
    1
-  ],
-  [
-   "Sat 6:46 p.m.",
-   "Latest",
-   "No. 15 USC uses stifling defense to cruise past Jacksonville 97-52 after slow start",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/uncategorized/2026/12/19/no-15-usc-uses-stifling-defense-to-cruise-past-jacksonville-97-52-after-slow-start",
-   "2026-12-19T23:46:20+00:00",
-   1
-  ],
-  [
-   "Sat 6:46 p.m.",
-   "Latest",
-   "WHO chief pushes for truce in Congo as violence hampers Ebola response",
-   "Global News",
-   "https://globalnews.ca/news/12199526/who-congo-ebola-response/",
-   "2026-12-19T23:46:06+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -298,20 +298,20 @@
   },
   {
    "score": 11,
-   "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
-   "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
-   "outlets": 6,
-   "why": [
-    "CBC News front #2"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 11,
    "title": "Vance spars with hecklers as he addresses Turning Point USA crowd",
    "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
    "outlets": 9,
    "why": [],
+   "theme": ""
+  },
+  {
+   "score": 10,
+   "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+   "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
+   "outlets": 5,
+   "why": [
+    "CBC News front #2"
+   ],
    "theme": ""
   },
   {
@@ -847,8 +847,8 @@
     "words": [
      "americafest",
      "turning",
-     "point",
      "vance",
+     "point",
      "jd"
     ],
     "score": 11,
@@ -860,7 +860,7 @@
     "outlet": "CP24",
     "t": "Sat 5:03 p.m.",
     "iso": "2026-12-19T22:03:42+00:00",
-    "summary": "U.S. Vice-President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives’ disappointment but dismissed his critics as “a few ankle biters.”",
+    "summary": "U.S. Vice-President JD Vance fought through boos and heckles on Saturday at Turning Point USA's annual convention as he acknowledged young conservatives' simmering disappointment, dismissed his critics as \"a few ankle biters\" and encouraged Republicans to confront corporate interests that he accused of taking advantage of Americans.",
     "first": {
      "outlet": "Fox News",
      "url": "https://www.foxnews.com/media/lily-collins-ditches-emily-paris-event-learning-jd-vance-attend",
@@ -956,7 +956,7 @@
       "outlet": "CTV News",
       "title": "JD Vance booed, heckled while trying to rally crowd after midterm defeats",
       "url": "https://www.ctvnews.ca/world/article/jd-vance-booed-heckled-while-trying-to-rally-crowd-after-midterm-defeats/",
-      "desc": "U.S. Vice-President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives’ disappointment but dismissed his critics as “a few ankle biters.”"
+      "desc": "U.S. Vice-President JD Vance fought through boos and heckles on Saturday at Turning Point USA's annual convention as he acknowledged young conservatives' simmering disappointment, dismissed his critics as \"a few ankle biters\" and encouraged Republicans to confront corporate interests that he…"
      },
      {
       "t": "Sat 5:03 p.m.",
@@ -1118,12 +1118,11 @@
     "incoherent": false,
     "popular": 0,
     "us_election": true,
-    "fronts": 4,
+    "fronts": 3,
     "fronts_ca": 1,
     "fronts_who": [
      "CTV News",
      "NBC News",
-     "CBS News",
      "ABC News"
     ],
     "judgment": "national",
@@ -1131,14 +1130,13 @@
     "weight": 39.0
    },
    {
-    "key": "auto-e0f984e1",
+    "key": "auto-a3dd06fd",
     "words": [
-     "epstein",
-     "massie"
+     "epstein"
     ],
-    "score": 11,
-    "outlets": 5,
-    "carriers": 6,
+    "score": 10,
+    "outlets": 4,
+    "carriers": 5,
     "tag": "Breaking",
     "title": "Melania Trump demands apology from lawmaker over Epstein comments",
     "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
@@ -1147,29 +1145,28 @@
     "iso": "2026-12-19T21:37:45+00:00",
     "summary": "U.S. first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her.",
     "first": {
-     "outlet": "Fox News",
-     "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
-     "t": "Sat 2:31 p.m.",
-     "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
-     "iso": "2026-12-19T19:31:13+00:00"
+     "outlet": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "t": "Sat 3:38 p.m.",
+     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+     "iso": "2026-12-19T20:38:17+00:00"
     },
     "newest": "2026-12-20T00:34:13+00:00",
     "photo": {
-     "src": "live/img/auto-e0f984e1-f2a3904ff1.jpg",
+     "src": "live/img/auto-a3dd06fd-f2a3904ff1.jpg",
      "orig": "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630",
      "caption": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Julia Demaree Nikhinson). — via CTV News",
      "alt": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Jul",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
-     "since": "2026-12-20T01:26:42.072880+00:00"
+     "since": "2026-12-20T01:35:12.768191+00:00"
     },
     "photo_seen": [
-     "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630",
-     "https://www.cp24.com/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630"
+     "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630"
     ],
     "photos": [
      {
-      "src": "live/img/auto-e0f984e1-f2a3904ff1.jpg",
+      "src": "live/img/auto-a3dd06fd-f2a3904ff1.jpg",
       "orig": "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630",
       "caption": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Julia Demaree Nikhinson). — via CTV News",
       "alt": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Jul",
@@ -1177,7 +1174,7 @@
       "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/"
      },
      {
-      "src": "live/img/auto-e0f984e1-187a40e7c6.jpg",
+      "src": "live/img/auto-a3dd06fd-187a40e7c6.jpg",
       "orig": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3BResize%3D620",
       "caption": "Melania Trump, wife of the U.S. president, left, blasted U.S. Rep. Thomas Massie of Kentucky, right, on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her. (Jeenah Moon, Annabelle Gordon/Reuters) — via CBC News",
       "alt": "Melania Trump, wife of the U.S. president, left, blasted U.S. Rep. Thomas Massie of Kentucky, right, on Saturday for suggesting, without evidence, that the Jeff",
@@ -1185,23 +1182,15 @@
       "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957"
      },
      {
-      "src": "live/img/auto-e0f984e1-d3ae72acdc.jpg",
+      "src": "live/img/auto-a3dd06fd-d3ae72acdc.jpg",
       "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
       "caption": "Melania Trump in a black and white striped blazer. — via BBC News",
       "alt": "Melania Trump in a black and white striped blazer",
       "outlet": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "src": "live/img/auto-e0f984e1-77e42ed697.jpg",
-      "orig": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/melania-trump-thomas-massie-1.png",
-      "caption": "Melania Trump calls for Rep. Thomas Massie to apologize after interview. — via Fox News",
-      "alt": "Melania Trump calls for Rep. Thomas Massie to apologize after interview",
-      "outlet": "Fox News",
-      "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files"
      }
     ],
-    "independent": 5,
+    "independent": 4,
     "reports": [
      {
       "t": "Sat 7:34 p.m.",
@@ -1242,14 +1231,6 @@
       "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
-     },
-     {
-      "t": "Sat 2:31 p.m.",
-      "iso": "2026-12-19T19:31:13+00:00",
-      "outlet": "Fox News",
-      "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
-      "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
-      "desc": "First lady Melania Trump calls for Rep. Thomas Massie to apologize for suggesting that there is something in the Epstein files that would be \"embarrassing\" to her."
      }
     ],
     "sources": [
@@ -1330,23 +1311,6 @@
        }
       ],
       "copies": []
-     },
-     {
-      "t": "Sat 2:31 p.m.",
-      "primary": false,
-      "outlet": "Fox News",
-      "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
-      "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
-      "desc": "First lady Melania Trump calls for Rep. Thomas Massie to apologize for suggesting that there is something in the Epstein files that would be \"embarrassing\" to her.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Fox News",
-        "src": "Fox News",
-        "byline": "{\"@id\":\"https://www.foxnews.com/person/n/alex-nitzberg#author\",\"name\":\"Alex Nitzberg\",} {\"@id\":\"https://www.foxnews.com/"
-       }
-      ],
-      "copies": []
      }
     ],
     "replaces_top": false,
@@ -1365,7 +1329,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: affects some people; carried across the country (national desks).",
-    "weight": 33.0
+    "weight": 30.5
    }
   ],
   "considered": [
@@ -1381,11 +1345,10 @@
     "canada": "tie",
     "theme": "",
     "top": true,
-    "fronts": 4,
+    "fronts": 3,
     "fronts_who": [
      "CTV News",
      "NBC News",
-     "CBS News",
      "ABC News"
     ],
     "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
@@ -1398,9 +1361,9 @@
     "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
     "rank": 2,
     "live": "",
-    "weight": 33.0,
-    "score": 11,
-    "independent": 5,
+    "weight": 30.5,
+    "score": 10,
+    "independent": 4,
     "most_read": 0,
     "canada": "none",
     "theme": "",
@@ -1410,8 +1373,8 @@
      "CTV News",
      "BBC News"
     ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 6,
+    "rule": "No Canadian tie",
+    "carriers": 5,
     "judgment": "national",
     "why_judged": "National: affects some people; carried across the country (national desks)."
    },
@@ -1495,12 +1458,12 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Three survivors rescued after US boat strike in Pacific",
-    "score": 5,
-    "why": "not built: only 2 independent report(s) (4 sites)"
+    "title": "Carney says he will be working on U.S. trade deal over the holidays",
+    "score": 4,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Carney says he will be working on U.S. trade deal over the holidays",
+    "title": "A good man in a nasty business - The sponsorship scandal, the Chretien-Martin feud and the nature of politics",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
@@ -1586,7 +1549,7 @@
    "id": "i2i-SQTTkVo",
    "r": "ca",
    "o": "APTN News",
-   "t": "Who gets to decide who has Indian status?",
+   "t": "Indian Act changes: A step toward self-determination or legal issues?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=i2i-SQTTkVo",
@@ -1670,7 +1633,7 @@
    "id": "5qQhDUTMKBY",
    "r": "ca",
    "o": "CBC News",
-   "t": "Vancouver Whitecaps celebrate 1st MLS Cup championship",
+   "t": "Vancouver celebrates Whitecaps' MLS Cup championship",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=5qQhDUTMKBY",
@@ -1684,7 +1647,7 @@
    "id": "o_fwiCNXd4Y",
    "r": "ca",
    "o": "Global News",
-   "t": "Ottawa will pay for CFB Wainwright firefighters’ trauma care: minister",
+   "t": "Firefighters who responded to deadly CFB Wainwright fire to receive trauma care funding: minister",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=o_fwiCNXd4Y",
@@ -1698,7 +1661,7 @@
    "id": "-f1ND3x4v0s",
    "r": "ca",
    "o": "Global News",
-   "t": "Montrealers shop for last-minute gifts on the last weekend before Christmas",
+   "t": "Has the cost-of-living crisis affected Montreal retailers this holiday season?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=-f1ND3x4v0s",
@@ -1751,30 +1714,30 @@
    "geo": "unknown"
   },
   {
-   "id": "_XLv3H3SMVA",
+   "id": "86U7iYPbctA",
    "r": "ca",
    "o": "CityNews",
-   "t": "Winsport ski hill opening in phases to start season",
+   "t": "Rocky View county responding to cyberattack",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=_XLv3H3SMVA",
-   "img": "https://i.ytimg.com/vi/_XLv3H3SMVA/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=86U7iYPbctA",
+   "img": "https://i.ytimg.com/vi/86U7iYPbctA/hqdefault.jpg",
    "up": "2026-12-19",
-   "added": "2026-12-20T01:22:43.310257+00:00",
+   "added": "2026-12-20T01:32:44.151423+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
   {
-   "id": "E8OEsZY_uC4",
+   "id": "nRsQQqEaxOM",
    "r": "ca",
    "o": "CityNews",
-   "t": "Navigating contentious conversations at holiday gatherings",
+   "t": "Cyberattack, electoral maps, and involuntary rehabilitation discussed on Premier's radio show",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=E8OEsZY_uC4",
-   "img": "https://i.ytimg.com/vi/E8OEsZY_uC4/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=nRsQQqEaxOM",
+   "img": "https://i.ytimg.com/vi/nRsQQqEaxOM/hqdefault.jpg",
    "up": "2026-12-19",
-   "added": "2026-12-20T01:22:43.310257+00:00",
+   "added": "2026-12-20T01:32:44.151423+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1866,7 +1829,7 @@
    "id": "KCIfANQT4D8",
    "r": "us",
    "o": "CNN",
-   "t": "China pulls CNN off air during this Nvidia report",
+   "t": "China pulls CNN off air during this Nvidia report; Ex-CIA Beijing chief reacts",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=KCIfANQT4D8",
@@ -1880,7 +1843,7 @@
    "id": "ynejeXPWK6U",
    "r": "us",
    "o": "CNN",
-   "t": "Pentagon reportedly plans Cuba operation; Trump teases 'toppling a regime'",
+   "t": "Trump teases regime change as Pentagon reportedly plans Cuba operation",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ynejeXPWK6U",
@@ -2104,7 +2067,7 @@
    "id": "AMlvy0__eVc",
    "r": "world",
    "o": "Sky News",
-   "t": "Cambridge Chancellor Lord Smith steps back amid misconduct investigation",
+   "t": "Cambridge Chancellor accused of inappropriate staff-student relationships denies misconduct",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=AMlvy0__eVc",
@@ -2118,7 +2081,7 @@
    "id": "xoWYfxGVnLI",
    "r": "world",
    "o": "Sky News",
-   "t": "France deploys 70,000 police as thousands protest over cost of living",
+   "t": "Thousands protest across France as authorities deploy 70,000 police",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=xoWYfxGVnLI",
@@ -2202,11 +2165,11 @@
  "ledes": [
   {
    "o": "CBS News",
-   "h": "Thousands of anti-government protesters rally in Tel Aviv",
-   "u": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
-   "img": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/98f2ba30-d424-4cfa-9cfa-e5fc0cbae9a2/thumbnail/1200x630/e7906f20af002549841a8e60e395a265/gettyimages-2310036859.jpg",
-   "w": "Sat 8:06 p.m.",
-   "iso": "2026-12-20T01:06:20+00:00"
+   "h": "This week on \"Sunday Morning\" (Dec. 20)",
+   "u": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
+   "img": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/ba45da90-8d18-48eb-bf96-45e8314ee9e8/thumbnail/1200x630/0ab7c9ec0b24ffdb999331a9baff455f/longevity-sun.jpg",
+   "w": "Sat 8:29 p.m.",
+   "iso": "2026-12-20T01:29:57+00:00"
   },
   {
    "o": "ABC News",
@@ -2524,6 +2487,13 @@
     "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/18/canada-to-commit-250-billion-in-india-investments-under-trade-deal-minister-says/"
    },
    {
+    "t": "Fri 5:00 a.m.",
+    "iso": "2026-12-18T10:00:00+00:00",
+    "outlet": "Toronto Star",
+    "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
+    "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html"
+   },
+   {
     "t": "Thu 12:50 p.m.",
     "iso": "2026-12-17T17:50:17+00:00",
     "outlet": "CBC News",
@@ -2536,6 +2506,13 @@
     "outlet": "Global News",
     "title": "Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says",
     "url": "https://globalnews.ca/news/12196470/trump-jan-1-tariff-hike-hoekstra/"
+   },
+   {
+    "t": "Wed 2:30 p.m.",
+    "iso": "2026-12-16T19:30:00+00:00",
+    "outlet": "Toronto Star",
+    "title": "Donald Trump could delay Jan. 1 deadline for 50% tariffs on Canada if trade deal is close, U.S. ambassador says",
+    "url": "https://www.thestar.com/politics/federal/we-will-not-take-orders-from-the-united-states-mark-carney-says-as-trade-war-drags-on/article_5baead92-b60b-417e-9bc8-846f7fe4c9b2.html"
    }
   ],
   "usmedia": [
@@ -2688,7 +2665,6 @@
  ],
  "mostread": {
   "sites": [
-   "Toronto Star",
    "Winnipeg Free Press",
    "Global News",
    "Nunatsiaq News",
@@ -2698,17 +2674,6 @@
    "Vancouver Sun"
   ],
   "list": [
-   {
-    "h": "Dave Feschuk: Maybe extending Auston Matthews isn’t the way to go when the Maple Leafs’ lost season is over",
-    "u": "https://www.thestar.com/sports/leafs/the-maple-leafs-season-from-hell-casts-their-auston-matthews-goal-in-a-different-light/article_643b9588-367b-46ed-a1c7-29a4a9a6742d.html",
-    "o": [
-     [
-      "Toronto Star",
-      1,
-      "https://www.thestar.com/sports/leafs/the-maple-leafs-season-from-hell-casts-their-auston-matthews-goal-in-a-different-light/article_643b9588-367b-46ed-a1c7-29a4a9a6742d.html"
-     ]
-    ]
-   },
    {
     "h": "Stellantis plant could become vertical farm",
     "u": "https://www.winnipegfreepress.com/opinion/analysis/2026/12/18/stellantis-plant-could-become-vertical-farm",
@@ -2787,17 +2752,6 @@
     ]
    },
    {
-    "h": "Wasaga Beach’s $2-billion development plan threatens endangered bird and sets a ‘dangerous precedent,’ critics warn",
-    "u": "https://www.thestar.com/business/can-wasaga-transition-from-a-day-tripping-beach-town-to-a-four-season-destination-and-still-protect-an-endangered-shore-bird/article_b15e33f8-810c-4a25-b0dc-0dd1dee5c012.html",
-    "o": [
-     [
-      "Toronto Star",
-      2,
-      "https://www.thestar.com/business/can-wasaga-transition-from-a-day-tripping-beach-town-to-a-four-season-destination-and-still-protect-an-endangered-shore-bird/article_b15e33f8-810c-4a25-b0dc-0dd1dee5c012.html"
-     ]
-    ]
-   },
-   {
     "h": "Man dies after emergency response crews go to wrong location, arrive an hour after call",
     "u": "https://www.winnipegfreepress.com/breakingnews/2026/12/18/man-succumbs-to-injuries-after-hour-long-emergency-response",
     "o": [
@@ -2805,6 +2759,28 @@
       "Winnipeg Free Press",
       2,
       "https://www.winnipegfreepress.com/breakingnews/2026/12/18/man-succumbs-to-injuries-after-hour-long-emergency-response"
+     ]
+    ]
+   },
+   {
+    "h": "Ottawa gives $125M for Indigenous consortium to buy in to Northwestel",
+    "u": "https://nunatsiaq.com/stories/article/ottawa-gives-125m-to-buy-indigenous-minority-ownership-of-northwestel/",
+    "o": [
+     [
+      "Nunatsiaq News",
+      2,
+      "https://nunatsiaq.com/stories/article/ottawa-gives-125m-to-buy-indigenous-minority-ownership-of-northwestel/"
+     ]
+    ]
+   },
+   {
+    "h": "Comedy legend spotted at Vancouver Rush concert: ‘Christmas present to myself'",
+    "u": "https://dailyhive.com/vancouver/brian-posehn-vancouver-rush-concert",
+    "o": [
+     [
+      "Daily Hive",
+      2,
+      "https://dailyhive.com/vancouver/brian-posehn-vancouver-rush-concert"
      ]
     ]
    }
@@ -2842,6 +2818,16 @@
    "img": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/12/Greenland-David-Joanasie-1200x630.jpg"
   },
   {
+   "o": "Moose Jaw Today",
+   "region": "Saskatchewan",
+   "arctic": false,
+   "h": "Dreading holiday get togethers?",
+   "u": "https://www.moosejawtoday.com/local-news/dreading-holiday-get-togethers-13110724",
+   "t": "Sat 8:30 p.m.",
+   "desc": "Here are science backed ways to talk with family when views clash.",
+   "img": "https://www.vmcdn.ca/f/files/sasktoday/images/holidays/christmas/christmas-candles-1224.jpg;w=960"
+  },
+  {
    "o": "CHEK News",
    "region": "Vancouver Island",
    "arctic": false,
@@ -2850,16 +2836,6 @@
    "t": "Sat 7:52 p.m.",
    "desc": "A biting cold front is settling over Vancouver Island, bringing a remote chance of snow, and temperatures as low as -3 overnight in Nanaimo. So an extreme weather shelter is preparing to take people in, beginning on Sunday night.",
    "img": "https://cheknews.ca/wp-content/uploads/2026/12/Copy-of-Blank-background-for-pictures-50.png"
-  },
-  {
-   "o": "Prince George Citizen",
-   "region": "Northern B.C.",
-   "arctic": false,
-   "h": "City applies for river erosion assessment funding",
-   "u": "https://www.princegeorgecitizen.com/local-news/city-applies-for-river-erosion-assessment-funding-13096056",
-   "t": "Sat 7:10 p.m.",
-   "desc": "If completed, the assessment could guide decisions along the Fraser and Nechako rivers",
-   "img": "https://www.vmcdn.ca/f/files/princegeorgematters/pgc-cutbanks-winery-trails-july-2025_1649.jpeg;w=1200;h=800;mode=crop"
   }
  ],
  "clocks": [
@@ -2982,8 +2958,8 @@
    "iso": "2026-12-20T00:34:13+00:00",
    "title": "Melania Trump fires back at Massie over Epstein files insinuation",
    "summary": "",
-   "outlet": "The Hill, CTV News + CP24 (CP), CBC News (Reuters), BBC News, Fox News",
-   "n": 5,
+   "outlet": "The Hill, CTV News + CP24 (CP), CBC News (Reuters), BBC News",
+   "n": 4,
    "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
    "img": ""
   },
@@ -2999,19 +2975,6 @@
    "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
    "img": "live/img/ca-4ff1667b79c3.jpg",
    "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26353766917561-1024x728.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 4:10 p.m.",
-   "iso": "2026-12-19T21:10:29+00:00",
-   "title": "Three survivors rescued after US boat strike in Pacific",
-   "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-   "outlet": "Al Jazeera, Toronto Star + CTV News + CP24 (AP), CBS News",
-   "n": 3,
-   "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-   "img": "live/img/ca-2906a2fbb3bb.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b26f26329d52-1797714531.jpg?resize=1920%2C1440"
   },
   {
    "desk": "world",
@@ -3068,6 +3031,32 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Sat 4:10 p.m.",
+   "iso": "2026-12-19T21:10:29+00:00",
+   "title": "Three survivors rescued after US boat strike in Pacific",
+   "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+   "outlet": "Al Jazeera, Toronto Star + CTV News + CP24 (AP)",
+   "n": 2,
+   "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+   "img": "live/img/ca-2906a2fbb3bb.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b26f26329d52-1797714531.jpg?resize=1920%2C1440"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 8:29 p.m.",
+   "iso": "2026-12-20T01:29:57+00:00",
+   "title": "This week on \"Sunday Morning\" (Dec. 20)",
+   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "outlet": "CBS News",
+   "n": 1,
+   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
+   "img": "live/img/ca-aa113a3757fd.jpg",
+   "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/ba45da90-8d18-48eb-bf96-45e8314ee9e8/thumbnail/1200x630/0ab7c9ec0b24ffdb999331a9baff455f/longevity-sun.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Sat 8:16 p.m.",
    "iso": "2026-12-20T01:16:26+00:00",
    "title": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale",
@@ -3103,19 +3092,6 @@
    "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879",
    "img": "live/img/ca-6229a014c3b5.jpg",
    "img_src": "https://i.cbc.ca/ais/236cd68c-ed64-4f4d-b84e-54ac1b51e3e2,1797704770691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C304%2C5829%2C3278%29%3BResize%3D620"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 8:06 p.m.",
-   "iso": "2026-12-20T01:06:20+00:00",
-   "title": "Thousands of anti-government protesters rally in Tel Aviv",
-   "summary": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
-   "outlet": "CBS News (AFP)",
-   "n": 1,
-   "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
-   "img": "live/img/ca-efd3c5d37274.jpg",
-   "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/98f2ba30-d424-4cfa-9cfa-e5fc0cbae9a2/thumbnail/1200x630/e7906f20af002549841a8e60e395a265/gettyimages-2310036859.jpg"
   },
   {
    "desk": "us",
@@ -3604,26 +3580,6 @@
    ]
   },
   {
-   "o": "CBS News",
-   "ca": false,
-   "h": [
-    "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-    "Diplomats sounded alarms before firm added to chip smuggling blacklist",
-    "Republicans divided on Vance at Turning Point USA's AmericaFest",
-    "Thousands of anti-government protesters rally in Tel Aviv",
-    "Potential cross-country storm threatens holiday travel ahead of Christmas",
-    "Nvidia board offers Congress new details on why Huang was rehired"
-   ],
-   "u": [
-    "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
-    "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
-    "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
-    "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
-    "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-    "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/"
-   ]
-  },
-  {
    "o": "ABC News",
    "ca": false,
    "h": [
@@ -3673,7 +3629,7 @@
     "url": "https://www.youtube.com/watch?v=Un8KiUeTOpI",
     "img": "https://i.ytimg.com/vi/Un8KiUeTOpI/hqdefault.jpg",
     "story": "JD Vance booed, heckled while trying to rally crowd after mi",
-    "watching": "317",
+    "watching": "337",
     "reports": [
      {
       "outlet": "ABC News",
@@ -3714,7 +3670,7 @@
     "url": "https://www.youtube.com/watch?v=Mt9Rtlls6lM",
     "img": "https://i.ytimg.com/vi/Mt9Rtlls6lM/hqdefault.jpg",
     "story": "Senate Debates Slate Of Trump Noms In Final Hours Of GOP Majority Befo",
-    "watching": "111"
+    "watching": "129"
    },
    {
     "net": "Forbes Breaking News",
@@ -3723,7 +3679,7 @@
     "url": "https://www.youtube.com/watch?v=J1UZ77TMeik",
     "img": "https://i.ytimg.com/vi/J1UZ77TMeik/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "293",
+    "watching": "260",
     "rolling": true
    }
   ],
@@ -3823,13 +3779,47 @@
    "story": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
    "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-   "updated": "2026-12-20T01:15:00+00:00",
+   "updated": "2026-12-20T01:30:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T070516Z_483173335_RC2GZOAI0V1L_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796334901.jpg?resize=1920%2C1440"
   }
  ],
- "related": {},
- "canangle": {},
+ "related": {
+  "auto-64e99bf8": {
+   "ties": [
+    "point"
+   ],
+   "stories": [],
+   "views": [
+    {
+     "outlet": "Lowy Institute",
+     "kind": "Think tank",
+     "title": "ICJ ruling on Rohingya puts ASEAN’s relevance at stake",
+     "url": "https://www.lowyinstitute.org/the-interpreter/icj-ruling-on-rohingya-puts-asean-s-relevance-at-stake"
+    }
+   ]
+  }
+ },
+ "canangle": {
+  "auto-64e99bf8": {
+   "story": "Vance spars with hecklers as he addresses Turning Point USA crowd",
+   "us": true,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Fri 5:00 a.m.",
+     "iso": "2026-12-18T10:00:00+00:00",
+     "outlet": "Toronto Star",
+     "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
+     "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  }
+ },
  "canangle_live": {
   "https://www.middleeasteye.net/live-blog/live-blog-update/devastation-gaza-cant-be-allowed-occur-again-hakeem-jeffries-opposes": {
    "story": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale",
@@ -3842,6 +3832,24 @@
      "outlet": "CBC News",
      "title": "RCMP quietly ends structural war crime investigations of Israel-Hamas, Ukraine, Yazidi conflicts",
      "url": "https://www.cbc.ca/news/politics/rcmp-war-crimes-structural-investigations-9.7464671?cmp=rss",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
+  "https://www.youtube.com/watch?v=Un8KiUeTOpI": {
+   "story": "WATCH: Turning Point USA hosts the third day of its annual AmericaFest",
+   "us": false,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Fri 5:00 a.m.",
+     "iso": "2026-12-18T10:00:00+00:00",
+     "outlet": "Toronto Star",
+     "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
+     "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html",
      "ca": true,
      "tie": ""
     }
@@ -3864,21 +3872,12 @@
      "tie": ""
     },
     {
-     "t": "Sat 2:11 p.m.",
-     "iso": "2026-12-19T19:11:35.443000+00:00",
+     "t": "Sat 12:49 p.m.",
+     "iso": "2026-12-19T17:49:14+00:00",
      "outlet": "CBC News",
-     "title": "B.C.'s Coquihalla Highway reopens after more than 12 hours, Highway 1 closed for avalanche control",
-     "url": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610",
+     "title": "Flight headed to Aklavik, N.W.T., to fix power after 2-day outage",
+     "url": "https://www.cbc.ca/news/canada/aklavik-nwt-power-outage-9.7468831?cmp=rss",
      "ca": true,
-     "tie": ""
-    },
-    {
-     "t": "Sat 9:00 a.m.",
-     "iso": "2026-12-19T14:00:03+00:00",
-     "outlet": "Daily Hive",
-     "title": "West Edmonton Mall will be open with adjusted hours this holiday season",
-     "url": "https://dailyhive.com/edmonton/west-edmonton-mall-holiday-hours-adjusted",
-     "ca": false,
      "tie": ""
     },
     {
@@ -3896,6 +3895,60 @@
      "outlet": "iPolitics",
      "title": "Rabble, Ricochet reveal plan to ‘speak truth to power together’ as progressive outlets weigh in on NDP, Carney",
      "url": "https://ipolitics.ca/2026/12/18/rabble-ricochet-reveal-plan-to-speak-truth-to-power-together-as-progressive-outlets-weigh-in-on-ndp-carney/",
+     "ca": true,
+     "tie": ""
+    },
+    {
+     "t": "Thu 6:21 p.m.",
+     "iso": "2026-12-17T23:21:50+00:00",
+     "outlet": "Canada's National Observer",
+     "title": "Three Canadian power companies to watch in 2027",
+     "url": "https://www.nationalobserver.com/2026/12/17/analysis/three-canadian-power-companies-watch-2027",
+     "ca": false,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
+  "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/": {
+   "story": "This week on \"Sunday Morning\" (Dec. 20)",
+   "us": false,
+   "specific": 2,
+   "stories": [
+    {
+     "t": "Sat 8:26 a.m.",
+     "iso": "2026-12-19T13:26:17+00:00",
+     "outlet": "CityNews",
+     "title": "2 women rushed to hospital after early morning shooting in downtown Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/19/2-women-rushed-to-hospital-after-shooting-in-downtown-toronto/",
+     "ca": true,
+     "tie": ""
+    },
+    {
+     "t": "Fri 6:24 p.m.",
+     "iso": "2026-12-18T23:24:41+00:00",
+     "outlet": "CBC News",
+     "title": "Southbound lane on Winnipeg's St. James Bridge to reopen Saturday morning after delay",
+     "url": "https://www.cbc.ca/news/canada/manitoba/southbound-st-james-bridge-reopening-9.7468224?cmp=rss",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
+  "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474": {
+   "story": "Vance spars with hecklers as he addresses Turning Point USA crowd",
+   "us": true,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Fri 5:00 a.m.",
+     "iso": "2026-12-18T10:00:00+00:00",
+     "outlet": "Toronto Star",
+     "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
+     "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html",
      "ca": true,
      "tie": ""
     }
@@ -3923,6 +3976,24 @@
      "outlet": "CP24",
      "title": "Supreme Court strikes down Quebec traffic law, says it ‘severely harms’ Black Canadians",
      "url": "https://www.cp24.com/news/canada/2026/12/18/supreme-court-says-traffic-stops-unconstitutional-and-lead-to-racial-profiling/",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
+  "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004": {
+   "story": "JD Vance booed and heckled at Turning Point conference",
+   "us": true,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Fri 5:00 a.m.",
+     "iso": "2026-12-18T10:00:00+00:00",
+     "outlet": "Toronto Star",
+     "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
+     "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html",
      "ca": true,
      "tie": ""
     }
