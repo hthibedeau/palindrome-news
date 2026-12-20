@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-20T02:33:09.977366+00:00",
- "checkedLabel": "Sat 9:33 p.m.",
+ "checked": "2026-12-20T02:43:09.431451+00:00",
+ "checkedLabel": "Sat 9:43 p.m.",
  "stories": [
   {
    "key": "top",
@@ -31,6 +31,15 @@
  ],
  "wire": [
   [
+   "Sat 9:31 p.m.",
+   "Latest",
+   "Sleep Country says ‘certain personal information’ taken in recent security breach",
+   "CityNews Winnipeg",
+   "https://winnipeg.citynews.ca/2026/12/19/sleep-country-security-breach/",
+   "2026-12-20T02:31:18+00:00",
+   8
+  ],
+  [
    "Sat 9:26 p.m.",
    "World",
    "Zapatistas join Mexico’s searching mothers in historic march for the disappeared",
@@ -55,7 +64,7 @@
    "Al Jazeera",
    "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
    "2026-12-20T02:13:56+00:00",
-   2
+   1
   ],
   [
    "Sat 9:13 p.m.",
@@ -82,15 +91,6 @@
    "ABC News",
    "https://abcnews.com/video/139061427/",
    "2026-12-20T01:51:21+00:00",
-   1
-  ],
-  [
-   "Sat 8:50 p.m.",
-   "Latest",
-   "CBC to stop airing ads for private online gambling sites",
-   "Toronto Star",
-   "https://www.thestar.com/news/canada/cbc-to-stop-airing-ads-for-private-online-gambling-sites/article_b0290a37-ab7f-4dba-94f6-53b33e16edd2.html",
-   "2026-12-20T01:50:00+00:00",
    1
   ],
   [
@@ -285,10 +285,10 @@
  ],
  "leads": [
   {
-   "score": 27,
+   "score": 23,
    "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
    "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826",
-   "outlets": 15,
+   "outlets": 11,
    "why": [
     "National Newswatch #2",
     "National Newswatch #6",
@@ -306,12 +306,10 @@
   },
   {
    "score": 10,
-   "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
-   "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
-   "outlets": 5,
-   "why": [
-    "CBC News front #2"
-   ],
+   "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
+   "url": "https://winnipeg.citynews.ca/2026/12/19/sleep-country-security-breach/",
+   "outlets": 8,
+   "why": [],
    "theme": ""
   },
   {
@@ -336,6 +334,16 @@
    "theme": ""
   },
   {
+   "score": 7,
+   "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+   "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
+   "outlets": 4,
+   "why": [
+    "CBC News front #2"
+   ],
+   "theme": ""
+  },
+  {
    "score": 6,
    "title": "About 350,000 Albertans may be affected by cyberattack, province says",
    "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879",
@@ -350,14 +358,6 @@
    "title": "Toronto police arrest man accused of harassing victim and making death threats",
    "url": "https://www.ctvnews.ca/toronto/article/toronto-police-arrest-man-accused-of-harassing-victim-and-making-death-threats/",
    "outlets": 4,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 6,
-   "title": "U.S. Senate will probe how Trump took Washington to war in Iran",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/",
-   "outlets": 6,
    "why": [],
    "theme": ""
   },
@@ -891,8 +891,8 @@
      {
       "src": "live/img/auto-f9270e43-8676f4e2b0.jpg",
       "orig": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/vance-turning-point-usa-americafest-1.jpg",
-      "caption": "JD Vance honors Charlie Kirk in heartfelt AmericaFest speech in Arizona. — via Fox News",
-      "alt": "JD Vance honors Charlie Kirk in heartfelt AmericaFest speech in Arizona",
+      "caption": "JD Vance honors Charlie Kirk in AmericaFest speech in Arizona. — via Fox News",
+      "alt": "JD Vance honors Charlie Kirk in AmericaFest speech in Arizona",
       "outlet": "Fox News",
       "url": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream"
      },
@@ -1162,13 +1162,13 @@
     ]
    },
    {
-    "key": "auto-a3dd06fd",
+    "key": "auto-74756361",
     "words": [
      "epstein"
     ],
-    "score": 10,
-    "outlets": 4,
-    "carriers": 5,
+    "score": 7,
+    "outlets": 3,
+    "carriers": 4,
     "tag": "Developing",
     "title": "Melania Trump demands apology from lawmaker over Epstein comments",
     "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
@@ -1177,29 +1177,28 @@
     "iso": "2026-12-19T21:37:45+00:00",
     "summary": "U.S. first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her.",
     "first": {
-     "outlet": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-     "t": "Sat 3:38 p.m.",
-     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-     "iso": "2026-12-19T20:38:17+00:00"
+     "outlet": "CBC News",
+     "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
+     "t": "Sat 3:53 p.m.",
+     "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+     "iso": "2026-12-19T20:53:14.197000+00:00"
     },
     "newest": "2026-12-20T00:34:13+00:00",
     "photo": {
-     "src": "live/img/auto-a3dd06fd-f2a3904ff1.jpg",
+     "src": "live/img/auto-74756361-f2a3904ff1.jpg",
      "orig": "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630",
      "caption": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Julia Demaree Nikhinson). — via CTV News",
      "alt": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Jul",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
-     "since": "2026-12-20T02:10:14.711933+00:00"
+     "since": "2026-12-20T02:46:19.887119+00:00"
     },
     "photo_seen": [
-     "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630",
-     "https://www.cp24.com/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630"
+     "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630"
     ],
     "photos": [
      {
-      "src": "live/img/auto-a3dd06fd-f2a3904ff1.jpg",
+      "src": "live/img/auto-74756361-f2a3904ff1.jpg",
       "orig": "https://www.ctvnews.ca/resizer/v2/XSYWEJEPQNDWZCXDNXRAFE4BYI.jpg?smart=true&auth=fc1b7b7c1832390f9af935a3a1d503dd6ff816f0a92d46698dd0a4b01a434887&width=1200&height=630",
       "caption": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Julia Demaree Nikhinson). — via CTV News",
       "alt": "U.S. President Donald Trump and first lady Melania Trump wait to greet leaders for a G20 Summit dinner, Monday, Dec. 14, 2026, in Palm Beach, Fla. (AP Photo/Jul",
@@ -1207,23 +1206,15 @@
       "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/"
      },
      {
-      "src": "live/img/auto-a3dd06fd-187a40e7c6.jpg",
+      "src": "live/img/auto-74756361-187a40e7c6.jpg",
       "orig": "https://i.cbc.ca/ais/c779cb2c-3951-41e9-9a35-44dd8ff0c057,1797711812732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3BResize%3D620",
       "caption": "Melania Trump, wife of the U.S. president, left, blasted U.S. Rep. Thomas Massie of Kentucky, right, on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her. (Jeenah Moon, Annabelle Gordon/Reuters) — via CBC News",
       "alt": "Melania Trump, wife of the U.S. president, left, blasted U.S. Rep. Thomas Massie of Kentucky, right, on Saturday for suggesting, without evidence, that the Jeff",
       "outlet": "CBC News",
       "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957"
-     },
-     {
-      "src": "live/img/auto-a3dd06fd-d3ae72acdc.jpg",
-      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-      "caption": "Melania Trump in a black and white striped blazer. — via BBC News",
-      "alt": "Melania Trump in a black and white striped blazer",
-      "outlet": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "independent": 4,
+    "independent": 3,
     "reports": [
      {
       "t": "Sat 7:34 p.m.",
@@ -1256,14 +1247,6 @@
       "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
       "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
       "desc": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her."
-     },
-     {
-      "t": "Sat 3:38 p.m.",
-      "iso": "2026-12-19T20:38:17+00:00",
-      "outlet": "BBC News",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
      }
     ],
     "sources": [
@@ -1327,23 +1310,6 @@
        }
       ],
       "copies": []
-     },
-     {
-      "t": "Sat 3:38 p.m.",
-      "primary": false,
-      "outlet": "BBC News",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "BBC News",
-        "src": "BBC News",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"Ana Faguy\"}] https://www.facebook.com/bbcnews"
-       }
-      ],
-      "copies": []
      }
     ],
     "replaces_top": false,
@@ -1362,7 +1328,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: affects some people; carried across the country (national desks).",
-    "weight": 27.5
+    "weight": 23.0
    }
   ],
   "considered": [
@@ -1395,9 +1361,9 @@
     "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
     "rank": 2,
     "live": "",
-    "weight": 27.5,
-    "score": 10,
-    "independent": 4,
+    "weight": 23.0,
+    "score": 7,
+    "independent": 3,
     "most_read": 0,
     "canada": "none",
     "theme": "",
@@ -1408,7 +1374,7 @@
      "BBC News"
     ],
     "rule": "No Canadian tie",
-    "carriers": 5,
+    "carriers": 4,
     "judgment": "national",
     "why_judged": "National: affects some people; carried across the country (national desks)."
    },
@@ -1433,8 +1399,13 @@
    },
    {
     "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
-    "score": 27,
-    "why": "not built: only 2 independent report(s) (10 sites)"
+    "score": 23,
+    "why": "not built: only 2 independent report(s) (9 sites)"
+   },
+   {
+    "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
+    "score": 10,
+    "why": "not built: only 1 independent report(s) (8 sites)"
    },
    {
     "title": "‘There are not guarantees in the economy’: PM Carney defends Stellantis bailout",
@@ -1457,11 +1428,6 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "U.S. Senate will probe how Trump took Washington to war in Iran",
-    "score": 6,
-    "why": "not built: only 1 independent report(s) (3 sites)"
-   },
-   {
     "title": "‘There are not guarantees in the economy’: PM Carney defends Stellantis bailout",
     "score": 6,
     "why": "not built: only 1 independent report(s) (3 sites)"
@@ -1477,12 +1443,12 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Powerful storm system threatens holiday travel rush",
+    "title": "Asking rents are falling across Canada — but tenants are paying more. Here’s why",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Asking rents are falling across Canada — but tenants are paying more. Here’s why",
+    "title": "U.S. Senate will probe how Trump took Washington to war in Iran",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1573,7 +1539,17 @@
     "fronts_who": [],
     "judgment": "regional",
     "judgment_why": "Regional: affects some people; carried beyond one city.",
-    "weight": 9.5
+    "weight": 9.5,
+    "videos": [
+     {
+      "net": "Global News",
+      "url": "https://www.youtube.com/watch?v=_7JHQ2ptAno",
+      "title": "SIN, health-care numbers breached in cyberattack on Alberta government",
+      "img": "https://i.ytimg.com/vi/_7JHQ2ptAno/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     }
+    ]
    }
   ],
   "passed_over": []
@@ -1583,7 +1559,7 @@
    "id": "i2i-SQTTkVo",
    "r": "ca",
    "o": "APTN News",
-   "t": "Indian status: Is Ottawa passing the buck to First Nations?",
+   "t": "Indian Act changes: A step toward self-determination or legal issues?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=i2i-SQTTkVo",
@@ -1639,7 +1615,7 @@
    "id": "5qQhDUTMKBY",
    "r": "ca",
    "o": "CBC News",
-   "t": "Vancouver Whitecaps celebrate 1st MLS Cup championship",
+   "t": "Vancouver celebrates Whitecaps' MLS Cup championship",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=5qQhDUTMKBY",
@@ -1653,7 +1629,7 @@
    "id": "o_fwiCNXd4Y",
    "r": "ca",
    "o": "Global News",
-   "t": "Ottawa will pay for CFB Wainwright firefighters’ trauma care: minister",
+   "t": "CFB Wainwright tragedy: McGuinty announces support for firefighters’ trauma care",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=o_fwiCNXd4Y",
@@ -2166,6 +2142,34 @@
    "added": "2026-12-20T02:18:09.061751+00:00",
    "pic": "globe",
    "geo": "unknown"
+  },
+  {
+   "id": "AMlvy0__eVc",
+   "r": "world",
+   "o": "Sky News",
+   "t": "Cambridge Chancellor accused of inappropriate staff-student relationships denies misconduct",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=AMlvy0__eVc",
+   "img": "https://i.ytimg.com/vi/AMlvy0__eVc/hqdefault.jpg",
+   "up": "2026-12-19",
+   "added": "2026-12-20T02:43:09.431451+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "xoWYfxGVnLI",
+   "r": "world",
+   "o": "Sky News",
+   "t": "France protests: Over 600 arrested as thousands take to the streets over cost of living",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=xoWYfxGVnLI",
+   "img": "https://i.ytimg.com/vi/xoWYfxGVnLI/hqdefault.jpg",
+   "up": "2026-12-19",
+   "added": "2026-12-20T02:43:09.431451+00:00",
+   "pic": "globe",
+   "geo": "unknown"
   }
  ],
  "ledes": [
@@ -2203,11 +2207,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
-   "u": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/israel-tel-aviv-violent-protests-1.jpg",
-   "w": "Sat 8:56 p.m.",
-   "iso": "2026-12-20T01:56:42+00:00"
+   "h": "PETA wants NORAD to give Rudolph the boot, replace Santa's reindeer with electric sleigh",
+   "u": "https://www.foxnews.com/lifestyle/peta-wants-norad-give-rudolph-boot-replace-santas-reindeer-electric-sleigh",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/norads-computers.jpg",
+   "w": "Sat 9:32 p.m.",
+   "iso": "2026-12-20T02:32:57+00:00"
   },
   {
    "o": "NPR",
@@ -2419,6 +2423,13 @@
   }
  ],
  "eds": [
+  [
+   "Toronto Star",
+   "Opinion",
+   "TTC CEO Mandeep Lali is gone. Now comes the hard part",
+   "https://www.thestar.com/news/gta/ttc-ceo-mandeep-lali-is-gone-now-comes-the-hard-part/article_01e2a90c-fe76-4530-938d-4bc4052b0341.html",
+   "2026-12-19T12:00:00+00:00"
+  ],
   [
    "The Globe and Mail (subscribers)",
    "Editorial",
@@ -2846,12 +2857,12 @@
    "city": "Halifax",
    "tz": "America/Halifax",
    "world": false,
-   "w": "Fire",
-   "label": "A year after the fire, Charlottetown’s farmers’ market is…",
-   "u": "https://www.cbc.ca/news/canada/prince-edward-island/pei-charlottetown-farmers-market-new-location-search-9.7468988?cmp=rss",
-   "title": "A year after the fire, Charlottetown’s farmers’ market is running out of room",
-   "outlet": "CBC News",
-   "t": "Sat 5:03 p.m.",
+   "w": "Indigenous",
+   "label": "Corrective to Dec. 18 story about Indigenous items in sale…",
+   "u": "https://halifax.citynews.ca/2026/12/19/corrective-to-dec-18-story-about-indigenous-items-in-sale-of-risley-firms-assets/",
+   "title": "Corrective to Dec. 18 story about Indigenous items in sale of Risley firm’s assets",
+   "outlet": "CityNews Halifax",
+   "t": "Sat 9:37 p.m.",
    "hot": false
   },
   {
@@ -2870,12 +2881,12 @@
    "city": "Winnipeg",
    "tz": "America/Winnipeg",
    "world": false,
-   "w": "Portage",
-   "label": "Video shows moments before train crashes into semi trailer…",
-   "u": "https://www.cbc.ca/news/canada/manitoba/semi-train-crash-portage-la-prairie-9.7468767",
-   "title": "Video shows moments before train crashes into semi trailer near Portage la Prairie, Man.",
-   "outlet": "CBC News",
-   "t": "Sat 5:08 p.m.",
+   "w": "Country",
+   "label": "Sleep Country says ‘certain personal information’ taken in…",
+   "u": "https://winnipeg.citynews.ca/2026/12/19/sleep-country-security-breach/",
+   "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
+   "outlet": "CityNews Winnipeg",
+   "t": "Sat 9:31 p.m.",
    "hot": false
   },
   {
@@ -2919,29 +2930,16 @@
    "tz": "Asia/Jerusalem",
    "world": true,
    "w": "Protests",
-   "label": "Thousands join Israel’s biggest protest yet against new…",
-   "u": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-   "title": "Thousands join Israel’s biggest protest yet against new government",
-   "outlet": "Al Jazeera",
-   "t": "Sat 9:13 p.m.",
+   "label": "Violent clashes rock Tel Aviv as thousands rally against…",
+   "u": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+   "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+   "outlet": "Fox News",
+   "t": "Sat 8:56 p.m.",
    "hot": true
   }
  ],
  "bigweek": [],
  "desks": [
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 9:13 p.m.",
-   "iso": "2026-12-20T02:13:56+00:00",
-   "title": "Thousands join Israel’s biggest protest yet against new government",
-   "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
-   "outlet": "Al Jazeera, Fox News, CBS News (AFP), CityNews Edmonton + CityNews Calgary + CityNews + CTV News + 1 more, Times Colonist, CTV News",
-   "n": 6,
-   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-   "img": "live/img/ca-f324f2c9a7d8.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26354012916098-1797727494.jpg?resize=1920%2C1440"
-  },
   {
    "desk": "us",
    "pic": "podium",
@@ -2956,16 +2954,17 @@
    "img_src": "https://i.abcnewsfe.com/a/3e151e81-3e0e-4cf9-b4ba-7e036f98cfd3/vance-gty-jt-261219_1797713657559_hpMain_16x9.jpg?w=1600"
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sat 7:34 p.m.",
-   "iso": "2026-12-20T00:34:13+00:00",
-   "title": "Melania Trump fires back at Massie over Epstein files insinuation",
-   "summary": "",
-   "outlet": "The Hill, CTV News + CP24 (CP), CBC News (Reuters), BBC News",
-   "n": 4,
-   "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
-   "img": ""
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 8:56 p.m.",
+   "iso": "2026-12-20T01:56:42+00:00",
+   "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+   "summary": "Tel Aviv Saturday saw Benjamin Netanyahu supporters clash with police, block the Ayalon Highway and face water cannons and tear gas, police say.",
+   "outlet": "Fox News, CBS News (AFP), CityNews Edmonton + CityNews Calgary + CityNews + CTV News + 1 more, Times Colonist, CBC News",
+   "n": 5,
+   "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+   "img": "live/img/ca-3b72c49f9928.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/israel-tel-aviv-violent-protests-1.jpg"
   },
   {
    "desk": "world",
@@ -2974,24 +2973,36 @@
    "iso": "2026-12-19T23:06:00+00:00",
    "title": "U.S. Senate will probe how Trump took Washington to war in Iran",
    "summary": "The senator said every family he spoke to brought up the rising costs of gas and groceries, which they blamed on the war.",
-   "outlet": "The Japan Times (Reuters), Toronto Star + PBS NewsHour + ABC News (AP), The Hill, Fox News",
+   "outlet": "The Japan Times (Reuters), PBS NewsHour + ABC News (AP), The Hill, Fox News",
    "n": 4,
    "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/",
    "img": "live/img/ca-20af04871266.jpg",
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580058.jpg?v=3.1"
   },
   {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sat 7:34 p.m.",
+   "iso": "2026-12-20T00:34:13+00:00",
+   "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+   "summary": "",
+   "outlet": "The Hill, CTV News + CP24 (CP), CBC News (Reuters)",
+   "n": 3,
+   "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+   "img": ""
+  },
+  {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 6:40 p.m.",
-   "iso": "2026-12-19T23:40:00+00:00",
-   "title": "87-year-old woman dies from injuries after being struck by SUV in Etobicoke",
-   "summary": "The senior pedestrian died Saturday after she was struck on Jutland Avenue, near Kipling, Friday afternoon.",
-   "outlet": "Toronto Star, CTV News + CP24 + CityNews (CP)",
+   "t": "Sat 4:50 p.m.",
+   "iso": "2026-12-19T21:50:38+00:00",
+   "title": "Potential cross-country storm threatens holiday travel ahead of Christmas",
+   "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country",
+   "outlet": "CBS News, CTV News + CP24 (CP)",
    "n": 2,
-   "url": "https://www.thestar.com/news/gta/87-year-old-woman-dies-from-injuries-after-being-struck-by-suv-in-etobicoke/article_67a389fe-64ea-42bb-9927-59cc69a834d4.html",
-   "img": "live/img/ca-7d539f842b36.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/e8/4e8542b5-6a49-5081-bce5-dd170807b270/6b270a1bce70d.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize"
+   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "img": "live/img/ca-33a3a695065d.jpg",
+   "img_src": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/30b22ecc-dcdf-4a85-b78e-c88d65a9fbf9/thumbnail/1200x630/75c97ffcccc889af16f8e02376b8a771/ap26349745623930.jpg"
   },
   {
    "desk": "world",
@@ -3009,27 +3020,41 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 9:31 p.m.",
-   "iso": "2026-12-20T02:31:18+00:00",
-   "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
-   "summary": "Sleep Country Canada is making customers aware of a data breach involving \"certain personal information.\"",
-   "outlet": "CityNews",
+   "t": "Sat 9:37 p.m.",
+   "iso": "2026-12-20T02:37:59+00:00",
+   "title": "Corrective to Dec. 18 story about Indigenous items in sale of Risley firm’s assets",
+   "summary": "A story published by The Canadian Press on Dec. 18 about Indigenous items in a collection caught up in the sale of assets belonging to John Risley's holding company incorrectly reported that the Indigenous Heritage Circle was part of the Canadian Museums Association. In fact, the Indigenous Heritage Circle is a separate organization working to advance First Nations, Inuit and Métis cultural heritage priorities.",
+   "outlet": "CityNews Halifax (CP)",
    "n": 1,
-   "url": "https://toronto.citynews.ca/2026/12/19/sleep-country-says-certain-personal-information-taken-in-recent-security-breach/",
-   "img": "live/img/ca-b4e194df529f.jpg",
-   "img_src": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2024/03/25/TitleCards_CityNews_1920x1080.jpg"
+   "url": "https://halifax.citynews.ca/2026/12/19/corrective-to-dec-18-story-about-indigenous-items-in-sale-of-risley-firms-assets/",
+   "img": "live/img/ca-40e18ebec083.jpg",
+   "img_src": "https://halifax.citynews.ca/wp-content/blogs.dir/sites/5/2024/05/07/TitleCard_Cities_Halifax_1920x1080.jpg"
   },
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 9:26 p.m.",
-   "iso": "2026-12-20T02:26:52+00:00",
-   "title": "Zapatistas join Mexico’s searching mothers in historic march for the disappeared",
-   "summary": "MEXICO CITY (AP) — Members of Mexico’s Zapatista movement marched alongside families of the disappeared in Mexico City on Saturday, in a demonstration that brought together the Zapatistas’ decades-long struggle for Indigenous rights and the families’ fight to find their missing relatives.",
-   "outlet": "The Canadian Press (via Winnipeg Free Press)",
+   "t": "Sat 9:31 p.m.",
+   "iso": "2026-12-20T02:31:18+00:00",
+   "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
+   "summary": "Sleep Country Canada is making customers aware of a data breach involving \"certain personal information.\"",
+   "outlet": "CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + CityNews Montreal + 4 more",
    "n": 1,
-   "url": "https://www.winnipegfreepress.com/world/2026/12/19/zapatistas-join-mexicos-searching-mothers-in-historic-march-for-the-disappeared",
-   "img": ""
+   "url": "https://winnipeg.citynews.ca/2026/12/19/sleep-country-security-breach/",
+   "img": "live/img/ca-d253acaeb21d.jpg",
+   "img_src": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/12/19/sleep-country.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 9:28 p.m.",
+   "iso": "2026-12-20T02:28:36+00:00",
+   "title": "Homan, Einarson lose in GSOC Players' Cup semifinals",
+   "summary": "THUNDER BAY — Teams skipped by Rachel Homan of Ottawa and Kerri Einarson of Gimli, Man., were eliminated in semifinal action at the Grand Slam of Curling Players' Cup on Saturday night.",
+   "outlet": "Times Colonist (CP)",
+   "n": 1,
+   "url": "https://www.timescolonist.com/national-sports/homan-einarson-lose-in-gsoc-players-cup-semifinals-13152700",
+   "img": "live/img/ca-8174a1be51c6.jpg",
+   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f0df26b96c125674efc82fbe9d65c3ea84156842dd9becc089a7fe446721a873.jpg;w=1200;h=800;mode=crop"
   },
   {
    "desk": "world",
@@ -3043,19 +3068,6 @@
    "url": "https://www.ctvnews.ca/sci-tech/article/spacex-aims-again-for-double-catch-on-starship-rocket-launch/",
    "img": "live/img/ca-ab40f1a975de.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/7FPVGWMCIVAOUH7GUUVQQOUJYA.jpg?smart=true&auth=246663abb352d1b960572bb0f5fcb115fa45b567a856bf29b4e1decb6d4d80a1&width=1200&height=630"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 8:54 p.m.",
-   "iso": "2026-12-20T01:54:04.630000+00:00",
-   "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
-   "summary": "A second Google engineer has resigned because of concerns about artificial intelligence safety.",
-   "outlet": "CBC News (AP)",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800",
-   "img": "live/img/ca-30213e0767f5.jpg",
-   "img_src": "https://i.cbc.ca/ais/8e8af9e8-435a-43ad-ac44-de6c39087ad1,1797698306415/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C522%2C5000%2C2812%29%3BResize%3D620"
   },
   {
    "desk": "us",
@@ -3303,13 +3315,13 @@
   {
    "pic": "city",
    "author": "",
-   "outlet": "Toronto Star",
-   "date": "Sat 12:02 a.m.",
-   "iso": "2026-12-19T05:02:58+00:00",
-   "hed": "A look inside the Rhode Island factory that creates the White House ornament",
-   "href": "https://www.thestar.com/news/world/a-look-inside-the-rhode-island-factory-that-creates-the-white-house-ornament/article_1bfd9b73-1594-5f30-a55e-8a0c3e2bd342.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/bd/1bd194af-33cf-5b0b-a8e2-23e6fbf1436d/6b26107f61376.image.jpg?crop=1823%2C957%2C0%2C61&resize=1200%2C630&order=crop%2Cresize",
-   "dek": "LINCOLN, R.I. (AP) — With Christmas music playing over the warehouse floor as skilled workers put the final touches on assembling ornaments by hand, Hamilton Davison couldn't help but state",
+   "outlet": "The Tyee",
+   "date": "Fri 8:40 p.m.",
+   "iso": "2026-12-19T01:40:00+00:00",
+   "hed": "In 2026, We Did Everything to the Max",
+   "href": "https://thetyee.ca/Culture/2026/12/18/2026-Everything-to-the-Max/",
+   "img": "",
+   "dek": "",
    "auto": true
   }
  ],
@@ -3603,7 +3615,7 @@
     "Police officers injured as Israel anti-government protests turn violent",
     "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
     "King's Christmas message to come from Highgrove for first time",
-    "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "Serbia seeks international help to investigate factory explosion",
     "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
     "First Lady Melania Trump calls Republican's Epstein allegations 'lies'"
    ],
@@ -3611,7 +3623,7 @@
     "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
     "",
     "https://www.bbc.com/news/articles/c617478zl2q8o",
-    "https://www.bbc.com/news/articles/cm62p2r1109wo",
+    "https://www.bbc.com/news/articles/c8r4g4v691xgo",
     "",
     ""
    ]
@@ -3626,7 +3638,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "46"
+    "watching": "52"
    },
    {
     "net": "Forbes Breaking News",
@@ -3635,7 +3647,7 @@
     "url": "https://www.youtube.com/watch?v=Mt9Rtlls6lM",
     "img": "https://i.ytimg.com/vi/Mt9Rtlls6lM/hqdefault.jpg",
     "story": "Senate Debates Slate Of Trump Noms In Final Hours Of GOP Majority Befo",
-    "watching": "118"
+    "watching": "158"
    }
   ],
   "upcoming": [
@@ -3723,7 +3735,7 @@
    "story": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
    "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-   "updated": "2026-12-20T02:30:00+00:00",
+   "updated": "2026-12-20T02:45:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T070516Z_483173335_RC2GZOAI0V1L_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796334901.jpg?resize=1920%2C1440"
   }
@@ -3792,21 +3804,12 @@
      "tie": ""
     },
     {
-     "t": "Sat 2:11 p.m.",
-     "iso": "2026-12-19T19:11:35.443000+00:00",
+     "t": "Sat 12:49 p.m.",
+     "iso": "2026-12-19T17:49:14+00:00",
      "outlet": "CBC News",
-     "title": "B.C.'s Coquihalla Highway reopens after more than 12 hours, Highway 1 closed for avalanche control",
-     "url": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610",
+     "title": "Flight headed to Aklavik, N.W.T., to fix power after 2-day outage",
+     "url": "https://www.cbc.ca/news/canada/aklavik-nwt-power-outage-9.7468831?cmp=rss",
      "ca": true,
-     "tie": ""
-    },
-    {
-     "t": "Sat 9:00 a.m.",
-     "iso": "2026-12-19T14:00:03+00:00",
-     "outlet": "Daily Hive",
-     "title": "West Edmonton Mall will be open with adjusted hours this holiday season",
-     "url": "https://dailyhive.com/edmonton/west-edmonton-mall-holiday-hours-adjusted",
-     "ca": false,
      "tie": ""
     },
     {
@@ -3825,6 +3828,15 @@
      "title": "Rabble, Ricochet reveal plan to ‘speak truth to power together’ as progressive outlets weigh in on NDP, Carney",
      "url": "https://ipolitics.ca/2026/12/18/rabble-ricochet-reveal-plan-to-speak-truth-to-power-together-as-progressive-outlets-weigh-in-on-ndp-carney/",
      "ca": true,
+     "tie": ""
+    },
+    {
+     "t": "Thu 6:21 p.m.",
+     "iso": "2026-12-17T23:21:50+00:00",
+     "outlet": "Canada's National Observer",
+     "title": "Three Canadian power companies to watch in 2027",
+     "url": "https://www.nationalobserver.com/2026/12/17/analysis/three-canadian-power-companies-watch-2027",
+     "ca": false,
      "tie": ""
     }
    ],
