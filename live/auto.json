@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-20T17:57:56.845407+00:00",
- "checkedLabel": "Sun 12:57 p.m.",
+ "checked": "2026-12-20T18:02:26.323631+00:00",
+ "checkedLabel": "Sun 1:02 p.m.",
  "stories": [
   {
    "key": "top",
@@ -31,6 +31,15 @@
  ],
  "wire": [
   [
+   "Sun 12:58 p.m.",
+   "U.S.",
+   "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/world/2026/12/20/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
+   "2026-12-20T17:58:35+00:00",
+   2
+  ],
+  [
    "Sun 12:57 p.m.",
    "World",
    "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -49,6 +58,24 @@
    7
   ],
   [
+   "Sun 12:52 p.m.",
+   "Latest",
+   "Historic U.S. schooner heading home after months stuck in N.S. harbour",
+   "CTV News",
+   "https://www.ctvnews.ca/atlantic/nova-scotia/article/historic-us-schooner-heading-home-after-months-stuck-in-ns-harbour/",
+   "2026-12-20T17:52:34+00:00",
+   3
+  ],
+  [
+   "Sun 12:52 p.m.",
+   "U.S.",
+   "Senate refuses to confirm Trump's pick to lead Government Accountability Office",
+   "PBS NewsHour",
+   "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office",
+   "2026-12-20T17:52:20+00:00",
+   1
+  ],
+  [
    "Sun 12:50 p.m.",
    "Latest",
    "Transcript: Sen. John Kennedy on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
@@ -65,33 +92,6 @@
    "https://www.cbsnews.com/video/wisconsin-health-secretary-says-she-believes-the-states-measles-cases-are-being-undercounted/",
    "2026-12-20T17:48:07+00:00",
    1
-  ],
-  [
-   "Sun 12:47 p.m.",
-   "Latest",
-   "Historic U.S. schooner heading home after months stuck in N.S. harbour",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/uncategorized/2026/12/20/historic-u-s-schooner-heading-home-after-months-stuck-in-n-s-harbour",
-   "2026-12-20T17:47:38+00:00",
-   2
-  ],
-  [
-   "Sun 12:46 p.m.",
-   "World",
-   "Cuba ‘ready for dialogue’, ambassador to UN says",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-   "2026-12-20T17:46:07+00:00",
-   1
-  ],
-  [
-   "Sun 12:39 p.m.",
-   "World",
-   "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-   "Al Jazeera",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-   "2026-12-20T17:39:17+00:00",
-   2
   ],
   [
    "Sun 12:37 p.m.",
@@ -286,18 +286,6 @@
  "leads": [
   {
    "score": 14,
-   "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
-   "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826",
-   "outlets": 5,
-   "why": [
-    "National Newswatch #8",
-    "National Newswatch #19",
-    "National Newswatch #20"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 14,
    "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
    "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589",
    "outlets": 9,
@@ -329,7 +317,7 @@
   },
   {
    "score": 12,
-   "title": "Second teen charged with murder of Toronto musician during home invasion",
+   "title": "Second teen charged with murder of Toronto musician during home invasion: police",
    "url": "https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620",
    "outlets": 7,
    "why": [
@@ -343,6 +331,18 @@
    "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
    "outlets": 10,
    "why": [],
+   "theme": ""
+  },
+  {
+   "score": 10,
+   "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
+   "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826",
+   "outlets": 1,
+   "why": [
+    "National Newswatch #8",
+    "National Newswatch #19",
+    "National Newswatch #20"
+   ],
    "theme": ""
   },
   {
@@ -1076,11 +1076,6 @@
     "why_judged": "National: affects many people; carried across the country (8 cities)."
    },
    {
-    "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
-    "score": 14,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
     "score": 14,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1096,7 +1091,7 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Second teen charged with murder of Toronto musician during home invasion",
+    "title": "Second teen charged with murder of Toronto musician during home invasion: police",
     "score": 12,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1104,6 +1099,11 @@
     "title": "Israel's prime minister condemns anti-government protest that turned violent",
     "score": 12,
     "why": "not built: only 1 independent report(s) (7 sites)"
+   },
+   {
+    "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
+    "score": 10,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Missing air ambulance carrying 4 Canadians had reported electrical problem: TSB",
@@ -1146,9 +1146,9 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+    "title": "Historic U.S. schooner heading home after months stuck in N.S. harbour",
     "score": 5,
-    "why": "not built: only 2 independent report(s) (3 sites)"
+    "why": "not built: only 1 independent report(s) (3 sites)"
    },
    {
     "title": "Toronto police arrest 16-year-old boy in Casa Loma home invasion",
@@ -1189,7 +1189,7 @@
      "alt": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
      "outlet": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-     "since": "2026-12-20T17:59:36.617876+00:00"
+     "since": "2026-12-20T18:06:03.910770+00:00"
     },
     "photo_seen": [
      "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C630"
@@ -1204,12 +1204,12 @@
       "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
      },
      {
-      "src": "live/img/auto-fddac98a-770217716f.jpg",
-      "orig": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/c6/5c67a7f2-5dc7-5978-861b-e9e0b4fe1681/6b27e08d424be.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
-      "caption": "From: Brutal job market hits Black women hardest, with long-term unemployment soaring. — via Toronto Star",
+      "src": "live/img/auto-fddac98a-d54baacef7.jpg",
+      "orig": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/12/8a190074ab27c22580caaf35d4eea602515e045419cd0548f6caa384bff277fd.jpg",
+      "caption": "From: Brutal job market hits Black women hardest, with long-term unemployment soaring. — via CityNews Winnipeg",
       "alt": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
-      "outlet": "Toronto Star",
-      "url": "https://www.thestar.com/news/world/united-states/brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring/article_3b5b6ae9-c282-5dc6-a812-8c3ee3794403.html"
+      "outlet": "CityNews Winnipeg",
+      "url": "https://winnipeg.citynews.ca/2026/12/20/brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring/"
      }
     ],
     "independent": 2,
@@ -1228,7 +1228,7 @@
       "outlet": "Toronto Star",
       "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
       "url": "https://www.thestar.com/news/world/united-states/brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring/article_3b5b6ae9-c282-5dc6-a812-8c3ee3794403.html",
-      "desc": "Tristi Nichols' resume is nothing to sneeze at. As a strategist for humanitarian organizations, she has monitored polio in Pakistan and Afghanistan, written plans for child protection networks across East"
+      "desc": ""
      },
      {
       "t": "Sun 9:01 a.m.",
@@ -1319,13 +1319,13 @@
       "outlet": "Toronto Star",
       "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
       "url": "https://www.thestar.com/news/world/united-states/brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring/article_3b5b6ae9-c282-5dc6-a812-8c3ee3794403.html",
-      "desc": "Tristi Nichols' resume is nothing to sneeze at. As a strategist for humanitarian organizations, she has monitored polio in Pakistan and Afghanistan, written plans for child protection networks across East",
-      "wire": "The Associated Press",
+      "desc": "",
+      "wire": "",
       "by": [
        {
         "outlet": "Toronto Star",
-        "src": "The Associated Press",
-        "byline": "\"Nancy Jiang The Associated Press\" \"Nancy Jiang The A"
+        "src": "Torstar",
+        "byline": ""
        },
        {
         "outlet": "CityNews Winnipeg",
@@ -1519,20 +1519,6 @@
    "geo": "unknown"
   },
   {
-   "id": "VCgXMm_0E3o",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "Griffintown park's future remains unclear | CTV News Montreal at Six for Saturday Dec. 19, 2026",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=VCgXMm_0E3o",
-   "img": "https://i.ytimg.com/vi/VCgXMm_0E3o/hqdefault.jpg",
-   "up": "2026-12-20",
-   "added": "2026-12-20T16:53:53.171023+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "qGZNcQ8YHi0",
    "r": "ca",
    "o": "CityNews",
@@ -1603,6 +1589,20 @@
    "geo": "unknown"
   },
   {
+   "id": "cuWIZ_gCGvA",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "Alberta economy will continue to outpace rest of country: ATB forecast",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=cuWIZ_gCGvA",
+   "img": "https://i.ytimg.com/vi/cuWIZ_gCGvA/hqdefault.jpg",
+   "up": "2026-12-20",
+   "added": "2026-12-20T18:02:26.323631+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "iIl2XPG_p0Y",
    "r": "us",
    "o": "CBS News",
@@ -1662,7 +1662,7 @@
    "id": "ynejeXPWK6U",
    "r": "us",
    "o": "CNN",
-   "t": "Trump teases regime change as Pentagon reportedly plans Cuba operation",
+   "t": "Trump teases ‘toppling a regime’ as US reportedly plans Cuba operation",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ynejeXPWK6U",
@@ -1771,20 +1771,6 @@
    "geo": "unknown"
   },
   {
-   "id": "z6YyLuFOFYQ",
-   "r": "us",
-   "o": "Fox News",
-   "t": "Riots ROCK Israel, France as global unrest escalates",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=z6YyLuFOFYQ",
-   "img": "https://i.ytimg.com/vi/z6YyLuFOFYQ/hqdefault.jpg",
-   "up": "2026-12-20",
-   "added": "2026-12-20T15:48:40.362423+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "CQ3d0hOIc9E",
    "r": "us",
    "o": "Fox News",
@@ -1883,6 +1869,20 @@
    "geo": "unknown"
   },
   {
+   "id": "-RV_Jrq1TE4",
+   "r": "us",
+   "o": "Fox News",
+   "t": "Sen Kennedy: This is STUPID ON STILTS",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=-RV_Jrq1TE4",
+   "img": "https://i.ytimg.com/vi/-RV_Jrq1TE4/hqdefault.jpg",
+   "up": "2026-12-20",
+   "added": "2026-12-20T18:02:26.323631+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "f4QcbuWYc64",
    "r": "world",
    "o": "BBC News",
@@ -1939,20 +1939,6 @@
    "geo": "unknown"
   },
   {
-   "id": "Py205PunL5U",
-   "r": "world",
-   "o": "Al Jazeera",
-   "t": "Trump's Iran dilemma: Is 'no war, no peace' working? | The Bottom Line",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=Py205PunL5U",
-   "img": "https://i.ytimg.com/vi/Py205PunL5U/hqdefault.jpg",
-   "up": "2026-12-20",
-   "added": "2026-12-20T17:03:52.968364+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "sqQoFK5CSEQ",
    "r": "world",
    "o": "Al Jazeera",
@@ -1984,7 +1970,7 @@
    "id": "tRPAT90aGIQ",
    "r": "world",
    "o": "Sky News",
-   "t": "PM says briefings against King over Lords reform must 'stop immediately'",
+   "t": "Burnham condemns 'unauthorised briefings' against King as Palace rift eases",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=tRPAT90aGIQ",
@@ -2019,6 +2005,20 @@
    "img": "https://i.ytimg.com/vi/AGXLQonB-eY/hqdefault.jpg",
    "up": "2026-12-20",
    "added": "2026-12-20T17:57:56.845407+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "gMuOLIrgDTg",
+   "r": "world",
+   "o": "Al Jazeera",
+   "t": "What will the end of the UN mission in Lebanon mean?",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=gMuOLIrgDTg",
+   "img": "https://i.ytimg.com/vi/gMuOLIrgDTg/hqdefault.jpg",
+   "up": "2026-12-20",
+   "added": "2026-12-20T18:02:26.323631+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -2058,11 +2058,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Senate extends surveillance power without new safeguards for Americans",
-   "u": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/surveillance-camera-1.png",
-   "w": "Sun 12:46 p.m.",
-   "iso": "2026-12-20T17:46:44+00:00"
+   "h": "Bears defensive back suffers concussion on questionable interception that left NFL legend JJ Watt baffled",
+   "u": "https://www.foxnews.com/outkick-sports/bears-defensive-back-suffers-concussion-questionable-interception-left-nfl-legend-jj-watt-baffled",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/dillon-thieneman-interception-bears-bills_001-1.jpg",
+   "w": "Sun 12:54 p.m.",
+   "iso": "2026-12-20T17:54:39+00:00"
   },
   {
    "o": "NPR",
@@ -2074,40 +2074,14 @@
   },
   {
    "o": "The Hill",
-   "h": "Kim accuses Lutnick of ‘selling out our national security’ in Nvidia scandal",
-   "u": "https://thehill.com/policy/technology/6293412-senator-kim-calls-lutnick-resignation/",
+   "h": "Kennedy: Trump 'did not like the language' in part of the annual defense bill",
+   "u": "https://thehill.com/homenews/senate/6293323-kennedy-ndaa-iran-dispute/",
    "img": "",
-   "w": "Sun 12:32 p.m.",
-   "iso": "2026-12-20T17:32:23+00:00"
+   "w": "Sun 12:36 p.m.",
+   "iso": "2026-12-20T17:36:32+00:00"
   }
  ],
  "papers": [
-  {
-   "inst": "Frontier Centre for Public Policy",
-   "place": "Winnipeg",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 20, 2026",
-   "d": "2026-12-20",
-   "pic": "chart",
-   "u": "https://frontiercentre.org/2026/12/20/paul-martin-proved-deficits-are-not-inevitable/?utm_source=rss&utm_medium=rss&utm_campaign=paul-martin-proved-deficits-are-not-inevitable",
-   "t": "Paul Martin proved deficits are not inevitable",
-   "g": "Paul Martin’s fiscal record demonstrates that deficits are a political choice. His spending cuts, balanced budgets and openness to policy reform offer enduring lessons for an Ottawa that has since abandoned all commitment to fiscal discipline.",
-   "auto": true
-  },
-  {
-   "inst": "Frontier Centre for Public Policy",
-   "place": "Winnipeg",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 19, 2026",
-   "d": "2026-12-19",
-   "pic": "chart",
-   "u": "https://frontiercentre.org/2026/12/19/canada-cannot-afford-to-turn-its-back-on-coal/?utm_source=rss&utm_medium=rss&utm_campaign=canada-cannot-afford-to-turn-its-back-on-coal",
-   "t": "Canada cannot afford to turn its back on coal",
-   "g": "Canada sold nearly $9 billion of steelmaking coal in 2024, mostly to Asia, while Ottawa deems new thermal mines unacceptable. With global coal use at a record, Joseph Fournier argues for a cost-benefit policy.",
-   "auto": true
-  },
   {
    "inst": "Pew Research Center",
    "place": "Washington",
@@ -2263,6 +2237,32 @@
    "t": "Congress, Not Warsh, Raised Interest Rates",
    "g": "Much ink has been spilled on whether the Federal Reserve was correct in raising interest rates earlier this week, but those pontifications from armchair central bankers largely missed the whole point. The Fed was largely painted into a corner by a spendthrift Congress, and that’s who Americans should blame for higher…",
    "auto": true
+  },
+  {
+   "inst": "Lowy Institute",
+   "place": "Sydney",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 17, 2026",
+   "d": "2026-12-17",
+   "pic": "chart",
+   "u": "https://www.lowyinstitute.org/the-interpreter/icj-ruling-on-rohingya-puts-asean-s-relevance-at-stake",
+   "t": "ICJ ruling on Rohingya puts ASEAN’s relevance at stake",
+   "g": "ASEAN’s non-interference instinct now collides with a genocide verdict it cannot wish away.",
+   "auto": true
+  },
+  {
+   "inst": "Lowy Institute",
+   "place": "Sydney",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 17, 2026",
+   "d": "2026-12-17",
+   "pic": "chart",
+   "u": "https://www.lowyinstitute.org/the-interpreter/south-koreans-learn-to-live-without-the-north-maybe-against-it",
+   "t": "South Koreans learn to live without the North – maybe against it",
+   "g": "As younger South Koreans stop seeing the North as family, the psychological guardrails against conflict might be weakening.",
+   "auto": true
   }
  ],
  "eds": [
@@ -2272,6 +2272,13 @@
    "There is no algorithm for the human imagination",
    "https://www.theglobeandmail.com/opinion/editorials/article-there-is-no-algorithm-for-the-human-imagination/",
    "2026-12-20T11:45:00+00:00"
+  ],
+  [
+   "The Hub",
+   "Opinion",
+   "2026: the year Canadian LNG entered prime time",
+   "https://thehub.ca/2026/12/20/2026-the-year-canadian-lng-entered-prime-time/",
+   "2026-12-20T18:00:59+00:00"
   ],
   [
    "The New York Times",
@@ -2338,13 +2345,6 @@
     "outlet": "CBC News",
     "title": "Carney says 'we're almost there' on U.S. tariff deal, plans to work on it over holidays",
     "url": "https://www.cbc.ca/player/play/video/9.7467973"
-   },
-   {
-    "t": "Fri 5:00 a.m.",
-    "iso": "2026-12-18T10:00:00+00:00",
-    "outlet": "Toronto Star",
-    "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
-    "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html"
    },
    {
     "t": "Thu 12:50 p.m.",
@@ -2486,7 +2486,6 @@
  ],
  "mostread": {
   "sites": [
-   "Toronto Star",
    "Winnipeg Free Press",
    "Global News",
    "Nunatsiaq News",
@@ -2496,17 +2495,6 @@
    "Vancouver Sun"
   ],
   "list": [
-   {
-    "h": "Temporary residents in Canada without status surprised by unusually aggressive removal efforts",
-    "u": "https://www.thestar.com/news/canada/temporary-residents-in-canada-without-status-surprised-by-unusually-aggressive-removal-efforts/article_6a16fc6f-ddc1-48e3-b0ff-87742ed4120a.html",
-    "o": [
-     [
-      "Toronto Star",
-      1,
-      "https://www.thestar.com/news/canada/temporary-residents-in-canada-without-status-surprised-by-unusually-aggressive-removal-efforts/article_6a16fc6f-ddc1-48e3-b0ff-87742ed4120a.html"
-     ]
-    ]
-   },
    {
     "h": "Stellantis plant could become vertical farm",
     "u": "https://www.winnipegfreepress.com/opinion/analysis/2026/12/18/stellantis-plant-could-become-vertical-farm",
@@ -2585,17 +2573,6 @@
     ]
    },
    {
-    "h": "Rosie DiManno: Maple Leafs fans blame coach Hiller before, during and after an ugly home-ice loss to the Lightning. They’re not wrong",
-    "u": "https://www.thestar.com/sports/leafs/maple-leafs-fans-blame-coach-hiller-before-during-and-after-an-ugly-home-ice-loss-to-the-lightning-they-re-not-wrong/article_ba6b14ca-b556-4d7b-9487-0fc7174bd221.html",
-    "o": [
-     [
-      "Toronto Star",
-      2,
-      "https://www.thestar.com/sports/leafs/maple-leafs-fans-blame-coach-hiller-before-during-and-after-an-ugly-home-ice-loss-to-the-lightning-they-re-not-wrong/article_ba6b14ca-b556-4d7b-9487-0fc7174bd221.html"
-     ]
-    ]
-   },
-   {
     "h": "Trump’s ‘very bad day’ offers glimmer of hope for Canada on trade",
     "u": "https://www.winnipegfreepress.com/opinion/columnists/2026/12/18/trumps-very-bad-day-offers-glimmer-of-hope-for-canada-on-trade",
     "o": [
@@ -2603,6 +2580,28 @@
       "Winnipeg Free Press",
       2,
       "https://www.winnipegfreepress.com/opinion/columnists/2026/12/18/trumps-very-bad-day-offers-glimmer-of-hope-for-canada-on-trade"
+     ]
+    ]
+   },
+   {
+    "h": "Ottawa gives $125M for Indigenous consortium to buy in to Northwestel",
+    "u": "https://nunatsiaq.com/stories/article/ottawa-gives-125m-to-buy-indigenous-minority-ownership-of-northwestel/",
+    "o": [
+     [
+      "Nunatsiaq News",
+      2,
+      "https://nunatsiaq.com/stories/article/ottawa-gives-125m-to-buy-indigenous-minority-ownership-of-northwestel/"
+     ]
+    ]
+   },
+   {
+    "h": "Dished 7 Vancouver restaurants that announced closures this month",
+    "u": "https://dailyhive.com/vancouver/vancouver-restaurants-closed-december-2027",
+    "o": [
+     [
+      "Daily Hive",
+      2,
+      "https://dailyhive.com/vancouver/vancouver-restaurants-closed-december-2027"
      ]
     ]
    }
@@ -2640,6 +2639,16 @@
    "img": "https://cklbradio.com/wp-content/uploads/2026/12/Northern-Leadership-Development-Program-1000x600.jpeg"
   },
   {
+   "o": "BayToday",
+   "region": "North Bay",
+   "arctic": false,
+   "h": "‘A chance to help’: Kindergarten students give back in Huntsville",
+   "u": "https://www.baytoday.ca/local-news/a-chance-to-help-kindergarten-students-give-back-in-huntsville-13137785",
+   "t": "Sun 1:00 p.m.",
+   "desc": "Students in Riverside Public School’s junior and senior kindergarten class collected toys that were delivered to the Salvation Army for families facing financial hardship",
+   "img": "https://www.vmcdn.ca/f/files/baytoday/images/charity/2026-riverside-public-school-salvation-army.jpg;w=1200;h=800;mode=crop"
+  },
+  {
    "o": "CKOM / PAnow",
    "region": "Saskatchewan",
    "arctic": false,
@@ -2648,16 +2657,6 @@
    "t": "Sun 12:40 p.m.",
    "desc": "Ukrainian drones and rockets halted rail traffic on Crimea's Kerch Bridge for the second time in three days, while Russian shelling in Zaporizhzhia killed four and cut power to 40,000 homes.",
    "img": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/648/files/2026/12/kerch-ap-122026.jpg"
-  },
-  {
-   "o": "Thunder Bay Newswatch",
-   "region": "Thunder Bay",
-   "arctic": false,
-   "h": "Applause Productions brings together young performers for festive show",
-   "u": "https://www.tbnewswatch.com/local-news/applause-productions-brings-together-young-performers-for-festive-show-13153005",
-   "t": "Sun 12:30 p.m.",
-   "desc": "After only six weeks of preparation, members of Thunder Bay’s Applause Productions successfully debuted their retro-themed holiday show.",
-   "img": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/jingle-bell-jukebox/jingle-bell-jukebox.jpeg;w=960"
   }
  ],
  "clocks": [
@@ -2665,13 +2664,13 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "Storm",
-   "label": "Black Tickle to See New Rates for Mail-Order Food",
-   "u": "https://vocm.com/2026/12/20/320423/",
-   "title": "Black Tickle to See New Rates for Mail-Order Food, says Minister for Labrador Affairs",
-   "outlet": "VOCM",
-   "t": "Sun 12:22 p.m.",
-   "hot": true
+   "w": "Police",
+   "label": "RCMP arrests 2 in connection with death of man in Nain",
+   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/nain-death-arrests-9.7469606?cmp=rss",
+   "title": "RCMP arrests 2 in connection with death of man in Nain",
+   "outlet": "CBC News",
+   "t": "Sun 12:40 p.m.",
+   "hot": false
   },
   {
    "city": "Halifax",
@@ -2805,24 +2804,24 @@
    "iso": "2026-12-20T16:46:28+00:00",
    "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
    "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
-   "outlet": "Al Jazeera, Euronews, Toronto Star + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 5 more (AP), Toronto Star",
-   "n": 4,
+   "outlet": "Al Jazeera, Euronews, Toronto Star + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 5 more",
+   "n": 3,
    "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
    "img": "live/img/ca-89a7566c629b.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C630"
   },
   {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Sun 12:22 p.m.",
-   "iso": "2026-12-20T17:22:24+00:00",
-   "title": "Black Tickle to See New Rates for Mail-Order Food, says Minister for Labrador Affairs",
-   "summary": "The minister of Labrador affairs says new rates for mail-order food to Black Tickle will lower grocery costs i...",
-   "outlet": "VOCM, National Post, Toronto Star + Times Colonist + CTV News (CP)",
-   "n": 3,
-   "url": "https://vocm.com/2026/12/20/320423/",
-   "img": "live/img/ca-ff874036f733.jpg",
-   "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/08/food-on-shelves-groceries-peanutbutter.jpg"
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sun 11:49 a.m.",
+   "iso": "2026-12-20T16:49:37+00:00",
+   "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
+   "summary": "Rebels allied with former Congolese President Joseph Kabila seized a key town in eastern Congo on Sunday, sending civilians fleeing as fighting intensified in a renewed rebel push toward the",
+   "outlet": "Toronto Star (AP), Euronews",
+   "n": 2,
+   "url": "https://www.thestar.com/news/world/africa/rebels-seize-town-of-sange-in-eastern-congo-in-latest-advance-a-local-official-and-residents-say/article_483744b0-9a0e-57b5-afaf-e329bfbc730e.html",
+   "img": "live/img/ca-adf6311b2e95.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/ac/2ac39867-c768-5672-8398-8a8a171d4e98/6ab11c413fe7e.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "politics",
@@ -2853,32 +2852,6 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sun 10:44 a.m.",
-   "iso": "2026-12-20T15:44:20+00:00",
-   "title": "Cross-country storm threatens holiday travel ahead of Christmas",
-   "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country.",
-   "outlet": "CBS News, VOCM",
-   "n": 2,
-   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-   "img": "live/img/ca-33a3a695065d.jpg",
-   "img_src": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/30b22ecc-dcdf-4a85-b78e-c88d65a9fbf9/thumbnail/1200x630/75c97ffcccc889af16f8e02376b8a771/ap26349745623930.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sun 10:29 a.m.",
-   "iso": "2026-12-20T15:29:05+00:00",
-   "title": "Athens Santa run brings festive cheer to Greek capital",
-   "summary": "\"A big 'thank you' to everyone who ran, walked and shared this celebration with us. Today Athens is running with its heart. Happy holidays,\" Haris Doukas, the mayor of Athens, said. #EuropeNews",
-   "outlet": "Euronews, National Post",
-   "n": 2,
-   "url": "https://www.euronews.com/2026/12/20/athens-santa-run-brings-festive-cheer-to-greek-capital",
-   "img": "live/img/ca-0f9ee461d33d.jpg",
-   "img_src": "https://images.euronews.com/articles/stories/10/04/24/22/1200x675_cmsv2_b2d813a4-3f89-5f96-b193-380ad31205e7-10042422.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
    "t": "Sun 8:28 a.m.",
    "iso": "2026-12-20T13:28:03+00:00",
    "title": "Man seriously injured in Don Mills hit-and-run",
@@ -2888,6 +2861,44 @@
    "url": "https://toronto.citynews.ca/2026/12/20/man-seriously-injured-in-don-mills-hit-and-run/",
    "img": "live/img/ca-912e65742817.jpg",
    "img_src": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/20/processed-919C6D39-5A40-4E9F-8619-B5AEAB9FD736-1024x768.jpeg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sun 1:01 p.m.",
+   "iso": "2026-12-20T18:01:04+00:00",
+   "title": "WinSport ski hill opening in phases ahead of Boxing Day public launch",
+   "summary": "WinSport has opened parts of its ski hill early for members, with the rest of the hill opening to the public on Boxing Day.",
+   "outlet": "CityNews Calgary",
+   "n": 1,
+   "url": "https://calgary.citynews.ca/2026/12/20/winsport-ski-hill-opening-in-phases-ahead-of-boxing-day-public-launch/",
+   "img": "live/img/ca-a73452fa4ea0.jpg",
+   "img_src": "https://calgary.citynews.ca/wp-content/blogs.dir/sites/8/2026/12/19/Untitled-December-20-2026-at-11.01.59-1.png"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sun 12:58 p.m.",
+   "iso": "2026-12-20T17:58:35+00:00",
+   "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
+   "summary": "WASHINGTON (AP) — The Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees as Republicans try to fill as many positions as possible before they lose power at the beginning of next year.",
+   "outlet": "The Canadian Press (via Winnipeg Free Press) + PBS NewsHour",
+   "n": 1,
+   "url": "https://www.winnipegfreepress.com/world/2026/12/20/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
+   "img": ""
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sun 12:52 p.m.",
+   "iso": "2026-12-20T17:52:20+00:00",
+   "title": "Senate refuses to confirm Trump's pick to lead Government Accountability Office",
+   "summary": "Democrats had vocally opposed the nomination of Eric Ueland as comptroller general of the GAO, warning his selection was Trump's attempt to weaken the agency. Retiring Republican Sen. Thom Tillis of North Carolina also spoke out against Ueland and helped sink his nomination.",
+   "outlet": "PBS NewsHour (AP)",
+   "n": 1,
+   "url": "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office",
+   "img": "live/img/ca-f96caab69c87.jpg",
+   "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2020-03-21T000000Z_651242684_RC2GOF9PNS1Q_RTRMADP_3_HEALTH-CORONAVIRUS-USA-CONGRESS-1-1024x681.jpg"
   },
   {
    "desk": "us",
@@ -2966,32 +2977,6 @@
    "img": ""
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sun 12:03 p.m.",
-   "iso": "2026-12-20T17:03:58+00:00",
-   "title": "Louisiana Gov Jeff Landry proves the haters wrong by cleaning his own ducks on camera",
-   "summary": "Jeff Landry posted a video cleaning six ducks — three wood ducks for gumbo, two mallards and a pintail — after skeptics doubted his duck cleaning skills.",
-   "outlet": "Fox News",
-   "n": 1,
-   "url": "https://www.foxnews.com/outkick-sports/louisiana-gov-jeff-landry-proves-haters-wrong-cleaning-ducks-camera",
-   "img": "live/img/ca-1ae5b0c99109.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/jeff-landry-winter-storm-fern-briefing-1.jpg"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sun 11:48 a.m.",
-   "iso": "2026-12-20T16:48:38+00:00",
-   "title": "Rubio says Somalis without permanent residence can be deported",
-   "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
-   "outlet": "CBS News",
-   "n": 1,
-   "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
-   "img": "live/img/ca-b487ed31c247.jpg",
-   "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/c66afaea-3bf4-406f-add7-974536446934/thumbnail/1200x630/b1e7aaf5080b44806239f8cd5915a5c7/cbsn-fusion-rubio-takes-questions-after-year-end-remarks-thumbnail.jpg"
-  },
-  {
    "desk": "business",
    "pic": "chart",
    "t": "Sun 10:17 a.m.",
@@ -3046,19 +3031,6 @@
   {
    "desk": "politics",
    "pic": "parliament",
-   "t": "Sun 7:00 a.m.",
-   "iso": "2026-12-20T12:00:00+00:00",
-   "title": "Christmas is in the cards at Queen's Park",
-   "summary": "MPPs may not be dreaming of a white Christmas with every Christmas card they write, but they sure seem to want your days to be merry and bright.",
-   "outlet": "Toronto Star",
-   "n": 1,
-   "url": "https://www.thestar.com/politics/provincial/christmas-is-in-the-cards-at-queen-s-park/article_6e462c30-ea38-4823-90c7-4a68b9c78116.html",
-   "img": "live/img/ca-b71129c72741.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/74/a743c395-9c7c-5322-a5e3-c96349e2fa49/6b25625ac5066.image.jpg?crop=1529%2C803%2C0%2C83&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
    "t": "Sun 6:00 a.m.",
    "iso": "2026-12-20T11:00:00+00:00",
    "title": "PM Carney insists Canadians support C-39, points to byelection victories",
@@ -3081,19 +3053,6 @@
    "url": "https://www.bnnbloomberg.ca/investing/2026/12/20/the-week-ahead-canada-us-monthly-gdp/",
    "img": "live/img/ca-531cd614ac23.jpg",
    "img_src": "https://www.bnnbloomberg.ca/resizer/v2/SRWSMTWZKHKVGLH6BZHSBUW5JU.jpg?smart=true&auth=9b3c218d7a354bedc747ad445581d38ee1103930b0b2c6fa1c609b2931ed756c&width=1200&height=630"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Sun 5:00 a.m.",
-   "iso": "2026-12-20T10:00:00+00:00",
-   "title": "Five ways Mark Carney made his mark during a year that made marks on him",
-   "summary": "Mark Carney was asked recently what event stood out to him in the past year.",
-   "outlet": "Toronto Star (CP)",
-   "n": 1,
-   "url": "https://www.thestar.com/politics/political-opinion/five-ways-mark-carney-made-his-mark-during-a-year-that-made-marks-on-him/article_160ea67f-58f6-438f-8fa7-4d0d98e3c3e5.html",
-   "img": "live/img/ca-2dfbb33e315a.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/e8/8e822e25-a8eb-551a-bcef-610df43863ce/6b2430ba01158.image.jpg?crop=1802%2C946%2C0%2C101&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -3144,8 +3103,8 @@
    "iso": "2026-12-20T12:03:14+00:00",
    "hed": "How taxpayer-funded scholarships became a saving grace for Catholic school decline",
    "href": "https://www.thestar.com/news/world/united-states/how-taxpayer-funded-scholarships-became-a-saving-grace-for-catholic-school-decline/article_61e54b26-536b-570e-a456-02c885eb0dca.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/6d/46dab7da-0424-5b7a-a443-c2c98e5ee60a/6b27c59a05865.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
-   "dek": "VENICE, Fla. (AP) — A Catholic school revival is underway in Florida.",
+   "img": "",
+   "dek": "",
    "auto": true
   },
   {
@@ -3247,7 +3206,7 @@
     "Finance minister says institutions, regulators 'among the strongest in the world'",
     "Despite 'unusual government messaging,' cybersecurity experts say your bank accounts are pretty safe",
     "How much cash should you keep on hand in case of a digital outage? Here's what to know",
-    "Second teen charged with murder of Toronto musician during home invasion"
+    "Second teen charged with murder of Toronto musician during home invasion: police"
    ],
    "u": [
     "",
@@ -3266,16 +3225,16 @@
     "Melania Trump demands apology from lawmaker over Epstein comments",
     "In newly unsealed testimony, Rihanna says she’s been ‘robbed’ of her peace after shooting",
     "A world champion at 71, and he’s not done yet",
-    "Asking rents are falling across Canada — but tenants are paying more. Here’s why",
-    "Missing Ontario air ambulance suffered an electrical problem: TSB"
+    "Upstate New York governments sue Trump over renaming Lake Ontario",
+    "Asking rents are falling across Canada — but tenants are paying more. Here’s why"
    ],
    "u": [
     "https://www.ctvnews.ca/health/article/neurological-diseases-the-cause-of-around-1-in-6-deaths-in-canada-research/",
     "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
     "https://www.ctvnews.ca/entertainment/article/in-newly-unsealed-testimony-rihanna-says-shes-been-robbed-of-her-peace-after-shooting/",
     "https://www.ctvnews.ca/canada/article/he-took-up-powerlifting-at-59-now-at-71-hes-a-world-champion/",
-    "https://www.ctvnews.ca/business/real-estate/article/asking-rents-are-falling-across-canada-but-tenants-are-paying-more-heres-why/",
-    "https://www.ctvnews.ca/toronto/local/hamilton/article/missing-ontario-air-ambulance-suffered-an-electrical-problem-tsb/"
+    "https://www.ctvnews.ca/toronto/politics/article/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+    "https://www.ctvnews.ca/business/real-estate/article/asking-rents-are-falling-across-canada-but-tenants-are-paying-more-heres-why/"
    ]
   },
   {
@@ -3296,26 +3255,6 @@
     "",
     "",
     ""
-   ]
-  },
-  {
-   "o": "Toronto Star",
-   "ca": true,
-   "h": [
-    "Toronto Star News - Breaking News Stories",
-    "Temporary residents in Canada without status surprised by unusually aggressive removal efforts",
-    "How a $250,000 crypto transfer at a Yonge Street shop allegedly connects to an ex-Olympian’s drug empire",
-    "Toronto doctors reveal the highly preventable holiday injuries they see — from common to weird",
-    "Boy, 16, charged with murder in killing of Toronto musician Michael Eckert",
-    "Celebrity animals keep our zoos running. It’s time they got protections of their own"
-   ],
-   "u": [
-    "",
-    "https://www.thestar.com/news/canada/temporary-residents-in-canada-without-status-surprised-by-unusually-aggressive-removal-efforts/article_6a16fc6f-ddc1-48e3-b0ff-87742ed4120a.html",
-    "https://www.thestar.com/news/canada/how-a-250-000-crypto-transfer-at-a-yonge-street-shop-allegedly-connects-to-an-ex-olympian-s-drug-empire/article_92618eb8-b724-4e05-b7b0-7621d735e5ca.html",
-    "https://www.thestar.com/news/gta/toronto-doctors-reveal-the-highly-preventable-holiday-injuries-they-see-from-common-to-weird/article_fc809bf3-06bc-4ba8-840e-c161047d3e97.html",
-    "https://www.thestar.com/news/gta/boy-16-charged-with-murder-in-killing-of-toronto-musician-michael-eckert/article_4fc6501a-b8b6-431a-ab62-3539ba0f1f67.html",
-    "https://www.thestar.com/opinion/contributors/celebrity-animals-keep-our-zoos-running-it-s-time-they-got-protections-of-their-own/article_f8ea4251-dc44-451e-9811-54209cfb4c44.html"
    ]
   },
   {
@@ -3498,7 +3437,7 @@
     "url": "https://www.youtube.com/watch?v=KB_M9_X-6o4",
     "img": "https://i.ytimg.com/vi/KB_M9_X-6o4/hqdefault.jpg",
     "story": "TPUSA hosts final day of AmericaFest",
-    "watching": "249"
+    "watching": "245"
    },
    {
     "net": "Fox News",
@@ -3507,7 +3446,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "15"
+    "watching": "20"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3516,7 +3455,7 @@
     "url": "https://www.youtube.com/watch?v=L3yA1U1bEuY",
     "img": "https://i.ytimg.com/vi/L3yA1U1bEuY/hqdefault.jpg",
     "story": "TOP STORIES: “Protect College Sports Act” passed, Epstein Files latest",
-    "watching": "418"
+    "watching": "417"
    },
    {
     "net": "Forbes Breaking News",
@@ -3525,7 +3464,7 @@
     "url": "https://www.youtube.com/watch?v=vYDqTJJf4No",
     "img": "https://i.ytimg.com/vi/vYDqTJJf4No/hqdefault.jpg",
     "story": "Turning Point USA Holds Day 4 Of AmericaFest 2026 In Phoenix, Arizona",
-    "watching": "176",
+    "watching": "188",
     "reports": [
      {
       "outlet": "ABC News",
@@ -3560,6 +3499,10 @@
     "url": "https://www.youtube.com/watch?v=QB5BNdBFujE"
    },
    {
+    "net": "Sky News",
+    "url": "https://www.youtube.com/watch?v=53SxFKpbKDE"
+   },
+   {
     "net": "DW News",
     "url": "https://www.youtube.com/watch?v=LuKwFajn37U"
    },
@@ -3574,10 +3517,6 @@
    {
     "net": "FRANCE 24 English",
     "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg"
-   },
-   {
-    "net": "euronews",
-    "url": "https://www.youtube.com/watch?v=pykpO5kQJ98"
    }
   ]
  },
@@ -3636,6 +3575,60 @@
      "url": "https://www.aptnnews.ca/national-news/high-court-agrees-to-delay-first-nation-in-b-c-case-giving-time-to-repeal-dripa/",
      "ca": true,
      "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
+  "https://thehill.com/homenews/senate/6293323-kennedy-ndaa-iran-dispute/": {
+   "story": "Kennedy: Trump 'did not like the language' in part of the annual defense bill",
+   "us": true,
+   "specific": 2,
+   "stories": [
+    {
+     "t": "Sun 12:37 p.m.",
+     "iso": "2026-12-20T17:37:16+00:00",
+     "outlet": "CTV News",
+     "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+     "url": "https://www.ctvnews.ca/toronto/politics/article/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+     "ca": true,
+     "tie": ""
+    },
+    {
+     "t": "Fri 1:22 p.m.",
+     "iso": "2026-12-18T18:22:32+00:00",
+     "outlet": "The Hill",
+     "title": "City, county in New York sue Trump administration over Lake Ontario name change",
+     "url": "https://thehill.com/regulation/court-battles/6291228-trump-lake-america-lawsuit-new-york/",
+     "ca": false,
+     "tie": ""
+    },
+    {
+     "t": "Sun 11:23 a.m.",
+     "iso": "2026-12-20T16:23:23+00:00",
+     "outlet": "Fox News",
+     "title": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+     "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
+     "ca": false,
+     "tie": "Canada and the U.S."
+    },
+    {
+     "t": "Fri 5:00 p.m.",
+     "iso": "2026-12-18T22:00:00+00:00",
+     "outlet": "CBC News",
+     "title": "Carney says he will be working on U.S. trade deal over the holidays",
+     "url": "https://www.cbc.ca/news/politics/carney-trump-trade-negotiations-interview-9.7467811?cmp=rss",
+     "ca": true,
+     "tie": "Canada and the U.S."
+    },
+    {
+     "t": "Thu 11:28 a.m.",
+     "iso": "2026-12-17T16:28:50+00:00",
+     "outlet": "Global News",
+     "title": "Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says",
+     "url": "https://globalnews.ca/news/12196470/trump-jan-1-tariff-hike-hoekstra/",
+     "ca": true,
+     "tie": "Canada and the U.S."
     }
    ],
    "official": [],
@@ -3776,20 +3769,6 @@
    {
     "desk": "politics",
     "pic": "parliament",
-    "t": "Sun 12:22 p.m.",
-    "iso": "2026-12-20T17:22:24+00:00",
-    "title": "Black Tickle to See New Rates for Mail-Order Food, says Minister for Labrador Affairs",
-    "summary": "The minister of Labrador affairs says new rates for mail-order food to Black Tickle will lower grocery costs i...",
-    "outlet": "VOCM, National Post, Toronto Star + Times Colonist + CTV News (CP)",
-    "n": 3,
-    "url": "https://vocm.com/2026/12/20/320423/",
-    "img": "live/img/ca-ff874036f733.jpg",
-    "level": "federal",
-    "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/08/food-on-shelves-groceries-peanutbutter.jpg"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
     "t": "Sun 11:26 a.m.",
     "iso": "2026-12-20T16:26:18+00:00",
     "title": "Nova Scotia and federal government invest to support homelessness",
@@ -3828,34 +3807,6 @@
     "img": "live/img/ca-5cdc98724362.jpg",
     "level": "federal",
     "img_src": "https://www.ctvnews.ca/resizer/v2/FQV64PZZDNDFZIRVUEXXTEYJBA.jpeg?smart=true&auth=4b78b895fedd7dd088d89aaf5d8a8f9e3eb29aca6b33da1757a35a9fa4b5ed3a&width=1200&height=630"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
-    "t": "Sun 5:00 a.m.",
-    "iso": "2026-12-20T10:00:00+00:00",
-    "title": "Five ways Mark Carney made his mark during a year that made marks on him",
-    "summary": "Mark Carney was asked recently what event stood out to him in the past year.",
-    "outlet": "Toronto Star (CP)",
-    "n": 1,
-    "url": "https://www.thestar.com/politics/political-opinion/five-ways-mark-carney-made-his-mark-during-a-year-that-made-marks-on-him/article_160ea67f-58f6-438f-8fa7-4d0d98e3c3e5.html",
-    "img": "live/img/ca-2dfbb33e315a.jpg",
-    "level": "federal",
-    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/e8/8e822e25-a8eb-551a-bcef-610df43863ce/6b2430ba01158.image.jpg?crop=1802%2C946%2C0%2C101&resize=1200%2C630&order=crop%2Cresize"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
-    "t": "Sun 7:00 a.m.",
-    "iso": "2026-12-20T12:00:00+00:00",
-    "title": "Christmas is in the cards at Queen's Park",
-    "summary": "MPPs may not be dreaming of a white Christmas with every Christmas card they write, but they sure seem to want your days to be merry and bright.",
-    "outlet": "Toronto Star",
-    "n": 1,
-    "url": "https://www.thestar.com/politics/provincial/christmas-is-in-the-cards-at-queen-s-park/article_6e462c30-ea38-4823-90c7-4a68b9c78116.html",
-    "img": "live/img/ca-b71129c72741.jpg",
-    "level": "provincial",
-    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/74/a743c395-9c7c-5322-a5e3-c96349e2fa49/6b25625ac5066.image.jpg?crop=1529%2C803%2C0%2C83&resize=1200%2C630&order=crop%2Cresize"
    }
   ],
   "leaders": [
@@ -4044,8 +3995,8 @@
    "at": "2026-12-20T10:00:16.663168+00:00"
   },
   "8Yxhe7zBAck": {
-   "v": "unknown",
-   "at": "2026-12-20T10:00:16.663168+00:00"
+   "v": "ok",
+   "at": "2026-12-20T18:02:26.323631+00:00"
   },
   "8r6MXiWUkkA": {
    "v": "ok",
@@ -4648,11 +4599,6 @@
   "-NabWfv-VdA"
  ],
  "noembed": [
-  "CK7Vv8uSNHE",
-  "J3FV4iY8p5w",
-  "L6qtnHZxwEw",
-  "NuEr0Q_AS6U",
-  "ldElU-Q5Qyo",
-  "t_HBrWb84eY"
+  "ldElU-Q5Qyo"
  ]
 }
