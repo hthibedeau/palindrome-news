@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-20T06:28:10.464149+00:00",
- "checkedLabel": "Sun 1:28 a.m.",
+ "checked": "2026-12-20T06:38:10.267712+00:00",
+ "checkedLabel": "Sun 1:38 a.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,15 @@
   }
  ],
  "wire": [
+  [
+   "Sun 1:17 a.m.",
+   "U.S.",
+   "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+   "Times Colonist",
+   "https://www.timescolonist.com/world-news/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts-13152828",
+   "2026-12-20T06:17:35+00:00",
+   2
+  ],
   [
    "Sun 1:01 a.m.",
    "Business",
@@ -146,15 +155,6 @@
    "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
    "2026-12-20T03:41:10+00:00",
    1
-  ],
-  [
-   "Sat 10:32 p.m.",
-   "World",
-   "5.7 magnitude earthquake hits eastern Turkiye",
-   "Al Jazeera",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-   "2026-12-20T03:32:09+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -198,6 +198,16 @@
    "theme": ""
   },
   {
+   "score": 16,
+   "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+   "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
+   "outlets": 11,
+   "why": [
+    "CBC News front #3"
+   ],
+   "theme": ""
+  },
+  {
    "score": 10,
    "title": "US Vice President JD Vance jeered at conservative convention",
    "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
@@ -214,24 +224,6 @@
     "National Newswatch #1",
     "National Newswatch #7"
    ],
-   "theme": ""
-  },
-  {
-   "score": 8,
-   "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
-   "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
-   "outlets": 5,
-   "why": [
-    "CBC News front #3"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 8,
-   "title": "Isaac Williams IV scores career-high 29 to lead Baylor to 79-70 victory over Washington",
-   "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/20/isaac-williams-iv-scores-career-high-29-to-lead-baylor-to-79-70-victory-over-washington",
-   "outlets": 6,
-   "why": [],
    "theme": ""
   },
   {
@@ -274,6 +266,16 @@
    "url": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844",
    "outlets": 6,
    "why": [],
+   "theme": ""
+  },
+  {
+   "score": 5,
+   "title": "Steel company used in federal photo-op feels betrayed after losing deal to Chinese imports",
+   "url": "https://www.ctvnews.ca/politics/article/carneys-buy-canadian-policy-impacts-less-than-1-of-federal-contracts/",
+   "outlets": 3,
+   "why": [
+    "National Newswatch #18"
+   ],
    "theme": ""
   }
  ],
@@ -969,11 +971,12 @@
     "incoherent": false,
     "popular": 0,
     "us_election": false,
-    "fronts": 4,
+    "fronts": 5,
     "fronts_ca": 1,
     "fronts_who": [
      "CTV News",
      "NBC News",
+     "CBS News",
      "ABC News",
      "BBC News"
     ],
@@ -1020,7 +1023,7 @@
     "words": [
      "epstein"
     ],
-    "score": 8,
+    "score": 16,
     "outlets": 4,
     "carriers": 5,
     "tag": "Developing",
@@ -1216,7 +1219,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: affects some people; carried across the country (national desks).",
-    "weight": 22.5
+    "weight": 26.5
    }
   ],
   "considered": [
@@ -1232,10 +1235,11 @@
     "canada": "tie",
     "theme": "",
     "top": true,
-    "fronts": 4,
+    "fronts": 5,
     "fronts_who": [
      "CTV News",
      "NBC News",
+     "CBS News",
      "ABC News",
      "BBC News"
     ],
@@ -1249,8 +1253,8 @@
     "url": "https://www.ctvnews.ca/world/article/melania-trump-demands-apology-from-lawmaker-over-epstein-comments/",
     "rank": 2,
     "live": "",
-    "weight": 22.5,
-    "score": 8,
+    "weight": 26.5,
+    "score": 16,
     "independent": 4,
     "most_read": 0,
     "canada": "none",
@@ -1297,11 +1301,6 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Isaac Williams IV scores career-high 29 to lead Baylor to 79-70 victory over Washington",
-    "score": 8,
-    "why": "not built: only 1 independent report(s) (1 sites)"
-   },
-   {
     "title": "Sleep Country says ‘certain personal information’ taken in recent security breach",
     "score": 8,
     "why": "not built: only 1 independent report(s) (8 sites)"
@@ -1317,14 +1316,14 @@
     "why": "not built: only 2 independent report(s) (2 sites)"
    },
    {
-    "title": "‘There are not guarantees in the economy’: PM Carney defends Stellantis bailout",
-    "score": 6,
-    "why": "not built: only 1 independent report(s) (3 sites)"
-   },
-   {
     "title": "Dozens injured as Israel anti-government protests turn violent",
     "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "‘There are not guarantees in the economy’: PM Carney defends Stellantis bailout",
+    "score": 6,
+    "why": "not built: only 1 independent report(s) (3 sites)"
    },
    {
     "title": "Powerful storm system threatens holiday travel rush",
@@ -1353,6 +1352,11 @@
    },
    {
     "title": "A good man in a nasty business - The sponsorship scandal, the Chretien-Martin feud and the nature of politics",
+    "score": 4,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "About 350,000 Albertans may be affected by cyberattack, province says",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
@@ -1468,7 +1472,7 @@
    "id": "-f1ND3x4v0s",
    "r": "ca",
    "o": "Global News",
-   "t": "Montrealers shop for last-minute gifts on the last weekend before Christmas",
+   "t": "Last shopping weekend before Christmas",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=-f1ND3x4v0s",
@@ -1510,7 +1514,7 @@
    "id": "Bc7LEkBhqPw",
    "r": "ca",
    "o": "Global News",
-   "t": "Global National: Dec. 19, 2026 | Vancouver Whitecaps clinch first MLS Cup title with 1-0 win",
+   "t": "Global National: Dec. 19, 2026 | Vancouver Whitecaps go down in history with MLS Cup win",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=Bc7LEkBhqPw",
@@ -1692,7 +1696,7 @@
    "id": "KCIfANQT4D8",
    "r": "us",
    "o": "CNN",
-   "t": "China pulls CNN off air during this Nvidia report",
+   "t": "China pulls CNN off air during this Nvidia report; Ex-CIA Beijing chief reacts",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=KCIfANQT4D8",
@@ -1857,34 +1861,6 @@
    "geo": "unknown"
   },
   {
-   "id": "2ZO6dzXmP6c",
-   "r": "us",
-   "o": "Fox News",
-   "t": "Is Hollywood missing 'real men' today?",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=2ZO6dzXmP6c",
-   "img": "https://i.ytimg.com/vi/2ZO6dzXmP6c/hqdefault.jpg",
-   "up": "2026-12-20",
-   "added": "2026-12-20T06:18:09.794894+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "q3Bv0mlr8Zs",
-   "r": "us",
-   "o": "Fox News",
-   "t": "State Dept cites welfare fraud in push to DEPORT Somali refugees",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=q3Bv0mlr8Zs",
-   "img": "https://i.ytimg.com/vi/q3Bv0mlr8Zs/hqdefault.jpg",
-   "up": "2026-12-20",
-   "added": "2026-12-20T06:18:09.794894+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "Hgr2OVIkmQc",
    "r": "us",
    "o": "C-SPAN",
@@ -1972,7 +1948,7 @@
    "id": "AMlvy0__eVc",
    "r": "world",
    "o": "Sky News",
-   "t": "Cambridge Chancellor accused of inappropriate staff-student relationships denies misconduct",
+   "t": "Lord Chris Smith faces investigation over alleged inappropriate staff-student relationships",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=AMlvy0__eVc",
@@ -1986,7 +1962,7 @@
    "id": "ONL5uXx8CiA",
    "r": "world",
    "o": "Sky News",
-   "t": "World's largest wind farm goes online - but Britain's energy grid can't keep up",
+   "t": "The world's biggest wind farm is online - but can Britain handle the power?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ONL5uXx8CiA",
@@ -2023,16 +1999,44 @@
    "added": "2026-12-20T06:04:02.885187+00:00",
    "pic": "globe",
    "geo": "unknown"
+  },
+  {
+   "id": "DwsKuZsFT-w",
+   "r": "world",
+   "o": "BBC News",
+   "t": "How Houston's surveillance network was uncovered | Behind The Investigation",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=DwsKuZsFT-w",
+   "img": "https://i.ytimg.com/vi/DwsKuZsFT-w/hqdefault.jpg",
+   "up": "2026-12-19",
+   "added": "2026-12-20T06:38:10.267712+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "CCBWpF-QpJI",
+   "r": "world",
+   "o": "BBC News",
+   "t": "Judge suspends legendary explorer's wife's power of attorney | BBC News",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=CCBWpF-QpJI",
+   "img": "https://i.ytimg.com/vi/CCBWpF-QpJI/hqdefault.jpg",
+   "up": "2026-12-19",
+   "added": "2026-12-20T06:38:10.267712+00:00",
+   "pic": "globe",
+   "geo": "unknown"
   }
  ],
  "ledes": [
   {
    "o": "CBS News",
-   "h": "This week on \"Sunday Morning\" (Dec. 20)",
-   "u": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
-   "img": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/ba45da90-8d18-48eb-bf96-45e8314ee9e8/thumbnail/1200x630/0ab7c9ec0b24ffdb999331a9baff455f/longevity-sun.jpg",
-   "w": "Sun 12:02 a.m.",
-   "iso": "2026-12-20T05:02:24+00:00"
+   "h": "Serbia seeks international help in explosives blast probe",
+   "u": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+   "img": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/beff54d9-9b8c-4b1f-bc3f-a0772004137d/thumbnail/1200x630/8453a3c967a1c3451788110ebdecc201/gettyimages-2309072295.jpg",
+   "w": "Sun 1:37 a.m.",
+   "iso": "2026-12-20T06:37:04+00:00"
   },
   {
    "o": "ABC News",
@@ -2068,11 +2072,11 @@
   },
   {
    "o": "NPR",
-   "h": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-   "u": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2250+0+204/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2Fca%2Fa40ed0b64ce19ec59ee6b6e60800%2Fgettyimages-2309769556.jpg",
-   "w": "Sat 7:38 p.m.",
-   "iso": "2026-12-20T00:38:41+00:00"
+   "h": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "u": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3017x1697+0+157/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F1d%2F72945155483a9fc009e6daac44a3%2Fap26353854561422.jpg",
+   "w": "Sun 1:27 a.m.",
+   "iso": "2026-12-20T06:27:11+00:00"
   },
   {
    "o": "The Hill",
@@ -2276,13 +2280,6 @@
   }
  ],
  "eds": [
-  [
-   "Toronto Star",
-   "Opinion",
-   "TTC CEO Mandeep Lali is gone. Now comes the hard part",
-   "https://www.thestar.com/news/gta/ttc-ceo-mandeep-lali-is-gone-now-comes-the-hard-part/article_01e2a90c-fe76-4530-938d-4bc4052b0341.html",
-   "2026-12-19T12:00:00+00:00"
-  ],
   [
    "The Globe and Mail (subscribers)",
    "Editorial",
@@ -2779,13 +2776,13 @@
    "city": "Washington",
    "tz": "America/New_York",
    "world": false,
-   "w": "Turning Point USA",
-   "label": "US Vice President JD Vance jeered at conservative…",
-   "u": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-   "title": "US Vice President JD Vance jeered at conservative convention",
-   "outlet": "Al Jazeera",
-   "t": "Sat 10:47 p.m.",
-   "hot": false
+   "w": "Fire",
+   "label": "Senate confirms more than 100 Trump nominees in one of the…",
+   "u": "https://www.timescolonist.com/world-news/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts-13152828",
+   "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+   "outlet": "Times Colonist",
+   "t": "Sun 1:17 a.m.",
+   "hot": true
   },
   {
    "city": "Jerusalem",
@@ -2828,6 +2825,19 @@
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T233705Z_367449030_RC27BPABJOH6_RTRMADP_3_USA-TURNING-POINT-1797732191.jpg?resize=1920%2C1440"
   },
   {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sun 1:17 a.m.",
+   "iso": "2026-12-20T06:17:35+00:00",
+   "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+   "summary": "WASHINGTON (AP) — The Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees as Republicans try to fill as many positions as possible before they lose power at the beginning of next year.",
+   "outlet": "Times Colonist + PBS NewsHour + ABC News (AP), The Hill, The Japan Times, Fox News, CTV News + CP24 (CP), CBC News (Reuters)",
+   "n": 6,
+   "url": "https://www.timescolonist.com/world-news/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts-13152828",
+   "img": "live/img/ca-7bfe9ac5e279.jpg",
+   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a0012e6aefbf04b052f58e4f5b0d49fae344accaa00553239f0b1ab1461a80db.jpg;w=1200;h=800;mode=crop"
+  },
+  {
    "desk": "politics",
    "pic": "parliament",
    "t": "Sat 9:13 p.m.",
@@ -2839,30 +2849,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
    "img": "live/img/ca-f324f2c9a7d8.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26354012916098-1797727494.jpg?resize=1920%2C1440"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sat 10:54 p.m.",
-   "iso": "2026-12-20T03:54:27+00:00",
-   "title": "Senate confirms final Trump district court judge of 119th Congress",
-   "summary": "",
-   "outlet": "The Hill, The Japan Times, PBS NewsHour + ABC News (AP), Fox News",
-   "n": 4,
-   "url": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/",
-   "img": ""
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sat 7:34 p.m.",
-   "iso": "2026-12-20T00:34:13+00:00",
-   "title": "Melania Trump fires back at Massie over Epstein files insinuation",
-   "summary": "",
-   "outlet": "The Hill, CTV News + CP24 (CP), CBC News (Reuters), BBC News",
-   "n": 4,
-   "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
-   "img": ""
   },
   {
    "desk": "world",
@@ -2978,6 +2964,19 @@
    "n": 1,
    "url": "https://thehill.com/homenews/administration/6293007-tom-homan-tpusa-ice-more-arrests/",
    "img": ""
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sat 11:15 p.m.",
+   "iso": "2026-12-20T04:15:07+00:00",
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "outlet": "BBC News",
+   "n": 1,
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "img": "live/img/ca-ed42fa6927f1.jpg",
+   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg"
   },
   {
    "desk": "business",
@@ -3439,6 +3438,26 @@
    ]
   },
   {
+   "o": "CBS News",
+   "ca": false,
+   "h": [
+    "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+    "Diplomats sounded alarms before firm added to chip smuggling blacklist",
+    "Republicans divided on Vance at Turning Point USA's AmericaFest",
+    "Thousands of anti-government protesters rally in Tel Aviv",
+    "Potential cross-country storm threatens holiday travel ahead of Christmas",
+    "Nvidia board offers Congress new details on why Huang was rehired"
+   ],
+   "u": [
+    "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+    "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+    "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
+    "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+    "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+    "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/"
+   ]
+  },
+  {
    "o": "ABC News",
    "ca": false,
    "h": [
@@ -3488,7 +3507,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "44"
+    "watching": "33"
    }
   ],
   "upcoming": [
@@ -3649,33 +3668,6 @@
      "outlet": "Toronto Star",
      "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
      "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html",
-     "ca": true,
-     "tie": ""
-    }
-   ],
-   "official": [],
-   "views": []
-  },
-  "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/": {
-   "story": "This week on \"Sunday Morning\" (Dec. 20)",
-   "us": false,
-   "specific": 2,
-   "stories": [
-    {
-     "t": "Sat 8:26 a.m.",
-     "iso": "2026-12-19T13:26:17+00:00",
-     "outlet": "CityNews",
-     "title": "2 women rushed to hospital after early morning shooting in downtown Toronto",
-     "url": "https://toronto.citynews.ca/2026/12/19/2-women-rushed-to-hospital-after-shooting-in-downtown-toronto/",
-     "ca": true,
-     "tie": ""
-    },
-    {
-     "t": "Fri 6:24 p.m.",
-     "iso": "2026-12-18T23:24:41+00:00",
-     "outlet": "CBC News",
-     "title": "Southbound lane on Winnipeg's St. James Bridge to reopen Saturday morning after delay",
-     "url": "https://www.cbc.ca/news/canada/manitoba/southbound-st-james-bridge-reopening-9.7468224?cmp=rss",
      "ca": true,
      "tie": ""
     }
@@ -4720,6 +4712,7 @@
  ],
  "noembed": [
   "CK7Vv8uSNHE",
+  "EsXCkYE_q0w",
   "J3FV4iY8p5w",
   "L6qtnHZxwEw",
   "NuEr0Q_AS6U",
