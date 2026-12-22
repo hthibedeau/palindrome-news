@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-22T00:18:46.782673+00:00",
- "checkedLabel": "Mon 7:18 p.m.",
+ "checked": "2026-12-22T00:28:46.872019+00:00",
+ "checkedLabel": "Mon 7:28 p.m.",
  "stories": [
   {
    "key": "top",
@@ -46,12 +46,30 @@
  ],
  "wire": [
   [
-   "Mon 7:15 p.m.",
+   "Mon 7:25 p.m.",
    "Politics",
    "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
    "CTV News",
    "https://www.ctvnews.ca/politics/article/us-approves-sale-of-16-black-hawk-helicopters-to-canada-in-18-billion-package/",
-   "2026-12-22T00:15:57+00:00",
+   "2026-12-22T00:25:47+00:00",
+   4
+  ],
+  [
+   "Mon 7:21 p.m.",
+   "Business",
+   "Post-de minimis exemption downsizing",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/business/2026/12/21/post-de-minimis-exemption-downsizing",
+   "2026-12-22T00:21:47+00:00",
+   1
+  ],
+  [
+   "Mon 7:16 p.m.",
+   "U.S.",
+   "SpaceX shares donated by company, Musk land in Trump Accounts",
+   "CBS News",
+   "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+   "2026-12-22T00:16:00+00:00",
    3
   ],
   [
@@ -85,10 +103,10 @@
    "Mon 7:12 p.m.",
    "U.S.",
    "Trump plan to deport Somali refugees draws ire from refugee groups and community advocates",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/world/2026/12/21/trump-plan-to-deport-somali-refugees-draws-ire-from-refugee-groups-and-community-advocates",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/united-states/trump-plan-to-deport-somali-refugees-draws-ire-from-refugee-groups-and-community-advocates/article_b6bf8c22-5ca8-55a1-8fc5-a413a4effa95.html",
    "2026-12-22T00:12:05+00:00",
-   1
+   2
   ],
   [
    "Mon 7:05 p.m.",
@@ -106,7 +124,7 @@
    "Al Jazeera",
    "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
    "2026-12-22T00:00:00+00:00",
-   1
+   2
   ],
   [
    "Mon 6:58 p.m.",
@@ -174,15 +192,6 @@
   [
    "Mon 6:40 p.m.",
    "Latest",
-   "1,000 reasons to celebrate 55",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/breakingnews/2026/12/21/1000-reasons-to-celebrate-55",
-   "2026-12-21T23:40:22+00:00",
-   1
-  ],
-  [
-   "Mon 6:40 p.m.",
-   "Latest",
    "Houston mayor pushes back as DOJ sues city over immigration enforcement",
    "PBS NewsHour",
    "https://www.pbs.org/newshour/show/houston-mayor-pushes-back-as-doj-sues-city-over-immigration-enforcement",
@@ -205,15 +214,6 @@
    "PBS NewsHour",
    "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
    "2026-12-21T23:35:59+00:00",
-   2
-  ],
-  [
-   "Mon 6:35 p.m.",
-   "Canada",
-   "Justice minister orders new trial for Ontario man's 1988 'shaken baby' conviction",
-   "Times Colonist",
-   "https://www.timescolonist.com/national-news/justice-minister-orders-new-trial-for-ontario-mans-1988-shaken-baby-conviction-13156741",
-   "2026-12-21T23:35:32+00:00",
    2
   ],
   [
@@ -301,9 +301,17 @@
  "leads": [
   {
    "score": 15,
+   "title": "SpaceX shares donated by company, Musk land in Trump Accounts",
+   "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+   "outlets": 13,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 14,
    "title": "Justice minister orders new trial for Ontario man's 1988 'shaken baby' conviction",
    "url": "https://www.timescolonist.com/national-news/justice-minister-orders-new-trial-for-ontario-mans-1988-shaken-baby-conviction-13156741",
-   "outlets": 13,
+   "outlets": 12,
    "why": [],
    "theme": ""
   },
@@ -321,14 +329,6 @@
    "theme": "Canada and the U.S."
   },
   {
-   "score": 13,
-   "title": "GOP worried Trump will keep Hegseth in place with Dem Senate",
-   "url": "https://thehill.com/homenews/6296076-gop-worried-trump-keeps-hegseth/",
-   "outlets": 11,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 12,
    "title": "Liberals' cyberattack messaging 'caused more panic and fear,' Poilievre says",
    "url": "https://www.cbc.ca/news/politics/poilievre-criticizes-liberal-cyberattack-messaging-9.7470944",
@@ -340,10 +340,10 @@
    "theme": ""
   },
   {
-   "score": 12,
+   "score": 11,
    "title": "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay",
    "url": "https://www.cbc.ca/news/politics/helicopters-special-forces-us-congress-canada-military-9.7470317",
-   "outlets": 6,
+   "outlets": 5,
    "why": [
     "National Newswatch #4",
     "CBC News front #4"
@@ -360,18 +360,12 @@
   },
   {
    "score": 10,
-   "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-   "url": "https://www.ctvnews.ca/sci-tech/article/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time/",
-   "outlets": 8,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 9,
-   "title": "Grand Council Treaty #3 places grand deputy chief on ‘non-disciplinary’ leave",
-   "url": "https://www.aptnnews.ca/national-news/grand-council-treaty-3-places-grand-deputy-chief-on-non-disciplinary-leave/",
-   "outlets": 7,
-   "why": [],
+   "title": "Police respond to multiple collisions, flights cancelled as snow piles up in Calgary",
+   "url": "https://www.cbc.ca/news/canada/calgary/calgary-snow-9.7469955",
+   "outlets": 5,
+   "why": [
+    "CBC News front #2"
+   ],
    "theme": ""
   },
   {
@@ -391,9 +385,29 @@
    "outlets": 6,
    "why": [],
    "theme": ""
+  },
+  {
+   "score": 8,
+   "title": "B.C. parents guilty of manslaughter in malnutrition death of girl",
+   "url": "https://www.ctvnews.ca/vancouver/article/bc-parents-guilty-of-manslaughter-in-malnutrition-death-of-girl/",
+   "outlets": 6,
+   "why": [],
+   "theme": ""
   }
  ],
  "canada": [
+  {
+   "t": "Mon 7:25 p.m.",
+   "iso": "2026-12-22T00:25:47+00:00",
+   "region": "Ontario",
+   "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
+   "summary": "The United States has cleared a request by the Canadian government to purchase 16 Black Hawk helicopters, part of a military equipment package worth roughly $1.8 billion.",
+   "outlet": "CP24 + CityNews (CP)",
+   "n": 1,
+   "url": "https://www.cp24.com/news/canada/2026/12/21/us-approves-sale-of-16-black-hawk-helicopters-to-canada-in-18-billion-package/",
+   "img": "live/img/ca-d83c44fe0dc5.jpg",
+   "img_src": "https://www.cp24.com/resizer/v2/2JAIYTRZVRKLXXEQGOKCMNP4EE.jpg?smart=true&auth=01aaa36ffb07257ef503519ed63807c2ea2b605aea9bde2c5da572cd3743bb31&width=1200&height=630"
+  },
   {
    "t": "Mon 7:08 p.m.",
    "iso": "2026-12-22T00:08:03.728000+00:00",
@@ -731,18 +745,6 @@
    "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/halifax-transit-but.jpg?quality=65&strip=all&w=720&h=379&crop=1"
   },
   {
-   "t": "Mon 3:44 p.m.",
-   "iso": "2026-12-21T20:44:19+00:00",
-   "region": "Ontario",
-   "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
-   "summary": "The United States has cleared a request by the Canadian government to purchase 16 Black Hawk helicopters, part of a military equipment package worth roughly $1.8 billion.",
-   "outlet": "CP24 + CityNews (CP)",
-   "n": 1,
-   "url": "https://www.cp24.com/news/canada/2026/12/21/us-approves-sale-of-16-black-hawk-helicopters-to-canada-in-18-billion-package/",
-   "img": "live/img/ca-d83c44fe0dc5.jpg",
-   "img_src": "https://www.cp24.com/resizer/v2/2JAIYTRZVRKLXXEQGOKCMNP4EE.jpg?smart=true&auth=01aaa36ffb07257ef503519ed63807c2ea2b605aea9bde2c5da572cd3743bb31&width=1200&height=630"
-  },
-  {
    "t": "Mon 3:42 p.m.",
    "iso": "2026-12-21T20:42:31+00:00",
    "region": "Alberta",
@@ -1000,258 +1002,14 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
-    "key": "auto-a5f7a282",
-    "words": [
-     "starship"
-    ],
-    "score": 10,
-    "outlets": 4,
-    "carriers": 7,
-    "tag": "Breaking",
-    "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-    "url": "https://www.ctvnews.ca/sci-tech/article/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time/",
-    "outlet": "CTV News",
-    "t": "Mon 6:47 p.m.",
-    "iso": "2026-12-21T23:47:21+00:00",
-    "summary": "SpaceX’s enormous Starship blasted off Monday afternoon with Elon Musk aiming for a double catch back at the launch pad this time.",
-    "first": {
-     "outlet": "Toronto Star",
-     "url": "https://www.thestar.com/news/world/united-states/spacex-launches-starship-on-16th-test-flight-aiming-for-a-double-catch-of-the-booster-and-spacecraft-back-at-the-pad/article_a3c8a585-7fa7-5b81-bd05-8216a9544048.html",
-     "t": "Mon 4:15 p.m.",
-     "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-     "iso": "2026-12-21T21:15:00+00:00"
-    },
-    "newest": "2026-12-21T23:47:21+00:00",
-    "photo": {
-     "src": "live/img/auto-a5f7a282-0ab02a2af0.jpg",
-     "orig": "https://www.ctvnews.ca/resizer/v2/HZ77U4SSH5BVBOTGKSMATRUNQA.jpg?smart=true&auth=dc12aa40af05b660ae27b09097629da3bdcecde6cc8d34cbbd2c16322cf3095d&width=1200&height=630",
-     "caption": "SpaceX's mega rocket Starship lifts off for a test flight from Starbase, Texas, Monday, Dec. 21, 2026. (AP Photo/Eric Gay). — via CTV News",
-     "alt": "SpaceX's mega rocket Starship lifts off for a test flight from Starbase, Texas, Monday, Dec. 21, 2026. (AP Photo/Eric Gay)",
-     "outlet": "CTV News",
-     "url": "https://www.ctvnews.ca/sci-tech/article/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time/",
-     "since": "2026-12-22T00:05:01.034636+00:00"
-    },
-    "photo_seen": [
-     "https://www.ctvnews.ca/resizer/v2/HZ77U4SSH5BVBOTGKSMATRUNQA.jpg?smart=true&auth=dc12aa40af05b660ae27b09097629da3bdcecde6cc8d34cbbd2c16322cf3095d&width=1200&height=630"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-a5f7a282-0ab02a2af0.jpg",
-      "orig": "https://www.ctvnews.ca/resizer/v2/HZ77U4SSH5BVBOTGKSMATRUNQA.jpg?smart=true&auth=dc12aa40af05b660ae27b09097629da3bdcecde6cc8d34cbbd2c16322cf3095d&width=1200&height=630",
-      "caption": "SpaceX's mega rocket Starship lifts off for a test flight from Starbase, Texas, Monday, Dec. 21, 2026. (AP Photo/Eric Gay). — via CTV News",
-      "alt": "SpaceX's mega rocket Starship lifts off for a test flight from Starbase, Texas, Monday, Dec. 21, 2026. (AP Photo/Eric Gay)",
-      "outlet": "CTV News",
-      "url": "https://www.ctvnews.ca/sci-tech/article/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time/"
-     },
-     {
-      "src": "live/img/auto-a5f7a282-f6ad87ee89.jpg",
-      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
-      "caption": "SpaceX Starship is seen with various clouds around it. — via BBC News",
-      "alt": "SpaceX Starship is seen with various clouds around it.",
-      "outlet": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "src": "live/img/auto-a5f7a282-e16abacfa8.jpg",
-      "orig": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T220838Z_220168482_RC2MCPAWWFLS_RTRMADP_3_SPACEX-STARSHIP-1024x680.jpg",
-      "caption": "From: WATCH: SpaceX's Starship blasts off on test flight redo, with successful booster return. — via PBS NewsHour",
-      "alt": "WATCH: SpaceX's Starship blasts off on test flight redo, with successful booster return",
-      "outlet": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/science/spacexs-starship-blasts-off-on-test-flight-redo-with-booster-returning-to-pad-this-time"
-     },
-     {
-      "src": "live/img/auto-a5f7a282-172f0f4e6d.jpg",
-      "orig": "https://i.abcnewsfe.com/a/3590845f-a88c-4627-b094-e2b9001f96e3/261221_abcnl_4p_kilrain_hpMain_16x9.jpg?w=992",
-      "caption": "From: WATCH: SpaceX Starship 16 successfully launches. — via ABC News",
-      "alt": "WATCH: SpaceX Starship 16 successfully launches",
-      "outlet": "ABC News",
-      "url": "https://abcnews.com/video/139103378/"
-     }
-    ],
-    "independent": 4,
-    "reports": [
-     {
-      "t": "Mon 6:47 p.m.",
-      "iso": "2026-12-21T23:47:21+00:00",
-      "outlet": "CTV News",
-      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-      "url": "https://www.ctvnews.ca/sci-tech/article/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time/",
-      "desc": "SpaceX’s enormous Starship blasted off Monday afternoon with Elon Musk aiming for a double catch back at the launch pad this time."
-     },
-     {
-      "t": "Mon 5:56 p.m.",
-      "iso": "2026-12-21T22:56:45+00:00",
-      "outlet": "PBS NewsHour",
-      "title": "WATCH: SpaceX's Starship blasts off on test flight redo, with successful booster return",
-      "url": "https://www.pbs.org/newshour/science/spacexs-starship-blasts-off-on-test-flight-redo-with-booster-returning-to-pad-this-time",
-      "desc": "SpaceX’s enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time."
-     },
-     {
-      "t": "Mon 5:28 p.m.",
-      "iso": "2026-12-21T22:28:52+00:00",
-      "outlet": "ABC News",
-      "title": "WATCH: SpaceX Starship 16 successfully launches",
-      "url": "https://abcnews.com/video/139103378/",
-      "desc": "Former NASA astronaut Susan Kilrain shares more on the significance of the mission."
-     },
-     {
-      "t": "Mon 5:13 p.m.",
-      "iso": "2026-12-21T22:13:31+00:00",
-      "outlet": "BBC News",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "desc": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
-     },
-     {
-      "t": "Mon 5:04 p.m.",
-      "iso": "2026-12-21T22:04:42+00:00",
-      "outlet": "Times Colonist",
-      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-      "url": "https://www.timescolonist.com/national-business/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time-13157881",
-      "desc": ""
-     },
-     {
-      "t": "Mon 4:58 p.m.",
-      "iso": "2026-12-21T21:58:00+00:00",
-      "outlet": "CBS News",
-      "title": "SpaceX launches Starship to orbit in latest test",
-      "url": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/",
-      "desc": "SpaceX engineers hope to recover the rocket's two stages in a first for orbit-class space vehicles."
-     },
-     {
-      "t": "Mon 4:15 p.m.",
-      "iso": "2026-12-21T21:15:00+00:00",
-      "outlet": "Toronto Star",
-      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-      "url": "https://www.thestar.com/news/world/united-states/spacex-launches-starship-on-16th-test-flight-aiming-for-a-double-catch-of-the-booster-and-spacecraft-back-at-the-pad/article_a3c8a585-7fa7-5b81-bd05-8216a9544048.html",
-      "desc": ""
-     }
-    ],
-    "sources": [
-     {
-      "t": "Mon 4:15 p.m.",
-      "primary": false,
-      "outlet": "Toronto Star",
-      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-      "url": "https://www.thestar.com/news/world/united-states/spacex-launches-starship-on-16th-test-flight-aiming-for-a-double-catch-of-the-booster-and-spacecraft-back-at-the-pad/article_a3c8a585-7fa7-5b81-bd05-8216a9544048.html",
-      "desc": "SpaceX’s enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time.",
-      "wire": "The Associated Press",
-      "by": [
-       {
-        "outlet": "Toronto Star",
-        "src": "The Associated Press",
-        "byline": "\"Marcia Dunn The Associated Press\" \"Marcia Dunn The A"
-       },
-       {
-        "outlet": "Times Colonist",
-        "src": "The Associated Press",
-        "byline": "\"Marcia Dunn, The Associated Press\" \r\n             \r\nM"
-       },
-       {
-        "outlet": "PBS NewsHour",
-        "src": "The Associated Press",
-        "byline": "Marcia Dunn, Associated Press"
-       },
-       {
-        "outlet": "CTV News",
-        "src": "The Canadian Press",
-        "byline": "\"\" \"Joshua McGinnis\" \"Joshua McGinnis\" \"The Canadian Press\" \"Lisa Steacy\" \"Mar"
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "Times Colonist",
-        "url": "https://www.timescolonist.com/national-business/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time-13157881"
-       },
-       {
-        "outlet": "PBS NewsHour",
-        "url": "https://www.pbs.org/newshour/science/spacexs-starship-blasts-off-on-test-flight-redo-with-booster-returning-to-pad-this-time"
-       },
-       {
-        "outlet": "CTV News",
-        "url": "https://www.ctvnews.ca/sci-tech/article/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time/"
-       }
-      ]
-     },
-     {
-      "t": "Mon 5:28 p.m.",
-      "primary": false,
-      "outlet": "ABC News",
-      "title": "WATCH: SpaceX Starship 16 successfully launches",
-      "url": "https://abcnews.com/video/139103378/",
-      "desc": "Former NASA astronaut Susan Kilrain shares more on the significance of the mission.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "ABC News",
-        "src": "ABC News",
-        "byline": "ABC News"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Mon 5:13 p.m.",
-      "primary": false,
-      "outlet": "BBC News",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "desc": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "BBC News",
-        "src": "BBC News",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Mon 4:58 p.m.",
-      "primary": false,
-      "outlet": "CBS News",
-      "title": "SpaceX launches Starship to orbit in latest test",
-      "url": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/",
-      "desc": "SpaceX engineers hope to recover the rocket's two stages in a first for orbit-class space vehicles.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "CBS News",
-        "src": "CBS News",
-        "byline": "own staff: bureau chief"
-       }
-      ],
-      "copies": []
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "canada": "none",
-    "canus": false,
-    "incoherent": false,
-    "popular": 0,
-    "us_election": false,
-    "fronts": 2,
-    "fronts_ca": 0,
-    "fronts_who": [
-     "CBS News",
-     "BBC News"
-    ],
-    "judgment": "regional",
-    "judgment_why": "Regional: affects some people; carried beyond one city.",
-    "weight": 23.5
-   },
-   {
-    "key": "auto-68e41c9c",
+    "key": "auto-e3a35f48",
     "words": [
      "nvidia",
      "ai"
     ],
-    "score": 13,
-    "outlets": 5,
-    "carriers": 6,
+    "score": 15,
+    "outlets": 7,
+    "carriers": 7,
     "tag": "Developing",
     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -1261,28 +1019,27 @@
     "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
     "first": {
      "outlet": "NBC News",
-     "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
-     "t": "Mon 2:45 p.m.",
-     "title": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’",
-     "iso": "2026-12-21T19:45:02+00:00"
+     "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+     "t": "Mon 4:34 p.m.",
+     "title": "Congress clears AI chip export bill, sending it to Trump’s desk",
+     "iso": "2026-12-21T21:34:35+00:00"
     },
     "newest": "2026-12-21T23:05:28+00:00",
     "photo": {
-     "src": "live/img/auto-68e41c9c-fc745e7f27.jpg",
+     "src": "live/img/auto-e3a35f48-fc745e7f27.jpg",
      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
      "caption": "Exterior shot of the US Capitol. — via BBC News",
      "alt": "Exterior shot of the US Capitol",
      "outlet": "BBC News",
      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "since": "2026-12-22T00:05:03.042669+00:00"
+     "since": "2026-12-22T00:31:34.936975+00:00"
     },
     "photo_seen": [
-     "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
-     "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T213225Z_686211202_RC29PKAIL29Z_RTRMADP_3_USA-CONGRESS-BUDGET-1-1024x683.jpg"
+     "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
     ],
     "photos": [
      {
-      "src": "live/img/auto-68e41c9c-fc745e7f27.jpg",
+      "src": "live/img/auto-e3a35f48-fc745e7f27.jpg",
       "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
       "caption": "Exterior shot of the US Capitol. — via BBC News",
       "alt": "Exterior shot of the US Capitol",
@@ -1290,7 +1047,7 @@
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "src": "live/img/auto-68e41c9c-2c24150fae.jpg",
+      "src": "live/img/auto-e3a35f48-2c24150fae.jpg",
       "orig": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b298fd1-1797885905.jpg?resize=1920%2C1440",
       "caption": "US House votes to tighten AI chip exports to China amid Nvidia scandal. — via Al Jazeera",
       "alt": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
@@ -1298,7 +1055,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
      },
      {
-      "src": "live/img/auto-68e41c9c-0d9530e37b.jpg",
+      "src": "live/img/auto-e3a35f48-0d9530e37b.jpg",
       "orig": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T213225Z_686211202_RC29PKAIL29Z_RTRMADP_3_USA-CONGRESS-BUDGET-1-1024x683.jpg",
       "caption": "From: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate. — via PBS NewsHour",
       "alt": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
@@ -1306,7 +1063,7 @@
       "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
      },
      {
-      "src": "live/img/auto-68e41c9c-7b7085ddaa.jpg",
+      "src": "live/img/auto-e3a35f48-7b7085ddaa.jpg",
       "orig": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797892476394_now_hallie_kapur_house_smuggling_261221_S3_1920x1080-n097rf.jpg",
       "caption": "From: House passes bill to curb AI chip smuggling amid Nvidia probe. — via NBC News",
       "alt": "House passes bill to curb AI chip smuggling amid Nvidia probe",
@@ -1314,7 +1071,7 @@
       "url": "https://www.nbcnews.com/video/house-passes-bill-to-curb-ai-chip-smuggling-amid-nvidia-probe-275679301719"
      }
     ],
-    "independent": 5,
+    "independent": 7,
     "reports": [
      {
       "t": "Mon 6:05 p.m.",
@@ -1349,49 +1106,47 @@
       "desc": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips."
      },
      {
+      "t": "Mon 4:41 p.m.",
+      "iso": "2026-12-21T21:41:57+00:00",
+      "outlet": "CBS News",
+      "title": "Congress passes package aimed at tightening AI chip exports",
+      "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+      "desc": "A trio of bills had wide bipartisan support and passed both chambers in recent days as lawmakers wrapped up their work for the year."
+     },
+     {
       "t": "Mon 4:36 p.m.",
       "iso": "2026-12-21T21:36:00+00:00",
       "outlet": "Toronto Star",
       "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
       "url": "https://www.thestar.com/news/world/united-states/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/article_8f350f32-20ce-5e70-ab4a-2ffea99ee78b.html",
-      "desc": "WASHINGTON (AP) — The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both"
+      "desc": ""
      },
      {
-      "t": "Mon 4:04 p.m.",
-      "iso": "2026-12-21T21:04:58+00:00",
-      "outlet": "The Hill",
-      "title": "Hugging Face CEO tells Warren to back off Nvidia acquisition opposition",
-      "url": "https://thehill.com/policy/technology/6295545-huggingface-ceo-urges-warren-back-off-nvidia-deal-scrutiny/",
-      "desc": ""
+      "t": "Mon 4:35 p.m.",
+      "iso": "2026-12-21T21:35:01+00:00",
+      "outlet": "Fox News",
+      "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+      "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
+      "desc": "The House passed semiconductor legislation restricting China's access to advanced AI chips."
      }
     ],
     "sources": [
      {
-      "t": "Mon 4:36 p.m.",
+      "t": "Mon 6:05 p.m.",
       "primary": false,
-      "outlet": "Toronto Star",
-      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-      "url": "https://www.thestar.com/news/world/united-states/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/article_8f350f32-20ce-5e70-ab4a-2ffea99ee78b.html",
-      "desc": "WASHINGTON (AP) — The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both",
+      "outlet": "PBS NewsHour",
+      "title": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+      "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+      "desc": "The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia’s technology making its…",
       "wire": "The Associated Press",
       "by": [
-       {
-        "outlet": "Toronto Star",
-        "src": "The Associated Press",
-        "byline": "\"Kevin Freking The Associated Press\" \"Kevin Freking The"
-       },
        {
         "outlet": "PBS NewsHour",
         "src": "The Associated Press",
         "byline": "Kevin Freking, Associated Press"
        }
       ],
-      "copies": [
-       {
-        "outlet": "PBS NewsHour",
-        "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
-       }
-      ]
+      "copies": []
      },
      {
       "t": "Mon 5:52 p.m.",
@@ -1445,18 +1200,52 @@
       "copies": []
      },
      {
-      "t": "Mon 4:04 p.m.",
+      "t": "Mon 4:41 p.m.",
       "primary": false,
-      "outlet": "The Hill",
-      "title": "Hugging Face CEO tells Warren to back off Nvidia acquisition opposition",
-      "url": "https://thehill.com/policy/technology/6295545-huggingface-ceo-urges-warren-back-off-nvidia-deal-scrutiny/",
+      "outlet": "CBS News",
+      "title": "Congress passes package aimed at tightening AI chip exports",
+      "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+      "desc": "A trio of bills had wide bipartisan support and passed both chambers in recent days as lawmakers wrapped up their work for the year.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CBS News",
+        "src": "CBS News",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Mon 4:36 p.m.",
+      "primary": false,
+      "outlet": "Toronto Star",
+      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+      "url": "https://www.thestar.com/news/world/united-states/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/article_8f350f32-20ce-5e70-ab4a-2ffea99ee78b.html",
       "desc": "",
       "wire": "",
       "by": [
        {
-        "outlet": "The Hill",
-        "src": "The Hill",
+        "outlet": "Toronto Star",
+        "src": "Torstar",
         "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Mon 4:35 p.m.",
+      "primary": false,
+      "outlet": "Fox News",
+      "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+      "url": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
+      "desc": "The House passed semiconductor legislation restricting China's access to advanced AI chips.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Fox News",
+        "src": "Fox News",
+        "byline": "{\"@id\":\"https://www.foxnews.com/person/r/pedro-boccalato-rodriguez-aparicio#author\",\"name\":\"Pedro Rodriguez-Aparicio\",} "
        }
       ],
       "copies": []
@@ -1468,7 +1257,7 @@
     "canada": "none",
     "canus": false,
     "incoherent": false,
-    "popular": 5,
+    "popular": 0,
     "us_election": false,
     "fronts": 5,
     "fronts_ca": 1,
@@ -1481,41 +1270,19 @@
     ],
     "judgment": "regional",
     "judgment_why": "Regional: affects some people; carried beyond one city.",
-    "weight": 29.0
+    "weight": 28.5
    }
   ],
   "considered": [
    {
-    "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-    "url": "https://www.ctvnews.ca/sci-tech/article/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time/",
-    "rank": 1,
-    "live": "",
-    "weight": 23.5,
-    "score": 10,
-    "independent": 4,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": true,
-    "fronts": 2,
-    "fronts_who": [
-     "CBS News",
-     "BBC News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 7,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "rank": 2,
+    "rank": 1,
     "live": "",
-    "weight": 29.0,
-    "score": 13,
-    "independent": 5,
-    "most_read": 5,
+    "weight": 28.5,
+    "score": 15,
+    "independent": 7,
+    "most_read": 0,
     "canada": "none",
     "theme": "",
     "top": true,
@@ -1528,33 +1295,14 @@
      "BBC News"
     ],
     "rule": "No Canadian tie",
-    "carriers": 6,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
-    "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
-    "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
-    "rank": 3,
-    "live": "",
-    "weight": 16.5,
-    "score": 9,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "No Canadian tie",
-    "carriers": 3,
+    "carriers": 7,
     "judgment": "regional",
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
     "title": "Royal Canadian Air Force wants to pull the plug on troubled Cyclone helicopters",
     "url": "https://www.cbc.ca/news/politics/air-force-helicopters-cyclone-military-lockheed-martin-9.7462867",
-    "rank": 4,
+    "rank": 2,
     "live": "",
     "weight": 5.5,
     "score": 0,
@@ -1572,7 +1320,7 @@
    },
    {
     "title": "Justice minister orders new trial for Ontario man's 1988 'shaken baby' conviction",
-    "score": 15,
+    "score": 14,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
@@ -1592,13 +1340,18 @@
    },
    {
     "title": "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay",
-    "score": 12,
-    "why": "not built: only 2 independent report(s) (6 sites)"
+    "score": 11,
+    "why": "not built: only 2 independent report(s) (5 sites)"
    },
    {
     "title": "Ottawa advises Canadians to keep cash reserve to cover 72 hours' worth of essentials",
     "score": 11,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Police respond to multiple collisions, flights cancelled as snow piles up in Calgary",
+    "score": 10,
+    "why": "not built: only 2 independent report(s) (3 sites)"
    },
    {
     "title": "13-year-old in custody after woman shot to death in west Edmonton",
@@ -1626,23 +1379,28 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Premiers’ Performance: 2026 is the year of Kinew, scoring no less than 60% approval in the last 12 months",
-    "score": 7,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "Workers at 4 major Canadian airports protest privatization plans",
     "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Police respond to multiple collisions, flights cancelled as snow piles up in Calgary",
+    "title": "Grand Council Treaty #3 places grand deputy chief on ‘non-disciplinary’ leave",
+    "score": 7,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
+    "score": 6,
+    "why": "not built: only 1 independent report(s) (4 sites)"
+   },
+   {
+    "title": "Cross-country storm threatens holiday travel ahead of Christmas",
     "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
-  "top_n": 2,
+  "top_n": 1,
   "more": [
    {
     "key": "scoop-d9e97148",
@@ -1724,19 +1482,14 @@
     "weight": 5.5
    }
   ],
-  "passed_over": [
-   {
-    "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
-    "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
-   }
-  ]
+  "passed_over": []
  },
  "clips": [
   {
    "id": "LDQvW-h3z8w",
    "r": "ca",
    "o": "Global News",
-   "t": "Second teen arrested in deadly midtown Toronto home invasion",
+   "t": "16-year-old boy arrested in homicide investigation of Toronto musician",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=LDQvW-h3z8w",
@@ -1803,20 +1556,6 @@
    "geo": "unknown"
   },
   {
-   "id": "tHOI7xKfbsI",
-   "r": "ca",
-   "o": "CityNews",
-   "t": "Calgary reports 143 collisions and hit-and-runs by Monday evening",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=tHOI7xKfbsI",
-   "img": "https://i.ytimg.com/vi/tHOI7xKfbsI/hqdefault.jpg",
-   "up": "2026-12-21",
-   "added": "2026-12-22T00:12:55.795578+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "H5sZagThMSo",
    "r": "ca",
    "o": "CP24",
@@ -1834,7 +1573,7 @@
    "id": "ID92bCzFtG0",
    "r": "ca",
    "o": "CP24",
-   "t": "Six charged in Peel police investigation into violent GTA incidents",
+   "t": "Six suspects facing slew of charges as result of Peel police probe",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=ID92bCzFtG0",
@@ -1845,38 +1584,10 @@
    "geo": "unknown"
   },
   {
-   "id": "iSwJZyZbcw4",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "Sask. man who murdered wife gets life in prison",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=iSwJZyZbcw4",
-   "img": "https://i.ytimg.com/vi/iSwJZyZbcw4/hqdefault.jpg",
-   "up": "2026-12-21",
-   "added": "2026-12-22T00:18:46.782673+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "F6AJ9qgiRPY",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "Saskatchewan faces blast of winter in last stretch before Christmas",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=F6AJ9qgiRPY",
-   "img": "https://i.ytimg.com/vi/F6AJ9qgiRPY/hqdefault.jpg",
-   "up": "2026-12-21",
-   "added": "2026-12-22T00:18:46.782673+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "CW03e0lBEHQ",
    "r": "ca",
    "o": "Global News",
-   "t": "Israeli settlers steal Palestine's Christmas: Break into homes, commit arson in West Bank",
+   "t": "Palestinian family prevented from celebrating Christmas by Israeli settlers in West Bank",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=CW03e0lBEHQ",
@@ -1897,6 +1608,48 @@
    "img": "https://i.ytimg.com/vi/UfSNApdvqoA/hqdefault.jpg",
    "up": "2026-12-21",
    "added": "2026-12-22T00:18:46.782673+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "aWOQDXfsCV4",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "Kettle campaign has four days left to hit $250K goal",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=aWOQDXfsCV4",
+   "img": "https://i.ytimg.com/vi/aWOQDXfsCV4/hqdefault.jpg",
+   "up": "2026-12-21",
+   "added": "2026-12-22T00:28:46.872019+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "Li__J7HKm4Y",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "Calgary commemorates those who died while homeless",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=Li__J7HKm4Y",
+   "img": "https://i.ytimg.com/vi/Li__J7HKm4Y/hqdefault.jpg",
+   "up": "2026-12-21",
+   "added": "2026-12-22T00:28:46.872019+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "0hTkC_GORg8",
+   "r": "ca",
+   "o": "CityNews",
+   "t": "Vancouver Whitecaps' future after MLS Cup win",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=0hTkC_GORg8",
+   "img": "https://i.ytimg.com/vi/0hTkC_GORg8/hqdefault.jpg",
+   "up": "2026-12-21",
+   "added": "2026-12-22T00:28:46.872019+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1925,20 +1678,6 @@
    "img": "https://i.ytimg.com/vi/sP-3hB_e_fA/hqdefault.jpg",
    "up": "2026-12-21",
    "added": "2026-12-21T22:19:12.815651+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "DMUTS9mBijc",
-   "r": "us",
-   "o": "CNBC",
-   "t": "IMAX CEO Richard Gelfond talks record-breaking blockbuster weekend",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=DMUTS9mBijc",
-   "img": "https://i.ytimg.com/vi/DMUTS9mBijc/hqdefault.jpg",
-   "up": "2026-12-21",
-   "added": "2026-12-21T22:39:12.734879+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2013,20 +1752,6 @@
    "geo": "unknown"
   },
   {
-   "id": "jZrXSNkiJXo",
-   "r": "us",
-   "o": "Associated Press",
-   "t": "John McEntee used to carry Trump’s bags. Can he ride a social media wave into a campaign of his own?",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=jZrXSNkiJXo",
-   "img": "https://i.ytimg.com/vi/jZrXSNkiJXo/hqdefault.jpg",
-   "up": "2026-12-21",
-   "added": "2026-12-21T23:26:17.404774+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "nG2Tqz4CFNU",
    "r": "us",
    "o": "CBS News",
@@ -2072,7 +1797,7 @@
    "id": "VRHHDG5x0lI",
    "r": "us",
    "o": "CNN",
-   "t": "SpaceX aims for historic double catch; ex-astronaut reacts",
+   "t": "Ex-Astronaut reacts to historic SpaceX launch & booster catch",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=VRHHDG5x0lI",
@@ -2111,20 +1836,6 @@
    "geo": "unknown"
   },
   {
-   "id": "9LkBIkbeB_w",
-   "r": "us",
-   "o": "PBS NewsHour",
-   "t": "Why osprey chicks are struggling to survive near the Chesapeake Bay",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=9LkBIkbeB_w",
-   "img": "https://i.ytimg.com/vi/9LkBIkbeB_w/hqdefault.jpg",
-   "up": "2026-12-21",
-   "added": "2026-12-22T00:12:55.795578+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "bSx2Y1erEOw",
    "r": "us",
    "o": "Associated Press",
@@ -2149,6 +1860,76 @@
    "img": "https://i.ytimg.com/vi/qCA0OoJ7Qcs/hqdefault.jpg",
    "up": "2026-12-21",
    "added": "2026-12-22T00:18:46.782673+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "C5OCq_5xe4A",
+   "r": "us",
+   "o": "NBC News",
+   "t": "Trump pushes childhood investment accounts as sign-ups lag",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=C5OCq_5xe4A",
+   "img": "https://i.ytimg.com/vi/C5OCq_5xe4A/hqdefault.jpg",
+   "up": "2026-12-21",
+   "added": "2026-12-22T00:28:46.872019+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "qiQwyxGFpIA",
+   "r": "us",
+   "o": "NBC News",
+   "t": "Holiday delivery disasters caught on camera",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=qiQwyxGFpIA",
+   "img": "https://i.ytimg.com/vi/qiQwyxGFpIA/hqdefault.jpg",
+   "up": "2026-12-21",
+   "added": "2026-12-22T00:28:46.872019+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "R5boX9nyiIA",
+   "r": "us",
+   "o": "PBS NewsHour",
+   "t": "PBS News Hour full episode, Dec. 21, 2026",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=R5boX9nyiIA",
+   "img": "https://i.ytimg.com/vi/R5boX9nyiIA/hqdefault.jpg",
+   "up": "2026-12-21",
+   "added": "2026-12-22T00:28:46.872019+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "qMDv5GD3jNw",
+   "r": "us",
+   "o": "CNBC",
+   "t": "Cramer on ANET & CSCO, Solar Energy, and Off the Charts with Jessica Inskip 12/21/26 - Audio Only",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=qMDv5GD3jNw",
+   "img": "https://i.ytimg.com/vi/qMDv5GD3jNw/hqdefault.jpg",
+   "up": "2026-12-21",
+   "added": "2026-12-22T00:28:46.872019+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "Ju-9nhyVwoM",
+   "r": "us",
+   "o": "Associated Press",
+   "t": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=Ju-9nhyVwoM",
+   "img": "https://i.ytimg.com/vi/Ju-9nhyVwoM/hqdefault.jpg",
+   "up": "2026-12-21",
+   "added": "2026-12-22T00:28:46.872019+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2198,7 +1979,7 @@
    "id": "B77Tdc8gkVQ",
    "r": "world",
    "o": "DW News",
-   "t": "EU joins Serbia blast probe as fears grow over sabotage in Europe | DW News",
+   "t": "EU joins Serbia blast probe amid suspicions of Russian involvement | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=B77Tdc8gkVQ",
@@ -2212,7 +1993,7 @@
    "id": "2OBQjC3emcw",
    "r": "world",
    "o": "Sky News",
-   "t": "Musk's firm successfully catches booster in first part of mission",
+   "t": "SpaceX's historic 'double catch' mission",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=2OBQjC3emcw",
@@ -2320,11 +2101,11 @@
   },
   {
    "o": "PBS News",
-   "h": "Brutal job market hits Black women hardest as long-term unemployment soars",
-   "u": "https://www.pbs.org/newshour/economy/brutal-job-market-hits-black-women-hardest-as-long-term-unemployment-soars",
-   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2009-03-04T000000Z_1235791727_GM1E5350C7N01_RTRMADP_3_USA-ECONOMY-1024x646.jpg",
-   "w": "Mon 6:58 p.m.",
-   "iso": "2026-12-21T23:58:07+00:00"
+   "h": "Taxpayer-funded scholarships have been a saving grace for Catholic schools in decline",
+   "u": "https://www.pbs.org/newshour/education/taxpayer-funded-scholarships-have-been-a-saving-grace-for-catholic-schools-in-decline",
+   "img": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26341744332774-1024x683.jpg",
+   "w": "Mon 7:23 p.m.",
+   "iso": "2026-12-22T00:23:05+00:00"
   },
   {
    "o": "Fox News",
@@ -2561,9 +2342,9 @@
   [
    "The New York Times",
    "Opinion",
-   "Hawley’s Advice to His Party After the Midterms",
-   "https://www.nytimes.com/2026/12/21/opinion/hawley-working-families.html",
-   "2026-12-21T19:38:14+00:00"
+   "‘They’re Here’ and the Year the People of Minneapolis Saved America",
+   "https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html",
+   "2026-12-22T00:29:25+00:00"
   ],
   [
    "Fox News",
@@ -2729,38 +2510,6 @@
    "report": false,
    "iso": "2026-12-21T15:00:00+00:00",
    "auto": true
-  },
-  {
-   "cat": "intl",
-   "media": "none",
-   "initials": "UN",
-   "name": "United Nations",
-   "role": "UN News",
-   "date": "Dec 21",
-   "platform": "Official statement",
-   "handle": "news.un.org",
-   "hed": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-   "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
-   "href": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-   "report": false,
-   "iso": "2026-12-21T12:00:00+00:00",
-   "auto": true
-  },
-  {
-   "cat": "intl",
-   "media": "none",
-   "initials": "UN",
-   "name": "United Nations",
-   "role": "UN News",
-   "date": "Dec 21",
-   "platform": "Official statement",
-   "handle": "news.un.org",
-   "hed": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-   "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
-   "href": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-   "report": false,
-   "iso": "2026-12-21T12:00:00+00:00",
-   "auto": true
   }
  ],
  "mostread": {
@@ -2922,6 +2671,16 @@
    "img": "https://yukon-news.com/wp-content/uploads/sites/7/2026/12/Screenshot202026-12-1820at2018.26.09.jpg?w=1024"
   },
   {
+   "o": "CKOM / PAnow",
+   "region": "Saskatchewan",
+   "arctic": false,
+   "h": "Winter storm causes flight delays, cancellations in Saskatoon and Regina",
+   "u": "https://www.ckom.com/2026/12/21/winter-storm-causes-flight-delays-cancellations-in-saskatoon-and-regina/",
+   "t": "Mon 7:21 p.m.",
+   "desc": "A winter storm forced numerous flight cancellations at airports in Saskatoon and Regina on Monday. Airport officials warned travellers to expect delays and check their flight status before leaving home.",
+   "img": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/653/files/2026/12/yqr-airport-file-photo-for-nov-13-story-e1763052881608.jpg"
+  },
+  {
    "o": "Nelson Star",
    "region": "Kootenays",
    "arctic": false,
@@ -2930,16 +2689,6 @@
    "t": "Mon 7:17 p.m.",
    "desc": "The court ruling noted that the offender has switched to full-time employment and volunteer work following the offences",
    "img": "https://nelsonstar.com/wp-content/uploads/sites/8/2026/12/kelowna20courts_2062d3.jpg?w=1024"
-  },
-  {
-   "o": "CHEK News",
-   "region": "Vancouver Island",
-   "arctic": false,
-   "h": "Peninsula Co-op planning new grocery store in Victoria’s Chinatown",
-   "u": "https://cheknews.ca/peninsula-co-op-planning-new-grocery-store-in-victorias-chinatown-1370823/",
-   "t": "Mon 7:16 p.m.",
-   "desc": "Peninsula Co-op is planning to open a new small-format grocery and convenience store in Victoria's Chinatown next summer.",
-   "img": "https://cheknews.ca/wp-content/uploads/2026/12/Peninsula-Co-op-Peninsula-Co-op-Announces-Neighbourhood-Provisio-e1797898262648.jpg"
   }
  ],
  "clocks": [
@@ -2977,18 +2726,18 @@
    "title": "Cuban Canadians urge Ottawa to do more to tackle suffering in Caribbean nation",
    "outlet": "CTV News",
    "t": "Mon 6:25 p.m.",
-   "hot": true
+   "hot": false
   },
   {
    "city": "Winnipeg",
    "tz": "America/Winnipeg",
    "world": false,
-   "w": "Health",
-   "label": "Manitoba Premier Kinew reflects on health care",
-   "u": "https://globalnews.ca/news/12201616/2026-manitoba-recap-wab-kinew/",
-   "title": "Manitoba Premier Kinew reflects on health care, upcoming projects as 2026 wraps",
-   "outlet": "Global News",
-   "t": "Mon 4:36 p.m.",
+   "w": "Storm",
+   "label": "Winter storm causes flight delays",
+   "u": "https://www.ckom.com/2026/12/21/winter-storm-causes-flight-delays-cancellations-in-saskatoon-and-regina/",
+   "title": "Winter storm causes flight delays, cancellations in Saskatoon and Regina",
+   "outlet": "CKOM / PAnow",
+   "t": "Mon 7:21 p.m.",
    "hot": false
   },
   {
@@ -2996,12 +2745,12 @@
    "tz": "America/Edmonton",
    "world": false,
    "w": "Police",
-   "label": "2nd bomb threat in 3 weeks made against rec centre west of…",
-   "u": "https://www.ctvnews.ca/edmonton/article/2nd-bomb-threat-in-3-weeks-made-against-rec-centre-west-of-edmonton/",
-   "title": "2nd bomb threat in 3 weeks made against rec centre west of Edmonton",
+   "label": "2 dead in crash north of Airdrie on Alberta’s QEII: RCMP",
+   "u": "https://www.ctvnews.ca/calgary/article/2-dead-in-crash-north-of-airdrie-on-albertas-qeii-rcmp/",
+   "title": "2 dead in crash north of Airdrie on Alberta’s QEII: RCMP",
    "outlet": "CTV News",
-   "t": "Mon 6:07 p.m.",
-   "hot": false
+   "t": "Mon 7:21 p.m.",
+   "hot": true
   },
   {
    "city": "Vancouver",
@@ -3019,12 +2768,12 @@
    "city": "Washington",
    "tz": "America/New_York",
    "world": false,
-   "w": "House",
-   "label": "GOP worried Trump will keep Hegseth in place with Dem…",
-   "u": "https://thehill.com/homenews/6296076-gop-worried-trump-keeps-hegseth/",
-   "title": "GOP worried Trump will keep Hegseth in place with Dem Senate",
-   "outlet": "The Hill",
-   "t": "Mon 7:13 p.m.",
+   "w": "Bessent",
+   "label": "SpaceX shares donated by company",
+   "u": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+   "title": "SpaceX shares donated by company, Musk land in Trump Accounts",
+   "outlet": "CBS News",
+   "t": "Mon 7:16 p.m.",
    "hot": true
   },
   {
@@ -3067,28 +2816,17 @@
  "bigweek": [],
  "desks": [
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Mon 7:13 p.m.",
-   "iso": "2026-12-22T00:13:22+00:00",
-   "title": "GOP worried Trump will keep Hegseth in place with Dem Senate",
-   "summary": "",
-   "outlet": "The Hill, BBC News, CTV News + CP24 (CP), Fox News, Al Jazeera, CBS News, Politico, Toronto Star (AP)",
-   "n": 8,
-   "url": "https://thehill.com/homenews/6296076-gop-worried-trump-keeps-hegseth/",
-   "img": ""
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Mon 6:12 p.m.",
-   "iso": "2026-12-21T23:12:35+00:00",
-   "title": "Grand Council Treaty #3 places grand deputy chief on ‘non-disciplinary’ leave",
-   "summary": "GCT3, which represents 28 First Nations, has put Grand Deputy Chief Cheyenne Vandermeer on leave, the organization announced Saturday.",
-   "outlet": "APTN News, Euronews (AP), Toronto Star, CBS News, CityNews Vancouver, Daily Hive, Middle East Eye",
+   "desk": "business",
+   "pic": "chart",
+   "t": "Mon 7:16 p.m.",
+   "iso": "2026-12-22T00:16:00+00:00",
+   "title": "SpaceX shares donated by company, Musk land in Trump Accounts",
+   "summary": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced.",
+   "outlet": "CBS News, Times Colonist + Toronto Star + PBS NewsHour + CTV News (AP), BBC News, The Hill, Fox News, Al Jazeera, CTV News + CP24",
    "n": 7,
-   "url": "https://www.aptnnews.ca/national-news/grand-council-treaty-3-places-grand-deputy-chief-on-non-disciplinary-leave/",
-   "img": ""
+   "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+   "img": "live/img/ca-2686a76a7c55.jpg",
+   "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/02e52fbc-e27e-4876-a16b-64d454a8cf6d/thumbnail/1200x630/8f11935a12ae24dce30eb98ea0a1e317/gettyimages-2309051601.jpg"
   },
   {
    "desk": "world",
@@ -3104,17 +2842,29 @@
    "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_20_08-pm-2026-12-21-1024x576.jpg"
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Mon 7:14 p.m.",
-   "iso": "2026-12-22T00:14:47+00:00",
-   "title": "Amy Klobuchar to appoint Rep. Kelly Morrison to fill her U.S. Senate seat",
-   "summary": "Morrison, a Democrat who represents Minnesota's 3rd Congressional District, will hold the seat until a special election in the fall.",
-   "outlet": "CBS News, PBS NewsHour (AP), The Hill",
+   "desk": "world",
+   "pic": "globe",
+   "t": "Mon 6:12 p.m.",
+   "iso": "2026-12-21T23:12:35+00:00",
+   "title": "Grand Council Treaty #3 places grand deputy chief on ‘non-disciplinary’ leave",
+   "summary": "GCT3, which represents 28 First Nations, has put Grand Deputy Chief Cheyenne Vandermeer on leave, the organization announced Saturday.",
+   "outlet": "APTN News, Toronto Star + Euronews (AP), CityNews Vancouver, Daily Hive",
+   "n": 4,
+   "url": "https://www.aptnnews.ca/national-news/grand-council-treaty-3-places-grand-deputy-chief-on-non-disciplinary-leave/",
+   "img": ""
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Mon 7:18 p.m.",
+   "iso": "2026-12-22T00:18:08+00:00",
+   "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+   "summary": "Kuwait's military says its air defenses shot down enemy missiles and drones as Iran's Revolutionary Guard Corps claimed it targeted a U.S. base in Kuwait.",
+   "outlet": "Fox News, Al Jazeera, Middle East Eye",
    "n": 3,
-   "url": "https://www.cbsnews.com/news/gov-elect-amy-klobuchar-to-appoint-rep-kelly-morrison-to-senate/",
-   "img": "live/img/ca-f41f537db7a2.jpg",
-   "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/13/aab09c59-9191-453f-af43-e3e011db3219/thumbnail/1200x630g2/a0a43f3e345c8ab4f5d2b5ecd864234b/gettyimages-2182531793.jpg"
+   "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+   "img": "live/img/ca-0e5f0fa1a895.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/03/kuwait-iran-us-air-force-jets.jpg"
   },
   {
    "desk": "world",
@@ -3156,19 +2906,6 @@
    "img_src": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E2ZC8ND__v1__MidRes__PalestinianIsraelGazaConflict.jpg"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Mon 5:05 p.m.",
-   "iso": "2026-12-21T22:05:04+00:00",
-   "title": "Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign",
-   "summary": "The main force of several hundred troops heading soon to the U.S. base at Guantanamo Bay, Cuba, for training exercises will be Marines, according to two sources.",
-   "outlet": "ABC News, Toronto Star, CBS News",
-   "n": 3,
-   "url": "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652",
-   "img": "live/img/ca-a56cf1d0a204.jpg",
-   "img_src": "https://i.abcnewsfe.com/a/42ceed84-6dce-4ba9-9ef4-a1b4aa23f2f4/Guantanamo-Bay-4-ht-gmh-261221_1797890142781_hpMain_16x9.jpg?w=1600"
-  },
-  {
    "desk": "us",
    "pic": "podium",
    "t": "Mon 4:55 p.m.",
@@ -3178,18 +2915,6 @@
    "outlet": "The Hill, ABC News, Toronto Star (AP)",
    "n": 3,
    "url": "https://thehill.com/policy/healthcare/6295732-judge-blocks-trump-title-x-restrictions/",
-   "img": ""
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Mon 4:36 p.m.",
-   "iso": "2026-12-21T21:36:49+00:00",
-   "title": "Manitoba Premier Kinew reflects on health care, upcoming projects as 2026 wraps",
-   "summary": "Global News sat down with Manitoba Premier Wab Kinew and reviewed this past year in the province, discussing the state of health care, upcoming projects and the 2027 election.",
-   "outlet": "Global News, CBC News, CityNews Winnipeg + CTV News (CP)",
-   "n": 3,
-   "url": "https://globalnews.ca/news/12201616/2026-manitoba-recap-wab-kinew/",
    "img": ""
   },
   {
@@ -3204,6 +2929,31 @@
    "url": "https://kyivindependent.com/kyiv-implements-free-public-transportation-program-to-offset-disruptions-of-russian-attacks/",
    "img": "live/img/ca-33805afa0142.jpg",
    "img_src": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2309516204_20261221-213004_20261221-213245-16x9.jpg"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Mon 7:14 p.m.",
+   "iso": "2026-12-22T00:14:47+00:00",
+   "title": "Amy Klobuchar to appoint Rep. Kelly Morrison to fill her U.S. Senate seat",
+   "summary": "Morrison, a Democrat who represents Minnesota's 3rd Congressional District, will hold the seat until a special election in the fall.",
+   "outlet": "CBS News, PBS NewsHour (AP)",
+   "n": 2,
+   "url": "https://www.cbsnews.com/news/gov-elect-amy-klobuchar-to-appoint-rep-kelly-morrison-to-senate/",
+   "img": "live/img/ca-f41f537db7a2.jpg",
+   "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/13/aab09c59-9191-453f-af43-e3e011db3219/thumbnail/1200x630g2/a0a43f3e345c8ab4f5d2b5ecd864234b/gettyimages-2182531793.jpg"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Mon 7:13 p.m.",
+   "iso": "2026-12-22T00:13:22+00:00",
+   "title": "GOP worried Trump will keep Hegseth in place with Dem Senate",
+   "summary": "",
+   "outlet": "The Hill, CTV News + CP24 (CP)",
+   "n": 2,
+   "url": "https://thehill.com/homenews/6296076-gop-worried-trump-keeps-hegseth/",
+   "img": ""
   },
   {
    "desk": "world",
@@ -3247,40 +2997,15 @@
   {
    "desk": "us",
    "pic": "podium",
-   "t": "Mon 4:16 p.m.",
-   "iso": "2026-12-21T21:16:18+00:00",
-   "title": "Thousands of troops evacuated from unsafe barracks in Pentagon overhaul of emergency policy",
-   "summary": "The Pentagon scrapped its 10-square-foot mold rule as Dakota Meyer says over 5,000 service members were pulled from emergency conditions in two months.",
-   "outlet": "Fox News, Al Jazeera",
-   "n": 2,
-   "url": "https://www.foxnews.com/politics/thousands-troops-evacuated-unsafe-barracks-pentagon-overhaul-emergency-policy",
-   "img": "live/img/ca-fab9c7fc3ebf.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/dakota-meyer-barracks.jpg"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Mon 2:55 p.m.",
-   "iso": "2026-12-21T19:55:16+00:00",
-   "title": "Congress passes bill to ban prediction market bets on deaths, assassinations and wars",
-   "summary": "Groups like the American Gaming Association expressed concerns about its impact on state and tribal regulation of sports betting.",
-   "outlet": "PBS NewsHour (AP), Toronto Star",
-   "n": 2,
-   "url": "https://www.pbs.org/newshour/nation/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars",
-   "img": "live/img/ca-57b77c2e5328.jpg",
-   "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T223212Z_448672609_RC2X9PA538Z9_RTRMADP_3_USA-CONGRESS-1024x683.jpg"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
    "t": "Mon 7:12 p.m.",
    "iso": "2026-12-22T00:12:05+00:00",
    "title": "Trump plan to deport Somali refugees draws ire from refugee groups and community advocates",
-   "summary": "MINNEAPOLIS (AP) — The Trump administration’s latest announcement that it plans to deport several thousand Somali refugees is drawing criticism from refugee and community advocates who say these individuals have been vetted and are navigating a stalled green card process.",
-   "outlet": "The Canadian Press (via Winnipeg Free Press)",
+   "summary": "MINNEAPOLIS (AP) — The Trump administration’s latest announcement that it plans to deport several thousand Somali refugees is drawing criticism from refugee and community advocates who say these individuals have",
+   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press)",
    "n": 1,
-   "url": "https://www.winnipegfreepress.com/world/2026/12/21/trump-plan-to-deport-somali-refugees-draws-ire-from-refugee-groups-and-community-advocates",
-   "img": ""
+   "url": "https://www.thestar.com/news/world/united-states/trump-plan-to-deport-somali-refugees-draws-ire-from-refugee-groups-and-community-advocates/article_b6bf8c22-5ca8-55a1-8fc5-a413a4effa95.html",
+   "img": "live/img/ca-af54b4b0d0f1.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/61/7616fd7c-1805-5b41-a9d3-37e22e72a086/6b29a99e9ffb8.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -3302,11 +3027,24 @@
    "iso": "2026-12-21T23:41:00+00:00",
    "title": "Whiteside rejects 'false dichotomy' of activism versus moderation in B.C. NDP rebuild",
    "summary": "VICTORIA — Interim B.C. NDP leader Jennifer Whiteside says the party faces the task of rebuilding trust with British Columbians, and reflecting on the message that voters delivered in October.",
-   "outlet": "Times Colonist + Toronto Star + CKOM / PAnow + CTV News (CP)",
+   "outlet": "Times Colonist + Toronto Star + CKOM / PAnow + CTV News",
    "n": 1,
    "url": "https://www.timescolonist.com/national-news/whiteside-rejects-false-dichotomy-of-activism-versus-moderation-in-bc-ndp-rebuild-13157747",
    "img": "live/img/ca-26918ea7c7c2.jpg",
    "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9b4e66cbf0afe638e513533136adcf55bcc890a753f01a1b103ee85ab978a523.jpg;w=1200;h=800;mode=crop"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Mon 6:40 p.m.",
+   "iso": "2026-12-21T23:40:00+00:00",
+   "title": "Houston mayor pushes back as DOJ sues city over immigration enforcement",
+   "summary": "The Department of Justice is suing the city of Houston over an order that limits police cooperation with immigration officers. The policy was announced days after Texas Democrats swept statewide offices in the midterms. The lawsuit comes as a report suggests the Trump administration is planning a surge of immigration enforcement in the city. Amna Nawaz spoke with Houston Mayor John Whitmire.",
+   "outlet": "PBS NewsHour",
+   "n": 1,
+   "url": "https://www.pbs.org/newshour/show/houston-mayor-pushes-back-as-doj-sues-city-over-immigration-enforcement",
+   "img": "live/img/ca-5bf8aae850c8.jpg",
+   "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_08_33-pm-2026-12-21-1024x576.jpg"
   },
   {
    "desk": "politics",
@@ -3353,10 +3091,23 @@
    "t": "Mon 4:54 p.m.",
    "iso": "2026-12-21T21:54:43+00:00",
    "title": "Why news editors picked Carney as Newsmaker of the Year for 2026",
-   "summary": "",
+   "summary": "Prime Minister Mark Carney got the world's attention with his missions to bolster national sovereignty and diversify trade away from the U.S. this year.",
    "outlet": "Toronto Star + CP24 + CKOM / PAnow (CP)",
    "n": 1,
    "url": "https://www.thestar.com/news/canada/why-news-editors-picked-carney-as-newsmaker-of-the-year-for-2026/article_8a1d6d28-8e5b-577b-8c9e-c9d79937bd43.html",
+   "img": "live/img/ca-22966766dacf.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/f4/ff4e71ce-7588-5abf-8859-eed953ebc6c3/6b29a1615b337.image.jpg?crop=1400%2C735%2C0%2C83&resize=1200%2C630&order=crop%2Cresize"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Mon 4:36 p.m.",
+   "iso": "2026-12-21T21:36:49+00:00",
+   "title": "Manitoba Premier Kinew reflects on health care, upcoming projects as 2026 wraps",
+   "summary": "Global News sat down with Manitoba Premier Wab Kinew and reviewed this past year in the province, discussing the state of health care, upcoming projects and the 2027 election.",
+   "outlet": "Global News",
+   "n": 1,
+   "url": "https://globalnews.ca/news/12201616/2026-manitoba-recap-wab-kinew/",
    "img": ""
   },
   {
@@ -3427,6 +3178,19 @@
   {
    "desk": "business",
    "pic": "chart",
+   "t": "Mon 2:55 p.m.",
+   "iso": "2026-12-21T19:55:16+00:00",
+   "title": "Congress passes bill to ban prediction market bets on deaths, assassinations and wars",
+   "summary": "Groups like the American Gaming Association expressed concerns about its impact on state and tribal regulation of sports betting.",
+   "outlet": "PBS NewsHour + Toronto Star (AP)",
+   "n": 1,
+   "url": "https://www.pbs.org/newshour/nation/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars",
+   "img": "live/img/ca-57b77c2e5328.jpg",
+   "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T223212Z_448672609_RC2X9PA538Z9_RTRMADP_3_USA-CONGRESS-1024x683.jpg"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
    "t": "Mon 2:41 p.m.",
    "iso": "2026-12-21T19:41:11+00:00",
    "title": "U.S. House adopts ban on prediction markets for war and terrorism",
@@ -3436,19 +3200,6 @@
    "url": "https://www.cp24.com/news/money/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
    "img": "live/img/ca-34c9158b2d45.jpg",
    "img_src": "https://www.cp24.com/resizer/v2/Y7NQCDPKIRP2FILNWFT5EIZ2HI.jpg?smart=true&auth=0bcc7a2e6af7ec23dd1f16a55ab3da17a5a9e4b9a84033b536bc09e74c5c55e3&width=1200&height=630"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Mon 1:27 p.m.",
-   "iso": "2026-12-21T18:27:54+00:00",
-   "title": "An Alberta city is seeing home sales drop by nearly 30% over last year",
-   "summary": "Rising interest rates may be halting potential homebuyers' dreams, and one Alberta city has seen sales drop by nearly 30 per cent.",
-   "outlet": "Daily Hive",
-   "n": 1,
-   "url": "https://dailyhive.com/calgary/alberta-home-sales-largest-drop-data",
-   "img": "live/img/ca-0f0a9c39964a.jpg",
-   "img_src": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/10/shutterstock_2006587685-scaled-e1790883336401.jpg?format=auto"
   }
  ],
  "reads": [
@@ -3496,12 +3247,22 @@
    "iso": "2026-12-21T17:30:00+00:00",
    "hed": "How playing Santa in Brampton became a 20-year tribute to her father",
    "href": "https://www.thestar.com/news/gta/her-father-played-santa-for-decades-now-she-wears-his-suit/article_e1207180-20e2-4fbd-85d1-54d661d75dfd.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/99/2995ad27-d1a6-56fd-8eb7-9667c677d624/6b254df680abc.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
-   "dek": "Lynn Coughlan has spent nearly two decades as a professional Santa Claus, wearing the suit she won for her late father.",
+   "img": "",
+   "dek": "",
    "auto": true
   }
  ],
  "pods": [
+  {
+   "show": "As It Happens",
+   "net": "CBC Radio",
+   "title": "6 years on, Lebanese families see “first steps” to justice",
+   "dek": "Lebanon arrests nine former officials in connection with the 2020 port explosion in Beirut. The father of a nurse who died that day shares his grief for his daughter -- and his…",
+   "iso": "2026-12-21T19:40:00-05:00",
+   "t": "Mon 2:40 p.m.",
+   "u": "https://www.cbc.ca/aih",
+   "img": "https://i.cbc.ca/ais/3d7347f3-1a6b-45d9-9331-5bf6a51f2480,1765392304462/full/max/0/default.jpg?imbypass=on"
+  },
   {
    "show": "Power & Politics",
    "net": "CBC News",
@@ -3541,16 +3302,6 @@
    "t": "Sat 1:10 a.m.",
    "u": "https://www.cbc.ca/radio/whatonearth",
    "img": "https://i.cbc.ca/ais/d40245bd-e581-4309-912a-4304a3edb6ef,1788526871544/full/max/0/default.jpg?imbypass=on"
-  },
-  {
-   "show": "As It Happens",
-   "net": "CBC Radio",
-   "title": "Stopped by police 11 times, a Black man fought back",
-   "dek": "Canada's Supreme Court strikes down the Quebec law that allowed random traffic stops — saying the law violates Black drivers’ rights and \"severely harms Black individuals and…",
-   "iso": "2026-12-18T19:10:00-05:00",
-   "t": "Fri 2:10 p.m.",
-   "u": "https://www.cbc.ca/aih",
-   "img": "https://i.cbc.ca/ais/3d7347f3-1a6b-45d9-9331-5bf6a51f2480,1765392304462/full/max/0/default.jpg?imbypass=on"
   }
  ],
  "fronts": [
@@ -3814,7 +3565,7 @@
     "url": "https://www.youtube.com/watch?v=CQ6sXahVl_4",
     "img": "https://i.ytimg.com/vi/CQ6sXahVl_4/hqdefault.jpg",
     "story": "SpaceX attempts Starship launch after fuel leak stopped earlier countd",
-    "watching": "60",
+    "watching": "63",
     "also": [
      {
       "net": "Associated Press",
@@ -3829,7 +3580,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "282"
+    "watching": "286"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3838,7 +3589,7 @@
     "url": "https://www.youtube.com/watch?v=rBDtR1zyvAA",
     "img": "https://i.ytimg.com/vi/rBDtR1zyvAA/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "497",
+    "watching": "501",
     "rolling": true
    },
    {
@@ -3848,7 +3599,7 @@
     "url": "https://www.youtube.com/watch?v=XUvUgL9HDuI",
     "img": "https://i.ytimg.com/vi/XUvUgL9HDuI/hqdefault.jpg",
     "story": "Vessel traffic in Strait of Hormuz",
-    "watching": "3"
+    "watching": "1"
    },
    {
     "net": "ABC News (Australia)",
@@ -3857,7 +3608,7 @@
     "url": "https://www.youtube.com/watch?v=fpMqLeXCHwI",
     "img": "https://i.ytimg.com/vi/fpMqLeXCHwI/hqdefault.jpg",
     "story": "SA Premier and CFS give an update on catastrophic fire danger",
-    "watching": "19"
+    "watching": "31"
    },
    {
     "net": "ABC News (Australia)",
@@ -3866,7 +3617,7 @@
     "url": "https://www.youtube.com/watch?v=cnfJ46WhIpg",
     "img": "https://i.ytimg.com/vi/cnfJ46WhIpg/hqdefault.jpg",
     "story": "PM Anthony Albanese speaks after National Cabinet on AI and cyber secu",
-    "watching": "456"
+    "watching": "644"
    }
   ],
   "upcoming": [],
@@ -3896,6 +3647,10 @@
     "url": "https://www.youtube.com/watch?v=53SxFKpbKDE"
    },
    {
+    "net": "DW News",
+    "url": "https://www.youtube.com/watch?v=LuKwFajn37U"
+   },
+   {
     "net": "Al Jazeera",
     "url": "https://www.youtube.com/watch?v=gCNeDWCI0vo"
    },
@@ -3906,10 +3661,6 @@
    {
     "net": "FRANCE 24 English",
     "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg"
-   },
-   {
-    "net": "euronews",
-    "url": "https://www.youtube.com/watch?v=pykpO5kQJ98"
    }
   ]
  },
@@ -3920,7 +3671,7 @@
    "story": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq st",
    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-   "updated": "2026-12-22T00:19:51+00:00",
+   "updated": "2026-12-22T00:30:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261220__E3332WH__v1__HighRes__IraqIranUsConflictHezbollah-1797896944_cf80bc-1797897190.jpg?resize=1200%2C630&quality=80"
   },
@@ -3997,7 +3748,28 @@
    "img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E2ZC8ND__v1__MidRes__PalestinianIsraelGazaConflict.jpg"
   }
  ],
- "related": {},
+ "related": {
+  "auto-e3a35f48": {
+   "ties": [
+    "china"
+   ],
+   "stories": [],
+   "views": [
+    {
+     "outlet": "Heritage Foundation",
+     "kind": "Think tank",
+     "title": "AI and Immigration",
+     "url": "https://www.heritage.org/technology/commentary/ai-and-immigration"
+    },
+    {
+     "outlet": "Peterson Institute",
+     "kind": "Think tank",
+     "title": "What if the AI boom is a bubble and it bursts?",
+     "url": "https://www.piie.com/publications/working-papers/2026/what-if-ai-boom-bubble-and-it-bursts"
+    }
+   ]
+  }
+ },
  "canangle": {},
  "canangle_live": {
   "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members": {
@@ -4101,24 +3873,6 @@
      "outlet": "CBC News",
      "title": "Her identity was stolen to open Fido, Rogers Bank and Canadian Tire accounts. Years later, she's still trying to fix her credit",
      "url": "https://www.cbc.ca/news/business/identity-fraud-credit-score-recovery-9.7469987",
-     "ca": true,
-     "tie": ""
-    }
-   ],
-   "official": [],
-   "views": []
-  },
-  "https://www.pbs.org/newshour/economy/brutal-job-market-hits-black-women-hardest-as-long-term-unemployment-soars": {
-   "story": "Brutal job market hits Black women hardest as long-term unemployment soars",
-   "us": false,
-   "specific": 1,
-   "stories": [
-    {
-     "t": "Mon 7:15 p.m.",
-     "iso": "2026-12-22T00:15:57+00:00",
-     "outlet": "CTV News",
-     "title": "U.S. approves sale of 16 Black Hawk helicopters to Canada in $1.8 billion package",
-     "url": "https://www.ctvnews.ca/politics/article/us-approves-sale-of-16-black-hawk-helicopters-to-canada-in-18-billion-package/",
      "ca": true,
      "tie": ""
     }
@@ -4279,7 +4033,7 @@
     "iso": "2026-12-21T23:41:00+00:00",
     "title": "Whiteside rejects 'false dichotomy' of activism versus moderation in B.C. NDP rebuild",
     "summary": "VICTORIA — Interim B.C. NDP leader Jennifer Whiteside says the party faces the task of rebuilding trust with British Columbians, and reflecting on the message that voters delivered in October.",
-    "outlet": "Times Colonist + Toronto Star + CKOM / PAnow + CTV News (CP)",
+    "outlet": "Times Colonist + Toronto Star + CKOM / PAnow + CTV News",
     "n": 1,
     "url": "https://www.timescolonist.com/national-news/whiteside-rejects-false-dichotomy-of-activism-versus-moderation-in-bc-ndp-rebuild-13157747",
     "img": "live/img/ca-26918ea7c7c2.jpg",
@@ -4334,12 +4088,13 @@
     "t": "Mon 4:54 p.m.",
     "iso": "2026-12-21T21:54:43+00:00",
     "title": "Why news editors picked Carney as Newsmaker of the Year for 2026",
-    "summary": "",
+    "summary": "Prime Minister Mark Carney got the world's attention with his missions to bolster national sovereignty and diversify trade away from the U.S. this year.",
     "outlet": "Toronto Star + CP24 + CKOM / PAnow (CP)",
     "n": 1,
     "url": "https://www.thestar.com/news/canada/why-news-editors-picked-carney-as-newsmaker-of-the-year-for-2026/article_8a1d6d28-8e5b-577b-8c9e-c9d79937bd43.html",
-    "img": "",
-    "level": "federal"
+    "img": "live/img/ca-22966766dacf.jpg",
+    "level": "federal",
+    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/f/f4/ff4e71ce-7588-5abf-8859-eed953ebc6c3/6b29a1615b337.image.jpg?crop=1400%2C735%2C0%2C83&resize=1200%2C630&order=crop%2Cresize"
    },
    {
     "desk": "politics",
