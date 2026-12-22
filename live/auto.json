@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-22T05:40:22.532205+00:00",
- "checkedLabel": "Tue 12:40 a.m.",
+ "checked": "2026-12-22T05:50:23.087807+00:00",
+ "checkedLabel": "Tue 12:50 a.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,15 @@
   }
  ],
  "wire": [
+  [
+   "Tue 12:37 a.m.",
+   "U.S.",
+   "Red Cross says it will meet with White House following report its headquarters will be sold",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/united-states/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold/article_65a0d3c9-5cf3-5eb6-80b5-c0401eaceee9.html",
+   "2026-12-22T05:37:41+00:00",
+   3
+  ],
   [
    "Tue 12:34 a.m.",
    "U.S.",
@@ -136,7 +145,7 @@
    "Toronto Star",
    "https://www.thestar.com/news/world/united-states/civil-rights-leader-and-his-wife-still-inspire-75-years-after-their-christmas-assassination/article_915f8973-6cac-5f81-809d-23fb94a991e2.html",
    "2026-12-22T05:01:58+00:00",
-   2
+   1
   ],
   [
    "Mon 11:28 p.m.",
@@ -217,7 +226,7 @@
    "CBS News",
    "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/",
    "2026-12-22T03:35:37+00:00",
-   3
+   1
   ],
   [
    "Mon 10:34 p.m.",
@@ -244,15 +253,6 @@
    "Global News",
    "https://globalnews.ca/news/12202039/burnaby-hospice-charity-brazen-break-christmas/",
    "2026-12-22T03:05:57+00:00",
-   1
-  ],
-  [
-   "Mon 10:03 p.m.",
-   "World",
-   "UN Security Council recommends Catherine Pollard as interim chief",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-   "2026-12-22T03:03:14+00:00",
    1
   ]
  ],
@@ -285,6 +285,16 @@
  ],
  "leads": [
   {
+   "score": 15,
+   "title": "U.S. House approves legislation to tighten AI export controls",
+   "url": "https://www.cbc.ca/news/world/us-lawmakers-ai-export-controls-nvidia-9.7471254",
+   "outlets": 10,
+   "why": [
+    "CBC News front #5"
+   ],
+   "theme": ""
+  },
+  {
    "score": 14,
    "title": "A good man in a nasty business - The sponsorship scandal, the Chretien-Martin feud and the nature of politics",
    "url": "https://stephenjmaher.substack.com/p/a-good-man-in-a-nasty-business",
@@ -295,20 +305,18 @@
    "theme": ""
   },
   {
-   "score": 14,
-   "title": "U.S. House approves legislation to tighten AI export controls",
-   "url": "https://www.cbc.ca/news/world/us-lawmakers-ai-export-controls-nvidia-9.7471254",
-   "outlets": 9,
-   "why": [
-    "CBC News front #5"
-   ],
-   "theme": ""
-  },
-  {
    "score": 12,
    "title": "Justice minister orders new trial for man in 1988 manslaughter conviction in Ontario",
    "url": "https://www.ctvnews.ca/toronto/article/justice-minister-orders-new-trial-for-man-in-1988-manslaughter-conviction-in-ontario/",
    "outlets": 12,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 11,
+   "title": "Red Cross says it will meet with White House following report its headquarters will be sold",
+   "url": "https://www.thestar.com/news/world/united-states/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold/article_65a0d3c9-5cf3-5eb6-80b5-c0401eaceee9.html",
+   "outlets": 9,
    "why": [],
    "theme": ""
   },
@@ -337,16 +345,6 @@
    "url": "https://www.cp24.com/news/canada/2026/12/21/ottawa-advises-canadians-to-keep-cash-reserve-to-cover-72-hours-worth-of-essentials/",
    "outlets": 10,
    "why": [],
-   "theme": ""
-  },
-  {
-   "score": 9,
-   "title": "The Apprentice G20 and Our Dystopian Holiday Season",
-   "url": "https://www.policymagazine.ca/the-apprentice-g20-and-our-dystopian-holiday-season/",
-   "outlets": 5,
-   "why": [
-    "National Newswatch #16"
-   ],
    "theme": ""
   },
   {
@@ -981,134 +979,261 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
-    "key": "auto-1786e0f8",
+    "key": "auto-e3a35f48",
     "words": [
-     "kinew"
+     "congress",
+     "nvidia",
+     "ai"
     ],
-    "score": 7,
-    "outlets": 3,
-    "carriers": 3,
-    "tag": "Developing",
-    "title": "Manitoba Premier Kinew reflects on health care, upcoming projects as 2026 wraps",
-    "url": "https://globalnews.ca/news/12201616/2026-manitoba-recap-wab-kinew/",
-    "outlet": "Global News",
-    "t": "Mon 4:36 p.m.",
-    "iso": "2026-12-21T21:36:49+00:00",
-    "summary": "Global News sat down with Manitoba Premier Wab Kinew and reviewed this past year in the province, discussing the state of health care, upcoming projects and the 2027 election.",
+    "score": 15,
+    "outlets": 6,
+    "carriers": 8,
+    "tag": "Breaking",
+    "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
+    "url": "https://www.thestar.com/news/world/united-states/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain/article_1154ac3c-439c-58e7-ba30-b2f35a463f42.html",
+    "outlet": "Toronto Star",
+    "t": "Tue 12:02 a.m.",
+    "iso": "2026-12-22T05:02:02+00:00",
+    "summary": "LOS ANGELES (AP) — The robberies have increasingly targeted the AI supply chain, mostly in California. Thieves are brazenly making off with millions of dollars' worth of supercomputer chips, servers",
     "first": {
-     "outlet": "CBC News",
-     "url": "https://www.cbc.ca/news/canada/manitoba/time-change-possible-kinew-says-9.7466554",
-     "t": "Mon 12:15 p.m.",
-     "title": "'Never say never': Kinew says Manitoba might reconsider end to time change",
-     "iso": "2026-12-21T17:15:14.894000+00:00"
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+     "t": "Mon 4:34 p.m.",
+     "title": "Congress clears AI chip export bill, sending it to Trump’s desk",
+     "iso": "2026-12-21T21:34:35+00:00"
     },
-    "newest": "2026-12-21T21:36:49+00:00",
+    "newest": "2026-12-22T05:02:02+00:00",
     "photo": {
-     "src": "live/img/auto-1786e0f8-8adfbef609.jpg",
-     "orig": "https://globalnews.ca/wp-content/uploads/2026/12/kinew-year-in-review-.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-     "caption": "Manitoba Premier Wab Kinew sat down with Global News to recap the last year in the province. — via Global News",
-     "alt": "Manitoba Premier Wab Kinew sat down with Global News to recap the last year in the province.",
-     "outlet": "Global News",
-     "url": "https://globalnews.ca/news/12201616/2026-manitoba-recap-wab-kinew/",
-     "since": "2026-12-22T05:37:12.766155+00:00"
+     "src": "live/img/auto-e3a35f48-37a1f82720.jpg",
+     "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+     "caption": "Jensen Huang presents new NVIDIA Vera computers as he gives a keynote address. — via BBC News",
+     "alt": "Jensen Huang presents new NVIDIA Vera computers as he gives a keynote address",
+     "outlet": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "since": "2026-12-22T05:53:49.716020+00:00"
     },
     "photo_seen": [
-     "https://globalnews.ca/wp-content/uploads/2026/12/kinew-year-in-review-.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-     "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/LEG.jpg"
+     "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/8f/28fadc21-cd93-5b7f-a15f-9d5f58fd8adf/6b2a04fd51e1b.image.jpg?crop=1547%2C812%2C0%2C133&resize=1200%2C630&order=crop%2Cresize"
     ],
     "photos": [
      {
-      "src": "live/img/auto-1786e0f8-8adfbef609.jpg",
-      "orig": "https://globalnews.ca/wp-content/uploads/2026/12/kinew-year-in-review-.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-      "caption": "Manitoba Premier Wab Kinew sat down with Global News to recap the last year in the province. — via Global News",
-      "alt": "Manitoba Premier Wab Kinew sat down with Global News to recap the last year in the province.",
-      "outlet": "Global News",
-      "url": "https://globalnews.ca/news/12201616/2026-manitoba-recap-wab-kinew/"
+      "src": "live/img/auto-e3a35f48-37a1f82720.jpg",
+      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "caption": "Jensen Huang presents new NVIDIA Vera computers as he gives a keynote address. — via BBC News",
+      "alt": "Jensen Huang presents new NVIDIA Vera computers as he gives a keynote address",
+      "outlet": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "src": "live/img/auto-1786e0f8-4f07dc6306.jpg",
-      "orig": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/LEG.jpg",
-      "caption": "From: Premier Kinew says work expected to start in 2027 on Manitoba legislature bison statue. — via CityNews Winnipeg",
-      "alt": "Premier Kinew says work expected to start in 2027 on Manitoba legislature bison statue",
-      "outlet": "CityNews Winnipeg",
-      "url": "https://winnipeg.citynews.ca/2026/12/21/manitoba-legislature-bison-statue-work-2027/"
+      "src": "live/img/auto-e3a35f48-2c24150fae.jpg",
+      "orig": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b298fd1-1797885905.jpg?resize=1920%2C1440",
+      "caption": "US House votes to tighten AI chip exports to China amid Nvidia scandal. — via Al Jazeera",
+      "alt": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+     },
+     {
+      "src": "live/img/auto-e3a35f48-8c3f1f850f.jpg",
+      "orig": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/580340.JPG?v=3.1",
+      "caption": "From: AI chip curbs passed by U.S. Congress in wake of Nvidia scandal. — via The Japan Times",
+      "alt": "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
+      "outlet": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/"
+     },
+     {
+      "src": "live/img/auto-e3a35f48-0d9530e37b.jpg",
+      "orig": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T213225Z_686211202_RC29PKAIL29Z_RTRMADP_3_USA-CONGRESS-BUDGET-1-1024x683.jpg",
+      "caption": "From: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate. — via PBS NewsHour",
+      "alt": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+      "outlet": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
      }
     ],
-    "independent": 3,
+    "independent": 6,
     "reports": [
      {
-      "t": "Mon 4:36 p.m.",
-      "iso": "2026-12-21T21:36:49+00:00",
-      "outlet": "Global News",
-      "title": "Manitoba Premier Kinew reflects on health care, upcoming projects as 2026 wraps",
-      "url": "https://globalnews.ca/news/12201616/2026-manitoba-recap-wab-kinew/",
-      "desc": "Global News sat down with Manitoba Premier Wab Kinew and reviewed this past year in the province, discussing the state of health care, upcoming projects and the 2027 election."
+      "t": "Tue 12:02 a.m.",
+      "iso": "2026-12-22T05:02:02+00:00",
+      "outlet": "Toronto Star",
+      "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
+      "url": "https://www.thestar.com/news/world/united-states/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain/article_1154ac3c-439c-58e7-ba30-b2f35a463f42.html",
+      "desc": "LOS ANGELES (AP) — The robberies have increasingly targeted the AI supply chain, mostly in California. Thieves are brazenly making off with millions of dollars' worth of supercomputer chips, servers"
      },
      {
-      "t": "Mon 1:19 p.m.",
-      "iso": "2026-12-21T18:19:56+00:00",
-      "outlet": "CityNews Winnipeg",
-      "title": "Premier Kinew says work expected to start in 2027 on Manitoba legislature bison statue",
-      "url": "https://winnipeg.citynews.ca/2026/12/21/manitoba-legislature-bison-statue-work-2027/",
-      "desc": "If all goes well, the beginnings of prairie hill could start to rise in front of the Manitoba legislature next year where Queen Victoria’s statue once stood. The earthen mound would be part of a proposed monument promised by Premier Wab Kinew in 2024. The focus would be on a bison mother and calf.…"
-     },
-     {
-      "t": "Mon 12:15 p.m.",
-      "iso": "2026-12-21T17:15:14.894000+00:00",
+      "t": "Mon 9:44 p.m.",
+      "iso": "2026-12-22T02:44:02.549000+00:00",
       "outlet": "CBC News",
-      "title": "'Never say never': Kinew says Manitoba might reconsider end to time change",
-      "url": "https://www.cbc.ca/news/canada/manitoba/time-change-possible-kinew-says-9.7466554",
-      "desc": "Manitoba Premier Wab Kinew is signalling a new openness to reversing his government's decision to end twice-yearly time changes after \"getting an earful\" from critics of the move."
+      "title": "U.S. House approves legislation to tighten AI export controls",
+      "url": "https://www.cbc.ca/news/world/us-lawmakers-ai-export-controls-nvidia-9.7471254",
+      "desc": "The U.S. House of Representatives on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to…"
+     },
+     {
+      "t": "Mon 8:35 p.m.",
+      "iso": "2026-12-22T01:35:15+00:00",
+      "outlet": "BBC News",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "desc": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
+     },
+     {
+      "t": "Mon 8:13 p.m.",
+      "iso": "2026-12-22T01:13:00+00:00",
+      "outlet": "The Japan Times",
+      "title": "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
+      "url": "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/",
+      "desc": "The measure marks a major escalation of U.S. export controls in a move that risks reprisal by Beijing."
+     },
+     {
+      "t": "Mon 6:05 p.m.",
+      "iso": "2026-12-21T23:05:28+00:00",
+      "outlet": "PBS NewsHour",
+      "title": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+      "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+      "desc": "The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia’s technology making its…"
+     },
+     {
+      "t": "Mon 5:34 p.m.",
+      "iso": "2026-12-21T22:34:41+00:00",
+      "outlet": "NBC News",
+      "title": "House passes bill to curb AI chip smuggling amid Nvidia probe",
+      "url": "https://www.nbcnews.com/video/house-passes-bill-to-curb-ai-chip-smuggling-amid-nvidia-probe-275679301719",
+      "desc": "The House of Representatives approved a sweeping package of export controls unanimously, sending it on to President Donald Trump’s desk to be signed into law. NBC News' Sahil Kapur explains the contents of the bill and its expected impact."
+     },
+     {
+      "t": "Mon 4:55 p.m.",
+      "iso": "2026-12-21T21:55:59+00:00",
+      "outlet": "Al Jazeera",
+      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+      "desc": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips."
+     },
+     {
+      "t": "Mon 4:41 p.m.",
+      "iso": "2026-12-21T21:41:00+00:00",
+      "outlet": "CBS News",
+      "title": "Congress passes package aimed at tightening AI chip exports",
+      "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+      "desc": "A trio of bills had wide bipartisan support and passed both chambers in recent days as lawmakers wrapped up their work for the year."
      }
     ],
     "sources": [
      {
-      "t": "Mon 4:36 p.m.",
+      "t": "Mon 6:05 p.m.",
       "primary": false,
-      "outlet": "Global News",
-      "title": "Manitoba Premier Kinew reflects on health care, upcoming projects as 2026 wraps",
-      "url": "https://globalnews.ca/news/12201616/2026-manitoba-recap-wab-kinew/",
-      "desc": "Global News sat down with Manitoba Premier Wab Kinew and reviewed this past year in the province, discussing the state of health care, upcoming projects and the 2027 election.",
-      "wire": "",
+      "outlet": "PBS NewsHour",
+      "title": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+      "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+      "desc": "The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia’s technology making its…",
+      "wire": "The Associated Press",
       "by": [
        {
-        "outlet": "Global News",
-        "src": "Corus",
-        "byline": "{\"@type\":\"Person\",\"name\":\"Tavi Dhillon\",} Name Commentator By Tavi Dhillon Global News Posted December 21, 2026 4:36 pm "
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Mon 1:19 p.m.",
-      "primary": false,
-      "outlet": "CityNews Winnipeg",
-      "title": "Premier Kinew says work expected to start in 2027 on Manitoba legislature bison statue",
-      "url": "https://winnipeg.citynews.ca/2026/12/21/manitoba-legislature-bison-statue-work-2027/",
-      "desc": "If all goes well, the beginnings of prairie hill could start to rise in front of the Manitoba legislature next year where Queen Victoria’s statue once stood. The earthen mound would be part of a proposed monument promised by Premier Wab Kinew in 2024. The focus would be on a bison mother and calf.…",
-      "wire": "The Canadian Press",
-      "by": [
-       {
-        "outlet": "CityNews Winnipeg",
-        "src": "The Canadian Press",
-        "byline": "c2e6f3f5fe805acc41a6fdf\"}] \"Ian Bickis, The Canadian Press\" News Staff \n\t\t\tBy"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Mon 12:15 p.m.",
-      "primary": false,
-      "outlet": "CBC News",
-      "title": "'Never say never': Kinew says Manitoba might reconsider end to time change",
-      "url": "https://www.cbc.ca/news/canada/manitoba/time-change-possible-kinew-says-9.7466554",
-      "desc": "Manitoba Premier Wab Kinew is signalling a new openness to reversing his government's decision to end twice-yearly time changes after \"getting an earful\" from critics of the move.",
-      "wire": "",
-      "by": [
+        "outlet": "PBS NewsHour",
+        "src": "The Associated Press",
+        "byline": "Kevin Freking, Associated Press"
+       },
        {
         "outlet": "CBC News",
-        "src": "CBC",
-        "byline": "own staff: reporter"
+        "src": "The Associated Press",
+        "byline": "\"photoURL\":\"\"},\"recentContent\":{}} \"The Associated Press\"  The Associated Pr"
+       },
+       {
+        "outlet": "Toronto Star",
+        "src": "The Associated Press",
+        "byline": "\"Safiyah Riddle The Associated Press\" \"Safiyah Riddle Th"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CBC News",
+        "url": "https://www.cbc.ca/news/world/us-lawmakers-ai-export-controls-nvidia-9.7471254"
+       },
+       {
+        "outlet": "Toronto Star",
+        "url": "https://www.thestar.com/news/world/united-states/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain/article_1154ac3c-439c-58e7-ba30-b2f35a463f42.html"
+       }
+      ]
+     },
+     {
+      "t": "Mon 8:35 p.m.",
+      "primary": false,
+      "outlet": "BBC News",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "desc": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "BBC News",
+        "src": "BBC News",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Ana Faguy\"},{\"@type\":\"Person\",\"name\":\"Jonathan Josephs\"}] https://www.facebook.com/bbcnews"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Mon 8:13 p.m.",
+      "primary": false,
+      "outlet": "The Japan Times",
+      "title": "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
+      "url": "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/",
+      "desc": "The measure marks a major escalation of U.S. export controls in a move that risks reprisal by Beijing.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "The Japan Times",
+        "src": "The Japan Times",
+        "byline": "{ \"@type\": \"Organization\", \"name\": \"The Japan Times\" } { \"@type\": \"Organization\", \"name\": \"The Japan Times\", } No Author"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Mon 5:34 p.m.",
+      "primary": false,
+      "outlet": "NBC News",
+      "title": "House passes bill to curb AI chip smuggling amid Nvidia probe",
+      "url": "https://www.nbcnews.com/video/house-passes-bill-to-curb-ai-chip-smuggling-amid-nvidia-probe-275679301719",
+      "desc": "The House of Representatives approved a sweeping package of export controls unanimously, sending it on to President Donald Trump’s desk to be signed into law. NBC News' Sahil Kapur explains the contents of the bill and its expected impact.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "NBC News",
+        "src": "NBC News",
+        "byline": "\"NBCNews.com\" [{\"@context\":\"https://schema.org/\",\"@type\":\"NewsMediaOrganization\",\"name\":\"NBC News\",}] \"mps\" "
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Mon 4:55 p.m.",
+      "primary": false,
+      "outlet": "Al Jazeera",
+      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+      "desc": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Al Jazeera",
+        "src": "Al Jazeera",
+        "byline": "{\"@type\":\"Person\",\"name\":\"Al Jazeera Staff\",} Al Jazeera Staff Add Al Jazeera on Google By "
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Mon 4:41 p.m.",
+      "primary": false,
+      "outlet": "CBS News",
+      "title": "Congress passes package aimed at tightening AI chip exports",
+      "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+      "desc": "A trio of bills had wide bipartisan support and passed both chambers in recent days as lawmakers wrapped up their work for the year.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CBS News",
+        "src": "CBS News",
+        "byline": ""
        }
       ],
       "copies": []
@@ -1117,19 +1242,23 @@
     "replaces_top": false,
     "events": [],
     "theme": "",
-    "canada": "canadian",
+    "canada": "none",
     "canus": false,
     "incoherent": false,
     "popular": 0,
     "us_election": false,
-    "fronts": 1,
+    "fronts": 5,
     "fronts_ca": 1,
     "fronts_who": [
-     "The Globe and Mail"
+     "The Globe and Mail",
+     "NBC News",
+     "CBS News",
+     "ABC News",
+     "BBC News"
     ],
     "judgment": "national",
-    "judgment_why": "National: affects many people; carried beyond one city.",
-    "weight": 23.5
+    "judgment_why": "National: affects some people; carried across the country (national desks).",
+    "weight": 39.0
    },
    {
     "key": "auto-c1d93f05",
@@ -1313,25 +1442,29 @@
   ],
   "considered": [
    {
-    "title": "Manitoba Premier Kinew reflects on health care, upcoming projects as 2026 wraps",
-    "url": "https://globalnews.ca/news/12201616/2026-manitoba-recap-wab-kinew/",
+    "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
+    "url": "https://www.thestar.com/news/world/united-states/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain/article_1154ac3c-439c-58e7-ba30-b2f35a463f42.html",
     "rank": 1,
     "live": "",
-    "weight": 23.5,
-    "score": 7,
-    "independent": 3,
+    "weight": 39.0,
+    "score": 15,
+    "independent": 6,
     "most_read": 0,
-    "canada": "canadian",
+    "canada": "none",
     "theme": "",
     "top": true,
-    "fronts": 1,
+    "fronts": 5,
     "fronts_who": [
-     "The Globe and Mail"
+     "The Globe and Mail",
+     "NBC News",
+     "CBS News",
+     "ABC News",
+     "BBC News"
     ],
-    "rule": "Canadian, older",
-    "carriers": 3,
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 8,
     "judgment": "national",
-    "why_judged": "National: affects many people; carried beyond one city."
+    "why_judged": "National: affects some people; carried across the country (national desks)."
    },
    {
     "title": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
@@ -1355,34 +1488,9 @@
     "why_judged": "National: affects some people; carried across the country (national desks)."
    },
    {
-    "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-    "url": "https://www.thestar.com/news/world/united-states/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain/article_1154ac3c-439c-58e7-ba30-b2f35a463f42.html",
-    "rank": 3,
-    "live": "",
-    "weight": 34.5,
-    "score": 14,
-    "independent": 6,
-    "most_read": 5,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 5,
-    "fronts_who": [
-     "The Globe and Mail",
-     "NBC News",
-     "CBS News",
-     "ABC News",
-     "BBC News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 7,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
     "title": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
     "url": "https://www.thestar.com/news/world/united-states/trump-and-israel-s-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article_27c9fda8-e042-5b3c-8067-2e75b96185a5.html",
-    "rank": 4,
+    "rank": 3,
     "live": "",
     "weight": 24.0,
     "score": 10,
@@ -1395,6 +1503,25 @@
     "fronts_who": [],
     "rule": "No Canadian tie",
     "carriers": 6,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
+    "title": "Red Cross says it will meet with White House following report its headquarters will be sold",
+    "url": "https://www.winnipegfreepress.com/world/2026/12/22/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold",
+    "rank": 4,
+    "live": "",
+    "weight": 22.0,
+    "score": 11,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "No Canadian tie",
+    "carriers": 4,
     "judgment": "regional",
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
@@ -1501,11 +1628,6 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "The Apprentice G20 and Our Dystopian Holiday Season",
-    "score": 9,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "Afternoon front page: Trump being more respectful of Canada, Carney says; pundits debate whether PM has peaked; and more",
     "score": 9,
     "why": "not built: only 1 independent report(s) (1 sites)"
@@ -1526,8 +1648,8 @@
   "more": [],
   "passed_over": [
    {
-    "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-    "url": "https://www.thestar.com/news/world/united-states/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain/article_1154ac3c-439c-58e7-ba30-b2f35a463f42.html"
+    "title": "Red Cross says it will meet with White House following report its headquarters will be sold",
+    "url": "https://www.winnipegfreepress.com/world/2026/12/22/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold"
    },
    {
     "title": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
@@ -2046,7 +2168,7 @@
    "id": "2OBQjC3emcw",
    "r": "world",
    "o": "Sky News",
-   "t": "Musk's firm successfully catches booster in first part of mission",
+   "t": "Mechanical arm catches booster in historic mission",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=2OBQjC3emcw",
@@ -2102,7 +2224,7 @@
    "id": "SCpGkJn5rAI",
    "r": "world",
    "o": "DW News",
-   "t": "Indonesian families fight to bring loved ones home from Russia | DW News",
+   "t": "Indonesians promised jobs in Russia ended up fighting in Ukraine | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=SCpGkJn5rAI",
@@ -2495,9 +2617,9 @@
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "The United States has cleared a request by the Canadian government to purchase 16 Black Hawk helicopters, part of a military equipment package worth roughly $1.8 billion, The Canadian Press reports.",
    "Manitoba Premier Wab Kinew is signalling a new openness to reversing his government’s decision to end twice-yearly time changes after \"getting an earful\" from critics of the move, CBC News reports.",
-   "US Congress passes AI chip export restrictions in wake of Nvidia scandal, BBC News reports.",
+   "The robberies have increasingly targeted the AI supply chain, mostly in California, The Associated Press reports.",
+   "Red Cross says it will meet with White House following report its headquarters will be sold, Toronto Star reports.",
    "President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in, The Associated Press reports.",
-   "Security Council recommends top official Catherine Pollard as caretaker UN chief, The Associated Press reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -2921,6 +3043,18 @@
  "bigweek": [],
  "desks": [
   {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Tue 12:37 a.m.",
+   "iso": "2026-12-22T05:37:41+00:00",
+   "title": "Red Cross says it will meet with White House following report its headquarters will be sold",
+   "summary": "",
+   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press), BBC News, The Hill, CBS News, CityNews, Middle East Eye, Kyiv Independent",
+   "n": 7,
+   "url": "https://www.thestar.com/news/world/united-states/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold/article_65a0d3c9-5cf3-5eb6-80b5-c0401eaceee9.html",
+   "img": ""
+  },
+  {
    "desk": "world",
    "pic": "globe",
    "t": "Tue 12:03 a.m.",
@@ -2932,19 +3066,6 @@
    "url": "https://www.thestar.com/news/world/united-states/trump-and-israel-s-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article_27c9fda8-e042-5b3c-8067-2e75b96185a5.html",
    "img": "live/img/ca-f7302ccd239f.jpg",
    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/b6/3b62fc55-f511-5861-be05-69ea3fb55d94/6b2a0500acf57.image.jpg?crop=1615%2C848%2C0%2C116&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Mon 10:36 p.m.",
-   "iso": "2026-12-22T03:36:05+00:00",
-   "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-   "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-   "outlet": "BBC News, CBS News, The Hill, CityNews, Middle East Eye, Kyiv Independent",
-   "n": 6,
-   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-   "img": "live/img/ca-21a84b33682f.jpg",
-   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg"
   },
   {
    "desk": "world",
@@ -3005,7 +3126,7 @@
    "iso": "2026-12-22T04:03:14+00:00",
    "title": "Appeals court tosses Trump administration lawsuit challenging Peltola victory",
    "summary": "",
-   "outlet": "The Hill, Toronto Star + Times Colonist + CKOM / PAnow (AP), CP24 (Reuters), Politico",
+   "outlet": "The Hill, Toronto Star + Times Colonist + CKOM / PAnow, CP24 (Reuters), Politico",
    "n": 4,
    "url": "https://thehill.com/regulation/court-battles/6296241-appeals-court-tosses-peltola-lawsuit/",
    "img": ""
@@ -3089,6 +3210,18 @@
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/580362.JPG?v=3.1"
   },
   {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Mon 8:22 p.m.",
+   "iso": "2026-12-22T01:22:37+00:00",
+   "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+   "summary": "",
+   "outlet": "Times Colonist, PBS NewsHour, The Hill",
+   "n": 3,
+   "url": "https://www.timescolonist.com/the-mix/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92-13153909",
+   "img": ""
+  },
+  {
    "desk": "politics",
    "pic": "parliament",
    "t": "Mon 11:44 p.m.",
@@ -3100,18 +3233,6 @@
    "url": "https://halifax.citynews.ca/2026/12/22/record-setting-year-for-ferry-service-linking-n-s-and-p-e-i/",
    "img": "live/img/ca-f1a4737aabd4.jpg",
    "img_src": "https://halifax.citynews.ca/wp-content/blogs.dir/sites/5/2026/12/21/images-3.jpg"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Mon 10:33 p.m.",
-   "iso": "2026-12-22T03:33:36+00:00",
-   "title": "Trump shares photo of White House ballroom column construction",
-   "summary": "",
-   "outlet": "The Hill, CBS News",
-   "n": 2,
-   "url": "https://thehill.com/homenews/administration/6296218-trump-white-house-ballroom-construction/",
-   "img": ""
   },
   {
    "desk": "us",
@@ -3137,19 +3258,6 @@
    "url": "https://www.cbsnews.com/news/gov-elect-amy-klobuchar-to-appoint-rep-kelly-morrison-to-senate/",
    "img": "live/img/ca-f41f537db7a2.jpg",
    "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/13/aab09c59-9191-453f-af43-e3e011db3219/thumbnail/1200x630g2/a0a43f3e345c8ab4f5d2b5ecd864234b/gettyimages-2182531793.jpg"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Mon 7:12 p.m.",
-   "iso": "2026-12-22T00:12:05+00:00",
-   "title": "Trump plan to deport Somali refugees draws ire from refugee groups and community advocates",
-   "summary": "MINNEAPOLIS (AP) — The Trump administration’s latest announcement that it plans to deport several thousand Somali refugees is drawing criticism from refugee and community advocates who say these individuals have",
-   "outlet": "Toronto Star (AP), CBS News",
-   "n": 2,
-   "url": "https://www.thestar.com/news/world/united-states/trump-plan-to-deport-somali-refugees-draws-ire-from-refugee-groups-and-community-advocates/article_b6bf8c22-5ca8-55a1-8fc5-a413a4effa95.html",
-   "img": "live/img/ca-af54b4b0d0f1.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/7/61/7616fd7c-1805-5b41-a9d3-37e22e72a086/6b29a99e9ffb8.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "politics",
@@ -3182,11 +3290,12 @@
    "t": "Mon 10:36 p.m.",
    "iso": "2026-12-22T03:36:38+00:00",
    "title": "EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink",
-   "summary": "",
-   "outlet": "Euronews",
+   "summary": "Ursula von der Leyen criticised the MATCH Act for imposing extraterritorial curbs on allies, urging Washington to seek common ground. The bill, which risks Chinese retaliation, now awaits President Donald Trump's signature despite his expressed reservations. #EuropeNews",
+   "outlet": "Euronews (AP)",
    "n": 1,
    "url": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink",
-   "img": ""
+   "img": "live/img/ca-2283303bd7c7.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/04/43/58/1200x675_cmsv2_0b327018-4c07-50b8-9d8a-9640da4af219-10044358.jpg"
   },
   {
    "desk": "business",
@@ -3304,6 +3413,18 @@
    "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
    "img": "live/img/ca-b955a548d9ea.jpg",
    "img_src": "https://www.cp24.com/resizer/v2/PNRZQ4JDOXE2VDV2S3T564NTLE.jpg?smart=true&auth=ac347f82f5dea3c1f79230949a36b38c4c5558b40371acb2f2113de8a8f07de2&width=1200&height=630"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Mon 3:15 p.m.",
+   "iso": "2026-12-21T20:15:11+00:00",
+   "title": "House passes bill banning prediction market wagers on death, military operations",
+   "summary": "",
+   "outlet": "The Hill",
+   "n": 1,
+   "url": "https://thehill.com/policy/technology/6295274-house-passes-death-bets-act/",
+   "img": ""
   }
  ],
  "reads": [
@@ -3669,7 +3790,7 @@
     "url": "https://www.youtube.com/watch?v=CQ6sXahVl_4",
     "img": "https://i.ytimg.com/vi/CQ6sXahVl_4/hqdefault.jpg",
     "story": "SpaceX attempts Starship launch after fuel leak stopped earlier countd",
-    "watching": "12",
+    "watching": "13",
     "also": [
      {
       "net": "Associated Press",
@@ -3684,7 +3805,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "103"
+    "watching": "111"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3693,7 +3814,7 @@
     "url": "https://www.youtube.com/watch?v=rBDtR1zyvAA",
     "img": "https://i.ytimg.com/vi/rBDtR1zyvAA/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "237",
+    "watching": "253",
     "rolling": true
    },
    {
@@ -3703,7 +3824,7 @@
     "url": "https://www.youtube.com/watch?v=XUvUgL9HDuI",
     "img": "https://i.ytimg.com/vi/XUvUgL9HDuI/hqdefault.jpg",
     "story": "Vessel traffic in Strait of Hormuz",
-    "watching": "3"
+    "watching": "7"
    }
   ],
   "upcoming": [],
@@ -3711,6 +3832,10 @@
    {
     "net": "CBC News",
     "url": "https://www.youtube.com/watch?v=GTaENpC2aF0"
+   },
+   {
+    "net": "NBC News",
+    "url": "https://www.youtube.com/watch?v=_pHI24HBdMQ"
    },
    {
     "net": "ABC News",
@@ -3743,10 +3868,6 @@
    {
     "net": "FRANCE 24 English",
     "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg"
-   },
-   {
-    "net": "euronews",
-    "url": "https://www.youtube.com/watch?v=pykpO5kQJ98"
    }
   ]
  },
@@ -3757,9 +3878,9 @@
    "story": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq st",
    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-   "updated": "2026-12-22T05:39:35+00:00",
+   "updated": "2026-12-22T05:45:00+00:00",
    "ended": false,
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261220__E3332WH__v1__HighRes__IraqIranUsConflictHezbollah-1797896944_cf80bc-1797897190.jpg?resize=1200%2C630&quality=80"
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T211551Z_1692693317_RC2LCPAWX5K7_RTRMADP_3_IRAQ-SECURITY-1797917883.jpg?resize=1920%2C1440"
   }
  ],
  "related": {},
@@ -4001,16 +4122,16 @@
    {
     "desk": "politics",
     "pic": "parliament",
-    "t": "Mon 11:44 p.m.",
-    "iso": "2026-12-22T04:44:12+00:00",
-    "title": "Record-setting year for ferry service linking N.S. and P.E.I.",
-    "summary": "Northumberland Ferries Limited (NFL) is celebrating the close of its 85th season after experiencing its highest passenger volumes between Nova Scotia and Prince Edward Island. According to the service, usage of the ferry connecting Caribou, N.S. and Wood Islands, P.E.I. was up 12 per cent from its previous high of 364,662 passengers in 2019 after […]",
-    "outlet": "CityNews Halifax, CBC News",
-    "n": 2,
-    "url": "https://halifax.citynews.ca/2026/12/22/record-setting-year-for-ferry-service-linking-n-s-and-p-e-i/",
-    "img": "live/img/ca-f1a4737aabd4.jpg",
+    "t": "Mon 4:36 p.m.",
+    "iso": "2026-12-21T21:36:49+00:00",
+    "title": "Manitoba Premier Kinew reflects on health care, upcoming projects as 2026 wraps",
+    "summary": "Global News sat down with Manitoba Premier Wab Kinew and reviewed this past year in the province, discussing the state of health care, upcoming projects and the 2027 election.",
+    "outlet": "Global News, CBC News, CityNews Winnipeg + CTV News (CP), CityNews Winnipeg, Daily Hive",
+    "n": 5,
+    "url": "https://globalnews.ca/news/12201616/2026-manitoba-recap-wab-kinew/",
+    "img": "live/img/ca-8adfbef60994.jpg",
     "level": "provincial",
-    "img_src": "https://halifax.citynews.ca/wp-content/blogs.dir/sites/5/2026/12/21/images-3.jpg"
+    "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/kinew-year-in-review-.jpg?quality=65&strip=all&w=720&h=379&crop=1"
    }
   ],
   "leaders": [
@@ -4081,104 +4202,7 @@
    }
   ]
  },
- "bds": [
-  {
-   "id": "bd-auto-eb96cf70",
-   "auto": true,
-   "desk": "United States",
-   "status": "Developing",
-   "at": "2026-12-22T05:02:02+00:00",
-   "exact": true,
-   "img": "live/img/auto-eb96cf70-37a1f82720.jpg",
-   "credit": "via BBC News",
-   "pic": "globe",
-   "h": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-   "lede": "LOS ANGELES (AP) — The robberies have increasingly targeted the AI supply chain, mostly in California. Thieves are brazenly making off with millions of dollars' worth of supercomputer chips, servers",
-   "newl": "Now carried by 6 independent newsrooms.",
-   "rows": [
-    [
-     "Toronto Star",
-     "LOS ANGELES (AP) — The robberies have increasingly targeted the AI supply chain, mostly in California. Thieves are brazenly making off with millions of dollars' worth of supercomputer chips, servers",
-     [
-      1
-     ]
-    ],
-    [
-     "BBC News",
-     "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
-     [
-      2
-     ]
-    ],
-    [
-     "The Japan Times",
-     "The measure marks a major escalation of U.S. export controls in a move that risks reprisal by Beijing.",
-     [
-      3
-     ]
-    ],
-    [
-     "PBS NewsHour",
-     "The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia’s technology making its…",
-     [
-      4
-     ]
-    ],
-    [
-     "NBC News",
-     "The House of Representatives approved a sweeping package of export controls unanimously, sending it on to President Donald Trump’s desk to be signed into law. NBC News' Sahil Kapur explains the contents of the bill and its expected impact.",
-     [
-      5
-     ]
-    ],
-    [
-     "Al Jazeera",
-     "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-     [
-      6
-     ]
-    ]
-   ],
-   "src": [
-    [
-     "Toronto Star",
-     "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-     "https://www.thestar.com/news/world/united-states/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain/article_1154ac3c-439c-58e7-ba30-b2f35a463f42.html"
-    ],
-    [
-     "BBC News",
-     "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-     "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "The Japan Times",
-     "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
-     "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/"
-    ],
-    [
-     "PBS NewsHour",
-     "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
-     "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
-    ],
-    [
-     "NBC News",
-     "House passes bill to curb AI chip smuggling amid Nvidia probe",
-     "https://www.nbcnews.com/video/house-passes-bill-to-curb-ai-chip-smuggling-amid-nvidia-probe-275679301719"
-    ],
-    [
-     "Al Jazeera",
-     "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-     "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
-    ],
-    [
-     "The Hill",
-     "Hugging Face CEO tells Warren to back off Nvidia acquisition opposition",
-     "https://thehill.com/policy/technology/6295545-huggingface-ceo-urges-warren-back-off-nvidia-deal-scrutiny/"
-    ]
-   ],
-   "lead": 1
-  }
- ],
+ "bds": [],
  "geo": {
   "-YVOgH-f4qQ": {
    "v": "unknown",
@@ -4910,7 +4934,16 @@
   "4yU_RBjlbPY"
  ],
  "noembed": [
+  "0bLqaqPAt_k",
+  "A_p82aTTRbE",
+  "FmTKu-95k2I",
+  "J3FV4iY8p5w",
+  "L6qtnHZxwEw",
+  "NuEr0Q_AS6U",
+  "c9v26lW7-j4",
   "ldElU-Q5Qyo",
-  "t_HBrWb84eY"
+  "nfy6JJILPJI",
+  "t_HBrWb84eY",
+  "v_DD3vXpxqA"
  ]
 }
