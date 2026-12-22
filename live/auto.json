@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-22T07:40:13.012130+00:00",
- "checkedLabel": "Tue 2:40 a.m.",
+ "checked": "2026-12-22T07:50:12.995550+00:00",
+ "checkedLabel": "Tue 2:50 a.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,15 @@
   }
  ],
  "wire": [
+  [
+   "Tue 2:30 a.m.",
+   "U.S.",
+   "Red Cross says it will meet with White House following report its HQ will be sold",
+   "ABC News",
+   "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501",
+   "2026-12-22T07:30:18+00:00",
+   2
+  ],
   [
    "Tue 2:05 a.m.",
    "World",
@@ -92,15 +101,6 @@
    "https://abcnews.com/video/139103378/",
    "2026-12-22T05:59:21+00:00",
    2
-  ],
-  [
-   "Tue 12:37 a.m.",
-   "U.S.",
-   "Red Cross says it will meet with White House following report its headquarters will be sold",
-   "Toronto Star",
-   "https://www.thestar.com/news/world/united-states/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold/article_65a0d3c9-5cf3-5eb6-80b5-c0401eaceee9.html",
-   "2026-12-22T05:37:41+00:00",
-   1
   ],
   [
    "Tue 12:34 a.m.",
@@ -218,6 +218,14 @@
   },
   {
    "score": 12,
+   "title": "Red Cross says it will meet with White House following report its HQ will be sold",
+   "url": "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501",
+   "outlets": 10,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 12,
    "title": "SpaceX Starship catches booster mid-air in Texas test, aims for double recovery",
    "url": "https://www.euronews.com/2026/12/22/spacex-starship-catches-booster-mid-air-in-texas-test-aims-for-double-recovery",
    "outlets": 10,
@@ -279,17 +287,6 @@
     "National Newswatch #7"
    ],
    "theme": "Canada and the U.S."
-  },
-  {
-   "score": 7,
-   "title": "AI is a tug of war: enthusiasm for the promise and fear of the risks.",
-   "url": "https://bruce728.substack.com/p/ai-is-a-tug-of-war-enthusiasm-for",
-   "outlets": 0,
-   "why": [
-    "National Newswatch #3",
-    "National Newswatch #5"
-   ],
-   "theme": ""
   }
  ],
  "canada": [
@@ -880,18 +877,6 @@
    "url": "https://www.halifaxexaminer.ca/morning-file/power-failure-vs-power-outage-the-etymological-history-of-corporate-spin/",
    "img": "live/img/ca-5840b46a2c5c.jpg",
    "img_src": "https://www.halifaxexaminer.ca/wp-content/uploads/2026/04/nova-scotia-power-crew-6-scaled.jpg"
-  },
-  {
-   "t": "Mon 8:44 a.m.",
-   "iso": "2026-12-21T13:44:20.221000+00:00",
-   "region": "Quebec",
-   "title": "Multigenerational support centre in Saint-Jérôme, Que., celebrates 60 years of service",
-   "summary": "A multi generational support centre in Saint-Jérôme is celebrating a pretty big milestone. For 60 years, Centre de la famille du grand Saint-Jérôme has functioned as a second family for anyone who needed it. They offer support for everything from food security to mental well-being.",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/montreal/centre-famille-grand-saint-jerome-60-year-anniversary-9.7464395",
-   "img": "live/img/ca-a4c6d266554a.jpg",
-   "img_src": "https://i.cbc.ca/ais/400879c3-bf3d-4a00-b1a0-63ed4233c4d6,1797811139853/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3BResize%3D620"
   }
  ],
  "auto": {
@@ -1298,17 +1283,44 @@
     "canada": "none",
     "theme": "",
     "top": false,
-    "fronts": 0,
-    "fronts_who": [],
+    "fronts": 1,
+    "fronts_who": [
+     "BBC News"
+    ],
     "rule": "No Canadian tie",
     "carriers": 5,
     "judgment": "regional",
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "rank": 5,
+    "live": "",
+    "weight": 24.0,
+    "score": 9,
+    "independent": 6,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 5,
+    "fronts_who": [
+     "The Globe and Mail",
+     "NBC News",
+     "CBS News",
+     "ABC News",
+     "BBC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 6,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
     "title": "SpaceX Starship catches booster mid-air in Texas test, aims for double recovery",
     "url": "https://www.euronews.com/2026/12/22/spacex-starship-catches-booster-mid-air-in-texas-test-aims-for-double-recovery",
-    "rank": 5,
+    "rank": 6,
     "live": "",
     "weight": 23.5,
     "score": 12,
@@ -1328,58 +1340,12 @@
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
-    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "rank": 6,
-    "live": "",
-    "weight": 23.0,
-    "score": 9,
-    "independent": 5,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 5,
-    "fronts_who": [
-     "The Globe and Mail",
-     "NBC News",
-     "CBS News",
-     "ABC News",
-     "BBC News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 6,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
-    "title": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general",
-    "url": "https://www.thestar.com/news/world/security-council-recommends-senior-un-official-catherine-pollard-as-caretaker-secretary-general/article_8f891111-48dc-5416-9eeb-69407cbd5e41.html",
+    "title": "Red Cross says it will meet with White House following report its HQ will be sold",
+    "url": "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501",
     "rank": 7,
     "live": "",
-    "weight": 16.0,
-    "score": 7,
-    "independent": 4,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "BBC News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 4,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
-    "title": "Red Cross says it will meet with White House following report its headquarters will be sold",
-    "url": "https://www.thestar.com/news/world/united-states/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold/article_65a0d3c9-5cf3-5eb6-80b5-c0401eaceee9.html",
-    "rank": 8,
-    "live": "",
-    "weight": 14.5,
-    "score": 7,
+    "weight": 23.0,
+    "score": 12,
     "independent": 3,
     "most_read": 0,
     "canada": "none",
@@ -1390,7 +1356,26 @@
      "NBC News"
     ],
     "rule": "No Canadian tie",
-    "carriers": 3,
+    "carriers": 4,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
+    "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+    "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+    "rank": 8,
+    "live": "",
+    "weight": 15.0,
+    "score": 7,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "No Canadian tie",
+    "carriers": 4,
     "judgment": "regional",
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
@@ -1444,6 +1429,10 @@
     "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
    },
    {
+    "title": "Red Cross says it will meet with White House following report its HQ will be sold",
+    "url": "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501"
+   },
+   {
     "title": "SpaceX Starship catches booster mid-air in Texas test, aims for double recovery",
     "url": "https://www.euronews.com/2026/12/22/spacex-starship-catches-booster-mid-air-in-texas-test-aims-for-double-recovery"
    },
@@ -1456,12 +1445,8 @@
     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "Red Cross says it will meet with White House following report its headquarters will be sold",
-    "url": "https://www.thestar.com/news/world/united-states/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold/article_65a0d3c9-5cf3-5eb6-80b5-c0401eaceee9.html"
-   },
-   {
-    "title": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general",
-    "url": "https://www.thestar.com/news/world/security-council-recommends-senior-un-official-catherine-pollard-as-caretaker-secretary-general/article_8f891111-48dc-5416-9eeb-69407cbd5e41.html"
+    "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+    "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
    }
   ]
  },
@@ -1789,20 +1774,6 @@
    "geo": "unknown"
   },
   {
-   "id": "Zc3BXp2RASg",
-   "r": "us",
-   "o": "Fox News",
-   "t": "Minnesota church HARASSED and STORMED by anti-ICE protesters for over a year",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=Zc3BXp2RASg",
-   "img": "https://i.ytimg.com/vi/Zc3BXp2RASg/hqdefault.jpg",
-   "up": "2026-12-22",
-   "added": "2026-12-22T06:20:22.312186+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "YL02OOKLhEE",
    "r": "us",
    "o": "ABC News",
@@ -1873,20 +1844,6 @@
    "geo": "unknown"
   },
   {
-   "id": "cf1rjVw8dsU",
-   "r": "us",
-   "o": "Bloomberg",
-   "t": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=cf1rjVw8dsU",
-   "img": "https://i.ytimg.com/vi/cf1rjVw8dsU/hqdefault.jpg",
-   "up": "2026-12-22",
-   "added": "2026-12-22T07:20:13.265427+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "-teQBXQsos8",
    "r": "us",
    "o": "Associated Press",
@@ -1901,16 +1858,16 @@
    "geo": "unknown"
   },
   {
-   "id": "6dTisEsoquc",
+   "id": "5YrniFPZRhM",
    "r": "us",
-   "o": "Bloomberg",
-   "t": "China Warns Against 'Silicon Curtain' as US Tightens Chip Curbs",
+   "o": "Fox News",
+   "t": "Guy Benson: This is a hotbed of MADNESS",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=6dTisEsoquc",
-   "img": "https://i.ytimg.com/vi/6dTisEsoquc/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=5YrniFPZRhM",
+   "img": "https://i.ytimg.com/vi/5YrniFPZRhM/hqdefault.jpg",
    "up": "2026-12-22",
-   "added": "2026-12-22T07:40:13.012130+00:00",
+   "added": "2026-12-22T07:50:12.995550+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1988,12 +1945,12 @@
    "id": "SCpGkJn5rAI",
    "r": "world",
    "o": "DW News",
-   "t": "Indonesians promised jobs in Russia ended up fighting in Ukraine | DW News",
+   "t": "How Indonesians seeking jobs abroad ended up fighting in Ukraine | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=SCpGkJn5rAI",
    "img": "https://i.ytimg.com/vi/SCpGkJn5rAI/hqdefault.jpg",
-   "up": "2026-12-22",
+   "up": "2026-12-21",
    "added": "2026-12-22T04:48:21.714558+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -2030,7 +1987,7 @@
    "id": "FC-dNERm5eU",
    "r": "world",
    "o": "Sky News",
-   "t": "Shoreham airshow crash: Families of victims send a message to Andy Burnham",
+   "t": "Shoreham crash: \"We're the little people trying to find answers- why did our son die?”",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=FC-dNERm5eU",
@@ -2325,7 +2282,7 @@
    "Opinion",
    "Pangram Is the Polygraph of the A.I. Era",
    "https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html",
-   "2026-12-22T06:00:05+00:00"
+   "2026-12-22T07:49:34+00:00"
   ],
   [
    "Fox News",
@@ -2410,8 +2367,8 @@
    "The United States has cleared a request by the Canadian government to purchase 16 Black Hawk helicopters, part of a military equipment package worth roughly $1.8 billion, The Canadian Press reports.",
    "Manitoba Premier Wab Kinew is signalling a new openness to reversing his government’s decision to end twice-yearly time changes after \"getting an earful\" from critics of the move, CBC News reports.",
    "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks, Euronews reports.",
+   "The head of the American Red Cross says the organization plans to meet with the White House following a report that its century-old Washington headquarters will be sold to President Donald Trump’s library foundation, The Associated Press reports.",
    "Russian forces also launched 154 drones at Ukraine overnight on Dec. 22, including 112 jet-powered ones, the Air Force reported.",
-   "US Congress passes AI chip export restrictions in wake of Nvidia scandal, BBC News reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -2815,13 +2772,26 @@
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E32F983__v1__HighRes__IsraelPoliticsProtest-1797715317.jpg?resize=1920%2C1440"
   },
   {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Tue 2:30 a.m.",
+   "iso": "2026-12-22T07:30:18+00:00",
+   "title": "Red Cross says it will meet with White House following report its HQ will be sold",
+   "summary": "The head of the American Red Cross says the organization plans to meet with the White House following a report that its century-old Washington headquarters will be sold to President Donald Trump's library foundation",
+   "outlet": "ABC News + Toronto Star (AP), BBC News, The Hill, CBS News, VOCM, CityNews, Middle East Eye",
+   "n": 7,
+   "url": "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501",
+   "img": "live/img/ca-6e37a44c79b1.jpg",
+   "img_src": "https://i.abcnewsfe.com/a/87575af8-0990-4cf3-8630-459819612106/wirestory_27a6939aa3258be9dc492d9846bba645_16x9.jpg?w=1600"
+  },
+  {
    "desk": "business",
    "pic": "chart",
    "t": "Tue 1:54 a.m.",
    "iso": "2026-12-22T06:54:51+00:00",
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-   "outlet": "BBC News, Toronto Star (AP), The Japan Times, The Japan Times (Reuters), The Hill, CBS News, NBC News",
+   "outlet": "BBC News, Toronto Star, The Japan Times, The Japan Times (Reuters), The Hill, CBS News, NBC News",
    "n": 7,
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "img": "live/img/ca-37a1f8272011.jpg",
@@ -2847,24 +2817,11 @@
    "iso": "2026-12-22T03:03:14+00:00",
    "title": "UN Security Council recommends Catherine Pollard as interim chief",
    "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
-   "outlet": "Al Jazeera, APTN News, Euronews, Toronto Star (AP), CityNews Vancouver, Daily Hive, Middle East Eye",
-   "n": 7,
+   "outlet": "Al Jazeera, APTN News, Toronto Star + Euronews (AP), CityNews Vancouver, Daily Hive, Middle East Eye",
+   "n": 6,
    "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
    "img": "live/img/ca-0bfbf329f765.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1797902718.jpg?resize=1920%2C1440"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Tue 12:37 a.m.",
-   "iso": "2026-12-22T05:37:41+00:00",
-   "title": "Red Cross says it will meet with White House following report its headquarters will be sold",
-   "summary": "The American Red Cross said Monday it planned to meet with the White House following a report that its century-old Washington headquarters will be sold by the federal government to",
-   "outlet": "Toronto Star (AP), BBC News, The Hill, CBS News, CityNews, Middle East Eye",
-   "n": 6,
-   "url": "https://www.thestar.com/news/world/united-states/red-cross-says-it-will-meet-with-white-house-following-report-its-headquarters-will-be-sold/article_65a0d3c9-5cf3-5eb6-80b5-c0401eaceee9.html",
-   "img": "live/img/ca-013e6a98efde.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/c/6b/c6bf6c5f-8643-5e83-84bd-d70ec3c48cfb/6b2a0d30e7e0a.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "us",
@@ -3154,7 +3111,7 @@
    "iso": "2026-12-21T23:41:00+00:00",
    "title": "Whiteside rejects 'false dichotomy' of activism versus moderation in B.C. NDP rebuild",
    "summary": "VICTORIA — Interim B.C. NDP leader Jennifer Whiteside says the party faces the task of rebuilding trust with British Columbians, and reflecting on the message that voters delivered in October.",
-   "outlet": "Times Colonist + Toronto Star + CKOM / PAnow + CTV News (CP)",
+   "outlet": "Times Colonist + Toronto Star + CKOM / PAnow + CTV News",
    "n": 1,
    "url": "https://www.timescolonist.com/national-news/whiteside-rejects-false-dichotomy-of-activism-versus-moderation-in-bc-ndp-rebuild-13157747",
    "img": "live/img/ca-26918ea7c7c2.jpg",
@@ -3335,16 +3292,16 @@
    "ca": true,
    "h": [
     "Add Global News to Home Screen Close",
-    "As AI bank fears surge, is your retirement fund protected from cyberattack?",
     "Canada’s TSB says software flaw shut down both engines on Airbus A220",
+    "As AI bank fears surge, is your retirement fund protected from cyberattack?",
     "Missing Ontario air ambulance reported electrical problem before disappearance: TSB",
-    "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
-    "Greenland’s PM feared capture by U.S. amid Trump’s annexation threat"
+    "Greenland’s PM feared capture by U.S. amid Trump’s annexation threat",
+    "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package"
    ],
    "u": [
     "",
-    "https://globalnews.ca/news/12201182/cyberattacks-retirement-cdic/",
     "",
+    "https://globalnews.ca/news/12201182/cyberattacks-retirement-cdic/",
     "",
     "",
     ""
@@ -3469,7 +3426,7 @@
     "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
     "New Israeli PM to meet Trump amid violent protests at home and simmering Mideast tensions",
     "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
-    "Man who killed 10 Black people in New York is convicted of hate crimes"
+    "Despite detainee deaths and reports of dismal conditions, ICE facility contract renewed"
    ],
    "u": [
     "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
@@ -3477,7 +3434,7 @@
     "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
     "https://www.nbcnews.com/world/israel/trump-mar-a-lago-meeting-israel-new-prime-minister-eisenkot-iran-gaza-rcna615315",
     "https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884",
-    "https://www.nbcnews.com/news/us-news/man-killed-10-black-people-new-york-convicted-hate-crimes-get-death-se-rcna615862"
+    "https://www.nbcnews.com/politics/immigration/detainee-deaths-reports-dismal-conditions-ice-facility-contract-renewe-rcna614981"
    ]
   },
   {
@@ -3526,16 +3483,16 @@
    "h": [
     "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
     "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-    "UN Security Council backs caretaker secretary general after deadlock to pick new leader",
     "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
-    "SpaceX successfully catches booster after Starship rocket launch",
-    "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life"
+    "Ukrainians in 'tormented city' see life upended by Russian strikes",
+    "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+    "SpaceX successfully catches booster after Starship rocket launch"
    ],
    "u": [
     "https://www.bbc.com/news/articles/ckq66r34m9z0o",
     "",
-    "https://www.bbc.com/news/articles/cq62282nr221o",
     "https://www.bbc.com/news/articles/c6kggmmjzrkdo",
+    "https://www.bbc.com/news/articles/cqrkkm5v2038o",
     "",
     ""
    ]
@@ -3550,7 +3507,7 @@
     "url": "https://www.youtube.com/watch?v=CQ6sXahVl_4",
     "img": "https://i.ytimg.com/vi/CQ6sXahVl_4/hqdefault.jpg",
     "story": "SpaceX attempts Starship launch after fuel leak stopped earlier countd",
-    "watching": "9",
+    "watching": "12",
     "also": [
      {
       "net": "Associated Press",
@@ -3565,7 +3522,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "98"
+    "watching": "101"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3574,7 +3531,7 @@
     "url": "https://www.youtube.com/watch?v=rBDtR1zyvAA",
     "img": "https://i.ytimg.com/vi/rBDtR1zyvAA/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "229",
+    "watching": "222",
     "rolling": true
    },
    {
@@ -3584,7 +3541,7 @@
     "url": "https://www.youtube.com/watch?v=XUvUgL9HDuI",
     "img": "https://i.ytimg.com/vi/XUvUgL9HDuI/hqdefault.jpg",
     "story": "Vessel traffic in Strait of Hormuz",
-    "watching": "2"
+    "watching": "4"
    },
    {
     "net": "Sky News",
@@ -3593,7 +3550,7 @@
     "url": "https://www.youtube.com/watch?v=VgqvWj5fx48",
     "img": "https://i.ytimg.com/vi/VgqvWj5fx48/hqdefault.jpg",
     "story": "Joanne Young urges law change after abusers sentenced| Mornings with W",
-    "watching": "380",
+    "watching": "431",
     "reports": [
      {
       "outlet": "CBC News",
@@ -3884,7 +3841,7 @@
     "iso": "2026-12-21T23:41:00+00:00",
     "title": "Whiteside rejects 'false dichotomy' of activism versus moderation in B.C. NDP rebuild",
     "summary": "VICTORIA — Interim B.C. NDP leader Jennifer Whiteside says the party faces the task of rebuilding trust with British Columbians, and reflecting on the message that voters delivered in October.",
-    "outlet": "Times Colonist + Toronto Star + CKOM / PAnow + CTV News (CP)",
+    "outlet": "Times Colonist + Toronto Star + CKOM / PAnow + CTV News",
     "n": 1,
     "url": "https://www.timescolonist.com/national-news/whiteside-rejects-false-dichotomy-of-activism-versus-moderation-in-bc-ndp-rebuild-13157747",
     "img": "live/img/ca-26918ea7c7c2.jpg",
@@ -3988,7 +3945,92 @@
    }
   ]
  },
- "bds": [],
+ "bds": [
+  {
+   "id": "bd-auto-e3a35f48",
+   "auto": true,
+   "desk": "United States",
+   "status": "Developing",
+   "at": "2026-12-22T06:54:51+00:00",
+   "exact": true,
+   "img": "live/img/auto-e3a35f48-37a1f82720.jpg",
+   "credit": "via BBC News",
+   "pic": "globe",
+   "h": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "lede": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "newl": "Now carried by 6 independent newsrooms.",
+   "rows": [
+    [
+     "BBC News",
+     "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+     [
+      1
+     ]
+    ],
+    [
+     "The Japan Times",
+     "The measure marks a major escalation of U.S. export controls in a move that risks reprisal by Beijing.",
+     [
+      3
+     ]
+    ],
+    [
+     "PBS NewsHour",
+     "The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia’s technology making its…",
+     [
+      4
+     ]
+    ],
+    [
+     "NBC News",
+     "The House of Representatives approved a sweeping package of export controls unanimously, sending it on to President Donald Trump’s desk to be signed into law. NBC News' Sahil Kapur explains the contents of the bill and its expected impact.",
+     [
+      5
+     ]
+    ],
+    [
+     "CBS News",
+     "A trio of bills had wide bipartisan support and passed both chambers in recent days as lawmakers wrapped up their work for the year.",
+     [
+      6
+     ]
+    ]
+   ],
+   "src": [
+    [
+     "BBC News",
+     "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     "Toronto Star",
+     "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
+     "https://www.thestar.com/news/world/united-states/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain/article_1154ac3c-439c-58e7-ba30-b2f35a463f42.html"
+    ],
+    [
+     "The Japan Times",
+     "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
+     "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/"
+    ],
+    [
+     "PBS NewsHour",
+     "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+     "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
+    ],
+    [
+     "NBC News",
+     "House passes bill to curb AI chip smuggling amid Nvidia probe",
+     "https://www.nbcnews.com/video/house-passes-bill-to-curb-ai-chip-smuggling-amid-nvidia-probe-275679301719"
+    ],
+    [
+     "CBS News",
+     "Congress passes package aimed at tightening AI chip exports",
+     "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
+    ]
+   ],
+   "lead": 1
+  }
+ ],
  "geo": {
   "-YVOgH-f4qQ": {
    "v": "unknown",
