@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-22T01:51:46.866072+00:00",
- "checkedLabel": "Mon 8:51 p.m.",
+ "checked": "2026-12-22T02:01:46.931787+00:00",
+ "checkedLabel": "Mon 9:01 p.m.",
  "stories": [
   {
    "key": "top",
@@ -38,6 +38,15 @@
   }
  ],
  "wire": [
+  [
+   "Mon 9:00 p.m.",
+   "World",
+   "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+   "Al Jazeera",
+   "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+   "2026-12-22T02:00:14+00:00",
+   1
+  ],
   [
    "Mon 8:45 p.m.",
    "Latest",
@@ -135,15 +144,6 @@
    "CBS News",
    "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
    "2026-12-22T01:18:42+00:00",
-   1
-  ],
-  [
-   "Mon 8:18 p.m.",
-   "U.S.",
-   "Purdue puts up record-breaking performance in 108-70 win over California Baptist",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/uncategorized/2026/12/21/purdue-puts-up-record-breaking-performance-in-108-70-win-over-california-baptist",
-   "2026-12-22T01:18:04+00:00",
    1
   ],
   [
@@ -344,6 +344,16 @@
   },
   {
    "score": 8,
+   "title": "The National | Winter storms blast multiple provinces",
+   "url": "https://www.cbc.ca/player/play/video/9.4236164",
+   "outlets": 3,
+   "why": [
+    "CBC News front #5"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 8,
    "title": "B.C. parents guilty of manslaughter in malnutrition death of girl",
    "url": "https://www.ctvnews.ca/vancouver/article/bc-parents-guilty-of-manslaughter-in-malnutrition-death-of-girl/",
    "outlets": 6,
@@ -375,14 +385,6 @@
    "score": 7,
    "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
    "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
-   "outlets": 5,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 7,
-   "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
-   "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
    "outlets": 5,
    "why": [],
    "theme": ""
@@ -1095,7 +1097,7 @@
        {
         "outlet": "Global News",
         "src": "Corus",
-        "byline": "\"Staff\" Name Third World Liberal Canada Anonymous Dennis Brady Dave Nicky Feltinaramo Roy stephenson Rob Asking for a fr"
+        "byline": "\"Staff\" Name Ali Third World Liberal Canada Anonymous Dennis Brady Dave Nicky Feltinaramo Roy stephenson Rob Asking for "
        }
       ],
       "copies": []
@@ -1454,28 +1456,9 @@
     "why_judged": "Regional: affects some people; carried by a few newsrooms."
    },
    {
-    "title": "Royal Canadian Air Force wants to pull the plug on troubled Cyclone helicopters",
-    "url": "https://www.cbc.ca/news/politics/air-force-helicopters-cyclone-military-lockheed-martin-9.7462867",
-    "rank": 4,
-    "live": "",
-    "weight": 5.5,
-    "score": 0,
-    "independent": 1,
-    "most_read": 0,
-    "canada": "canadian",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "Big Canadian exclusive: a major newsroom's interview or scoop, shown as Exclusive with the newsroom credited; ahead of any story from abroad",
-    "carriers": 1,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
     "title": "Israel’s Eisenkot seeks to show Trump he’s the right kind of ally",
     "url": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/israeli-pm-trump-ally/",
-    "rank": 5,
+    "rank": 4,
     "live": "",
     "weight": 13.5,
     "score": 6,
@@ -1512,6 +1495,11 @@
     "why": "not built: only 2 independent report(s) (3 sites)"
    },
    {
+    "title": "The National | Winter storms blast multiple provinces",
+    "score": 8,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
     "title": "B.C. parents guilty of manslaughter in malnutrition death of girl",
     "score": 8,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1537,11 +1525,6 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "The National | Winter storms blast multiple provinces",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole",
     "score": 6,
     "why": "not built: only 2 independent report(s) (4 sites)"
@@ -1554,87 +1537,7 @@
   ],
   "moved": [],
   "top_n": 2,
-  "more": [
-   {
-    "key": "scoop-d9e97148",
-    "words": [
-     "Royal",
-     "Canadian",
-     "Force",
-     "Cyclone"
-    ],
-    "score": 0,
-    "outlets": 1,
-    "carriers": 1,
-    "independent": 1,
-    "scoop": true,
-    "tag": "Exclusive",
-    "hub": "",
-    "title": "Royal Canadian Air Force wants to pull the plug on troubled Cyclone helicopters",
-    "url": "https://www.cbc.ca/news/politics/air-force-helicopters-cyclone-military-lockheed-martin-9.7462867",
-    "outlet": "CBC News",
-    "t": "Mon 12:59 p.m.",
-    "iso": "2026-12-21T17:59:11.978000+00:00",
-    "summary": "Canada's air force has recommended retiring its troubled Cyclone maritime helicopters, estimating a replacement fleet could save taxpayers between $6 billion and $8 billion over the coming decade. The proposal faces resistance within the Defence Department and the Carney government, partly because the military favours another American-made helicopter, sources say.",
-    "first": {
-     "outlet": "CBC News",
-     "url": "https://www.cbc.ca/news/politics/air-force-helicopters-cyclone-military-lockheed-martin-9.7462867",
-     "t": "Mon 12:59 p.m.",
-     "title": "Royal Canadian Air Force wants to pull the plug on troubled Cyclone helicopters"
-    },
-    "newest": "2026-12-21T17:59:11.978000+00:00",
-    "photo": {
-     "src": "live/img/scoop-d9e97148-22dcbc84b9.jpg",
-     "orig": "https://i.cbc.ca/ais/261a2279-561a-45bf-a76b-74ce4b36bedb,1797374791337/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C330%2C3000%2C1687%29%3BResize%3D620",
-     "caption": "A CH-148 Cyclone helicopter flies in Nova Scotia in 2020. The Cyclone program has gone through years of delays and technical setbacks, and has faced questions over whether it should be scrapped entirely. (Andrew Vaughan/The Canadian Press) — via CBC News",
-     "alt": "A CH-148 Cyclone helicopter flies in Nova Scotia in 2020. The Cyclone program has gone through years of delays and technical setbacks, and has faced questions o",
-     "outlet": "CBC News",
-     "url": "https://www.cbc.ca/news/politics/air-force-helicopters-cyclone-military-lockheed-martin-9.7462867"
-    },
-    "reports": [
-     {
-      "t": "Mon 12:59 p.m.",
-      "iso": "2026-12-21T17:59:11.978000+00:00",
-      "outlet": "CBC News",
-      "title": "Royal Canadian Air Force wants to pull the plug on troubled Cyclone helicopters",
-      "url": "https://www.cbc.ca/news/politics/air-force-helicopters-cyclone-military-lockheed-martin-9.7462867",
-      "desc": "Canada's air force has recommended retiring its troubled Cyclone maritime helicopters, estimating a replacement fleet could save taxpayers between $6 billion and $8 billion over the coming decade. The proposal faces resistance within the Defence Department and the Carney government, partly because the military favours another American-made helicopter, sources say."
-     }
-    ],
-    "sources": [
-     {
-      "t": "Mon 12:59 p.m.",
-      "iso": "2026-12-21T17:59:11.978000+00:00",
-      "outlet": "CBC News",
-      "title": "Royal Canadian Air Force wants to pull the plug on troubled Cyclone helicopters",
-      "url": "https://www.cbc.ca/news/politics/air-force-helicopters-cyclone-military-lockheed-martin-9.7462867",
-      "desc": "Canada's air force has recommended retiring its troubled Cyclone maritime helicopters, estimating a replacement fleet could save taxpayers between $6 billion and $8 billion over the coming decade. The proposal faces resistance within the Defence Department and the Carney government, partly because the military favours another American-made helicopter, sources say.",
-      "primary": false,
-      "wire": "",
-      "by": [
-       {
-        "outlet": "CBC News",
-        "src": "CBC News",
-        "byline": "own staff: reporter"
-       }
-      ],
-      "copies": []
-     }
-    ],
-    "theme": "",
-    "canada": "canadian",
-    "canus": false,
-    "incoherent": true,
-    "popular": 0,
-    "us_election": false,
-    "fronts": 0,
-    "fronts_ca": 0,
-    "fronts_who": [],
-    "judgment": "regional",
-    "judgment_why": "Regional: affects some people; carried beyond one city.",
-    "weight": 5.5
-   }
-  ],
+  "more": [],
   "passed_over": [
    {
     "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says",
@@ -1676,24 +1579,10 @@
    "geo": "unknown"
   },
   {
-   "id": "A0ZlnXbBIZ0",
-   "r": "ca",
-   "o": "CBC News",
-   "t": "Is AI-driven cyber chaos the new normal? | Power & Politics",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=A0ZlnXbBIZ0",
-   "img": "https://i.ytimg.com/vi/A0ZlnXbBIZ0/hqdefault.jpg",
-   "up": "2026-12-21",
-   "added": "2026-12-22T00:02:55.665649+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "hh4uD7gNgMk",
    "r": "ca",
    "o": "Global News",
-   "t": "Calgary reports multiple road crashes, flight cancellations after major snowstorm",
+   "t": "Multiple car crashes in Calgary after major snowstorm blankets city",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=hh4uD7gNgMk",
@@ -1760,20 +1649,6 @@
    "geo": "unknown"
   },
   {
-   "id": "3NU4mq-g6qA",
-   "r": "ca",
-   "o": "CP24",
-   "t": "Hundreds gather for the Kensington Market Winter Solstice Festival",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=3NU4mq-g6qA",
-   "img": "https://i.ytimg.com/vi/3NU4mq-g6qA/hqdefault.jpg",
-   "up": "2026-12-21",
-   "added": "2026-12-22T01:45:41.667626+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "SxvCcW-8lEo",
    "r": "ca",
    "o": "CBC News",
@@ -1788,30 +1663,58 @@
    "geo": "unknown"
   },
   {
-   "id": "uyEZ7kBEnOI",
+   "id": "EE89_n1hXWE",
    "r": "ca",
-   "o": "CTV News",
-   "t": "New push to solve decades-old cold case",
+   "o": "CBC News",
+   "t": "Why OpenAI shut down test model after it staged wedding, created 'daughter' | Hanomansing Live",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=uyEZ7kBEnOI",
-   "img": "https://i.ytimg.com/vi/uyEZ7kBEnOI/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=EE89_n1hXWE",
+   "img": "https://i.ytimg.com/vi/EE89_n1hXWE/hqdefault.jpg",
    "up": "2026-12-21",
-   "added": "2026-12-22T01:51:46.866072+00:00",
+   "added": "2026-12-22T02:01:46.931787+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
   {
-   "id": "aN98He2LAMU",
+   "id": "uH-_UN_vhc8",
    "r": "ca",
    "o": "CTV News",
-   "t": "London Cenotaph vandalized | CTV News London at 6, Mon. Dec. 21, 2026",
+   "t": "Melfort man sentenced to life for killing partner | CTV News Saskatoon at Six, Dec. 21, 2026",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=aN98He2LAMU",
-   "img": "https://i.ytimg.com/vi/aN98He2LAMU/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=uH-_UN_vhc8",
+   "img": "https://i.ytimg.com/vi/uH-_UN_vhc8/hqdefault.jpg",
    "up": "2026-12-21",
-   "added": "2026-12-22T01:51:46.866072+00:00",
+   "added": "2026-12-22T02:01:46.931787+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "h1uoNG6wWCk",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "Sault Area Hospital forecasts $24M deficit | CTV News Northern Ontario at 6 p.m. Dec. 21, 2026",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=h1uoNG6wWCk",
+   "img": "https://i.ytimg.com/vi/h1uoNG6wWCk/hqdefault.jpg",
+   "up": "2026-12-21",
+   "added": "2026-12-22T02:01:46.931787+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "nfpcvk4PhwY",
+   "r": "ca",
+   "o": "CP24",
+   "t": "20-year-old charged in the murder of his mother in Dundas | CTV News Toronto at Six for Dec.21, 2026",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=nfpcvk4PhwY",
+   "img": "https://i.ytimg.com/vi/nfpcvk4PhwY/hqdefault.jpg",
+   "up": "2026-12-21",
+   "added": "2026-12-22T02:01:46.931787+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2138,24 +2041,10 @@
    "geo": "unknown"
   },
   {
-   "id": "B77Tdc8gkVQ",
-   "r": "world",
-   "o": "DW News",
-   "t": "EU joins Serbia blast probe as fears grow over sabotage in Europe | DW News",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=B77Tdc8gkVQ",
-   "img": "https://i.ytimg.com/vi/B77Tdc8gkVQ/hqdefault.jpg",
-   "up": "2026-12-21",
-   "added": "2026-12-21T21:52:25.346015+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "2OBQjC3emcw",
    "r": "world",
    "o": "Sky News",
-   "t": "Mechanical arm catches booster in historic mission",
+   "t": "Musk's firm successfully catches booster in first part of mission",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=2OBQjC3emcw",
@@ -2197,7 +2086,7 @@
    "id": "VOcSG_lPy94",
    "r": "world",
    "o": "Reuters",
-   "t": "OpenAI's rogue AI experiment, Gaza UN shelter strike, UK abuse case | Reuters World News",
+   "t": "Why OpenAI pulled the plug on its AI-agent experiment | Reuters World News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=VOcSG_lPy94",
@@ -2232,6 +2121,20 @@
    "img": "https://i.ytimg.com/vi/4bToPScwQqY/hqdefault.jpg",
    "up": "2026-12-21",
    "added": "2026-12-22T01:15:41.520818+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "bwTMYe2DinE",
+   "r": "world",
+   "o": "DW News",
+   "t": "Why JD Vance is badly positioned for a 2028 presidential run | DW News",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=bwTMYe2DinE",
+   "img": "https://i.ytimg.com/vi/bwTMYe2DinE/hqdefault.jpg",
+   "up": "2026-12-21",
+   "added": "2026-12-22T02:01:46.931787+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -2488,6 +2391,13 @@
  ],
  "eds": [
   [
+   "Toronto Star",
+   "Opinion",
+   "Business Correction for Dec. 22",
+   "https://www.thestar.com/opinion/corrections/business-correction-for-dec-22/article_e57008f9-ba4a-4e74-a430-33199852c00e.html",
+   "2026-12-21T22:01:00+00:00"
+  ],
+  [
    "The Globe and Mail (subscribers)",
    "Editorial",
    "The very real power of reading fiction",
@@ -2573,12 +2483,19 @@
     "outlet": "CBC News",
     "title": "Carney says 'we're almost there' on U.S. tariff deal, plans to work on it over holidays",
     "url": "https://www.cbc.ca/player/play/video/9.7467973"
+   },
+   {
+    "t": "Fri 5:00 a.m.",
+    "iso": "2026-12-18T10:00:00+00:00",
+    "outlet": "Toronto Star",
+    "title": "Canada-U.S. relations neared a breaking point in 2026. The U.S. ambassador thinks they can recover",
+    "url": "https://www.thestar.com/politics/canada-u-s-relations-neared-a-breaking-point-in-2026-the-u-s-ambassador-thinks-they-can-recover/article_c64bad74-fcea-42c3-9695-b305ce1a280a.html"
    }
   ],
   "usmedia": []
  },
  "brief": {
-  "edition": "Monday evening, December 21",
+  "edition": "Monday night, December 21",
   "lines": [
    "Good evening. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "The United States has cleared a request by the Canadian government to purchase 16 Black Hawk helicopters, part of a military equipment package worth roughly $1.8 billion, The Canadian Press reports.",
@@ -2862,6 +2779,16 @@
    "img": "https://yellowknifer.com/wp-content/uploads/sites/55/2026/12/toy20drive.jpg?w=1024"
   },
   {
+   "o": "SooToday",
+   "region": "Sault Ste. Marie",
+   "arctic": false,
+   "h": "Is David Wilcox not coming here for Bon Soo?",
+   "u": "https://www.sootoday.com/local-entertainment/is-david-wilcox-not-coming-here-for-bon-soo-13158744",
+   "t": "Mon 8:56 p.m.",
+   "desc": "'For health reasons I must stop playing live for a while,' Wilcox told fans",
+   "img": "https://www.vmcdn.ca/f/files/sootoday/2023-03-11-david-wilcox4.jpg;w=960;h=640;mode=crop"
+  },
+  {
    "o": "The Coast",
    "region": "Halifax",
    "arctic": false,
@@ -2870,16 +2797,6 @@
    "t": "Mon 8:50 p.m.",
    "desc": "After an unexpected career change, Emily Blair opened the Barrington Street gallery to give fine craft artists a place to showcase their work, connect with audiences and build a stronger future for the province’s creative sector.",
    "img": "https://www.thecoast.ca/wp-content/uploads/2026/12/image16.png"
-  },
-  {
-   "o": "CKOM / PAnow",
-   "region": "Saskatchewan",
-   "arctic": false,
-   "h": "VIDEO: Whiteouts, blowing snow slam Sask. highways as storm hits",
-   "u": "https://www.ckom.com/2026/12/21/video-whiteouts-blowing-snow-slam-sask-highways-as-storm-hits/",
-   "t": "Mon 8:49 p.m.",
-   "desc": "Viscount has opened its rink for stranded drivers, semi-trucks are parking in Davidson and someone in Young has offered space for travellers to shelter as the storm makes travel hazardous.",
-   "img": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/648/files/2026/12/dmj-file-122026.jpg"
   }
  ],
  "clocks": [
@@ -3033,6 +2950,19 @@
    "img_src": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg"
   },
   {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Mon 7:42 p.m.",
+   "iso": "2026-12-22T00:42:27+00:00",
+   "title": "SpaceX shares donated by company, Musk land in Trump Accounts",
+   "summary": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced.",
+   "outlet": "CBS News, Toronto Star + PBS NewsHour + CTV News (AP), Toronto Star, The Hill",
+   "n": 4,
+   "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+   "img": "live/img/ca-2686a76a7c55.jpg",
+   "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/02e52fbc-e27e-4876-a16b-64d454a8cf6d/thumbnail/1200x630/8f11935a12ae24dce30eb98ea0a1e317/gettyimages-2309051601.jpg"
+  },
+  {
    "desk": "world",
    "pic": "globe",
    "t": "Mon 7:39 p.m.",
@@ -3065,7 +2995,7 @@
    "iso": "2026-12-22T00:45:14+00:00",
    "title": "Timothée Chalamet calls for AI guardrails on SNL appearance",
    "summary": "",
-   "outlet": "CBS News, Toronto Star (AP), BBC News",
+   "outlet": "CBS News, Toronto Star, BBC News",
    "n": 3,
    "url": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
    "img": "live/img/ca-e268e51d7e32.jpg",
@@ -3082,19 +3012,6 @@
    "n": 3,
    "url": "https://www.politico.com/live-updates/2026/12/21/congress/boebert-resigns-launches-cameo-01223684",
    "img": ""
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Mon 7:42 p.m.",
-   "iso": "2026-12-22T00:42:27+00:00",
-   "title": "SpaceX shares donated by company, Musk land in Trump Accounts",
-   "summary": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced.",
-   "outlet": "CBS News, Toronto Star + PBS NewsHour + CTV News (AP), The Hill",
-   "n": 3,
-   "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
-   "img": "live/img/ca-2686a76a7c55.jpg",
-   "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/02e52fbc-e27e-4876-a16b-64d454a8cf6d/thumbnail/1200x630/8f11935a12ae24dce30eb98ea0a1e317/gettyimages-2309051601.jpg"
   },
   {
    "desk": "world",
@@ -3116,7 +3033,7 @@
    "iso": "2026-12-22T01:24:06+00:00",
    "title": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole",
    "summary": "SALT LAKE CITY (AP) — Ruby Franke, a parenting advice YouTuber who was convicted of abusing her children, will remain in prison for at least five more years after a Utah parole board on Monday declined to grant her parole.",
-   "outlet": "Times Colonist + Toronto Star + PBS NewsHour (AP), CBS News",
+   "outlet": "Times Colonist + Toronto Star + PBS NewsHour, CBS News",
    "n": 2,
    "url": "https://www.timescolonist.com/world-news/parenting-advice-youtuber-ruby-franke-convicted-of-child-abuse-in-utah-denied-parole-13158500",
    "img": "live/img/ca-bf20a511fcee.jpg",
@@ -3150,15 +3067,27 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Mon 8:45 p.m.",
-   "iso": "2026-12-22T01:45:52+00:00",
-   "title": "SIU clears Windsor police officers in fatal shooting of knife-wielding man",
-   "summary": "Ontario’s Special Investigations Unit has cleared two Windsor police officers in the fatal shooting of a 40-year-old man earlier this year.",
-   "outlet": "CTV News + Toronto Star + Narcity (CP)",
+   "t": "Mon 6:12 p.m.",
+   "iso": "2026-12-21T23:12:35+00:00",
+   "title": "Grand Council Treaty #3 places grand deputy chief on ‘non-disciplinary’ leave",
+   "summary": "GCT3, which represents 28 First Nations, has put Grand Deputy Chief Cheyenne Vandermeer on leave, the organization announced Saturday.",
+   "outlet": "APTN News, Toronto Star + Euronews (AP)",
+   "n": 2,
+   "url": "https://www.aptnnews.ca/national-news/grand-council-treaty-3-places-grand-deputy-chief-on-non-disciplinary-leave/",
+   "img": ""
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Mon 8:48 p.m.",
+   "iso": "2026-12-22T01:48:54+00:00",
+   "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
+   "summary": "Kentucky Democrat Kenya Wade says she was unaware of her October court date before her arrest on a traffic warrant in Louisville, weeks before taking office.",
+   "outlet": "Fox News",
    "n": 1,
-   "url": "https://www.ctvnews.ca/windsor/article/siu-clears-windsor-police-officers-in-fatal-shooting-of-knife-wielding-man/",
-   "img": "live/img/ca-bfacc173e4a5.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/PDZQLAA7JR5UWBFDNNHPJEOR2Q.jpg?smart=true&auth=c2eca0defd06c10fae0ac57a74fa3a03c05c47f22294150fbbf8cdf5df421460&width=1200&height=630"
+   "url": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
+   "img": "live/img/ca-0788ee0b5cb9.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/kenya-wade-kentucky-democrat-arrest-mugshot-state-capitol-1.png"
   },
   {
    "desk": "politics",
@@ -3205,23 +3134,11 @@
    "iso": "2026-12-22T01:21:16+00:00",
    "title": "Carney names new chief statistician, competition commissioner",
    "summary": "Prime Minister Mark Carney has tapped a director from the International Monetary Fund to become Canada’s chief statistician as part of a broader shakeup in the senior ranks of the public service.",
-   "outlet": "CTV News + CP24 (CP)",
+   "outlet": "CTV News + Toronto Star + CP24 (CP)",
    "n": 1,
    "url": "https://www.ctvnews.ca/politics/article/carney-names-new-chief-statistician-competition-commissioner/",
    "img": "live/img/ca-b62825ded17b.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/CUPXO5UYUDNNHUO32JFAVOY6K4.jpg?smart=true&auth=2c5f0bc5bd35416e4d712e654987e6d2fe10bfa890c9ea7e39106371d0fad6e8&width=1200&height=630"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Mon 8:21 p.m.",
-   "iso": "2026-12-22T01:21:04+00:00",
-   "title": "Jamarion Batemon tallies season-high 25 points, Iowa State cruises past Northern Arizona 75-52",
-   "summary": "AMES, Iowa (AP) — Jamarion Batemon scored a season-high 25 points off the bench, and Iowa State beat Northern Arizona 75-52 on Monday for its sixth straight victory.",
-   "outlet": "The Canadian Press (via Winnipeg Free Press)",
-   "n": 1,
-   "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/21/jamarion-batemon-tallies-season-high-25-points-iowa-state-cruises-past-northern-arizona-75-52",
-   "img": ""
   },
   {
    "desk": "politics",
@@ -3522,17 +3439,17 @@
     "‘Good neighbours, they don’t always agree’: U.S. ambassador sends message to Canada after turbulent year",
     "B.C. parents guilty of manslaughter after 6-year-old daughter dies of malnutrition",
     "What does the Canada Deposit Insurance Corporation actually cover? Here’s what experts say",
-    "Woman killed, son charged with murder: Ontario police",
-    "U.S. Senate, House approve chips export-control legislation, send bill to Trump",
-    "A mother’s unsolved Christmas Day murder may hold the key to reuniting two Canadian brothers"
+    "Travelling over the holidays? Here’s where snowstorms are headed this week",
+    "These were the top names for babies in Ontario last year",
+    "Woman killed, son charged with murder: Ontario police"
    ],
    "u": [
     "https://www.ctvnews.ca/world/trumps-tariffs/article/good-neighbours-they-dont-always-agree-us-ambassador-shares-year-end-message-on-canada-us-trade-relations/",
     "https://www.ctvnews.ca/vancouver/article/bc-parents-guilty-of-manslaughter-in-malnutrition-death-of-girl/",
     "https://www.ctvnews.ca/business/article/what-does-the-canada-deposit-insurance-corporation-actually-cover-heres-what-experts-say/",
-    "https://www.ctvnews.ca/toronto/article/homicide-unit-investigating-incident-in-dundas-ont/",
-    "https://www.ctvnews.ca/sci-tech/article/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/",
-    "https://www.ctvnews.ca/vancouver/article/a-mothers-unsolved-christmas-day-murder-may-hold-the-key-to-reuniting-two-canadian-brothers/"
+    "https://www.ctvnews.ca/weather/article/snowstorms-heading-to-western-and-atlantic-canada/",
+    "https://www.ctvnews.ca/toronto/article/these-were-the-most-popular-baby-names-in-ontario-in-2025/",
+    "https://www.ctvnews.ca/toronto/article/homicide-unit-investigating-incident-in-dundas-ont/"
    ]
   },
   {
@@ -3710,7 +3627,7 @@
    "ca": false,
    "h": [
     "Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign",
-    "The Playlist: Tyla, Elena Rose and Jeezy",
+    "ABC News Live Prime With Linsey Davis",
     "Judge recommends Luigi Mangione serve his sentence at a prison close to home",
     "House unanimously passes chip export controls after Nvidia chip-smuggling hearings",
     "Payton Gendron, Buffalo supermarket mass shooter, found guilty in federal court",
@@ -3755,7 +3672,7 @@
     "url": "https://www.youtube.com/watch?v=CQ6sXahVl_4",
     "img": "https://i.ytimg.com/vi/CQ6sXahVl_4/hqdefault.jpg",
     "story": "SpaceX attempts Starship launch after fuel leak stopped earlier countd",
-    "watching": "35",
+    "watching": "43",
     "also": [
      {
       "net": "Associated Press",
@@ -3770,7 +3687,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "211"
+    "watching": "208"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3779,7 +3696,7 @@
     "url": "https://www.youtube.com/watch?v=rBDtR1zyvAA",
     "img": "https://i.ytimg.com/vi/rBDtR1zyvAA/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "453",
+    "watching": "424",
     "rolling": true
    },
    {
@@ -3861,7 +3778,7 @@
    "story": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq st",
    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-   "updated": "2026-12-22T01:45:00+00:00",
+   "updated": "2026-12-22T02:00:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261220__E3332WH__v1__HighRes__IraqIranUsConflictHezbollah-1797896944_cf80bc-1797897190.jpg?resize=1200%2C630&quality=80"
   }
@@ -4040,7 +3957,7 @@
     "iso": "2026-12-22T01:21:16+00:00",
     "title": "Carney names new chief statistician, competition commissioner",
     "summary": "Prime Minister Mark Carney has tapped a director from the International Monetary Fund to become Canada’s chief statistician as part of a broader shakeup in the senior ranks of the public service.",
-    "outlet": "CTV News + CP24 (CP)",
+    "outlet": "CTV News + Toronto Star + CP24 (CP)",
     "n": 1,
     "url": "https://www.ctvnews.ca/politics/article/carney-names-new-chief-statistician-competition-commissioner/",
     "img": "live/img/ca-b62825ded17b.jpg",
@@ -4917,9 +4834,11 @@
   "-NabWfv-VdA"
  ],
  "noembed": [
+  "J3FV4iY8p5w",
   "L6qtnHZxwEw",
   "NuEr0Q_AS6U",
   "ldElU-Q5Qyo",
-  "t_HBrWb84eY"
+  "t_HBrWb84eY",
+  "v_DD3vXpxqA"
  ]
 }
