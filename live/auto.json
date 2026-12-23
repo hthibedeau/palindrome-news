@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-23T07:35:13.769702+00:00",
- "checkedLabel": "Wed 2:35 a.m.",
+ "checked": "2026-12-23T07:45:13.931468+00:00",
+ "checkedLabel": "Wed 2:45 a.m.",
  "stories": [
   {
    "key": "top",
@@ -31,9 +31,18 @@
  ],
  "wire": [
   [
+   "Wed 2:33 a.m.",
+   "U.S.",
+   "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/asia/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte/article_ce309245-24cc-5696-a2cb-228fec918c35.html",
+   "2026-12-23T07:33:04+00:00",
+   2
+  ],
+  [
    "Wed 2:21 a.m.",
    "World",
-   "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
    "BBC News",
    "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "2026-12-23T07:21:26+00:00",
@@ -46,7 +55,7 @@
    "Al Jazeera",
    "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
    "2026-12-23T07:05:53+00:00",
-   3
+   2
   ],
   [
    "Wed 2:01 a.m.",
@@ -73,7 +82,7 @@
    "Toronto Star",
    "https://www.thestar.com/news/world/australia/new-zealand-mayor-is-censured-by-auckland-council-for-allegedly-threatening-a-reporter/article_e5bb28d4-7ee1-58bb-85a9-8847c3918bc4.html",
    "2026-12-23T06:55:08+00:00",
-   2
+   1
   ],
   [
    "Wed 1:49 a.m.",
@@ -173,15 +182,6 @@
    "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
    "2026-12-23T04:54:18+00:00",
    1
-  ],
-  [
-   "Tue 11:38 p.m.",
-   "World",
-   "UK man filmed threatening to ‘go to mosque and kill’",
-   "Al Jazeera",
-   "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
-   "2026-12-23T04:38:18+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -227,7 +227,7 @@
    "score": 20,
    "title": "Oscar-winning director and actor Clint Eastwood dead at 96",
    "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-dead-9.7472730",
-   "outlets": 19,
+   "outlets": 20,
    "why": [
     "CBC News front #2"
    ],
@@ -923,8 +923,8 @@
     "words": [
      "schwarzenegger",
      "oscar-winning",
-     "spielberg",
      "hollywood",
+     "spielberg",
      "eastwood",
      "clint"
     ],
@@ -1299,7 +1299,7 @@
     "incoherent": false,
     "popular": 5,
     "us_election": false,
-    "fronts": 8,
+    "fronts": 9,
     "fronts_ca": 5,
     "fronts_who": [
      "CTV News",
@@ -1308,11 +1308,12 @@
      "The Globe and Mail",
      "CP24",
      "NBC News",
+     "CBS News",
      "ABC News",
      "BBC News"
     ],
     "judgment": "national",
-    "judgment_why": "National: leading 8 front pages (CTV News, Global News, Toronto Star, The Globe and Mail, CP24, NBC News).",
+    "judgment_why": "National: leading 9 front pages (CTV News, Global News, Toronto Star, The Globe and Mail, CP24, NBC News).",
     "weight": 51,
     "videos": [
      {
@@ -1342,7 +1343,7 @@
      {
       "net": "ABC News",
       "url": "https://www.youtube.com/watch?v=hd-9N7mdXxQ",
-      "title": "Hollywood legend Clint Eastwood dies at 96",
+      "title": "Screen legend Clint Eastwood dies at 96",
       "img": "https://i.ytimg.com/vi/hd-9N7mdXxQ/hqdefault.jpg",
       "rec": false,
       "up": ""
@@ -1363,7 +1364,7 @@
     "canada": "general",
     "theme": "",
     "top": true,
-    "fronts": 8,
+    "fronts": 9,
     "fronts_who": [
      "CTV News",
      "Global News",
@@ -1371,13 +1372,14 @@
      "The Globe and Mail",
      "CP24",
      "NBC News",
+     "CBS News",
      "ABC News",
      "BBC News"
     ],
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
     "carriers": 17,
     "judgment": "national",
-    "why_judged": "National: leading 8 front pages (CTV News, Global News, Toronto Star, The Globe and Mail, CP24, NBC News)."
+    "why_judged": "National: leading 9 front pages (CTV News, Global News, Toronto Star, The Globe and Mail, CP24, NBC News)."
    },
    {
     "title": "SpaceX Starship lands in Texas, completing first full recovery of rocket",
@@ -1391,8 +1393,9 @@
     "canada": "tie",
     "theme": "",
     "top": false,
-    "fronts": 1,
+    "fronts": 2,
     "fronts_who": [
+     "CBS News",
      "ABC News"
     ],
     "rule": "From abroad, tied to Canada",
@@ -1498,9 +1501,9 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "New Zealand mayor is censured by Auckland Council for allegedly threatening a reporter",
+    "title": "US military kills two people in strike on alleged drug boat in Caribbean",
     "score": 5,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+    "why": "not built: only 2 independent report(s) (3 sites)"
    }
   ],
   "moved": [],
@@ -1538,7 +1541,7 @@
      "alt": "SpaceX's mega rocket Starship lifts off for a test flight from Starbase, Texas, Monday, Dec. 21, 2026. (AP Photo/Eric Gay)",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/sci-tech/article/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
-     "since": "2026-12-23T07:37:57.007896+00:00"
+     "since": "2026-12-23T07:47:39.765626+00:00"
     },
     "photo_seen": [
      "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/1296cd78-0d7c-469d-b721-75cc05bb0d51/thumbnail/1200x630/9a773a1fe4fe34f51849ee5c63fd4c1f/gettyimages-2311258450.jpg"
@@ -1738,9 +1741,10 @@
     "incoherent": false,
     "popular": 0,
     "us_election": false,
-    "fronts": 1,
+    "fronts": 2,
     "fronts_ca": 0,
     "fronts_who": [
+     "CBS News",
      "ABC News"
     ],
     "judgment": "national",
@@ -1868,7 +1872,7 @@
    "id": "oAedN6ZDfX4",
    "r": "ca",
    "o": "Global News",
-   "t": "Banks struggle to keep up as Canadians stash cash amid Ottawa's cyberattack warnings",
+   "t": "Some bank branches running out of cash after Ottawa’s cyberattack warning",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=oAedN6ZDfX4",
@@ -1957,7 +1961,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=xBw-dBqWEB4",
    "img": "https://i.ytimg.com/vi/xBw-dBqWEB4/hqdefault.jpg",
-   "up": "2026-12-23",
+   "up": "2026-12-22",
    "added": "2026-12-23T04:45:59.532728+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -2089,20 +2093,6 @@
    "geo": "unknown"
   },
   {
-   "id": "ke_ciDmH4us",
-   "r": "us",
-   "o": "Fox News",
-   "t": "'FREE MONEY': Parents RUSH to claim Trump accounts as SpaceX shares land",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=ke_ciDmH4us",
-   "img": "https://i.ytimg.com/vi/ke_ciDmH4us/hqdefault.jpg",
-   "up": "2026-12-23",
-   "added": "2026-12-23T06:14:38.441332+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "BFDSJUCiQBo",
    "r": "us",
    "o": "Associated Press",
@@ -2173,20 +2163,6 @@
    "geo": "unknown"
   },
   {
-   "id": "zymg8l3OEqc",
-   "r": "us",
-   "o": "Bloomberg",
-   "t": "Trump Signals Reservation on China Chip Curbs",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=zymg8l3OEqc",
-   "img": "https://i.ytimg.com/vi/zymg8l3OEqc/hqdefault.jpg",
-   "up": "2026-12-23",
-   "added": "2026-12-23T07:05:14.371511+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "OTJ_ZosxADk",
    "r": "us",
    "o": "CBS News",
@@ -2239,6 +2215,34 @@
    "img": "https://i.ytimg.com/vi/qa_oy-FBieE/hqdefault.jpg",
    "up": "2026-12-23",
    "added": "2026-12-23T07:15:13.853991+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "o5xUMSK1jHk",
+   "r": "us",
+   "o": "Fox News",
+   "t": "Todd Piro: This cannot be EXCUSED",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=o5xUMSK1jHk",
+   "img": "https://i.ytimg.com/vi/o5xUMSK1jHk/hqdefault.jpg",
+   "up": "2026-12-23",
+   "added": "2026-12-23T07:45:13.931468+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "K_3rQtFxJds",
+   "r": "us",
+   "o": "Bloomberg",
+   "t": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=K_3rQtFxJds",
+   "img": "https://i.ytimg.com/vi/K_3rQtFxJds/hqdefault.jpg",
+   "up": "2026-12-23",
+   "added": "2026-12-23T07:45:13.931468+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2418,11 +2422,11 @@
   },
   {
    "o": "Fox News",
-   "h": "LSU men's basketball keeps winning going in first game without suspended coach Will Wade",
-   "u": "https://www.foxnews.com/outkick-sports/lsu-mens-basketball-keeps-winning-going-first-game-without-suspended-coach-will-wade",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/LSU-Tigers-basketball-coach-Will-Wade.jpg",
-   "w": "Tue 10:37 p.m.",
-   "iso": "2026-12-23T03:37:18+00:00"
+   "h": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
+   "u": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/trump-cheung-air-force-one.jpg",
+   "w": "Wed 2:39 a.m.",
+   "iso": "2026-12-23T07:39:18+00:00"
   },
   {
    "o": "NPR",
@@ -3147,9 +3151,9 @@
    "tz": "Europe/Kyiv",
    "world": true,
    "w": "Ceasefire",
-   "label": "Russian air strikes kill at least 10 in Ukraine on eve of…",
+   "label": "Russian strikes kill at least 10 in Ukraine on eve of…",
    "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "title": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
    "outlet": "BBC News",
    "t": "Wed 2:21 a.m.",
    "hot": true
@@ -3183,16 +3187,17 @@
    "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Wed 1:56 a.m.",
-   "iso": "2026-12-23T06:56:51+00:00",
-   "title": "Steven Spielberg, Morgan Freeman and Arnold Schwarzenegger lead tributes for Clint Eastwood",
-   "summary": "",
-   "outlet": "Euronews, Al Jazeera, Times Colonist, CBS News, BBC News, NBC News, The Hill",
-   "n": 7,
-   "url": "https://www.euronews.com/2026/12/23/steven-spielberg-morgan-freeman-and-arnold-schwarzenegger-lead-tributes-for-clint-eastwood",
-   "img": ""
+   "desk": "us",
+   "pic": "podium",
+   "t": "Wed 2:39 a.m.",
+   "iso": "2026-12-23T07:39:18+00:00",
+   "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
+   "summary": "President Donald Trump named Jarrod Agen as White House communications director, replacing Steven Cheung, who is stepping down after nearly two years in the role.",
+   "outlet": "Fox News, Euronews, Al Jazeera, Times Colonist, CBS News, BBC News, NBC News, The Hill",
+   "n": 8,
+   "url": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
+   "img": "live/img/ca-b566caff095b.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/trump-cheung-air-force-one.jpg"
   },
   {
    "desk": "business",
@@ -3327,15 +3332,15 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Wed 1:55 a.m.",
-   "iso": "2026-12-23T06:55:08+00:00",
-   "title": "New Zealand mayor is censured by Auckland Council for allegedly threatening a reporter",
-   "summary": "WELLINGTON, New Zealand (AP) — Council members in New Zealand’s biggest city, Auckland, voted Wednesday to censure the mayor and endorsed his plan to receive conflict resolution training after a",
-   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press), Daily Hive",
+   "t": "Wed 1:49 a.m.",
+   "iso": "2026-12-23T06:49:52+00:00",
+   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+   "summary": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
+   "outlet": "Al Jazeera, CBC News + Toronto Star (AP)",
    "n": 2,
-   "url": "https://www.thestar.com/news/world/australia/new-zealand-mayor-is-censured-by-auckland-council-for-allegedly-threatening-a-reporter/article_e5bb28d4-7ee1-58bb-85a9-8847c3918bc4.html",
-   "img": "live/img/ca-050740d4ebd0.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/9c/49ce5103-3ce5-5a9a-abde-4c5e235bf12f/6b2b71710e995.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+   "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+   "img": "live/img/ca-82811aa47dd2.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/screengrab-1798005352.png?resize=1920%2C1440"
   },
   {
    "desk": "business",
@@ -3377,6 +3382,19 @@
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580649.JPG?v=3.1"
   },
   {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Tue 8:48 p.m.",
+   "iso": "2026-12-23T01:48:28.953000+00:00",
+   "title": "Oilers captain Connor McDavid and wife Lauren Kyle McDavid expecting their 1st child",
+   "summary": "The captain and star of the NHL's Edmonton Oilers and his wife, Lauren Kyle McDavid, announced on social media Tuesday they are expecting their first child.",
+   "outlet": "CBC News + CityNews Edmonton + CTV News (CP), Daily Hive",
+   "n": 2,
+   "url": "https://www.cbc.ca/news/canada/edmonton/edmonton-oilers-connor-mcdavid-lauren-child-9.7472724",
+   "img": "live/img/ca-19275264f012.jpg",
+   "img_src": "https://i.cbc.ca/ais/3448fc9e-4e79-41aa-a3dc-e6e91e5fc0b6,1797989006016/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C285%2C2813%2C1582%29%3BResize%3D620"
+  },
+  {
    "desk": "us",
    "pic": "podium",
    "t": "Tue 7:40 p.m.",
@@ -3401,6 +3419,19 @@
    "img": ""
   },
   {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Wed 2:33 a.m.",
+   "iso": "2026-12-23T07:33:04+00:00",
+   "title": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte",
+   "summary": "MANILA, Philippines (AP) — The Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.’s vice presidential nominee to replace Sara Duterte after an impeachment court expelled",
+   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press)",
+   "n": 1,
+   "url": "https://www.thestar.com/news/world/asia/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte/article_ce309245-24cc-5696-a2cb-228fec918c35.html",
+   "img": "live/img/ca-e0101a406d1b.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/b/15/b1529db2-f5b5-5471-9288-4f50789018c9/6b2b79a551eee.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+  },
+  {
    "desk": "business",
    "pic": "chart",
    "t": "Wed 12:47 a.m.",
@@ -3423,32 +3454,6 @@
    "n": 1,
    "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
    "img": ""
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Tue 9:54 p.m.",
-   "iso": "2026-12-23T02:54:42+00:00",
-   "title": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
-   "summary": "Democrat David Dillie was kicked out of his Georgia House race after a judge ruled he voted in Nevada's June primary, voiding the District 161 results.",
-   "outlet": "Fox News",
-   "n": 1,
-   "url": "https://www.foxnews.com/politics/georgia-judge-disqualifies-democrat-who-voted-nevada-primary-opening-seat-gop",
-   "img": "live/img/ca-cb7224bb59ba.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/political-ga-split.jpg"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Tue 9:31 p.m.",
-   "iso": "2026-12-23T02:31:03+00:00",
-   "title": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
-   "summary": "Rep. James Gallagher says two Chico City Council members who stayed seated for the Pledge of Allegiance don't belong in public office, sparking a feud.",
-   "outlet": "Fox News",
-   "n": 1,
-   "url": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm",
-   "img": "live/img/ca-8b62be43c1e9.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/chico-city-council-pledge-of-allegiance_001.jpg"
   },
   {
    "desk": "politics",
@@ -3765,7 +3770,7 @@
     "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
     "Doctor at centre of licensing controversy denies allegations at Nova Scotia sex-assault trial",
     "Ottawa urged to press for Jimmy Lai to be freed after reports of jailed publisher’s hospitalization",
-    "Most gifted Globe stories of 2026"
+    "The top 10 business stories of 2026"
    ],
    "u": [
     "https://www.theglobeandmail.com/world/us-politics/article-trump-israel-eisenkot-meeting-discuss-iran-gaza/",
@@ -3847,6 +3852,26 @@
    ]
   },
   {
+   "o": "CBS News",
+   "ca": false,
+   "h": [
+    "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
+    "Trump confirms deal to sell Red Cross headquarters to his library",
+    "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+    "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
+    "Democrats question legality of Social Security email to retirees",
+    "SpaceX Starship lands in Texas, completing first full recovery of rocket"
+   ],
+   "u": [
+    "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+    "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
+    "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+    "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+    "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/",
+    "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/"
+   ]
+  },
+  {
    "o": "ABC News",
    "ca": false,
    "h": [
@@ -3896,7 +3921,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "56"
+    "watching": "49"
    },
    {
     "net": "Associated Press",
@@ -3905,7 +3930,7 @@
     "url": "https://www.youtube.com/watch?v=JlmMH_7XK20",
     "img": "https://i.ytimg.com/vi/JlmMH_7XK20/hqdefault.jpg",
     "story": "China’s Shenzhou-23 crew speaks about its space mission",
-    "watching": "43"
+    "watching": "50"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3914,7 +3939,7 @@
     "url": "https://www.youtube.com/watch?v=rBDtR1zyvAA",
     "img": "https://i.ytimg.com/vi/rBDtR1zyvAA/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "245",
+    "watching": "251",
     "rolling": true
    },
    {
@@ -3924,7 +3949,7 @@
     "url": "https://www.youtube.com/watch?v=LGkn-u0CdNE",
     "img": "https://i.ytimg.com/vi/LGkn-u0CdNE/hqdefault.jpg",
     "story": "Clint Eastwood, iconic movie star and Oscar-winning director",
-    "watching": "291",
+    "watching": "294",
     "reports": [
      {
       "outlet": "Times Colonist",
@@ -4052,7 +4077,26 @@
    "views": []
   }
  },
- "canangle_live": {},
+ "canangle_live": {
+  "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung": {
+   "story": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
+   "us": true,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Tue 12:19 p.m.",
+     "iso": "2026-12-22T17:19:47+00:00",
+     "outlet": "Daily Hive",
+     "title": "Will Vancouver have a white Christmas? Environment Canada weighs in",
+     "url": "https://dailyhive.com/vancouver/vancouver-white-christmas-snow-forecast-environment-canada-2026",
+     "ca": false,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  }
+ },
  "hill": {
   "house": {
    "days": [
