@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-24T04:50:07.507561+00:00",
- "checkedLabel": "Wed 11:50 p.m.",
+ "checked": "2026-12-24T05:00:07.777459+00:00",
+ "checkedLabel": "Thu 12:00 a.m.",
  "stories": [
   {
    "key": "top",
@@ -31,6 +31,15 @@
  ],
  "wire": [
   [
+   "Wed 11:50 p.m.",
+   "World",
+   "US and China agree to extend trade truce by six months",
+   "BBC News",
+   "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "2026-12-24T04:50:47+00:00",
+   1
+  ],
+  [
    "Wed 11:36 p.m.",
    "World",
    "Saudi forces down missile, drones as Houthis claim hits on energy sites",
@@ -49,13 +58,31 @@
    1
   ],
   [
+   "Wed 11:07 p.m.",
+   "World",
+   "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/asia/thailand-acts-to-curb-toxic-runoff-from-rare-earth-mines-in-myanmar/article_05e90ecd-d50c-553c-9f55-b7079aa053b2.html",
+   "2026-12-24T04:07:52+00:00",
+   1
+  ],
+  [
+   "Wed 11:01 p.m.",
+   "World",
+   "‘Detty December’ turns the Nigerian city of Lagos into a global party destination",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/africa/detty-december-turns-the-nigerian-city-of-lagos-into-a-global-party-destination/article_074477c8-d132-5831-a0f5-af7eaa1e3493.html",
+   "2026-12-24T04:01:56+00:00",
+   2
+  ],
+  [
    "Wed 10:49 p.m.",
    "World",
-   "Bangladesh’s ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/world/2026/12/23/bangladeshs-ousted-leader-hasina-plans-to-end-exile-in-india-and-return-home-saturday-aide-says",
+   "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/asia/bangladesh-s-ousted-leader-hasina-plans-to-end-exile-in-india-and-return-home-saturday-aide-says/article_349e1dcd-655e-5374-ad04-e46f0594b3d7.html",
    "2026-12-24T03:49:36+00:00",
-   1
+   2
   ],
   [
    "Wed 10:46 p.m.",
@@ -191,33 +218,6 @@
    "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
    "2026-12-24T02:10:17+00:00",
    1
-  ],
-  [
-   "Wed 9:00 p.m.",
-   "Latest",
-   "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-   "CBS News",
-   "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-   "2026-12-24T02:00:02+00:00",
-   1
-  ],
-  [
-   "Wed 8:53 p.m.",
-   "U.S.",
-   "3 killed, 3 injured in Texas after warehouse under construction collapses",
-   "CTV News",
-   "https://www.ctvnews.ca/world/article/3-killed-3-injured-in-texas-after-warehouse-under-construction-collapses/",
-   "2026-12-24T01:53:24+00:00",
-   2
-  ],
-  [
-   "Wed 8:51 p.m.",
-   "Canada",
-   "Flu season hits one Canadian province particularly hard before Christmas",
-   "CTV News",
-   "https://www.ctvnews.ca/health/article/strong-increase-in-cases-manitoba-sees-sharp-rise-in-flu-cases-as-infections-continue-to-climb/",
-   "2026-12-24T01:51:58+00:00",
-   2
   ]
  ],
  "blogs": [
@@ -249,101 +249,110 @@
  ],
  "leads": [
   {
-   "score": 18,
-   "title": "Flu, COVID-19 on the rise heading into holiday season. Will hospitals feel a Christmas crunch?",
-   "url": "https://www.cbc.ca/news/health/christmas-holidays-flu-covid-19-hospitalizations-9.7471871",
-   "outlets": 13,
-   "why": [
-    "CBC News front #4"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 13,
+   "score": 33,
    "title": "Liberals ahead with a narrowing political divide: Carney remains the preferred prime minister as economic concerns dominate and the Conservatives narrow the Liberals’ ballot advantage.",
    "url": "https://niknanos.substack.com/p/liberals-ahead-with-a-narrowing-political",
-   "outlets": 0,
+   "outlets": 20,
    "why": [
     "National Newswatch #3",
     "National Newswatch #15",
     "National Newswatch #20",
     "National Newswatch #5",
-    "National Newswatch #9"
+    "National Newswatch #9",
+    "CBC News front #4"
    ],
    "theme": ""
   },
   {
-   "score": 6,
+   "score": 17,
+   "title": "US and China agree to extend trade truce by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "outlets": 19,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 16,
+   "title": "‘Detty December’ turns the Nigerian city of Lagos into a global party destination",
+   "url": "https://www.thestar.com/news/world/africa/detty-december-turns-the-nigerian-city-of-lagos-into-a-global-party-destination/article_074477c8-d132-5831-a0f5-af7eaa1e3493.html",
+   "outlets": 14,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 10,
+   "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+   "outlets": 10,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 9,
+   "title": "Arkansas lawyers facing suspension amid bar exam scandal sue state's Supreme Court",
+   "url": "https://abcnews.com/US/arkansas-lawyers-facing-suspension-amid-bar-exam-scandal/story?id=139159433",
+   "outlets": 7,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 9,
+   "title": "Clint Eastwood rode alone in American movies: An appreciation",
+   "url": "https://www.timescolonist.com/the-mix/clint-eastwood-rode-alone-in-american-movies-an-appreciation-13166550",
+   "outlets": 9,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 8,
+   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+   "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+   "outlets": 8,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 8,
+   "title": "Officials say Albertans affected by major cyberattack to be contacted early January",
+   "url": "https://www.timescolonist.com/national-business/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january-13167389",
+   "outlets": 8,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 7,
    "title": "Pentagon bars Canada from 2 low-level military exercises, general says",
    "url": "https://www.cbc.ca/news/politics/canada-us-military-exercises-pentagon-ban-9.7472232",
-   "outlets": 0,
+   "outlets": 1,
    "why": [
     "National Newswatch #1"
    ],
    "theme": ""
   },
   {
-   "score": 6,
-   "title": "Man seriously injured in collision on Hwy. 410 ramp in Brampton",
-   "url": "https://www.ctvnews.ca/toronto/local/peel/article/man-seriously-injured-in-collision-on-hwy-410-ramp-in-brampton/",
+   "score": 7,
+   "title": "Retired Winnipeg couple 'cried all night' after fraudsters drained savings account",
+   "url": "https://www.cbc.ca/news/canada/manitoba/fraud-retired-winnipeg-couple-steinbach-credit-union-9.7473513",
    "outlets": 4,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 6,
-   "title": "Clint Eastwood rode alone in American movies: An appreciation",
-   "url": "https://www.timescolonist.com/the-mix/clint-eastwood-rode-alone-in-american-movies-an-appreciation-13166550",
-   "outlets": 6,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 6,
-   "title": "U.S. and China agree to extend trade truce by another six months",
-   "url": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
-   "outlets": 6,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 5,
-   "title": "Historians question Stephen Harper book's treatment of Idle No More",
-   "url": "https://www.cbc.ca/news/indigenous/harper-memoir-indigenous-affars-9.7470266",
-   "outlets": 0,
    "why": [
-    "National Newswatch #2"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 5,
-   "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
-   "url": "https://www.timescolonist.com/the-mix/bc-post-secondary-audit-found-60-institutions-where-loans-soared-affidavit-says-13168367",
-   "outlets": 5,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 5,
-   "title": "B.C. settles class-action lawsuit over 'birth alerts' for $66 million",
-   "url": "https://www.ctvnews.ca/vancouver/article/bc-settles-class-action-lawsuit-over-birth-alerts-for-66-million/",
-   "outlets": 5,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 4,
-   "title": "Rain, wind and snow set the stage for a messy Christmas",
-   "url": "https://www.cbc.ca/news/canada/extreme-weather-canada-us-christmas-9.7473997",
-   "outlets": 1,
-   "why": [
-    "CBC News front #1"
+    "CBC News front #2"
    ],
    "theme": ""
   }
  ],
  "canada": [
+  {
+   "t": "Wed 11:49 p.m.",
+   "iso": "2026-12-24T04:49:29.800000+00:00",
+   "region": "Alberta",
+   "title": "Videos showing encounter between police, people in central Edmonton spark concerns for local non-profit",
+   "summary": "Surveillance videos of an area outside a drop-in space in inner-city Edmonton that show a physical altercation between police officers and two people have led a local non-profit to complain to Alberta’s police watchdog about what happened.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/edmonton/central-edmonton-police-encounter-belongings-9.7474019",
+   "img": "live/img/ca-86286ba3c522.jpg",
+   "img_src": "https://i.cbc.ca/ais/205cc56e-71ca-4c29-8d90-052d399bcdff,1798082061830/full/max/0/default.jpg?im=Crop%2Crect%3D%28142%2C51%2C1071%2C602%29%3BResize%3D620"
+  },
   {
    "t": "Wed 10:53 p.m.",
    "iso": "2026-12-24T03:53:11.334000+00:00",
@@ -379,18 +388,6 @@
    "url": "https://www.cbc.ca/news/canada/british-columbia/surrey-cancels-new-newton-library-9.7474033",
    "img": "live/img/ca-367d1ba54049.jpg",
    "img_src": "https://i.cbc.ca/ais/8b864922-f480-406b-a0d0-6a562a075b4d,1798078508619/full/max/0/default.jpg?im=Crop%2Crect%3D%2861%2C0%2C1002%2C563%29%3BResize%3D620"
-  },
-  {
-   "t": "Wed 10:28 p.m.",
-   "iso": "2026-12-24T03:28:00.488000+00:00",
-   "region": "Alberta",
-   "title": "Videos showing encounter between police, people in central Edmonton spark concerns for local non-profit",
-   "summary": "Surveillance videos of an area outside a drop-in space in inner-city Edmonton that show a physical altercation between police officers and two people have led a local non-profit to complain to Alberta’s police watchdog about what happened.",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/edmonton/central-edmonton-police-encounter-belongings-9.7474019",
-   "img": "live/img/ca-86286ba3c522.jpg",
-   "img_src": "https://i.cbc.ca/ais/205cc56e-71ca-4c29-8d90-052d399bcdff,1798082061830/full/max/0/default.jpg?im=Crop%2Crect%3D%28142%2C51%2C1071%2C602%29%3BResize%3D620"
   },
   {
    "t": "Wed 9:56 p.m.",
@@ -950,17 +947,18 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
-    "key": "auto-94973dcb",
+    "key": "auto-03b42438",
     "words": [
      "hollywood’s",
      "unforgiven",
      "eastwood’s",
+     "hollywood",
      "eastwood",
      "clint"
     ],
-    "score": 6,
-    "outlets": 4,
-    "carriers": 5,
+    "score": 9,
+    "outlets": 6,
+    "carriers": 7,
     "tag": "Developing",
     "title": "‘Pivot point’: Clint Eastwood’s ‘Unforgiven’ helped put Alberta on Hollywood’s radar",
     "url": "https://www.ctvnews.ca/calgary/article/pivot-point-clint-eastwoods-unforgiven-helped-put-alberta-on-hollywoods-radar/",
@@ -969,30 +967,28 @@
     "iso": "2026-12-24T00:52:13+00:00",
     "summary": "In the early 1990s, Clint Eastwood rode into Alberta looking for the perfect spot to film, act in and direct a new western film, called 'Unforgiven.'",
     "first": {
-     "outlet": "CBS News",
-     "url": "https://www.cbsnews.com/video/how-clint-eastwood-set-himself-apart-hollywood/",
-     "t": "Wed 6:17 p.m.",
-     "title": "How Clint Eastwood set himself apart in Hollywood",
-     "iso": "2026-12-23T23:17:23+00:00"
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/video/139151403/",
+     "t": "Wed 2:23 p.m.",
+     "title": "WATCH: Clint Eastwood’s legacy as a Hollywood icon and Oscar-winning director",
+     "iso": "2026-12-23T19:23:16+00:00"
     },
     "newest": "2026-12-24T00:52:13+00:00",
     "photo": {
-     "src": "live/img/auto-94973dcb-2630b09131.jpg",
+     "src": "live/img/auto-03b42438-2630b09131.jpg",
      "orig": "https://www.ctvnews.ca/resizer/v2/RD7BSK7HUJHI7L42YP6VPQC56A.jpg?smart=true&auth=a175dfb8c319984c466fcf805c8be6925ca92f1a7135747368a936ae47335419&width=1200&height=630",
      "caption": "Director Clint Eastwood, left, talks to film critic Kenneth Turan during a masterclass at the 70th international film festival, Cannes, southern France, Sunday, May 21, 2017. (AP Photo/Thibault Camus). — via CTV News",
      "alt": "Director Clint Eastwood, left, talks to film critic Kenneth Turan during a masterclass at the 70th international film festival, Cannes, southern France, Sunday,",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/calgary/article/pivot-point-clint-eastwoods-unforgiven-helped-put-alberta-on-hollywoods-radar/",
-     "since": "2026-12-24T04:23:04.756705+00:00"
+     "since": "2026-12-24T05:01:49.093874+00:00"
     },
     "photo_seen": [
-     "https://www.ctvnews.ca/resizer/v2/RD7BSK7HUJHI7L42YP6VPQC56A.jpg?smart=true&auth=a175dfb8c319984c466fcf805c8be6925ca92f1a7135747368a936ae47335419&width=1200&height=630",
-     "https://www.cp24.com/resizer/v2/RD7BSK7HUJHI7L42YP6VPQC56A.jpg?smart=true&auth=a175dfb8c319984c466fcf805c8be6925ca92f1a7135747368a936ae47335419&width=1200&height=630",
-     "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/777b448d-f840-49ef-a9bc-cefaf199ac35/thumbnail/1200x630/6d9bff7c92ef016e2b8b11e93634bbb8/cbsn-fusion-hollywood-legends-remember-clint-eastwood-thumbnail.jpg"
+     "https://www.ctvnews.ca/resizer/v2/RD7BSK7HUJHI7L42YP6VPQC56A.jpg?smart=true&auth=a175dfb8c319984c466fcf805c8be6925ca92f1a7135747368a936ae47335419&width=1200&height=630"
     ],
     "photos": [
      {
-      "src": "live/img/auto-94973dcb-2630b09131.jpg",
+      "src": "live/img/auto-03b42438-2630b09131.jpg",
       "orig": "https://www.ctvnews.ca/resizer/v2/RD7BSK7HUJHI7L42YP6VPQC56A.jpg?smart=true&auth=a175dfb8c319984c466fcf805c8be6925ca92f1a7135747368a936ae47335419&width=1200&height=630",
       "caption": "Director Clint Eastwood, left, talks to film critic Kenneth Turan during a masterclass at the 70th international film festival, Cannes, southern France, Sunday, May 21, 2017. (AP Photo/Thibault Camus). — via CTV News",
       "alt": "Director Clint Eastwood, left, talks to film critic Kenneth Turan during a masterclass at the 70th international film festival, Cannes, southern France, Sunday,",
@@ -1000,7 +996,15 @@
       "url": "https://www.ctvnews.ca/calgary/article/pivot-point-clint-eastwoods-unforgiven-helped-put-alberta-on-hollywoods-radar/"
      },
      {
-      "src": "live/img/auto-94973dcb-70ebdcc1bc.jpg",
+      "src": "live/img/auto-03b42438-8ce6962ac4.jpg",
+      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f377/live/e5e4aaf0-ff24-11f1-857b-116d6e26972c.jpg",
+      "caption": "Clint Eastwood stands alongside a white fence while wearing a brown jacket. — via BBC News",
+      "alt": "Clint Eastwood stands alongside a white fence while wearing a brown jacket",
+      "outlet": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "src": "live/img/auto-03b42438-70ebdcc1bc.jpg",
       "orig": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/777b448d-f840-49ef-a9bc-cefaf199ac35/thumbnail/1200x630/6d9bff7c92ef016e2b8b11e93634bbb8/cbsn-fusion-hollywood-legends-remember-clint-eastwood-thumbnail.jpg",
       "caption": "From: Hollywood legends remember Clint Eastwood. — via CBS News",
       "alt": "Hollywood legends remember Clint Eastwood",
@@ -1008,7 +1012,7 @@
       "url": "https://www.cbsnews.com/video/hollywood-legends-remember-clint-eastwood/"
      },
      {
-      "src": "live/img/auto-94973dcb-1384a8533e.jpg",
+      "src": "live/img/auto-03b42438-1384a8533e.jpg",
       "orig": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/eastwood-1024x684.jpg",
       "caption": "From: Remembering Clint Eastwood and his legacy in American cinema. — via PBS NewsHour",
       "alt": "Remembering Clint Eastwood and his legacy in American cinema",
@@ -1016,7 +1020,7 @@
       "url": "https://www.pbs.org/newshour/show/remembering-clint-eastwood-and-his-legacy-in-american-cinema"
      }
     ],
-    "independent": 4,
+    "independent": 6,
     "reports": [
      {
       "t": "Wed 7:52 p.m.",
@@ -1057,6 +1061,22 @@
       "title": "Remembering Clint Eastwood and his legacy in American cinema",
       "url": "https://www.pbs.org/newshour/show/remembering-clint-eastwood-and-his-legacy-in-american-cinema",
       "desc": "A day after his death, tributes are pouring in for Clint Eastwood. He was cinema’s toughest and most enduring icon, a man of few words, sharp looks and a rugged personality that connected with generations of audiences. Senior arts correspondent Jeffrey Brown looks back at Eastwood's iconic career."
+     },
+     {
+      "t": "Wed 4:08 p.m.",
+      "iso": "2026-12-23T21:08:04+00:00",
+      "outlet": "BBC News",
+      "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
+      "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
+      "desc": "Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city."
+     },
+     {
+      "t": "Wed 2:23 p.m.",
+      "iso": "2026-12-23T19:23:16+00:00",
+      "outlet": "ABC News",
+      "title": "WATCH: Clint Eastwood’s legacy as a Hollywood icon and Oscar-winning director",
+      "url": "https://abcnews.com/video/139151403/",
+      "desc": "Entertainment journalist and host Aunyea Lachelle discusses Clint Eastwood’s final days in Carmel and his transition from Hollywood tough guy to Oscar-winning director."
      }
     ],
     "sources": [
@@ -1137,6 +1157,40 @@
        }
       ],
       "copies": []
+     },
+     {
+      "t": "Wed 4:08 p.m.",
+      "primary": false,
+      "outlet": "BBC News",
+      "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
+      "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
+      "desc": "Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "BBC News",
+        "src": "BBC News",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Ana Faguy\"}] https://www.facebook.com/bbcnews"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 2:23 p.m.",
+      "primary": false,
+      "outlet": "ABC News",
+      "title": "WATCH: Clint Eastwood’s legacy as a Hollywood icon and Oscar-winning director",
+      "url": "https://abcnews.com/video/139151403/",
+      "desc": "Entertainment journalist and host Aunyea Lachelle discusses Clint Eastwood’s final days in Carmel and his transition from Hollywood tough guy to Oscar-winning director.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "ABC News",
+        "src": "ABC News",
+        "byline": "ABC News"
+       }
+      ],
+      "copies": []
      }
     ],
     "replaces_top": false,
@@ -1147,24 +1201,17 @@
     "incoherent": false,
     "popular": 0,
     "us_election": false,
-    "fronts": 2,
-    "fronts_ca": 1,
+    "fronts": 3,
+    "fronts_ca": 2,
     "fronts_who": [
      "CTV News",
+     "Toronto Star",
      "NBC News"
     ],
     "judgment": "regional",
     "judgment_why": "Regional: affects some people; carried beyond one city.",
-    "weight": 20.5,
+    "weight": 26.5,
     "videos": [
-     {
-      "net": "Global News",
-      "url": "https://www.youtube.com/watch?v=ZnvXNzEHb2s",
-      "title": "Tributes pour in as spaghetti Western icon, Hollywood legend Clint Eastwood dies at age 96",
-      "img": "https://i.ytimg.com/vi/ZnvXNzEHb2s/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
      {
       "net": "CTV News",
       "url": "https://www.youtube.com/watch?v=k8EZZXAqV88",
@@ -1175,151 +1222,479 @@
      },
      {
       "net": "CBS News",
-      "url": "https://www.youtube.com/watch?v=o6i8HBB2dAQ",
-      "title": "How Clint Eastwood set himself apart in Hollywood",
-      "img": "https://i.ytimg.com/vi/o6i8HBB2dAQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=q204nAlkuvY",
+      "title": "How Oscar-winning cinema giant Clint Eastwood became a Hollywood legend",
+      "img": "https://i.ytimg.com/vi/q204nAlkuvY/hqdefault.jpg",
       "rec": false,
       "up": ""
      },
      {
       "net": "CBS News",
-      "url": "https://www.youtube.com/watch?v=q204nAlkuvY",
-      "title": "How Oscar-winning cinema giant Clint Eastwood became a Hollywood legend",
-      "img": "https://i.ytimg.com/vi/q204nAlkuvY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OTJ_ZosxADk",
+      "title": "Clint Eastwood, Hollywood icon, dies at 96 | Special Report",
+      "img": "https://i.ytimg.com/vi/OTJ_ZosxADk/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "NBC News",
+      "url": "https://www.youtube.com/watch?v=sLocF5kvnOc",
+      "title": "Hollywood icon Clint Eastwood dies at 96",
+      "img": "https://i.ytimg.com/vi/sLocF5kvnOc/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
     ]
    },
    {
-    "key": "auto-f8ad7276",
+    "key": "auto-9e000d8c",
     "words": [
-     "starlink"
+     "albertans",
+     "january"
     ],
-    "score": 18,
-    "outlets": 4,
-    "carriers": 4,
+    "score": 8,
+    "outlets": 3,
+    "carriers": 7,
     "tag": "Developing",
-    "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-    "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-    "outlet": "Al Jazeera",
-    "t": "Wed 9:10 p.m.",
-    "iso": "2026-12-24T02:10:17+00:00",
-    "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+    "title": "Officials say Albertans affected by major cyberattack to be contacted early January",
+    "url": "https://www.timescolonist.com/national-business/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january-13167389",
+    "outlet": "Times Colonist",
+    "t": "Wed 6:32 p.m.",
+    "iso": "2026-12-23T23:32:41+00:00",
+    "summary": "EDMONTON — The Alberta government says residents who have had their private information leaked online in a massive cyberattack won't be notified until early next month.",
     "first": {
-     "outlet": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "t": "Wed 6:54 p.m.",
-     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-     "iso": "2026-12-23T23:54:02+00:00"
+     "outlet": "Financial Post",
+     "url": "https://financialpost.com/economy/bank-of-canada-signals-january-hold-in-dovish-deliberations/",
+     "t": "Wed 2:30 p.m.",
+     "title": "Bank of Canada signals January hold in dovish deliberations",
+     "iso": "2026-12-23T19:30:50+00:00"
     },
-    "newest": "2026-12-24T02:10:17+00:00",
+    "newest": "2026-12-23T23:32:41+00:00",
     "photo": {
-     "src": "live/img/auto-f8ad7276-478ba2f182.jpg",
-     "orig": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c5cd91dc03-1798069465.jpg?resize=1920%2C1440",
-     "caption": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’. — via Al Jazeera",
-     "alt": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-     "since": "2026-12-24T04:52:31.828305+00:00"
+     "src": "live/img/auto-9e000d8c-2ff2a6f7d1.jpg",
+     "orig": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/5ad54889252a4c3a0a6834a3799c464920601c81f94a70a7c9692d6237bf8e40.jpg;w=1200;h=800;mode=crop",
+     "caption": "From: Officials say Albertans affected by major cyberattack to be contacted early January. — via Times Colonist",
+     "alt": "Officials say Albertans affected by major cyberattack to be contacted early January",
+     "outlet": "Times Colonist",
+     "url": "https://www.timescolonist.com/national-business/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january-13167389",
+     "since": "2026-12-24T05:01:52.098680+00:00"
     },
     "photo_seen": [
-     "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c5cd91dc03-1798069465.jpg?resize=1920%2C1440"
+     "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/5ad54889252a4c3a0a6834a3799c464920601c81f94a70a7c9692d6237bf8e40.jpg;w=1200;h=800;mode=crop"
     ],
     "photos": [
      {
-      "src": "live/img/auto-f8ad7276-478ba2f182.jpg",
-      "orig": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c5cd91dc03-1798069465.jpg?resize=1920%2C1440",
-      "caption": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’. — via Al Jazeera",
-      "alt": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "outlet": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss"
+      "src": "live/img/auto-9e000d8c-2ff2a6f7d1.jpg",
+      "orig": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/5ad54889252a4c3a0a6834a3799c464920601c81f94a70a7c9692d6237bf8e40.jpg;w=1200;h=800;mode=crop",
+      "caption": "From: Officials say Albertans affected by major cyberattack to be contacted early January. — via Times Colonist",
+      "alt": "Officials say Albertans affected by major cyberattack to be contacted early January",
+      "outlet": "Times Colonist",
+      "url": "https://www.timescolonist.com/national-business/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january-13167389"
      },
      {
-      "src": "live/img/auto-f8ad7276-cfbb2ecfaa.jpg",
-      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
-      "caption": "The Starlink logo against the backdrop of a yellow and blue Ukrainian flag. — via BBC News",
-      "alt": "The Starlink logo against the backdrop of a yellow and blue Ukrainian flag",
-      "outlet": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+      "src": "live/img/auto-9e000d8c-294b33d671.jpg",
+      "orig": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/5/c0/5c02aec5-5b49-589e-9fa8-5681cdd490bc/6b2c2e1d01df0.image.jpg?crop=1552%2C815%2C0%2C132&resize=1200%2C630&order=crop%2Cresize",
+      "caption": "From: Officials say Albertans affected by major cyberattack to be contacted early January. — via Toronto Star",
+      "alt": "Officials say Albertans affected by major cyberattack to be contacted early January",
+      "outlet": "Toronto Star",
+      "url": "https://www.thestar.com/news/canada/alberta/officials-say-albertans-affected-by-massive-cyberattack-to-be-contacted-soon/article_fea3dced-b014-5657-a792-bd525b11baf5.html"
      },
      {
-      "src": "live/img/auto-f8ad7276-50afad4f98.jpg",
-      "orig": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/dc7f613c-d351-40b2-a523-93ad39b25768/thumbnail/1200x630/e1410045dfc2415b7adb5bc58fb6ef28/gettyimages-2303474855.jpg",
-      "caption": "From: SpaceX offers new details on why it restricted Starlink in Ukraine. — via CBS News",
-      "alt": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-      "outlet": "CBS News",
-      "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
+      "src": "live/img/auto-9e000d8c-cc94451370.jpg",
+      "orig": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/12/signature-bc-liquor-store-oakridge-park-mall-october-23-2026-f.jpg?format=auto",
+      "caption": "From: 25,000 sq. ft. Signature BC Liquor store to open at Oakridge Park mall in early January. — via Daily Hive",
+      "alt": "25,000 sq. ft. Signature BC Liquor store to open at Oakridge Park mall in early January",
+      "outlet": "Daily Hive",
+      "url": "https://dailyhive.com/vancouver/signature-bc-liquor-store-oakridge-park-mall-vancouver"
      },
      {
-      "src": "live/img/auto-f8ad7276-f612aef9f8.jpg",
-      "orig": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580831.jpg?v=3.1",
-      "caption": "From: SpaceX acknowledges throttling Starlink over Ukrainian drone use. — via The Japan Times",
-      "alt": "SpaceX acknowledges throttling Starlink over Ukrainian drone use",
-      "outlet": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/"
+      "src": "live/img/auto-9e000d8c-5f8992e7ea.jpg",
+      "orig": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/bank-of-canada1223-ph.jpg?resize=1200,800",
+      "caption": "From: Bank of Canada signals January hold in dovish deliberations. — via Financial Post",
+      "alt": "Bank of Canada signals January hold in dovish deliberations",
+      "outlet": "Financial Post",
+      "url": "https://financialpost.com/economy/bank-of-canada-signals-january-hold-in-dovish-deliberations/"
      }
     ],
-    "independent": 4,
+    "independent": 3,
     "reports": [
      {
-      "t": "Wed 9:10 p.m.",
-      "iso": "2026-12-24T02:10:17+00:00",
-      "outlet": "Al Jazeera",
-      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-      "desc": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
+      "t": "Wed 6:32 p.m.",
+      "iso": "2026-12-23T23:32:41+00:00",
+      "outlet": "Times Colonist",
+      "title": "Officials say Albertans affected by major cyberattack to be contacted early January",
+      "url": "https://www.timescolonist.com/national-business/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january-13167389",
+      "desc": "EDMONTON — The Alberta government says residents who have had their private information leaked online in a massive cyberattack won't be notified until early next month."
      },
      {
-      "t": "Wed 8:50 p.m.",
-      "iso": "2026-12-24T01:50:06+00:00",
-      "outlet": "CBS News",
-      "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-      "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-      "desc": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network."
+      "t": "Wed 4:18 p.m.",
+      "iso": "2026-12-23T21:18:44+00:00",
+      "outlet": "CKOM / PAnow",
+      "title": "Officials say Albertans affected by major cyberattack to be contacted early January",
+      "url": "https://www.ckom.com/2026/12/23/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january/",
+      "desc": ""
      },
      {
-      "t": "Wed 7:57 p.m.",
-      "iso": "2026-12-24T00:57:00+00:00",
-      "outlet": "The Japan Times",
-      "title": "SpaceX acknowledges throttling Starlink over Ukrainian drone use",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/",
-      "desc": "The episode drew criticism that Elon Musk’s company was impeding Kyiv’s ability to fight against Russian attacks."
+      "t": "Wed 3:22 p.m.",
+      "iso": "2026-12-23T20:22:35+00:00",
+      "outlet": "Toronto Star",
+      "title": "Officials say Albertans affected by major cyberattack to be contacted early January",
+      "url": "https://www.thestar.com/news/canada/alberta/officials-say-albertans-affected-by-massive-cyberattack-to-be-contacted-soon/article_fea3dced-b014-5657-a792-bd525b11baf5.html",
+      "desc": ""
      },
      {
-      "t": "Wed 6:54 p.m.",
-      "iso": "2026-12-23T23:54:02+00:00",
-      "outlet": "BBC News",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "desc": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+      "t": "Wed 3:13 p.m.",
+      "iso": "2026-12-23T20:13:24+00:00",
+      "outlet": "Daily Hive",
+      "title": "25,000 sq. ft. Signature BC Liquor store to open at Oakridge Park mall in early January",
+      "url": "https://dailyhive.com/vancouver/signature-bc-liquor-store-oakridge-park-mall-vancouver",
+      "desc": "A 25,000 sq. ft. Signature BC Liquor store opens at Oakridge Park mall in January 2027, right beside the Safeway on an underground level."
+     },
+     {
+      "t": "Wed 2:48 p.m.",
+      "iso": "2026-12-23T19:48:58+00:00",
+      "outlet": "CityNews Edmonton",
+      "title": "Albertans affected by major cyberattack to be contacted early January, officials say",
+      "url": "https://edmonton.citynews.ca/2026/12/23/alberta-government-data-breach-update/",
+      "desc": "The Alberta government says residents who have had their private information leaked online in a massive cyberattack will be notified early next month. Two senior provincial civil servants told reporters Wednesday that the government’s priority is containing and protecting its systems following the…"
+     },
+     {
+      "t": "Wed 2:48 p.m.",
+      "iso": "2026-12-23T19:48:58+00:00",
+      "outlet": "CityNews Calgary",
+      "title": "Albertans affected by major cyberattack to be contacted early January, officials say",
+      "url": "https://calgary.citynews.ca/2026/12/23/alberta-government-data-breach-update/",
+      "desc": ""
+     },
+     {
+      "t": "Wed 2:30 p.m.",
+      "iso": "2026-12-23T19:30:50+00:00",
+      "outlet": "Financial Post",
+      "title": "Bank of Canada signals January hold in dovish deliberations",
+      "url": "https://financialpost.com/economy/bank-of-canada-signals-january-hold-in-dovish-deliberations/",
+      "desc": "Policymakers divided over the extent inflation will spread through economy"
      }
     ],
     "sources": [
      {
-      "t": "Wed 9:10 p.m.",
+      "t": "Wed 2:48 p.m.",
       "primary": false,
-      "outlet": "Al Jazeera",
-      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-      "desc": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+      "outlet": "CityNews Edmonton",
+      "title": "Albertans affected by major cyberattack to be contacted early January, officials say",
+      "url": "https://edmonton.citynews.ca/2026/12/23/alberta-government-data-breach-update/",
+      "desc": "The Alberta government says residents who have had their private information leaked online in a massive cyberattack will be notified early next month. Two senior provincial civil servants told reporters Wednesday that the government’s priority is containing and protecting its systems following the…",
+      "wire": "The Canadian Press",
+      "by": [
+       {
+        "outlet": "CityNews Edmonton",
+        "src": "The Canadian Press",
+        "byline": "e6f3f5fe805acc41a6fdf\"}] \"Jack Farrell, The Canadian Press\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Calgary",
+        "src": "The Canadian Press",
+        "byline": "e6f3f5fe805acc41a6fdf\"}] \"Jack Farrell, The Canadian Press\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "Toronto Star",
+        "src": "The Canadian Press",
+        "byline": "\"Jack Farrell The Canadian Press\" \"Jack Farrell <spa"
+       },
+       {
+        "outlet": "CKOM / PAnow",
+        "src": "The Canadian Press",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"The Canadian Press\"}] \"The Canadian Pr"
+       },
+       {
+        "outlet": "Times Colonist",
+        "src": "The Canadian Press",
+        "byline": "\"Jack Farrell, The Canadian Press\" \r\n             \r\nJ"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CityNews Calgary",
+        "url": "https://calgary.citynews.ca/2026/12/23/alberta-government-data-breach-update/"
+       },
+       {
+        "outlet": "Toronto Star",
+        "url": "https://www.thestar.com/news/canada/alberta/officials-say-albertans-affected-by-massive-cyberattack-to-be-contacted-soon/article_fea3dced-b014-5657-a792-bd525b11baf5.html"
+       },
+       {
+        "outlet": "CKOM / PAnow",
+        "url": "https://www.ckom.com/2026/12/23/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january/"
+       },
+       {
+        "outlet": "Times Colonist",
+        "url": "https://www.timescolonist.com/national-business/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january-13167389"
+       }
+      ]
+     },
+     {
+      "t": "Wed 3:13 p.m.",
+      "primary": false,
+      "outlet": "Daily Hive",
+      "title": "25,000 sq. ft. Signature BC Liquor store to open at Oakridge Park mall in early January",
+      "url": "https://dailyhive.com/vancouver/signature-bc-liquor-store-oakridge-park-mall-vancouver",
+      "desc": "A 25,000 sq. ft. Signature BC Liquor store opens at Oakridge Park mall in January 2027, right beside the Safeway on an underground level.",
       "wire": "",
       "by": [
        {
-        "outlet": "Al Jazeera",
-        "src": "Al Jazeera",
-        "byline": "{\"@type\":\"Person\",\"name\":\"Al Jazeera Staff\",} Al Jazeera Staff Add Al Jazeera on Google By "
+        "outlet": "Daily Hive",
+        "src": "Daily Hive",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Kenneth Chan\",}] "
        }
       ],
       "copies": []
      },
      {
-      "t": "Wed 8:50 p.m.",
+      "t": "Wed 2:30 p.m.",
+      "primary": false,
+      "outlet": "Financial Post",
+      "title": "Bank of Canada signals January hold in dovish deliberations",
+      "url": "https://financialpost.com/economy/bank-of-canada-signals-january-hold-in-dovish-deliberations/",
+      "desc": "Policymakers divided over the extent inflation will spread through economy",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Financial Post",
+        "src": "Postmedia",
+        "byline": "[{\"@id\":\"https:\\/\\/financialpost.com\\/#\\/schema\\/person\\/image\\/3adfc714ba8ed5c2a990d88b304df417\"}] [{\"@type\":\"Person\",\""
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "canadian",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 0,
+    "fronts_ca": 0,
+    "fronts_who": [],
+    "judgment": "regional",
+    "judgment_why": "Regional: affects some people; carried beyond one city.",
+    "weight": 22.5,
+    "videos": [
+     {
+      "net": "CityNews",
+      "url": "https://www.youtube.com/watch?v=12m8sh_FkX4",
+      "title": "Officials say Albertans affected by massive cyberattack to be contacted soon",
+      "img": "https://i.ytimg.com/vi/12m8sh_FkX4/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     }
+    ]
+   },
+   {
+    "key": "auto-a93d9418",
+    "words": [
+     "russian"
+    ],
+    "score": 33,
+    "outlets": 7,
+    "carriers": 8,
+    "tag": "Developing",
+    "title": "Christmas ceasefire start time passes after day of deadly Russian bombing",
+    "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887",
+    "outlet": "CBC News",
+    "t": "Wed 9:16 p.m.",
+    "iso": "2026-12-24T02:16:48.501000+00:00",
+    "summary": "The scheduled start time for a 48-hour Christmas ceasefire came and went in Ukraine after a day of deadly Russian bombing.",
+    "first": {
+     "outlet": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-brings-back-13-citizens-from-russian-occupied-territories-ombudsman-says/",
+     "t": "Wed 12:10 p.m.",
+     "title": "Ukraine brings back 13 citizens from Russian-occupied territories, ombudsman says",
+     "iso": "2026-12-23T17:10:00+00:00"
+    },
+    "newest": "2026-12-24T02:39:00+00:00",
+    "photo": {
+     "src": "live/img/auto-a93d9418-1eec06af6c.jpg",
+     "orig": "https://i.cbc.ca/ais/6953f8b0-fa79-4880-a2d6-c834f5566c60,1798067498276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C525%2C6000%2C3375%29%3BResize%3D620",
+     "caption": "From: Christmas ceasefire start time passes after day of deadly Russian bombing. — via CBC News",
+     "alt": "Christmas ceasefire start time passes after day of deadly Russian bombing",
+     "outlet": "CBC News",
+     "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887",
+     "since": "2026-12-24T05:01:42.577250+00:00"
+    },
+    "photo_seen": [
+     "https://i.cbc.ca/ais/6953f8b0-fa79-4880-a2d6-c834f5566c60,1798067498276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C525%2C6000%2C3375%29%3BResize%3D620"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-a93d9418-1eec06af6c.jpg",
+      "orig": "https://i.cbc.ca/ais/6953f8b0-fa79-4880-a2d6-c834f5566c60,1798067498276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C525%2C6000%2C3375%29%3BResize%3D620",
+      "caption": "From: Christmas ceasefire start time passes after day of deadly Russian bombing. — via CBC News",
+      "alt": "Christmas ceasefire start time passes after day of deadly Russian bombing",
+      "outlet": "CBC News",
+      "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887"
+     },
+     {
+      "src": "live/img/auto-a93d9418-a8d651e3d9.jpg",
+      "orig": "https://images.euronews.com/articles/stories/10/04/68/49/1200x675_cmsv2_61f169f4-b4b0-58dc-8b67-93d6513f8d9e-10046849.jpg",
+      "caption": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack. — via Euronews",
+      "alt": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
+      "outlet": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack"
+     },
+     {
+      "src": "live/img/auto-a93d9418-be69f83d53.jpg",
+      "orig": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580858.JPG?v=3.1",
+      "caption": "From: Deadly blast in Serbia casts light on suspected Russian sabotage efforts. — via The Japan Times",
+      "alt": "Deadly blast in Serbia casts light on suspected Russian sabotage efforts",
+      "outlet": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/deadly-blast-serbia-russia/"
+     },
+     {
+      "src": "live/img/auto-a93d9418-87e5a8d6f1.jpg",
+      "orig": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/23/84181f4a-6bbb-4950-bcd4-b0d981416a7e/thumbnail/1200x630/a0c098a3e31a54fc81ffb270e4d41e8b/cbsn-fusion-ukraine-and-russias-holiday-ceasefire-underway-after-deadly-attack-thumbnail.jpg",
+      "caption": "From: Holiday ceasefire underway after deadly Russian strikes across Ukraine. — via CBS News",
+      "alt": "Holiday ceasefire underway after deadly Russian strikes across Ukraine",
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/video/ukraine-and-russias-holiday-ceasefire-underway-after-deadly-attack/"
+     }
+    ],
+    "independent": 7,
+    "reports": [
+     {
+      "t": "Wed 9:39 p.m.",
+      "iso": "2026-12-24T02:39:00+00:00",
+      "outlet": "The Japan Times",
+      "title": "Deadly blast in Serbia casts light on suspected Russian sabotage efforts",
+      "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/deadly-blast-serbia-russia/",
+      "desc": "Authorities have not given a cause for the explosion that devastated the town near Belgrade, killed at least 20 people and injured 1,800."
+     },
+     {
+      "t": "Wed 9:16 p.m.",
+      "iso": "2026-12-24T02:16:48.501000+00:00",
+      "outlet": "CBC News",
+      "title": "Christmas ceasefire start time passes after day of deadly Russian bombing",
+      "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887",
+      "desc": "The scheduled start time for a 48-hour Christmas ceasefire came and went in Ukraine after a day of deadly Russian bombing."
+     },
+     {
+      "t": "Wed 6:23 p.m.",
+      "iso": "2026-12-23T23:23:27+00:00",
+      "outlet": "Al Jazeera",
+      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "desc": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire."
+     },
+     {
+      "t": "Wed 5:26 p.m.",
+      "iso": "2026-12-23T22:26:36+00:00",
+      "outlet": "CBS News",
+      "title": "Holiday ceasefire underway after deadly Russian strikes across Ukraine",
+      "url": "https://www.cbsnews.com/video/ukraine-and-russias-holiday-ceasefire-underway-after-deadly-attack/",
+      "desc": "Russian strikes across Ukraine killed at least 17 people, authorities said, hours before the first of three holiday-season ceasefires was set to begin Wednesday night. CBS News' Holly Williams reports."
+     },
+     {
+      "t": "Wed 5:23 p.m.",
+      "iso": "2026-12-23T22:23:27+00:00",
+      "outlet": "Euronews",
+      "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
+      "url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
+      "desc": "Video. Russian strikes killed at least 17 people across Ukraine and left more than 330,000 without power in Kyiv on Wednesday, hours before a US-brokered Christmas ceasefire. A Russian drone also struck the Red Cross offices in the capital, sparking a fire and slightly injuring one employee."
+     },
+     {
+      "t": "Wed 5:01 p.m.",
+      "iso": "2026-12-23T22:01:32+00:00",
+      "outlet": "National Post",
+      "title": "Afternoon front page: Ethics commissioner protects PM from accountability; Carney condemns Russian attacks before ceasefire; and more",
+      "url": "https://nationalpost.com/editors-notes/afternoon-front-page-105/",
+      "desc": "Catch up on the stories we’re following today"
+     },
+     {
+      "t": "Wed 2:42 p.m.",
+      "iso": "2026-12-23T19:42:19+00:00",
+      "outlet": "Kyiv Independent",
+      "title": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
+      "url": "https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/",
+      "desc": "All Canadian government staff in Kyiv are \"safe and accounted for,\" Foreign Minister Anita Anand announced on Dec. 23."
+     },
+     {
+      "t": "Wed 12:33 p.m.",
+      "iso": "2026-12-23T17:33:08+00:00",
+      "outlet": "CP24",
+      "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 16 in Ukraine",
+      "url": "https://www.cp24.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
+      "desc": "A Russian ballistic missile slammed into Kyiv on Wednesday, killing five people, the city administration said, part of a sustained barrage targeting Ukraine."
+     }
+    ],
+    "sources": [
+     {
+      "t": "Wed 9:39 p.m.",
+      "primary": false,
+      "outlet": "The Japan Times",
+      "title": "Deadly blast in Serbia casts light on suspected Russian sabotage efforts",
+      "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/deadly-blast-serbia-russia/",
+      "desc": "Authorities have not given a cause for the explosion that devastated the town near Belgrade, killed at least 20 people and injured 1,800.",
+      "wire": "AFP",
+      "by": [
+       {
+        "outlet": "The Japan Times",
+        "src": "AFP",
+        "byline": "AFP-Jiji \n           By"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 12:33 p.m.",
+      "primary": false,
+      "outlet": "CP24",
+      "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 16 in Ukraine",
+      "url": "https://www.cp24.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
+      "desc": "A Russian ballistic missile slammed into Kyiv on Wednesday, killing five people, the city administration said, part of a sustained barrage targeting Ukraine.",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "CP24",
+        "src": "The Associated Press",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
+       },
+       {
+        "outlet": "CBC News",
+        "src": "The Associated Press",
+        "byline": "\"photoURL\":\"\"},\"recentContent\":{}} \"The Associated Press\"  The Associated Pr"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CBC News",
+        "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887"
+       }
+      ]
+     },
+     {
+      "t": "Wed 6:23 p.m.",
+      "primary": false,
+      "outlet": "Al Jazeera",
+      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "desc": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Al Jazeera",
+        "src": "Al Jazeera",
+        "byline": " NewsFeed Add Al Jazeera on Google"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 5:26 p.m.",
       "primary": false,
       "outlet": "CBS News",
-      "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-      "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-      "desc": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
+      "title": "Holiday ceasefire underway after deadly Russian strikes across Ukraine",
+      "url": "https://www.cbsnews.com/video/ukraine-and-russias-holiday-ceasefire-underway-after-deadly-attack/",
+      "desc": "Russian strikes across Ukraine killed at least 17 people, authorities said, hours before the first of three holiday-season ceasefires was set to begin Wednesday night. CBS News' Holly Williams reports.",
       "wire": "",
       "by": [
        {
@@ -1331,35 +1706,52 @@
       "copies": []
      },
      {
-      "t": "Wed 7:57 p.m.",
+      "t": "Wed 5:23 p.m.",
       "primary": false,
-      "outlet": "The Japan Times",
-      "title": "SpaceX acknowledges throttling Starlink over Ukrainian drone use",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/",
-      "desc": "The episode drew criticism that Elon Musk’s company was impeding Kyiv’s ability to fight against Russian attacks.",
+      "outlet": "Euronews",
+      "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
+      "url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
+      "desc": "Video. Russian strikes killed at least 17 people across Ukraine and left more than 330,000 without power in Kyiv on Wednesday, hours before a US-brokered Christmas ceasefire. A Russian drone also struck the Red Cross offices in the capital, sparking a fire and slightly injuring one employee.",
       "wire": "",
       "by": [
        {
-        "outlet": "The Japan Times",
-        "src": "The Japan Times",
-        "byline": "[ { \"@type\":\"Person\", \"name\":\"Sana Pashankar\" } ] { \"@type\": \"Organization\", \"name\": \"The Japan Times\", } Sana Pashankar"
+        "outlet": "Euronews",
+        "src": "Euronews",
+        "byline": "Alexis Caraco"
        }
       ],
       "copies": []
      },
      {
-      "t": "Wed 6:54 p.m.",
+      "t": "Wed 5:01 p.m.",
       "primary": false,
-      "outlet": "BBC News",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "desc": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "outlet": "National Post",
+      "title": "Afternoon front page: Ethics commissioner protects PM from accountability; Carney condemns Russian attacks before ceasefire; and more",
+      "url": "https://nationalpost.com/editors-notes/afternoon-front-page-105/",
+      "desc": "Catch up on the stories we’re following today",
       "wire": "",
       "by": [
        {
-        "outlet": "BBC News",
-        "src": "BBC News",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"Lily Jamali\"}] https://www.facebook.com/bbcnews"
+        "outlet": "National Post",
+        "src": "Postmedia",
+        "byline": "[{\"@id\":\"https:\\/\\/nationalpost.com\\/#\\/schema\\/person\\/image\\/43f7cc64ddc3e8ac7c4c7b863cf5feee\"}] [{\"@type\":\"Person\",\"n"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 2:42 p.m.",
+      "primary": false,
+      "outlet": "Kyiv Independent",
+      "title": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
+      "url": "https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/",
+      "desc": "All Canadian government staff in Kyiv are \"safe and accounted for,\" Foreign Minister Anita Anand announced on Dec. 23.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Kyiv Independent",
+        "src": "Kyiv Independent",
+        "byline": "own staff: Correspondent"
        }
       ],
       "copies": []
@@ -1368,20 +1760,59 @@
     "replaces_top": false,
     "events": [],
     "theme": "",
-    "canada": "none",
+    "ca_angle": {
+     "specific": 3,
+     "official": 0
+    },
+    "canada": "tie",
     "canus": false,
     "incoherent": false,
-    "popular": 0,
+    "popular": 4,
     "us_election": false,
-    "fronts": 1,
+    "fronts": 2,
     "fronts_ca": 0,
     "fronts_who": [
+     "NBC News",
      "BBC News"
     ],
-    "outled_ca": 1,
-    "judgment": "regional",
-    "judgment_why": "Regional: affects some people; carried by a few newsrooms.",
-    "weight": 27.0
+    "outled_ca": 2,
+    "judgment": "national",
+    "judgment_why": "National: affects many people; carried across the country (national desks).",
+    "weight": 59.0,
+    "videos": [
+     {
+      "net": "CBS News",
+      "url": "https://www.youtube.com/watch?v=PWv6hMNlxJY",
+      "title": "Holiday ceasefire underway after deadly Russian strikes across Ukraine",
+      "img": "https://i.ytimg.com/vi/PWv6hMNlxJY/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CBC News",
+      "url": "https://www.youtube.com/watch?v=34af2hp5Rzs",
+      "title": "Russian forces strike Ukraine ahead of Christmas ceasefire",
+      "img": "https://i.ytimg.com/vi/34af2hp5Rzs/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "BBC News",
+      "url": "https://www.youtube.com/watch?v=0VceWZPnrwU",
+      "title": "Christmas ceasefire in Ukraine after at least 14 killed in Russian airstrikes | BBC News",
+      "img": "https://i.ytimg.com/vi/0VceWZPnrwU/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "BBC News",
+      "url": "https://www.youtube.com/watch?v=xvb_qtfOPOI",
+      "title": "Several killed in Russian strikes in Ukraine on eve of Christmas ceasefire | BBC News",
+      "img": "https://i.ytimg.com/vi/xvb_qtfOPOI/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     }
+    ]
    }
   ],
   "considered": [
@@ -1390,48 +1821,128 @@
     "url": "https://www.ctvnews.ca/calgary/article/pivot-point-clint-eastwoods-unforgiven-helped-put-alberta-on-hollywoods-radar/",
     "rank": 1,
     "live": "",
-    "weight": 20.5,
-    "score": 6,
-    "independent": 4,
+    "weight": 26.5,
+    "score": 9,
+    "independent": 6,
     "most_read": 0,
     "canada": "canadian",
     "theme": "",
     "top": true,
-    "fronts": 2,
+    "fronts": 3,
     "fronts_who": [
      "CTV News",
+     "Toronto Star",
      "NBC News"
     ],
     "rule": "Canadian, still developing",
-    "carriers": 5,
+    "carriers": 7,
     "judgment": "regional",
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
-    "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-    "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+    "title": "Officials say Albertans affected by major cyberattack to be contacted early January",
+    "url": "https://www.timescolonist.com/national-business/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january-13167389",
     "rank": 2,
     "live": "",
-    "weight": 27.0,
-    "score": 18,
-    "independent": 4,
+    "weight": 22.5,
+    "score": 8,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "canadian",
+    "theme": "",
+    "top": true,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "Canadian, still developing",
+    "carriers": 7,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
+    "title": "Christmas ceasefire start time passes after day of deadly Russian bombing",
+    "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887",
+    "rank": 3,
+    "live": "",
+    "weight": 59.0,
+    "score": 33,
+    "independent": 7,
+    "most_read": 4,
+    "canada": "tie",
+    "theme": "",
+    "top": true,
+    "fronts": 2,
+    "fronts_who": [
+     "NBC News",
+     "BBC News"
+    ],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 8,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
+   },
+   {
+    "title": "UN appoints Catherine Pollard as interim secretary-general",
+    "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+    "rank": 4,
+    "live": "",
+    "weight": 26.0,
+    "score": 10,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "general",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 10,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (8 cities)."
+   },
+   {
+    "title": "‘Detty December’ turns the Nigerian city of Lagos into a global party destination",
+    "url": "https://www.thestar.com/news/world/africa/detty-december-turns-the-nigerian-city-of-lagos-into-a-global-party-destination/article_074477c8-d132-5831-a0f5-af7eaa1e3493.html",
+    "rank": 5,
+    "live": "",
+    "weight": 39,
+    "score": 16,
+    "independent": 3,
     "most_read": 0,
     "canada": "none",
     "theme": "",
-    "top": true,
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "No Canadian tie",
+    "carriers": 14,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (8 cities)."
+   },
+   {
+    "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+    "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+    "rank": 6,
+    "live": "",
+    "weight": 25.0,
+    "score": 8,
+    "independent": 5,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
     "fronts": 1,
     "fronts_who": [
-     "BBC News"
+     "ABC News"
     ],
     "rule": "No Canadian tie",
-    "carriers": 4,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried by a few newsrooms."
+    "carriers": 8,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
    },
    {
     "title": "Year-end interview with B.C. Premier Lorne Doerkson",
     "url": "https://www.ctvnews.ca/vancouver/article/year-end-interview-with-bc-premier-lorne-doerkson/",
-    "rank": 3,
+    "rank": 7,
     "live": "",
     "weight": 9.5,
     "score": 0,
@@ -1448,79 +1959,339 @@
     "why_judged": "Regional: affects many people; carried only by Vancouver desks."
    },
    {
-    "title": "Liberals ahead with a narrowing political divide: Carney remains the preferred prime minister as economic concerns dominate and the Conservatives narrow the Liberals’ ballot advantage.",
-    "score": 13,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+    "title": "US and China agree to extend trade truce by six months",
+    "score": 17,
+    "why": "not built: only 1 independent report(s) (7 sites)"
    },
    {
-    "title": "Pentagon bars Canada from 2 low-level military exercises, general says",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Man seriously injured in collision on Hwy. 410 ramp in Brampton",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "U.S. and China agree to extend trade truce by another six months",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Historians question Stephen Harper book's treatment of Idle No More",
-    "score": 5,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
-    "score": 5,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+    "title": "Arkansas lawyers facing suspension amid bar exam scandal sue state's Supreme Court",
+    "score": 9,
+    "why": "not built: only 1 independent report(s) (4 sites)"
    },
    {
     "title": "At a hinge moment for Canada's economy, Ottawa's budget watchdog follows the money",
-    "score": 5,
-    "why": "not built: only 1 independent report(s) (3 sites)"
+    "score": 8,
+    "why": "not built: only 1 independent report(s) (4 sites)"
    },
    {
-    "title": "B.C. settles class-action lawsuit over 'birth alerts' for $66 million",
-    "score": 5,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Rain, wind and snow set the stage for a messy Christmas",
-    "score": 4,
+    "title": "Pentagon bars Canada from 2 low-level military exercises, general says",
+    "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Retired Winnipeg couple 'cried all night' after fraudsters drained savings account",
-    "score": 4,
+    "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "8 deaths in 1 day on northern Ontario highways prompt calls for urgent action",
-    "score": 4,
+    "title": "Historians question Stephen Harper book's treatment of Idle No More",
+    "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Canadian Blood Services says it's responding to cybersecurity incident as donor centres remain open",
-    "score": 4,
+    "title": "Melanie Joly is trying to find Canada’s economic place in the world. Does she have a new philosophy to guide her?",
+    "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Menorahs barred from city halls in Quebec, but not all municipalities are complying",
-    "score": 4,
+    "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
+    "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Micah Ford scores 3 TDs, Stanford routs Oregon State 50-35 in revived Poinsettia Bowl",
-    "score": 4,
+    "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
+    "score": 6,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "B.C. settles class-action lawsuit over 'birth alerts' for $66 million",
+    "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
-  "top_n": 2,
+  "top_n": 3,
   "more": [
+   {
+    "key": "auto-e9106bd0",
+    "words": [
+     "pollard",
+     "un"
+    ],
+    "score": 10,
+    "outlets": 3,
+    "carriers": 10,
+    "tag": "Developing",
+    "title": "UN appoints Catherine Pollard as interim secretary-general",
+    "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+    "outlet": "Euronews",
+    "t": "Wed 4:43 p.m.",
+    "iso": "2026-12-23T21:43:40+00:00",
+    "summary": "The last time the UN was unable to agree on a new secretary-general was in 1961, following the death of Swedish diplomat Dag Hammarskjold in a plane crash.",
+    "first": {
+     "outlet": "CityNews",
+     "url": "https://toronto.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/",
+     "t": "Wed 2:19 p.m.",
+     "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+     "iso": "2026-12-23T19:19:14+00:00"
+    },
+    "newest": "2026-12-24T00:40:39+00:00",
+    "photo": {
+     "src": "live/img/auto-e9106bd0-a3ead0e10d.jpg",
+     "orig": "https://images.euronews.com/articles/stories/10/04/68/29/1200x675_cmsv2_7baef04e-062c-5b59-923f-368157d16082-10046829.jpg",
+     "caption": "UN appoints Catherine Pollard as interim secretary-general. — via Euronews",
+     "alt": "UN appoints Catherine Pollard as interim secretary-general",
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+     "since": "2026-12-24T05:01:47.900256+00:00"
+    },
+    "photo_seen": [
+     "https://images.euronews.com/articles/stories/10/04/68/29/1200x675_cmsv2_7baef04e-062c-5b59-923f-368157d16082-10046829.jpg"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-e9106bd0-a3ead0e10d.jpg",
+      "orig": "https://images.euronews.com/articles/stories/10/04/68/29/1200x675_cmsv2_7baef04e-062c-5b59-923f-368157d16082-10046829.jpg",
+      "caption": "UN appoints Catherine Pollard as interim secretary-general. — via Euronews",
+      "alt": "UN appoints Catherine Pollard as interim secretary-general",
+      "outlet": "Euronews",
+      "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "src": "live/img/auto-e9106bd0-215e2baf31.jpg",
+      "orig": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798072758.jpg?resize=1620%2C1080&quality=80",
+      "caption": "Catherine Pollard becomes first woman to lead UN on interim basis. — via Al Jazeera",
+      "alt": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss"
+     }
+    ],
+    "independent": 3,
+    "reports": [
+     {
+      "t": "Wed 7:40 p.m.",
+      "iso": "2026-12-24T00:40:39+00:00",
+      "outlet": "Al Jazeera",
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "desc": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general."
+     },
+     {
+      "t": "Wed 4:43 p.m.",
+      "iso": "2026-12-23T21:43:40+00:00",
+      "outlet": "Euronews",
+      "title": "UN appoints Catherine Pollard as interim secretary-general",
+      "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+      "desc": "The last time the UN was unable to agree on a new secretary-general was in 1961, following the death of Swedish diplomat Dag Hammarskjold in a plane crash."
+     },
+     {
+      "t": "Wed 2:19 p.m.",
+      "iso": "2026-12-23T19:19:14+00:00",
+      "outlet": "CityNews Winnipeg",
+      "title": "UN gives final approval to caretaker secretary-general after failing to choose a new chief for the first time since 1961",
+      "url": "https://winnipeg.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/",
+      "desc": "UNITED NATIONS (AP) — UN gives final approval to caretaker secretary-general after failing to choose a new chief for the first time since 1961."
+     },
+     {
+      "t": "Wed 2:19 p.m.",
+      "iso": "2026-12-23T19:19:14+00:00",
+      "outlet": "CityNews Vancouver",
+      "title": "UN gives final approval to caretaker secretary-general after failing to choose a new chief for the first time since 1961",
+      "url": "https://vancouver.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/",
+      "desc": ""
+     },
+     {
+      "t": "Wed 2:19 p.m.",
+      "iso": "2026-12-23T19:19:14+00:00",
+      "outlet": "CityNews Ottawa",
+      "title": "UN gives final approval to caretaker secretary-general after failing to choose a new chief for the first time since 1961",
+      "url": "https://ottawa.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/",
+      "desc": ""
+     },
+     {
+      "t": "Wed 2:19 p.m.",
+      "iso": "2026-12-23T19:19:14+00:00",
+      "outlet": "CityNews Montreal",
+      "title": "UN gives final approval to caretaker secretary-general after failing to choose a new chief for the first time since 1961",
+      "url": "https://montreal.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/",
+      "desc": ""
+     },
+     {
+      "t": "Wed 2:19 p.m.",
+      "iso": "2026-12-23T19:19:14+00:00",
+      "outlet": "CityNews Halifax",
+      "title": "UN gives final approval to caretaker secretary-general after failing to choose a new chief for the first time since 1961",
+      "url": "https://halifax.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/",
+      "desc": ""
+     },
+     {
+      "t": "Wed 2:19 p.m.",
+      "iso": "2026-12-23T19:19:14+00:00",
+      "outlet": "CityNews Edmonton",
+      "title": "UN gives final approval to caretaker secretary-general after failing to choose a new chief for the first time since 1961",
+      "url": "https://edmonton.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/",
+      "desc": ""
+     },
+     {
+      "t": "Wed 2:19 p.m.",
+      "iso": "2026-12-23T19:19:14+00:00",
+      "outlet": "CityNews Calgary",
+      "title": "UN gives final approval to caretaker secretary-general after failing to choose a new chief for the first time since 1961",
+      "url": "https://calgary.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/",
+      "desc": ""
+     },
+     {
+      "t": "Wed 2:19 p.m.",
+      "iso": "2026-12-23T19:19:14+00:00",
+      "outlet": "CityNews",
+      "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+      "url": "https://toronto.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/",
+      "desc": ""
+     }
+    ],
+    "sources": [
+     {
+      "t": "Wed 7:40 p.m.",
+      "primary": false,
+      "outlet": "Al Jazeera",
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "desc": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Al Jazeera",
+        "src": "Al Jazeera",
+        "byline": " NewsFeed Add Al Jazeera on Google"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 4:43 p.m.",
+      "primary": false,
+      "outlet": "Euronews",
+      "title": "UN appoints Catherine Pollard as interim secretary-general",
+      "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+      "desc": "The last time the UN was unable to agree on a new secretary-general was in 1961, following the death of Swedish diplomat Dag Hammarskjold in a plane crash.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Euronews",
+        "src": "Euronews",
+        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Ruffino\", \"givenName\": \"Greta\", \"name\": \"Greta Ruffino\", , \"worksFor\": { \"@id\": \"h"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Wed 2:19 p.m.",
+      "primary": false,
+      "outlet": "CityNews Winnipeg",
+      "title": "UN gives final approval to caretaker secretary-general after failing to choose a new chief for the first time since 1961",
+      "url": "https://winnipeg.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/",
+      "desc": "UNITED NATIONS (AP) — UN gives final approval to caretaker secretary-general after failing to choose a new chief for the first time since 1961.",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "CityNews Winnipeg",
+        "src": "The Associated Press",
+        "byline": "[] \"Edith M. Lederer, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Vancouver",
+        "src": "The Associated Press",
+        "byline": "[] \"Edith M. Lederer, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Ottawa",
+        "src": "The Associated Press",
+        "byline": "[] \"Edith M. Lederer, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Montreal",
+        "src": "The Associated Press",
+        "byline": "[] \"Edith M. Lederer, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Halifax",
+        "src": "The Associated Press",
+        "byline": "[] \"Edith M. Lederer, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Edmonton",
+        "src": "The Associated Press",
+        "byline": "[] \"Edith M. Lederer, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews Calgary",
+        "src": "The Associated Press",
+        "byline": "[] \"Edith M. Lederer, The Associated Press,\" News Staff \n\t\t\tBy"
+       },
+       {
+        "outlet": "CityNews",
+        "src": "The Associated Press",
+        "byline": "8ebed7c4ad73d\"}] \"Edith M. Lederer, The Associated Press,\" News Staff \n\t\t\tBy"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CityNews Vancouver",
+        "url": "https://vancouver.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/"
+       },
+       {
+        "outlet": "CityNews Ottawa",
+        "url": "https://ottawa.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/"
+       },
+       {
+        "outlet": "CityNews Montreal",
+        "url": "https://montreal.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/"
+       },
+       {
+        "outlet": "CityNews Halifax",
+        "url": "https://halifax.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/"
+       },
+       {
+        "outlet": "CityNews Edmonton",
+        "url": "https://edmonton.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/"
+       },
+       {
+        "outlet": "CityNews Calgary",
+        "url": "https://calgary.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/"
+       },
+       {
+        "outlet": "CityNews",
+        "url": "https://toronto.citynews.ca/2026/12/23/un-gives-final-approval-to-caretaker-secretary-general-after-failing-to-choose-a-new-chief-for-the-first-time-since-1961/"
+       }
+      ]
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "general",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 0,
+    "fronts_ca": 0,
+    "fronts_who": [],
+    "outled_ca": 2,
+    "judgment": "national",
+    "judgment_why": "National: affects some people; carried across the country (8 cities).",
+    "weight": 26.0,
+    "videos": [
+     {
+      "net": "Reuters",
+      "url": "https://www.youtube.com/watch?v=D6TKOY9gaco",
+      "title": "UN appoints senior insider Catherine Pollard as caretaker chief",
+      "img": "https://i.ytimg.com/vi/D6TKOY9gaco/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     }
+    ]
+   },
    {
     "key": "scoop-d22591ac",
     "words": [
@@ -1601,7 +2372,16 @@
     "weight": 9.5
    }
   ],
-  "passed_over": []
+  "passed_over": [
+   {
+    "title": "‘Detty December’ turns the Nigerian city of Lagos into a global party destination",
+    "url": "https://www.thestar.com/news/world/africa/detty-december-turns-the-nigerian-city-of-lagos-into-a-global-party-destination/article_074477c8-d132-5831-a0f5-af7eaa1e3493.html"
+   },
+   {
+    "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+    "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss"
+   }
+  ]
  },
  "clips": [
   {
@@ -1769,20 +2549,6 @@
    "img": "https://i.ytimg.com/vi/k8EZZXAqV88/hqdefault.jpg",
    "up": "2026-12-23",
    "added": "2026-12-24T04:50:07.507561+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "zm1AD3S-L4s",
-   "r": "us",
-   "o": "Bloomberg",
-   "t": "Why the US-China Trade Truce Was Extended by Six Months",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=zm1AD3S-L4s",
-   "img": "https://i.ytimg.com/vi/zm1AD3S-L4s/hqdefault.jpg",
-   "up": "2026-12-23",
-   "added": "2026-12-23T21:53:13.913623+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1972,7 +2738,7 @@
    "id": "i16JvZDCfTQ",
    "r": "us",
    "o": "CNN",
-   "t": "Musk’s SpaceX admits to move that impacted Ukraine’s fight vs Russia",
+   "t": "Musk’s SpaceX now says it limited Ukraine’s Starlink use amid war",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=i16JvZDCfTQ",
@@ -2053,6 +2819,20 @@
    "geo": "unknown"
   },
   {
+   "id": "J9XlKO0kLDs",
+   "r": "us",
+   "o": "Bloomberg",
+   "t": "Hello Kitty Maker Bets Big on Movies and Games",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=J9XlKO0kLDs",
+   "img": "https://i.ytimg.com/vi/J9XlKO0kLDs/hqdefault.jpg",
+   "up": "2026-12-23",
+   "added": "2026-12-24T05:00:07.777459+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "mp39DrE-PRE",
    "r": "world",
    "o": "Sky News",
@@ -2084,7 +2864,7 @@
    "id": "CEn2EmZCq0Q",
    "r": "world",
    "o": "BBC News",
-   "t": "2026 in your words: Stories from The Global Story listeners | The Global Story",
+   "t": "Turbulence and Joy: Our listeners look back on 2026 | The Global Story",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=CEn2EmZCq0Q",
@@ -2182,7 +2962,7 @@
    "id": "GJWC58Q-HzI",
    "r": "world",
    "o": "Al Jazeera",
-   "t": "Inside Gaza: Palestinian Journalists on Survival and Loss | Al Jazeera: Stories Untold",
+   "t": "Inside Gaza: Palestinian Journalists on Reporting under Israeli Fire | Al Jazeera: Stories Untold",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=GJWC58Q-HzI",
@@ -2503,6 +3283,13 @@
     "url": "https://www.cbc.ca/player/play/video/9.7464725"
    },
    {
+    "t": "Tue 10:01 a.m.",
+    "iso": "2026-12-22T15:01:00+00:00",
+    "outlet": "Toronto Star",
+    "title": "The Canada-U.S. tariff row is The Canadian Press News Story of the Year",
+    "url": "https://www.thestar.com/politics/federal/the-canada-u-s-tariff-row-is-the-canadian-press-news-story-of-the-year/article_97de6568-6ef6-5094-9390-8bf4b8427548.html"
+   },
+   {
     "t": "Sun 4:30 p.m.",
     "iso": "2026-12-20T21:30:00+00:00",
     "outlet": "CBC News",
@@ -2512,7 +3299,18 @@
   ],
   "usmedia": []
  },
- "brief": null,
+ "brief": {
+  "edition": "Thursday morning, December 24",
+  "lines": [
+   "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
+   "Christmas ceasefire start time passes after day of deadly Russian bombing, The Associated Press reports.",
+   "In the early 1990s, Clint Eastwood rode into Alberta looking for the perfect spot to film, act in and direct a new western film, called ‘Unforgiven.’, The Canadian Press reports.",
+   "UN gives final approval to caretaker secretary-general after failing to choose a new chief for the first time since 1961, The Associated Press reports.",
+   "A U.S. federal judge on Wednesday temporarily halted a plan by the Trump administration to deport thousands of Somali refugees it claims could pose a national security threat, The Associated Press reports.",
+   "The Alberta government says residents who have had their private information leaked online in a massive cyberattack won’t be notified until early next month, The Canadian Press reports.",
+   "That’s your brief. We’ll keep watching, so you don’t have to."
+  ]
+ },
  "otr": [
   {
    "cat": "premier",
@@ -2803,31 +3601,31 @@
    "city": "Halifax",
    "tz": "America/Halifax",
    "world": false,
-   "w": "Flooding",
-   "label": "High tides flood coastal communities in New Brunswick",
-   "u": "https://www.ctvnews.ca/atlantic/article/high-tides-flood-coastal-communities-in-new-brunswick-pei/",
-   "title": "High tides flood coastal communities in New Brunswick, P.E.I.",
-   "outlet": "CTV News",
-   "t": "Wed 5:37 p.m.",
+   "w": "Clear",
+   "label": "‘Clear consensus’ for December rate hike despite falling…",
+   "u": "https://halifax.citynews.ca/2026/12/23/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada-2/",
+   "title": "‘Clear consensus’ for December rate hike despite falling gas prices: Bank of Canada",
+   "outlet": "CityNews Halifax",
+   "t": "Wed 1:34 p.m.",
    "hot": false
   },
   {
    "city": "Ottawa",
    "tz": "America/Toronto",
    "world": false,
-   "w": "Privacy",
-   "label": "Canadian Blood Services says it's responding to…",
-   "u": "https://www.cbc.ca/news/canada/ottawa/canadian-blood-services-cybersecurity-incident-9.7473953",
-   "title": "Canadian Blood Services says it's responding to cybersecurity incident as donor centres remain open",
-   "outlet": "CBC News",
-   "t": "Wed 7:20 p.m.",
+   "w": "Ceasefire",
+   "label": "Afternoon front page: Ethics commissioner protects PM from…",
+   "u": "https://nationalpost.com/editors-notes/afternoon-front-page-105/",
+   "title": "Afternoon front page: Ethics commissioner protects PM from accountability; Carney condemns Russian attacks before ceasefire; and more",
+   "outlet": "National Post",
+   "t": "Wed 5:01 p.m.",
    "hot": false
   },
   {
    "city": "Winnipeg",
    "tz": "America/Winnipeg",
    "world": false,
-   "w": "Nation",
+   "w": "City hall",
    "label": "First Nation chiefs come together to provide winter…",
    "u": "https://www.ctvnews.ca/regina/article/first-nation-chiefs-come-together-to-provide-winter-essentials-to-those-in-need-in-regina/",
    "title": "First Nation chiefs come together to provide winter essentials to those in need in Regina",
@@ -2839,24 +3637,24 @@
    "city": "Edmonton",
    "tz": "America/Edmonton",
    "world": false,
-   "w": "Pivot",
-   "label": "‘Pivot point’: Clint Eastwood’s ‘Unforgiven’ helped put…",
-   "u": "https://www.ctvnews.ca/calgary/article/pivot-point-clint-eastwoods-unforgiven-helped-put-alberta-on-hollywoods-radar/",
-   "title": "‘Pivot point’: Clint Eastwood’s ‘Unforgiven’ helped put Alberta on Hollywood’s radar",
-   "outlet": "CTV News",
-   "t": "Wed 7:52 p.m.",
+   "w": "Privacy",
+   "label": "Officials say Albertans affected by major cyberattack to…",
+   "u": "https://www.timescolonist.com/national-business/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january-13167389",
+   "title": "Officials say Albertans affected by major cyberattack to be contacted early January",
+   "outlet": "Times Colonist",
+   "t": "Wed 6:32 p.m.",
    "hot": false
   },
   {
    "city": "Vancouver",
    "tz": "America/Vancouver",
    "world": false,
-   "w": "Detty December",
-   "label": "‘Detty December’ turns the Nigerian city of Lagos into a…",
-   "u": "https://www.timescolonist.com/the-mix/detty-december-turns-the-nigerian-city-of-lagos-into-a-global-party-destination-13168579",
-   "title": "‘Detty December’ turns the Nigerian city of Lagos into a global party destination",
-   "outlet": "Times Colonist",
-   "t": "Wed 11:01 p.m.",
+   "w": "Police",
+   "label": "B.C. Court of Appeal rules against 'faint hope' parole for…",
+   "u": "https://www.ctvnews.ca/vancouver/article/bc-court-of-appeal-rules-against-faint-hope-parole-for-first-degree-murderers/",
+   "title": "B.C. Court of Appeal rules against 'faint hope' parole for first-degree murderers",
+   "outlet": "CTV News",
+   "t": "Wed 3:46 p.m.",
    "hot": false
   },
   {
@@ -2876,12 +3674,12 @@
    "tz": "Asia/Shanghai",
    "world": true,
    "w": "Trade",
-   "label": "U.S. and China agree to extend trade truce by another six…",
-   "u": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
-   "title": "U.S. and China agree to extend trade truce by another six months",
-   "outlet": "The Japan Times",
-   "t": "Wed 8:31 p.m.",
-   "hot": false
+   "label": "US and China agree to extend trade truce by six months",
+   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "title": "US and China agree to extend trade truce by six months",
+   "outlet": "BBC News",
+   "t": "Wed 11:50 p.m.",
+   "hot": true
   },
   {
    "city": "Kyiv",
@@ -2893,7 +3691,19 @@
    "title": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire",
    "outlet": "The Hill",
    "t": "Wed 10:59 p.m.",
-   "hot": true
+   "hot": false
+  },
+  {
+   "city": "Jerusalem",
+   "tz": "Asia/Jerusalem",
+   "world": true,
+   "w": "Eisenkot",
+   "label": "Israel agrees to Syria dialogue",
+   "u": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
+   "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+   "outlet": "The Japan Times",
+   "t": "Wed 8:15 p.m.",
+   "hot": false
   }
  ],
  "bigweek": [],
@@ -2901,27 +3711,80 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Wed 10:59 p.m.",
-   "iso": "2026-12-24T03:59:09+00:00",
-   "title": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire",
-   "summary": "",
-   "outlet": "The Hill, The Japan Times (AFP), CBC News (AP), The Japan Times, Al Jazeera, CTV News + CP24, CBS News",
+   "t": "Wed 11:50 p.m.",
+   "iso": "2026-12-24T04:50:47+00:00",
+   "title": "US and China agree to extend trade truce by six months",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "outlet": "BBC News, The Japan Times (AFP), Toronto Star + Al Jazeera, PBS NewsHour + Toronto Star + CTV News + CP24 + 1 more (AP), CBS News, The Hill, NBC News",
    "n": 7,
-   "url": "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/",
-   "img": ""
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "img": "live/img/ca-fd353dc0d296.jpg",
+   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Wed 8:12 p.m.",
+   "iso": "2026-12-24T01:12:41+00:00",
+   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+   "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
+   "outlet": "Al Jazeera, Toronto Star + CKOM / PAnow + PBS NewsHour + CP24 (AP), Middle East Eye, CBS News, The Hill",
+   "n": 5,
+   "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+   "img": "live/img/ca-81160c137354.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c452f-1798063407.jpg?resize=1920%2C1440"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Wed 8:24 p.m.",
+   "iso": "2026-12-24T01:24:27+00:00",
+   "title": "First Nation chiefs come together to provide winter essentials to those in need in Regina",
+   "summary": "Several First Nation chiefs joined forces in Regina to provide warm meals, winter clothing and food to those in need during the holiday season.",
+   "outlet": "CTV News (CP), CBC News, APTN News, CKOM / PAnow",
+   "n": 4,
+   "url": "https://www.ctvnews.ca/regina/article/first-nation-chiefs-come-together-to-provide-winter-essentials-to-those-in-need-in-regina/",
+   "img": "live/img/ca-cdc92038798b.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/DEO7PDDKMJFSLLFN246YHZGXSQ.jpg?smart=true&auth=83e8579961f1c63b95afa3c31161c247c9ae005556492b85cdf9f3592af8f41d&width=1200&height=630"
   },
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Wed 8:31 p.m.",
-   "iso": "2026-12-24T01:31:00+00:00",
-   "title": "U.S. and China agree to extend trade truce by another six months",
-   "summary": "The move marks a fresh attempt at detente between the world’s two largest economies on trade.",
-   "outlet": "The Japan Times (AFP), BBC News, Al Jazeera, CTV News + CP24 + BNN Bloomberg",
+   "t": "Wed 8:15 p.m.",
+   "iso": "2026-12-24T01:15:00+00:00",
+   "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+   "summary": "The meeting at Trump’s Mar-a-Lago estate in Florida has opened a new chapter in relations between the allies.",
+   "outlet": "The Japan Times (Reuters), Middle East Eye, The Hill, Toronto Star (AP)",
    "n": 4,
-   "url": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
-   "img": "live/img/ca-0cd9a0854de3.jpg",
-   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580832.jpg?v=3.1"
+   "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
+   "img": "live/img/ca-14e3445d954b.jpg",
+   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580828.JPG?v=3.1"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 6:32 p.m.",
+   "iso": "2026-12-23T23:32:41+00:00",
+   "title": "Officials say Albertans affected by major cyberattack to be contacted early January",
+   "summary": "EDMONTON — The Alberta government says residents who have had their private information leaked online in a massive cyberattack won't be notified until early next month.",
+   "outlet": "Times Colonist + CityNews Edmonton + CityNews Calgary + Toronto Star + 1 more (CP), Global News, Daily Hive, Financial Post",
+   "n": 4,
+   "url": "https://www.timescolonist.com/national-business/officials-say-albertans-affected-by-major-cyberattack-to-be-contacted-early-january-13167389",
+   "img": "live/img/ca-2ff2a6f7d15e.jpg",
+   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/5ad54889252a4c3a0a6834a3799c464920601c81f94a70a7c9692d6237bf8e40.jpg;w=1200;h=800;mode=crop"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Wed 4:10 p.m.",
+   "iso": "2026-12-23T21:10:51+00:00",
+   "title": "Democrats question legality of Social Security email to retirees",
+   "summary": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees.",
+   "outlet": "CBS News, The Hill, Toronto Star + CP24 (AP), NBC News",
+   "n": 4,
+   "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/",
+   "img": "live/img/ca-42dbfc6570ab.jpg",
+   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/5c81f881-d5f1-4fb5-bb98-503264196ccd/thumbnail/1200x630/aea9e2232669c42554cc5a36b4d48b0a/gettyimages-2285520767.jpg"
   },
   {
    "desk": "us",
@@ -2930,8 +3793,8 @@
    "iso": "2026-12-24T01:53:24+00:00",
    "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
    "summary": "A warehouse under construction in Texas collapsed on Wednesday, killing three people and injuring three others, authorities said.",
-   "outlet": "CTV News + CP24 (CP), The Hill",
-   "n": 2,
+   "outlet": "CTV News + Toronto Star + CP24 (AP), The Hill, NBC News",
+   "n": 3,
    "url": "https://www.ctvnews.ca/world/article/3-killed-3-injured-in-texas-after-warehouse-under-construction-collapses/",
    "img": "live/img/ca-eb0e1cb8a9ab.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/PJY5PSRIN5JX7MZVPWVQQFQTJU.jpg?smart=true&auth=bb82c0e61eae3d623a342db61fb5b21ccbcc2ba8e85333052f7547456a0410d6&width=1200&height=630"
@@ -2939,15 +3802,66 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Wed 8:46 p.m.",
-   "iso": "2026-12-24T01:46:12+00:00",
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "outlet": "BBC News, CTV News (CP)",
+   "t": "Wed 6:36 p.m.",
+   "iso": "2026-12-23T23:36:16+00:00",
+   "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+   "summary": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
+   "outlet": "Al Jazeera, Euronews, CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + CityNews Montreal + 4 more (AP)",
+   "n": 3,
+   "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+   "img": "live/img/ca-27b7e8ae92a0.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c448e661a-1798063246.jpg?resize=1920%2C1440"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 4:57 p.m.",
+   "iso": "2026-12-23T21:57:46+00:00",
+   "title": "UK, Israeli PMs speak for the first time",
+   "summary": "",
+   "outlet": "Middle East Eye, Euronews, CP24 (AP)",
+   "n": 3,
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-israeli-pms-speak-first-time",
+   "img": "live/img/ca-6702b219ed4b.jpg",
+   "img_src": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 4:48 p.m.",
+   "iso": "2026-12-23T21:48:04+00:00",
+   "title": "Snow much fun: Calgarians make the most of a white Christmas",
+   "summary": "After weeks of relatively mild weather and little snow, Calgary is getting a taste of the winter many residents had been waiting for — just in time for Christmas.",
+   "outlet": "CTV News (CP), BBC News, The Hill",
+   "n": 3,
+   "url": "https://www.ctvnews.ca/calgary/article/snow-much-fun-calgarians-make-the-most-of-a-white-christmas/",
+   "img": "live/img/ca-ef6c11d0ea82.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/QLYH7H43XBGVFECCUFH66265F4.jpg?smart=true&auth=8fb587e5414f00c1b26cbd33c6b7018a37ead106ca69688aac0a1016c7c217c8&width=1200&height=630"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Wed 9:56 p.m.",
+   "iso": "2026-12-24T02:56:22+00:00",
+   "title": "Trump calls the Fed the ‘Biggest Problem’",
+   "summary": "",
+   "outlet": "The Hill, CBC News",
    "n": 2,
-   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "img": "live/img/ca-50ec8cff8305.jpg",
-   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg"
+   "url": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/",
+   "img": ""
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Wed 7:16 p.m.",
+   "iso": "2026-12-24T00:16:38+00:00",
+   "title": "New York Liberty general manager arrested on charge of taking Amazon driver's phone after argument",
+   "summary": "NEW YORK (AP) — New York Liberty General Manager Jonathan Kolb was arrested Wednesday on charges that he snatched an Amazon driver's phone after an argument about the delivery worker",
+   "outlet": "Toronto Star (AP), Fox News",
+   "n": 2,
+   "url": "https://www.thestar.com/news/world/united-states/new-york-liberty-general-manager-arrested-on-charge-of-taking-amazon-driver-s-phone-after-argument/article_e8ae2c04-9021-5cd0-80dc-5a3610e50924.html",
+   "img": "live/img/ca-d589c2d85ee2.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/1b/41bc9a5b-69c0-5013-86fa-6491fb92595e/6b2c6530e247b.image.jpg?crop=1522%2C799%2C0%2C140&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "world",
@@ -2963,54 +3877,42 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/YAUHX62JAKIIGBVZAOG5D5SSZE.jpg?smart=true&auth=84c559edef4e983c009dedc1065e41a6d5eb51cf951dec8c4317e8c702b16581&width=1200&height=630"
   },
   {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Wed 6:35 p.m.",
+   "iso": "2026-12-23T23:35:18+00:00",
+   "title": "Moskowitz says Trump ‘trying to draw’ Democrats into early impeachment to unite GOP",
+   "summary": "",
+   "outlet": "The Hill, Toronto Star (AP)",
+   "n": 2,
+   "url": "https://thehill.com/homenews/administration/6300696-moskowitz-trump-impeachment-strategy/",
+   "img": ""
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Wed 1:42 p.m.",
+   "iso": "2026-12-23T18:42:37+00:00",
+   "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+   "summary": "A company linked to the United Arab Emirates government bought a stake in World Liberty for $500 million shortly before Donald Trump’s inauguration to his second presidential term in January 2025.",
+   "outlet": "PBS NewsHour (AP), Middle East Eye",
+   "n": 2,
+   "url": "https://www.pbs.org/newshour/politics/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm",
+   "img": "live/img/ca-ffb693f8e929.jpg",
+   "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T223801Z_755726110_RC2M8PAIKW1N_RTRMADP_3_G20-SUMMIT-1024x683.jpg"
+  },
+  {
    "desk": "world",
    "pic": "globe",
-   "t": "Wed 11:39 p.m.",
-   "iso": "2026-12-24T04:39:38+00:00",
-   "title": "Ukraine uncovers bribery scheme involving energy infrastructure protection, lawmakers seek minister's dismissal",
-   "summary": "Investigators allege that the former deputy minister helped businesses secure government contracts, ensured they were paid, and removed obstacles to their work in exchange for bribes.",
-   "outlet": "Kyiv Independent",
+   "t": "Wed 10:49 p.m.",
+   "iso": "2026-12-24T03:49:36+00:00",
+   "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+   "summary": "DHAKA, Bangladesh (AP) — Bangladesh’s ousted Prime Minister Sheikh Hasina plans to return to her country by Saturday night through a land border, ending more than two years of exile",
+   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press)",
    "n": 1,
-   "url": "https://kyivindependent.com/ukraine-uncovers-bribery-scheme-involving-energy-infrastructure-protection-lawmakers-seek-ministers-dismissal/",
-   "img": "live/img/ca-787c8e49d43e.jpg",
-   "img_src": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-1178540597_20261224-041622_20261224-041704-16x9.jpg"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Wed 11:19 p.m.",
-   "iso": "2026-12-24T04:19:08+00:00",
-   "title": "Arkansas lawyers facing suspension amid bar exam scandal sue state's Supreme Court",
-   "summary": "On Wednesday, it was announced that impacted lawyers' licenses will now be suspended effective Feb. 16, delaying the date by a month.",
-   "outlet": "ABC News",
-   "n": 1,
-   "url": "https://abcnews.com/US/arkansas-lawyers-facing-suspension-amid-bar-exam-scandal/story?id=139159433",
-   "img": "live/img/ca-bf69499339aa.jpg",
-   "img_src": "https://i.abcnewsfe.com/a/6d9f8f35-ec54-40a1-b29a-74c55707ebde/arkansas-2-gty-er-261216_1797451480043_hpMain_2_16x9.jpg?w=1600"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Wed 9:56 p.m.",
-   "iso": "2026-12-24T02:56:22+00:00",
-   "title": "Trump calls the Fed the ‘Biggest Problem’",
-   "summary": "",
-   "outlet": "The Hill",
-   "n": 1,
-   "url": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/",
-   "img": ""
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Wed 9:49 p.m.",
-   "iso": "2026-12-24T02:49:37+00:00",
-   "title": "‘Surfing Santa’ catches waves in Southern California",
-   "summary": "",
-   "outlet": "Times Colonist",
-   "n": 1,
-   "url": "https://www.timescolonist.com/the-mix/surfing-santa-catches-waves-in-southern-california-13168555",
-   "img": ""
+   "url": "https://www.thestar.com/news/world/asia/bangladesh-s-ousted-leader-hasina-plans-to-end-exile-in-india-and-return-home-saturday-aide-says/article_349e1dcd-655e-5374-ad04-e46f0594b3d7.html",
+   "img": "live/img/ca-006628fd214d.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/0a/d0abdceb-5fc8-59d3-aea2-802d9799a6c5/6a734d9914342.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -3078,45 +3980,6 @@
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580838.jpg?v=3.1"
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Wed 8:25 p.m.",
-   "iso": "2026-12-24T01:25:00+00:00",
-   "title": "Is Democratic socialism ‘un-American’? Not by a long shot.",
-   "summary": "Democratic socialism is not an imported ideology but a political tradition deeply embedded in American history.",
-   "outlet": "The Japan Times",
-   "n": 1,
-   "url": "https://www.japantimes.co.jp/commentary/2026/12/24/world/american-democratic-socialism/",
-   "img": "live/img/ca-ab819616f31d.jpg",
-   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580810.jpg?v=3.1"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Wed 8:20 p.m.",
-   "iso": "2026-12-24T01:20:20+00:00",
-   "title": "Trump signs sweeping farm bill",
-   "summary": "It's the first farm bill to be signed into law since 2018.",
-   "outlet": "CBS News",
-   "n": 1,
-   "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
-   "img": "live/img/ca-5ebcd544e42c.jpg",
-   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/f8b9a11f-5309-4037-bf03-680d3ec20549/thumbnail/1200x630/15d1ca3becf0777b58f07cee3e050bd9/ap26357744158964.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Wed 6:57 p.m.",
-   "iso": "2026-12-23T23:57:51+00:00",
-   "title": "Jewish advocate and anti-hate activist Bernie Farber dies at 75",
-   "summary": "Bernie Farber, a fierce advocate for the Jewish community who waged a lifelong battle against hate in Canada, has died. He was 75.",
-   "outlet": "CTV News + CP24 (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/toronto/article/jewish-advocate-and-anti-hate-activist-bernie-farber-dies-at-75/",
-   "img": "live/img/ca-3aae0733aeb5.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/NW2P63KO5VDCZHTKCEAPZRVUSY.png?smart=true&auth=194e182df1c8704002d50f0695c57ad72cdee90972b1b1f66a008e6258aeaeb5&width=1200&height=630"
-  },
-  {
    "desk": "business",
    "pic": "chart",
    "t": "Wed 6:57 p.m.",
@@ -3130,19 +3993,6 @@
    "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/Cohere-e1798070210163.jpg?quality=65&strip=all&w=720&h=379&crop=1"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Wed 6:46 p.m.",
-   "iso": "2026-12-23T23:46:49+00:00",
-   "title": "This mother says her daughter’s medications were denied coverage twice under federal health plan",
-   "summary": "An Ottawa mother is speaking out after prescription drug coverage for her chronically ill daughter’s weight-loss medication was denied twice under the federal government’s health insurance plan.",
-   "outlet": "CTV News + CP24 (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/health/article/its-maddening-drug-coverage-denied-twice-for-chronically-ill-ottawa-girl/",
-   "img": "live/img/ca-98f8e28df8a1.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/5GQNKPAJFFBPJHL6647UDBYQOY.jpeg?smart=true&auth=54b9c734bf37b0a3285a854e8d8c4b1082613147cf43ab0a546d79780e26d067&width=1200&height=630"
-  },
-  {
    "desk": "politics",
    "pic": "parliament",
    "t": "Wed 6:20 p.m.",
@@ -3153,19 +4003,6 @@
    "n": 1,
    "url": "https://www.cbc.ca/news/canada/calgary/alberta-province-data-breach-cyber-security-9.7473839",
    "img": ""
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Wed 6:11 p.m.",
-   "iso": "2026-12-23T23:11:48+00:00",
-   "title": "Death toll rises to 54 in Peru mudslide linked to El Niño",
-   "summary": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 54 on Wednesday, following the disaster triggered by rains linked to the El Niño weather phenomenon.",
-   "outlet": "CTV News + CP24 (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/climate-and-environment/article/death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino/",
-   "img": "live/img/ca-64dcc446d4eb.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/3B7RD5U4FNCDDNWYSWEGAUG4A4.jpg?smart=true&auth=f7f86ebce2b82875734aa987279cb9a116f5783f2d3943c705588f0db6528684&width=1200&height=630"
   },
   {
    "desk": "business",
@@ -3196,32 +4033,6 @@
   {
    "desk": "politics",
    "pic": "parliament",
-   "t": "Wed 5:01 p.m.",
-   "iso": "2026-12-23T22:01:32+00:00",
-   "title": "Afternoon front page: Ethics commissioner protects PM from accountability; Carney condemns Russian attacks before ceasefire; and more",
-   "summary": "Catch up on the stories we’re following today",
-   "outlet": "National Post",
-   "n": 1,
-   "url": "https://nationalpost.com/editors-notes/afternoon-front-page-105/",
-   "img": "live/img/ca-4daf2ca8b14b.jpg",
-   "img_src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/singapore8742.ph_306832282.jpg"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Wed 4:50 p.m.",
-   "iso": "2026-12-23T21:50:36+00:00",
-   "title": "U.S. stocks rise in their last full day of trading for the week",
-   "summary": "U.S. stocks rose Wednesday in their last full day of trading for this holiday-shortened week.",
-   "outlet": "CP24 (AP)",
-   "n": 1,
-   "url": "https://www.cp24.com/news/money/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-   "img": "live/img/ca-a4dc19ad6c8e.jpg",
-   "img_src": "https://www.cp24.com/resizer/v2/ZJYCNFYKQXDKDL5D2ITJZAPGEY.jpg?smart=true&auth=75c80f3266e136efabe34711f859f2db1d4c6391bc627f7b9893c62566c2adaa&width=1200&height=630"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
    "t": "Wed 4:44 p.m.",
    "iso": "2026-12-23T21:44:01+00:00",
    "title": "Two months into the job, P.E.I.'s Liberal leader is focused on building his team",
@@ -3235,15 +4046,15 @@
   {
    "desk": "politics",
    "pic": "parliament",
-   "t": "Wed 4:05 p.m.",
-   "iso": "2026-12-23T21:05:46+00:00",
-   "title": "Quebec Premier St-Pierre Plamondon urges Quebecers to make donations",
-   "summary": "In his Christmas and New Year’s greetings, Paul St-Pierre Plamondon has called on Quebecers to make donations to charitable causes. In a short video shared on social media, he encouraged Quebecers “who have the means” to take “the time to give” to organizations that support the most vulnerable. For St-Pierre Plamondon, the holiday season is […]",
-   "outlet": "CityNews Montreal (CP)",
+   "t": "Wed 3:19 p.m.",
+   "iso": "2026-12-23T20:19:26+00:00",
+   "title": "NDP fires shots at the B.C. Conservatives for 'sneaky' rebate pause",
+   "summary": "The B.C. Conservatives quietly paused a rebate that could save families up to $24,000, and the NDP is firing shots.",
+   "outlet": "Daily Hive",
    "n": 1,
-   "url": "https://montreal.citynews.ca/2026/12/23/st-pierre-plamondon-urges-quebecers-donations/",
-   "img": "live/img/ca-21bdfd92b364.jpg",
-   "img_src": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/1-13.png"
+   "url": "https://dailyhive.com/vancouver/bc-rebate-conservatives-ndp-heat-pump",
+   "img": "live/img/ca-57497b23436d.jpg",
+   "img_src": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/07/install-heat-pump.jpg?format=auto"
   },
   {
    "desk": "politics",
@@ -3261,19 +4072,6 @@
   {
    "desk": "politics",
    "pic": "parliament",
-   "t": "Wed 12:47 p.m.",
-   "iso": "2026-12-23T17:47:27+00:00",
-   "title": "Seven N.S., N.B. First Nations suing federal government for alleged infringement of treaty right to fish",
-   "summary": "The statement of claim alleges that the government enforces \"improper restrictions.\"",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/nova-scotia/mi-kmaq-lawsuit-9.7473223?cmp=rss",
-   "img": "live/img/ca-86b58e3f6eed.jpg",
-   "img_src": "https://i.cbc.ca/ais/1.5738675,1689033726000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C5393%2C3033%29%3BResize%3D620"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
    "t": "Wed 6:00 a.m.",
    "iso": "2026-12-23T11:00:00+00:00",
    "title": "Sask. NDP's path to government runs through rural communities. Has Carla Beck done enough?",
@@ -3283,6 +4081,19 @@
    "url": "https://www.cbc.ca/news/canada/saskatchewan/carla-beck-year-end-2026-9.7462496?cmp=rss",
    "img": "live/img/ca-da92ee9bac41.jpg",
    "img_src": "https://i.cbc.ca/ais/532bf3a3-c523-49eb-b471-9d5be96578f8,1797355570835/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C230%2C4032%2C2268%29%3BResize%3D620"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Wed 5:45 a.m.",
+   "iso": "2026-12-23T10:45:25+00:00",
+   "title": "Carney’s highway to the Arctic is just a beginning, say northern premiers",
+   "summary": "Territorial leaders say Canada’s push to develop the North will lift the fortunes of the people who live there—but only if Ottawa gets it right",
+   "outlet": "The Logic (subscribers)",
+   "n": 1,
+   "url": "https://thelogic.co/news/the-big-read/northern-premiers-develop-north/",
+   "img": "live/img/ca-aeac718b495e.jpg",
+   "img_src": "https://thelogic.co/wp-content/uploads/2026/12/Iqaluit_aerial_Apr2025_Dustin_Patar_TheLogic_0485_19_1920x1280.jpg"
   }
  ],
  "reads": [
@@ -3429,6 +4240,26 @@
    ]
   },
   {
+   "o": "Toronto Star",
+   "ca": true,
+   "h": [
+    "Toronto Star News - Breaking News Stories",
+    "What’s it like to impersonate Mark Carney and Pierre Poilievre? Inside the art of political comedy on ‘22 Minutes’",
+    "As Supreme Court denounces racial profiling, Ontario experts say ruling ‘long overdue’",
+    "A COVID-19 loan kept her Toronto business alive. She’s among 140,000 still repaying it days before the deadline",
+    "Canada says Russian drone strike hit building housing diplomatic staff in Kyiv",
+    "How Clint Eastwood’s three-day visit to Toronto changed his career — with help from Bad Boy Furniture"
+   ],
+   "u": [
+    "",
+    "https://www.thestar.com/politics/federal/what-s-it-like-to-impersonate-mark-carney-and-pierre-poilievre-inside-the-art-of-political-comedy-on-22-minutes/article_4515078e-c447-4076-b683-8e20bfeca3db.html",
+    "https://www.thestar.com/news/canada/as-supreme-court-denounces-racial-profiling-ontario-experts-say-ruling-and-its-language-long-overdue/article_fe185291-2835-43b9-b3cf-0d9339012f0c.html",
+    "https://www.thestar.com/business/a-covid-19-loan-kept-her-toronto-business-alive-she-s-among-140-000-still-repaying-it-days-before-the-deadline/article_a5397e13-afb2-45a8-9b73-edd29e0b79ab.html",
+    "https://www.thestar.com/news/canada/cp-newsalert-russian-drones-damage-canadian-diplomatic-building-in-kyiv/article_c67a5669-eb50-5996-b298-21cf31b1c952.html",
+    "https://www.thestar.com/entertainment/movies/how-clint-eastwood-s-three-day-visit-to-toronto-changed-his-career-with-help-from-bad-boy-furniture/article_578d4234-6708-4567-a537-31d9a9f0b8a3.html"
+   ]
+  },
+  {
    "o": "National Post",
    "ca": true,
    "h": [
@@ -3565,7 +4396,7 @@
    "ca": false,
    "h": [
     "Republican senator says Congress would have to authorize military action against Cuba",
-    "World News Tonight with David Muir",
+    "Good Morning America First Look",
     "Utah woman traveling home for Christmas fatally shot by Oregon police officer",
     "Prosecutors in Lindsay Clancy trial want to ban livestreaming, limit pink clothing",
     "Judge pauses administration's efforts to deport Somali refugees",
@@ -3610,7 +4441,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "50"
+    "watching": "56"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3619,7 +4450,7 @@
     "url": "https://www.youtube.com/watch?v=dFS9zcQ2Rv4",
     "img": "https://i.ytimg.com/vi/dFS9zcQ2Rv4/hqdefault.jpg",
     "story": "‘Pivot point’: Clint Eastwood’s ‘Unforgiven’ helped put Albe",
-    "watching": "266",
+    "watching": "232",
     "reports": [
      {
       "outlet": "PBS NewsHour",
@@ -3637,7 +4468,16 @@
     "url": "https://www.youtube.com/watch?v=XPxJBwSUrDk",
     "img": "https://i.ytimg.com/vi/XPxJBwSUrDk/hqdefault.jpg",
     "story": "Nativity Church and Manger Square in Bethlehem",
-    "watching": "5"
+    "watching": "9"
+   },
+   {
+    "net": "ABC News (Australia)",
+    "r": "world",
+    "title": "LIVE: Police give update on search for missing boat off Tasmania's east coast | ABC NEWS",
+    "url": "https://www.youtube.com/watch?v=RzCv9EOOR-w",
+    "img": "https://i.ytimg.com/vi/RzCv9EOOR-w/hqdefault.jpg",
+    "story": "Police give update on search for missing boat off Tasmania's east coas",
+    "watching": "4"
    }
   ],
   "upcoming": [],
@@ -3645,10 +4485,6 @@
    {
     "net": "CBC News",
     "url": "https://www.youtube.com/watch?v=GTaENpC2aF0"
-   },
-   {
-    "net": "NBC News",
-    "url": "https://www.youtube.com/watch?v=GjyqH4l9f0o"
    },
    {
     "net": "ABC News",
@@ -3681,6 +4517,10 @@
    {
     "net": "FRANCE 24 English",
     "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg"
+   },
+   {
+    "net": "euronews",
+    "url": "https://www.youtube.com/watch?v=pykpO5kQJ98"
    }
   ]
  },
@@ -3691,13 +4531,99 @@
    "story": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
    "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-   "updated": "2026-12-24T04:49:35+00:00",
+   "updated": "2026-12-24T05:00:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/09/GettyImages-2294402020-1-1789463522.jpg?resize=1920%2C1440"
   }
  ],
- "related": {},
- "canangle": {},
+ "related": {
+  "auto-a93d9418": {
+   "ties": [
+    "christmas"
+   ],
+   "stories": [
+    {
+     "t": "Wed 8:46 p.m.",
+     "iso": "2026-12-24T01:46:12+00:00",
+     "outlet": "BBC News",
+     "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+     "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "tie": "Christmas"
+    },
+    {
+     "t": "Wed 11:09 a.m.",
+     "iso": "2026-12-23T16:09:36+00:00",
+     "outlet": "Euronews",
+     "title": "France tightens security in Paris ahead of Christmas and New Year",
+     "url": "https://www.euronews.com/2026/12/23/france-tightens-security-in-paris-ahead-of-christmas-and-new-year",
+     "tie": "Christmas"
+    },
+    {
+     "t": "Wed 7:14 a.m.",
+     "iso": "2026-12-23T12:14:40+00:00",
+     "outlet": "CP24",
+     "title": "These are some of Toronto’s most over-the-top Christmas light displays",
+     "url": "https://www.cp24.com/local/toronto/2026/12/23/these-are-some-of-torontos-most-over-the-top-christmas-light-displays/",
+     "tie": "Christmas"
+    },
+    {
+     "t": "Wed 7:08 a.m.",
+     "iso": "2026-12-23T12:08:04+00:00",
+     "outlet": "CBC News",
+     "title": "What is Tibb’s Eve, N.L.’s unique Christmas holiday?",
+     "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-tibbs-eve-9.7471693?cmp=rss",
+     "tie": "Christmas"
+    },
+    {
+     "t": "Tue 4:50 p.m.",
+     "iso": "2026-12-22T21:50:56+00:00",
+     "outlet": "Halifax Examiner",
+     "title": "Merry Christmas, Mr. Vichie: Point Tupper data centre receives green light from N.S. government",
+     "url": "https://www.halifaxexaminer.ca/province-house-2/merry-christmas-mr-vichie-point-tupper-data-centre-receives-green-light-from-n-s-government/",
+     "tie": "Christmas"
+    }
+   ],
+   "views": []
+  }
+ },
+ "canangle": {
+  "auto-a93d9418": {
+   "story": "Deadly blast in Serbia casts light on suspected Russian sabotage efforts",
+   "us": false,
+   "specific": 3,
+   "stories": [
+    {
+     "t": "Wed 5:01 p.m.",
+     "iso": "2026-12-23T22:01:32+00:00",
+     "outlet": "National Post",
+     "title": "Afternoon front page: Ethics commissioner protects PM from accountability; Carney condemns Russian attacks before ceasefire; and more",
+     "url": "https://nationalpost.com/editors-notes/afternoon-front-page-105/",
+     "ca": true,
+     "tie": ""
+    },
+    {
+     "t": "Wed 4:13 p.m.",
+     "iso": "2026-12-23T21:13:16+00:00",
+     "outlet": "CP24",
+     "title": "Russian drone damages Canadian building in Ukraine",
+     "url": "https://www.cp24.com/news/canada/2026/12/23/officials-respond-to-russian-drone-strikes-damaging-canadian-diplomatic-building-in-ukraine/",
+     "ca": true,
+     "tie": ""
+    },
+    {
+     "t": "Wed 2:42 p.m.",
+     "iso": "2026-12-23T19:42:19+00:00",
+     "outlet": "Kyiv Independent",
+     "title": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
+     "url": "https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/",
+     "ca": false,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  }
+ },
  "canangle_live": {
   "https://www.youtube.com/watch?v=dFS9zcQ2Rv4": {
    "story": "TOP STORIES: Christmas week storm tracking, Iran war update, remembering Clint Eastwood",
@@ -3822,21 +4748,21 @@
      "tie": ""
     },
     {
+     "t": "Wed 3:15 p.m.",
+     "iso": "2026-12-23T20:15:00+00:00",
+     "outlet": "Toronto Star",
+     "title": "Wet, windy start expected for Christmas Eve before weather turns cold and icy in Toronto, GTA",
+     "url": "https://www.thestar.com/news/gta/wet-and-windy-christmas-eve-in-store-for-toronto-gta-and-possibly-a-thunderstorm/article_a6138dea-2d64-4cfe-9d38-0c6ede1d7576.html",
+     "ca": true,
+     "tie": ""
+    },
+    {
      "t": "Wed 9:00 a.m.",
      "iso": "2026-12-23T14:00:10+00:00",
      "outlet": "Daily Hive",
      "title": "Here's what's open and closed in Calgary on Christmas Day",
      "url": "https://dailyhive.com/calgary/calgary-open-closed-christmas-day-2026",
      "ca": false,
-     "tie": ""
-    },
-    {
-     "t": "Wed 7:54 a.m.",
-     "iso": "2026-12-23T12:54:57+00:00",
-     "outlet": "CP24",
-     "title": "Toronto under special weather statement with rain expected on Christmas Eve",
-     "url": "https://www.cp24.com/local/toronto/2026/12/23/toronto-under-special-weather-statement-with-rain-expected-on-christmas-eve/",
-     "ca": true,
      "tie": ""
     }
    ],
@@ -3984,9 +4910,9 @@
     "2027-12-16",
     "2027-12-17"
    ],
-   "read": "2026-12-23",
+   "read": "2026-12-24",
    "source": "https://www.ourcommons.ca/en/sitting-calendar",
-   "today": "2026-12-23",
+   "today": "2026-12-24",
    "sitting": false,
    "next": "2027-01-25",
    "rises": "",
@@ -4009,20 +4935,6 @@
    {
     "desk": "politics",
     "pic": "parliament",
-    "t": "Wed 5:01 p.m.",
-    "iso": "2026-12-23T22:01:32+00:00",
-    "title": "Afternoon front page: Ethics commissioner protects PM from accountability; Carney condemns Russian attacks before ceasefire; and more",
-    "summary": "Catch up on the stories we’re following today",
-    "outlet": "National Post",
-    "n": 1,
-    "url": "https://nationalpost.com/editors-notes/afternoon-front-page-105/",
-    "img": "live/img/ca-4daf2ca8b14b.jpg",
-    "level": "federal",
-    "img_src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/singapore8742.ph_306832282.jpg"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
     "t": "Wed 4:44 p.m.",
     "iso": "2026-12-23T21:44:01+00:00",
     "title": "Two months into the job, P.E.I.'s Liberal leader is focused on building his team",
@@ -4037,16 +4949,16 @@
    {
     "desk": "politics",
     "pic": "parliament",
-    "t": "Wed 12:47 p.m.",
-    "iso": "2026-12-23T17:47:27+00:00",
-    "title": "Seven N.S., N.B. First Nations suing federal government for alleged infringement of treaty right to fish",
-    "summary": "The statement of claim alleges that the government enforces \"improper restrictions.\"",
-    "outlet": "CBC News",
+    "t": "Wed 3:19 p.m.",
+    "iso": "2026-12-23T20:19:26+00:00",
+    "title": "NDP fires shots at the B.C. Conservatives for 'sneaky' rebate pause",
+    "summary": "The B.C. Conservatives quietly paused a rebate that could save families up to $24,000, and the NDP is firing shots.",
+    "outlet": "Daily Hive",
     "n": 1,
-    "url": "https://www.cbc.ca/news/canada/nova-scotia/mi-kmaq-lawsuit-9.7473223?cmp=rss",
-    "img": "live/img/ca-86b58e3f6eed.jpg",
+    "url": "https://dailyhive.com/vancouver/bc-rebate-conservatives-ndp-heat-pump",
+    "img": "live/img/ca-57497b23436d.jpg",
     "level": "federal",
-    "img_src": "https://i.cbc.ca/ais/1.5738675,1689033726000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C5393%2C3033%29%3BResize%3D620"
+    "img_src": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/07/install-heat-pump.jpg?format=auto"
    },
    {
     "desk": "politics",
@@ -4065,6 +4977,34 @@
    {
     "desk": "politics",
     "pic": "parliament",
+    "t": "Wed 5:45 a.m.",
+    "iso": "2026-12-23T10:45:25+00:00",
+    "title": "Carney’s highway to the Arctic is just a beginning, say northern premiers",
+    "summary": "Territorial leaders say Canada’s push to develop the North will lift the fortunes of the people who live there—but only if Ottawa gets it right",
+    "outlet": "The Logic (subscribers)",
+    "n": 1,
+    "url": "https://thelogic.co/news/the-big-read/northern-premiers-develop-north/",
+    "img": "live/img/ca-aeac718b495e.jpg",
+    "level": "federal",
+    "img_src": "https://thelogic.co/wp-content/uploads/2026/12/Iqaluit_aerial_Apr2025_Dustin_Patar_TheLogic_0485_19_1920x1280.jpg"
+   },
+   {
+    "desk": "politics",
+    "pic": "parliament",
+    "t": "Wed 8:24 p.m.",
+    "iso": "2026-12-24T01:24:27+00:00",
+    "title": "First Nation chiefs come together to provide winter essentials to those in need in Regina",
+    "summary": "Several First Nation chiefs joined forces in Regina to provide warm meals, winter clothing and food to those in need during the holiday season.",
+    "outlet": "CTV News (CP), CBC News, APTN News, CKOM / PAnow",
+    "n": 4,
+    "url": "https://www.ctvnews.ca/regina/article/first-nation-chiefs-come-together-to-provide-winter-essentials-to-those-in-need-in-regina/",
+    "img": "live/img/ca-cdc92038798b.jpg",
+    "level": "provincial",
+    "img_src": "https://www.ctvnews.ca/resizer/v2/DEO7PDDKMJFSLLFN246YHZGXSQ.jpg?smart=true&auth=83e8579961f1c63b95afa3c31161c247c9ae005556492b85cdf9f3592af8f41d&width=1200&height=630"
+   },
+   {
+    "desk": "politics",
+    "pic": "parliament",
     "t": "Wed 8:46 p.m.",
     "iso": "2026-12-24T01:46:36+00:00",
     "title": "Year-end interview with B.C. Premier Lorne Doerkson",
@@ -4075,20 +5015,6 @@
     "img": "live/img/ca-eeb5f54032c8.jpg",
     "level": "provincial",
     "img_src": "https://www.ctvnews.ca/resizer/v2/2DS3DTLMIBHFDL3ZQFCFTB56CQ.jpeg?smart=true&auth=e534421fdcefc7fae7fc4b86b81fdb128177b3c817ac398c68d6ea14d3ab7d26&width=1200&height=630"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
-    "t": "Wed 4:05 p.m.",
-    "iso": "2026-12-23T21:05:46+00:00",
-    "title": "Quebec Premier St-Pierre Plamondon urges Quebecers to make donations",
-    "summary": "In his Christmas and New Year’s greetings, Paul St-Pierre Plamondon has called on Quebecers to make donations to charitable causes. In a short video shared on social media, he encouraged Quebecers “who have the means” to take “the time to give” to organizations that support the most vulnerable. For St-Pierre Plamondon, the holiday season is […]",
-    "outlet": "CityNews Montreal (CP)",
-    "n": 1,
-    "url": "https://montreal.citynews.ca/2026/12/23/st-pierre-plamondon-urges-quebecers-donations/",
-    "img": "live/img/ca-21bdfd92b364.jpg",
-    "level": "provincial",
-    "img_src": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/1-13.png"
    }
   ],
   "leaders": [
@@ -4098,6 +5024,14 @@
     "role": "Prime Minister",
     "reports": [
      {
+      "title": "Carney calls Russian attacks on eve of ceasefire ‘reprehensible’",
+      "url": "https://nationalpost.com/news/carney-calls-russian-attacks-on-eve-of-ceasefire-reprehensible/",
+      "outlet": "National Post",
+      "t": "Wed 12:23 p.m.",
+      "iso": "2026-12-23T17:23:37+00:00",
+      "sub": false
+     },
+     {
       "title": "Court sanctions Greek PM’s former chief of staff in spyware scandal trial",
       "url": "https://www.cp24.com/news/world/2026/12/23/court-sanctions-greek-pms-former-chief-of-staff-in-spyware-scandal-trial/",
       "outlet": "CP24",
@@ -4106,20 +5040,12 @@
       "sub": false
      },
      {
-      "title": "Poilievre calls for harsher punishment after Carney's $100 ethics violation fine",
-      "url": "https://www.cbc.ca/news/politics/poilievre-goldberg-reax-9.7466175",
-      "outlet": "CBC News",
-      "t": "Tue 3:42 p.m.",
-      "iso": "2026-12-22T20:42:21.305000+00:00",
+      "title": "What's it like to impersonate Mark Carney and Pierre Poilievre? Inside the art of political comedy on '22 Minutes'",
+      "url": "https://www.thestar.com/politics/federal/what-s-it-like-to-impersonate-mark-carney-and-pierre-poilievre-inside-the-art-of-political-comedy-on-22-minutes/article_4515078e-c447-4076-b683-8e20bfeca3db.html",
+      "outlet": "Toronto Star",
+      "t": "Wed 5:00 a.m.",
+      "iso": "2026-12-23T10:00:00+00:00",
       "sub": false
-     },
-     {
-      "title": "Carney’s highway to the Arctic is just a beginning, say northern premiers",
-      "url": "https://thelogic.co/news/the-big-read/northern-premiers-develop-north/",
-      "outlet": "The Logic",
-      "t": "Wed 5:45 a.m.",
-      "iso": "2026-12-23T10:45:25+00:00",
-      "sub": true
      }
     ]
    },
@@ -4128,6 +5054,14 @@
     "leader": "Pierre Poilievre",
     "role": "Leader of the Opposition",
     "reports": [
+     {
+      "title": "What's it like to impersonate Mark Carney and Pierre Poilievre? Inside the art of political comedy on '22 Minutes'",
+      "url": "https://www.thestar.com/politics/federal/what-s-it-like-to-impersonate-mark-carney-and-pierre-poilievre-inside-the-art-of-political-comedy-on-22-minutes/article_4515078e-c447-4076-b683-8e20bfeca3db.html",
+      "outlet": "Toronto Star",
+      "t": "Wed 5:00 a.m.",
+      "iso": "2026-12-23T10:00:00+00:00",
+      "sub": false
+     },
      {
       "title": "Poilievre calls for harsher punishment after Carney's $100 ethics violation fine",
       "url": "https://www.cbc.ca/news/politics/poilievre-goldberg-reax-9.7466175",
@@ -4148,7 +5082,16 @@
     "party": "NDP",
     "leader": "Avi Lewis",
     "role": "NDP leader",
-    "reports": []
+    "reports": [
+     {
+      "title": "Avi Lewis will run for Parliament when he's good and ready",
+      "url": "https://www.thestar.com/politics/federal/avi-lewis-will-run-for-parliament-when-he-s-good-and-ready/article_e81607d0-69d5-41c2-9020-e574cc402884.html",
+      "outlet": "Toronto Star",
+      "t": "Wed 5:00 a.m.",
+      "iso": "2026-12-23T10:00:00+00:00",
+      "sub": false
+     }
+    ]
    },
    {
     "party": "Green",
