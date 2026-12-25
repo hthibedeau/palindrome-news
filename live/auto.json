@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-25T12:50:55.523018+00:00",
- "checkedLabel": "Fri 7:50 a.m.",
+ "checked": "2026-12-25T13:00:56.029858+00:00",
+ "checkedLabel": "Fri 8:00 a.m.",
  "stories": [
   {
    "key": "top",
@@ -38,13 +38,31 @@
  ],
  "wire": [
   [
+   "Fri 7:54 a.m.",
+   "Latest",
+   "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+   "CBS News",
+   "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+   "2026-12-25T12:54:00+00:00",
+   1
+  ],
+  [
    "Fri 7:42 a.m.",
    "World",
    "Savannah Guthrie shares emotional Christmas Eve tribute to missing mother Nancy",
    "CTV News",
    "https://www.ctvnews.ca/world/article/savannah-guthrie-shares-emotional-christmas-eve-tribute-to-missing-mother-nancy/",
    "2026-12-25T12:42:35+00:00",
-   10
+   11
+  ],
+  [
+   "Fri 7:38 a.m.",
+   "World",
+   "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+   "Al Jazeera",
+   "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+   "2026-12-25T12:38:55+00:00",
+   1
   ],
   [
    "Fri 7:21 a.m.",
@@ -157,9 +175,9 @@
   [
    "Fri 6:45 a.m.",
    "Latest",
-   "U.K. royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
+   "Royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
    "CTV News",
-   "https://www.ctvnews.ca/canada/royal-family/article/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
+   "https://www.ctvnews.ca/canada/royal-family/article/royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
    "2026-12-25T11:45:02+00:00",
    3
   ],
@@ -243,24 +261,6 @@
    "https://www.foxnews.com/food-drink/forgotten-christmas-dishes-once-graced-american-holiday-dinner-tables",
    "2026-12-25T11:00:59+00:00",
    2
-  ],
-  [
-   "Fri 6:00 a.m.",
-   "Canada",
-   "Built to keep soldiers punctual, Halifax's town clock has marked time for centuries",
-   "Toronto Star",
-   "https://www.thestar.com/news/built-to-keep-soldiers-punctual-halifax-s-town-clock-has-marked-time-for-centuries/article_0ac9b5a9-409b-569e-ae3c-bde016552ac3.html",
-   "2026-12-25T11:00:09+00:00",
-   3
-  ],
-  [
-   "Fri 6:00 a.m.",
-   "Latest",
-   "'Dumpster fire’ Yule log tradition marks 10 years",
-   "CBC News",
-   "https://www.cbc.ca/player/play/9.7455099?cmp=rss",
-   "2026-12-25T11:00:00+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -292,13 +292,12 @@
  ],
  "leads": [
   {
-   "score": 23,
+   "score": 20,
    "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
    "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
-   "outlets": 29,
+   "outlets": 31,
    "why": [
-    "CBC News front #4",
-    "CBC News front #5"
+    "CBC News front #2"
    ],
    "theme": ""
   },
@@ -311,20 +310,10 @@
    "theme": ""
   },
   {
-   "score": 16,
-   "title": "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
-   "url": "https://www.cbc.ca/news/canada/christmas-weather-canada-us-9.7474197",
-   "outlets": 11,
-   "why": [
-    "CBC News front #6"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 12,
+   "score": 11,
    "title": "With threats rising, crisis-response advocate touts German volunteer model for Canada",
    "url": "https://www.ctvnews.ca/canada/article/with-threats-rising-crisis-response-advocate-touts-german-volunteer-model-for-canada/",
-   "outlets": 10,
+   "outlets": 9,
    "why": [],
    "theme": ""
   },
@@ -336,6 +325,14 @@
    "why": [
     "National Newswatch #1"
    ],
+   "theme": ""
+  },
+  {
+   "score": 10,
+   "title": "Stormy Christmas morning for parts of Canada",
+   "url": "https://www.ctvnews.ca/climate-and-environment/article/stormy-christmas-morning-for-parts-of-canada/",
+   "outlets": 8,
+   "why": [],
    "theme": ""
   },
   {
@@ -376,10 +373,12 @@
   },
   {
    "score": 6,
-   "title": "Lack of snow in southern Ontario doesn't mean you should skip winter tires: expert",
-   "url": "https://www.ctvnews.ca/toronto/local/article/lack-of-snow-in-southern-ontario-doesnt-mean-you-should-skip-winter-tires-expert/",
-   "outlets": 4,
-   "why": [],
+   "title": "The secret AI language that has safety experts raising the alarm",
+   "url": "https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280",
+   "outlets": 1,
+   "why": [
+    "CBC News front #1"
+   ],
    "theme": ""
   }
  ],
@@ -621,13 +620,13 @@
     "key": "auto-674715c5",
     "words": [
      "guthrie",
-     "santa",
      "alone",
+     "santa",
      "nancy",
-     "eve",
-     "leo"
+     "leo",
+     "eve"
     ],
-    "score": 23,
+    "score": 20,
     "outlets": 11,
     "carriers": 20,
     "tag": "Breaking",
@@ -741,7 +740,7 @@
       "outlet": "Toronto Star",
       "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
       "url": "https://www.thestar.com/news/world/united-states/iran-his-watches-and-home-alone-2-what-trump-told-kids-and-service-members-on-christmas-eve/article_db829191-bae7-53fd-b1f4-7a7f877c763d.html",
-      "desc": ""
+      "desc": "WEST PALM BEACH, Fla. (AP) — President Donald Trump marked Christmas Eve by speaking with children and members of the military, assuring the little ones that Santa was on his"
      },
      {
       "t": "Thu 8:24 p.m.",
@@ -893,13 +892,13 @@
       "outlet": "Toronto Star",
       "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
       "url": "https://www.thestar.com/news/world/united-states/iran-his-watches-and-home-alone-2-what-trump-told-kids-and-service-members-on-christmas-eve/article_db829191-bae7-53fd-b1f4-7a7f877c763d.html",
-      "desc": "",
-      "wire": "",
+      "desc": "WEST PALM BEACH, Fla. (AP) — President Donald Trump marked Christmas Eve by speaking with children and members of the military, assuring the little ones that Santa was on his",
+      "wire": "The Associated Press",
       "by": [
        {
         "outlet": "Toronto Star",
-        "src": "Torstar",
-        "byline": ""
+        "src": "The Associated Press",
+        "byline": "\"Will Weissert The Associated Press\" \"Will Weissert The"
        },
        {
         "outlet": "CityNews Winnipeg",
@@ -1003,7 +1002,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: leading 7 front pages (CBC News, CTV News, The Globe and Mail, CP24, NBC News, ABC News).",
-    "weight": 57,
+    "weight": 54,
     "videos": [
      {
       "net": "ABC News",
@@ -1030,8 +1029,8 @@
     "url": "https://www.cp24.com/news/world/2026/12/25/savannah-guthrie-shares-emotional-christmas-eve-tribute-to-missing-mother-nancy/",
     "rank": 1,
     "live": "",
-    "weight": 57,
-    "score": 23,
+    "weight": 54,
+    "score": 20,
     "independent": 11,
     "most_read": 4,
     "canada": "tie",
@@ -1114,14 +1113,14 @@
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
-    "title": "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
-    "score": 16,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+    "title": "With threats rising, crisis-response advocate touts German volunteer model for Canada",
+    "score": 11,
+    "why": "not built: only 2 independent report(s) (9 sites)"
    },
    {
-    "title": "With threats rising, crisis-response advocate touts German volunteer model for Canada",
-    "score": 12,
-    "why": "not built: only 2 independent report(s) (10 sites)"
+    "title": "Stormy Christmas morning for parts of Canada",
+    "score": 10,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Federal labour board paves way for hearing on remote work for public servants",
@@ -1137,6 +1136,11 @@
     "title": "U.S. activists project Tumbler Ridge shooter’s alleged ChatGPT conversations onto San Francisco buildings",
     "score": 7,
     "why": "not built: only 1 independent report(s) (7 sites)"
+   },
+   {
+    "title": "The secret AI language that has safety experts raising the alarm",
+    "score": 6,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Lack of snow in southern Ontario doesn't mean you should skip winter tires: expert",
@@ -1159,17 +1163,12 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Latest news bulletin | December 25th, 2026 – Midday",
-    "score": 5,
-    "why": "not built: only 2 independent report(s) (2 sites)"
-   },
-   {
-    "title": "Tribe to miss rest of England’s cricket tour of South Africa after eye surgery",
+    "title": "Forgotten Christmas dishes that deserve a seat at your holiday table",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Woman dead, man seriously injured in downtown Toronto collision: Police",
+    "title": "Tribe to miss rest of England’s cricket tour of South Africa after eye surgery",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
@@ -1207,7 +1206,7 @@
      "alt": "Woman suffers life-threatening injuries after being hit by vehicle in Etobicoke",
      "outlet": "Toronto Sun",
      "url": "https://torontosun.com/news/woman-injured-hit-by-vehicle-etobicoke/",
-     "since": "2026-12-25T12:53:29.777776+00:00"
+     "since": "2026-12-25T13:02:27.165761+00:00"
     },
     "photo_seen": [
      "https://torontosun.com/wp-content/uploads/sites/2/2026/12/Toronto-Police-vehicle-files-Dec19-2026.jpg"
@@ -1410,7 +1409,7 @@
      "alt": "A member of the Nishnawbe Aski Police Service is shown sitting behind the wheel of a police vehicle in this undated promotional image. (File photo/Nishnawbe Ask",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/northern-ontario/article/first-nation-police-charge-man-after-edged-weapon-assault/",
-     "since": "2026-12-25T12:53:29.495637+00:00"
+     "since": "2026-12-25T13:02:26.158606+00:00"
     },
     "photo_seen": [
      "https://www.ctvnews.ca/resizer/v2/DTJZNZ5GH5GCXAKV6GOFE4KHKE.jpg?smart=true&auth=a9ccdad12600944783a397d78c62fd52d1eda585c12a141be17acd7ad180d959&width=1200&height=630"
@@ -1585,42 +1584,14 @@
    "geo": "unknown"
   },
   {
-   "id": "-UV-yiL7ZmM",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "Alberta family devastated as ‘Grinch’ steals belongings from their front porch",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=-UV-yiL7ZmM",
-   "img": "https://i.ytimg.com/vi/-UV-yiL7ZmM/hqdefault.jpg",
-   "up": "2026-12-25",
-   "added": "2026-12-25T12:16:06.368851+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "DIoT8FWvVHQ",
    "r": "ca",
    "o": "Global News",
-   "t": "Global National: Dec. 24, 2026 | Holiday season brings volatile weather across Canada",
+   "t": "Global National: Dec. 24, 2026 | Wild weather threatens Christmas plans across Canada",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=DIoT8FWvVHQ",
    "img": "https://i.ytimg.com/vi/DIoT8FWvVHQ/hqdefault.jpg",
-   "up": "2026-12-24",
-   "added": "2026-12-25T12:16:06.368851+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "Bp9eafMtZKo",
-   "r": "ca",
-   "o": "Global News",
-   "t": "Fragile Christmas ceasefire in effect amid alleged truce violations between Russia and Ukraine",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=Bp9eafMtZKo",
-   "img": "https://i.ytimg.com/vi/Bp9eafMtZKo/hqdefault.jpg",
    "up": "2026-12-24",
    "added": "2026-12-25T12:16:06.368851+00:00",
    "pic": "globe",
@@ -1753,6 +1724,34 @@
    "geo": "unknown"
   },
   {
+   "id": "XmxfPGMF7Ec",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "Edmonton, as seen from above: A year of drone",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=XmxfPGMF7Ec",
+   "img": "https://i.ytimg.com/vi/XmxfPGMF7Ec/hqdefault.jpg",
+   "up": "2026-12-25",
+   "added": "2026-12-25T13:00:56.029858+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "Wk69Ungamjs",
+   "r": "ca",
+   "o": "Global News",
+   "t": "Christmas lights shine around the world",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=Wk69Ungamjs",
+   "img": "https://i.ytimg.com/vi/Wk69Ungamjs/hqdefault.jpg",
+   "up": "2026-12-25",
+   "added": "2026-12-25T13:00:56.029858+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "r99CMzKadck",
    "r": "us",
    "o": "CBS News",
@@ -1868,7 +1867,7 @@
    "id": "0D8tMTxKd3Q",
    "r": "us",
    "o": "CNN",
-   "t": "Engagement Party's 2026 superlatives | Engagement Party",
+   "t": "The first annual Red Plastic Cup Awards | Engagement Party",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=0D8tMTxKd3Q",
@@ -2005,6 +2004,34 @@
    "geo": "unknown"
   },
   {
+   "id": "D1oWsuYFpB8",
+   "r": "us",
+   "o": "Bloomberg",
+   "t": "AI Trade Faces Test on Returns Says Troy Gayeski",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=D1oWsuYFpB8",
+   "img": "https://i.ytimg.com/vi/D1oWsuYFpB8/hqdefault.jpg",
+   "up": "2026-12-25",
+   "added": "2026-12-25T13:00:56.029858+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "_uxkXe05C20",
+   "r": "us",
+   "o": "Bloomberg",
+   "t": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=_uxkXe05C20",
+   "img": "https://i.ytimg.com/vi/_uxkXe05C20/hqdefault.jpg",
+   "up": "2026-12-24",
+   "added": "2026-12-25T13:00:56.029858+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "VmxAiswWzoQ",
    "r": "world",
    "o": "BBC News",
@@ -2064,7 +2091,7 @@
    "id": "M6luHQaRQW0",
    "r": "world",
    "o": "Sky News",
-   "t": "Pope Leo urges world to recover its 'humanity' amid AI risks and global wars",
+   "t": "Pope Leo delivers Christmas Day message from The Vatican",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=M6luHQaRQW0",
@@ -2148,11 +2175,11 @@
  "ledes": [
   {
    "o": "CBS News",
-   "h": "Camilla misses U.K. royal family's Christmas Day service due to flu",
-   "u": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
-   "img": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/ad07b477-8180-4331-885e-69a66305a6bf/thumbnail/1200x630g2/bd615afb88e097c5d74ce3b7eb24a133/gettyimages-2311638548.jpg",
-   "w": "Fri 6:31 a.m.",
-   "iso": "2026-12-25T11:31:32+00:00"
+   "h": "Pope Leo makes appeal for human dignity amid wars, rise in AI",
+   "u": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/",
+   "img": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg",
+   "w": "Fri 8:00 a.m.",
+   "iso": "2026-12-25T13:00:34+00:00"
   },
   {
    "o": "ABC News",
@@ -2196,11 +2223,11 @@
   },
   {
    "o": "The Hill",
-   "h": "Ranking the Top 8 potential Democratic candidates for president",
-   "u": "https://thehill.com/homenews/campaign/6301557-ocasio-cortez-outters-democratic-primary/",
+   "h": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+   "u": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
    "img": "",
-   "w": "Fri 6:00 a.m.",
-   "iso": "2026-12-25T11:00:00+00:00"
+   "w": "Fri 7:58 a.m.",
+   "iso": "2026-12-25T12:58:02+00:00"
   },
   {
    "o": "Politico",
@@ -2483,7 +2510,7 @@
   "edition": "Friday morning, December 25",
   "lines": [
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
-   "In a short post on Instagram on Christmas Eve, Savannah Guthrie paid tribute to her missing mother, Nancy, while asking those responsible for her disappearance earlier this year to “Bring her home,” The Canadian Press reports.",
+   "In a short post on Instagram on Christmas Eve, Savannah Guthrie paid tribute to her missing mother, Nancy, while asking those responsible for her disappearance earlier this year to “Bring her home,” The Associated Press reports.",
    "A man and woman from a First Nation in southern Manitoba have been charged with human trafficking and forcible confinement of a minor for incidents that took place over a nearly two-year period, police say.",
    "A 55-year-old woman has been transported to hospital with life-threatening injuries after being hit by a vehicle in Etobicoke on Thursday afternoon, The Canadian Press reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
@@ -2605,6 +2632,7 @@
  ],
  "mostread": {
   "sites": [
+   "Toronto Star",
    "Winnipeg Free Press",
    "Global News",
    "Nunatsiaq News",
@@ -2613,6 +2641,17 @@
    "Vancouver Sun"
   ],
   "list": [
+   {
+    "h": "Cash crunch: Bank of Canada sees spike in demand as some ATMs run out after cyberattack warnings",
+    "u": "https://www.thestar.com/business/some-atms-banks-run-low-on-cash-as-canadians-heed-cyberattack-warnings/article_ab835f65-2ebf-4099-8c6c-d9bba8f5c5d6.html",
+    "o": [
+     [
+      "Toronto Star",
+      1,
+      "https://www.thestar.com/business/some-atms-banks-run-low-on-cash-as-canadians-heed-cyberattack-warnings/article_ab835f65-2ebf-4099-8c6c-d9bba8f5c5d6.html"
+     ]
+    ]
+   },
    {
     "h": "Biz owner admits to defrauding customers who bought shipping container pools",
     "u": "https://www.winnipegfreepress.com/business/2026/12/23/biz-owner-admits-to-defrauding-customers-who-bought-shipping-container-pools",
@@ -2680,6 +2719,17 @@
     ]
    },
    {
+    "h": "Pedestrian dead, man arrested after hit-and-run in downtown Toronto",
+    "u": "https://www.thestar.com/news/gta/pedestrian-dead-man-arrested-after-hit-and-run-in-downtown-toronto/article_74ef6364-b6f8-4656-a0cd-e9de49d217ad.html",
+    "o": [
+     [
+      "Toronto Star",
+      2,
+      "https://www.thestar.com/news/gta/pedestrian-dead-man-arrested-after-hit-and-run-in-downtown-toronto/article_74ef6364-b6f8-4656-a0cd-e9de49d217ad.html"
+     ]
+    ]
+   },
+   {
     "h": "HSC emergency room co-director to leave post, citing many problems",
     "u": "https://www.winnipegfreepress.com/breakingnews/2026/12/23/hsc-emergency-room-co-director-to-leave-post-citing-many-problems",
     "o": [
@@ -2698,28 +2748,6 @@
       "Global News",
       2,
       "https://globalnews.ca/news/12206075/christmas-eve-supermoon/"
-     ]
-    ]
-   },
-   {
-    "h": "Ottawa gives $125M for Indigenous consortium to buy in to Northwestel",
-    "u": "https://nunatsiaq.com/stories/article/ottawa-gives-125m-to-buy-indigenous-minority-ownership-of-northwestel/",
-    "o": [
-     [
-      "Nunatsiaq News",
-      2,
-      "https://nunatsiaq.com/stories/article/ottawa-gives-125m-to-buy-indigenous-minority-ownership-of-northwestel/"
-     ]
-    ]
-   },
-   {
-    "h": "Michelin-recommended Vancouver kitchen to close early next year",
-    "u": "https://dailyhive.com/vancouver/carlino-vancouver-2026",
-    "o": [
-     [
-      "Daily Hive",
-      2,
-      "https://dailyhive.com/vancouver/carlino-vancouver-2026"
      ]
     ]
    }
@@ -2757,24 +2785,24 @@
    "img": "https://cdn.nunatsiaq.com/wp-content/uploads/2026/12/IMG_3728-1-1200x630.jpeg"
   },
   {
+   "o": "CHEK News",
+   "region": "Vancouver Island",
+   "arctic": false,
+   "h": "Merry Christmas and Happy Holidays from CHEK News",
+   "u": "https://cheknews.ca/merry-christmas-and-happy-holidays-from-chek-news-1370882/",
+   "t": "Fri 8:00 a.m.",
+   "desc": "CHEK News is wishing you and yours a Merry Christmas and Happy Holidays this year.",
+   "img": "https://i0.wp.com/cheknews.ca/wp-content/uploads/2026/12/Screenshot-2026-12-22-092812-e1797957138354.jpg?fit=1505%2C843&ssl=1"
+  },
+  {
    "o": "SooToday",
    "region": "Sault Ste. Marie",
    "arctic": false,
-   "h": "December 25th Weather Discussion",
-   "u": "https://www.sootoday.com/weather/december-25th-weather-discussion-13168793",
-   "t": "Fri 7:31 a.m.",
-   "desc": "Christmas Day brings a gradual winding down of lake-effect snow activity across the region, though breezy conditions will persist through much of the day. Winds from the west-southwest are sustained near 20 km/h this morning, with gusts rea",
-   "img": "https://www.vmcdn.ca/f/files/shared/site_images/weather/share_weather_soo.png"
-  },
-  {
-   "o": "Thunder Bay Newswatch",
-   "region": "Thunder Bay",
-   "arctic": false,
-   "h": "Good Morning, Thunder Bay!",
-   "u": "https://www.tbnewswatch.com/good-morning-thunder-bay/good-morning-thunder-bay-13169336",
-   "t": "Fri 7:00 a.m.",
-   "desc": "",
-   "img": "https://www.vmcdn.ca/f/files/tbnewswatch/images/goodmorning/2026/261124_tx_bruce-pynn_a_1.jpeg;w=960"
+   "h": "REPLAY: On the first day of Christmas, we help fulfill Ephram’s wish to walk",
+   "u": "https://www.sootoday.com/local-news/replay-on-the-first-day-of-christmas-we-help-fulfill-ephrams-wish-to-walk-13121513",
+   "t": "Fri 7:55 a.m.",
+   "desc": "💛 Watch as we deliver some holiday magic to help a local two-year-old take a step toward a big dream",
+   "img": "https://www.vmcdn.ca/f/files/sootoday/videos/12-days-2026-images/2026_12days_raok_story_2000x1333_ephram.jpg;w=1200;h=800;mode=crop"
   }
  ],
  "clocks": [
@@ -2782,12 +2810,12 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "Alla Melnychuk",
-   "label": "Pianist Alla Melnychuk celebrates a Ukrainian Canadian…",
-   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/pianist-alla-melnychuk-celebrates-a-ukrainian-canadian-christmas-9.7458168?cmp=rss",
-   "title": "Pianist Alla Melnychuk celebrates a Ukrainian Canadian Christmas",
-   "outlet": "CBC News",
-   "t": "Fri 4:30 a.m.",
+   "w": "Fire",
+   "label": "NL Cafe Creates Tree of Heroes to Thank 2025 Wildfire…",
+   "u": "https://vocm.com/2026/12/25/nl-cafe-creates-tree-of-heroes-to-thank-2025-wildfire-responders/",
+   "title": "NL Cafe Creates Tree of Heroes to Thank 2025 Wildfire Responders",
+   "outlet": "VOCM",
+   "t": "Fri 7:11 a.m.",
    "hot": false
   },
   {
@@ -2830,12 +2858,12 @@
    "city": "Edmonton",
    "tz": "America/Edmonton",
    "world": false,
-   "w": "YK Christmas",
-   "label": "‘I’m still shaking,’ says winner bringing family for 2027…",
-   "u": "https://cabinradio.ca/328548/news/yellowknife/im-still-shaking-says-winner-bringing-family-for-2027-yk-christmas/",
-   "title": "‘I’m still shaking,’ says winner bringing family for 2027 YK Christmas",
-   "outlet": "Cabin Radio",
-   "t": "Fri 7:00 a.m.",
+   "w": "Christmas",
+   "label": "A warm and windy Christmas weekend for Calgary",
+   "u": "https://www.ctvnews.ca/calgary/article/a-warm-and-windy-christmas-weekend-for-calgary/",
+   "title": "A warm and windy Christmas weekend for Calgary",
+   "outlet": "CTV News",
+   "t": "Thu 6:24 p.m.",
    "hot": false
   },
   {
@@ -2854,13 +2882,13 @@
    "city": "Washington",
    "tz": "America/New_York",
    "world": false,
-   "w": "Home Alone",
-   "label": "Trump set to sign bill seeking AI chip curbs on China",
-   "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "outlet": "Al Jazeera",
-   "t": "Fri 3:54 a.m.",
-   "hot": false
+   "w": "China",
+   "label": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of…",
+   "u": "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
+   "title": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips",
+   "outlet": "NBC News",
+   "t": "Fri 7:05 a.m.",
+   "hot": true
   },
   {
    "city": "Tehran",
@@ -2891,9 +2919,9 @@
    "tz": "Europe/London",
    "world": true,
    "w": "Christmas",
-   "label": "U.K. royals will attend Christmas service before King…",
-   "u": "https://www.ctvnews.ca/canada/royal-family/article/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
-   "title": "U.K. royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
+   "label": "Royals will attend Christmas service before King Charles’…",
+   "u": "https://www.ctvnews.ca/canada/royal-family/article/royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
+   "title": "Royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
    "outlet": "CTV News",
    "t": "Fri 6:45 a.m.",
    "hot": false
@@ -2908,8 +2936,8 @@
    "iso": "2026-12-25T12:42:35+00:00",
    "title": "Savannah Guthrie shares emotional Christmas Eve tribute to missing mother Nancy",
    "summary": "In a short post on Instagram on Christmas Eve, Savannah Guthrie paid tribute to her missing mother, Nancy, while asking those responsible for her disappearance earlier this year to “Bring her home.”",
-   "outlet": "CTV News + CP24 + ABC News + Euronews, CBC News (Reuters), BBC News, National Post",
-   "n": 4,
+   "outlet": "CTV News + CP24 + ABC News + Euronews, Middle East Eye, CBC News (Reuters), BBC News, National Post",
+   "n": 5,
    "url": "https://www.ctvnews.ca/world/article/savannah-guthrie-shares-emotional-christmas-eve-tribute-to-missing-mother-nancy/",
    "img": "live/img/ca-89fc08d1d69b.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/RUP3ZQQSLLXETZH6AXZLBN5WDA.jpg?smart=true&auth=7b5820f5a0478c5d70d625ee33d3cbd66f3c17b7903049f74d4e8ab487e36b9d&width=1200&height=630"
@@ -2956,15 +2984,40 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Fri 5:58 a.m.",
+   "iso": "2026-12-25T10:58:17+00:00",
+   "title": "Man Arrested Following Christmas Intimate Partner Violence Incident",
+   "summary": "A 42-year-old man is facing charges following an incident at a home on Empire Avenue. The RNC was called to a ...",
+   "outlet": "VOCM, CTV News + CP24 (CP)",
+   "n": 2,
+   "url": "https://vocm.com/2026/12/25/man-arrested-following-reported-v/",
+   "img": "live/img/ca-7710fcb6e7ce.jpg",
+   "img_src": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2020/09/RNC-Generic-Night-Lights.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Fri 4:35 a.m.",
    "iso": "2026-12-25T09:35:28+00:00",
    "title": "Leonardo DiCaprio makes rare personal online statement with tribute to Clint Eastwood",
-   "summary": "Leonardo DiCaprio has shared a rare personal statement online with an emotional tribute to Clint Eastwood, who died this week aged 96.",
+   "summary": "",
    "outlet": "Euronews, CTV News (CP)",
    "n": 2,
    "url": "https://www.euronews.com/2026/12/25/leonardo-dicaprio-makes-rare-personal-online-statement-with-tribute-to-clint-eastwood",
-   "img": "live/img/ca-e7089c7475af.jpg",
-   "img_src": "https://images.euronews.com/articles/stories/10/04/81/83/1200x675_cmsv2_a26bdf76-329f-5fc9-be57-cda68bd6ccd5-10048183.jpg"
+   "img": ""
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Fri 1:12 a.m.",
+   "iso": "2026-12-25T06:12:00+00:00",
+   "title": "Government group mulls hundreds of hours of education for those moving to Japan",
+   "summary": "Participation would be required in an effort to facilitate integration into Japanese society, the group said.",
+   "outlet": "The Japan Times, Toronto Star",
+   "n": 2,
+   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/language-lifestyle-program/",
+   "img": "live/img/ca-ac50e23a9a02.jpg",
+   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/580986.jpg?v=3.1"
   },
   {
    "desk": "us",
@@ -3011,7 +3064,7 @@
    "iso": "2026-12-24T22:00:47+00:00",
    "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
    "summary": "The judge ordered the government to halt the policy change while the lawsuit proceeds.",
-   "outlet": "PBS NewsHour + Toronto Star, ABC News",
+   "outlet": "PBS NewsHour + Toronto Star (AP), ABC News",
    "n": 2,
    "url": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
    "img": "live/img/ca-a1d328c74412.jpg",
@@ -3133,19 +3186,6 @@
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/donald-trump-wh-april-2026.jpg"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Thu 9:29 p.m.",
-   "iso": "2026-12-25T02:29:17+00:00",
-   "title": "‘A litany of meteorological misery’ leading up to Christmas",
-   "summary": "Though you’re unlikely to wake up to a true white Christmas, millions of Canadians will at least see a few flurries in the air and a stark difference from the “litany of meteorological misery” they’ve faced the past few days, Environment and Climate Change climatologist David Phillips tells CTV News.",
-   "outlet": "CTV News + CP24 (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/climate-and-environment/article/dreaming-of-a-white-christmas-canadians-may-have-to-settle-for-flurries/",
-   "img": "live/img/ca-86d4f5f4e352.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/U56MRB5MHJCQDLQX2AJKYA6FC4.png?smart=true&auth=201ee472e076b9750b7d2363bb8a3185a4b76baeab8a5012d8d299c05b23981b&width=1200&height=630"
-  },
-  {
    "desk": "business",
    "pic": "chart",
    "t": "Thu 9:09 p.m.",
@@ -3157,19 +3197,6 @@
    "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
    "img": "live/img/ca-9e3fb15cff95.jpg",
    "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/b2f82bcd-04dc-4089-8d9c-a3755ab3fd99/thumbnail/1200x630g2/71d9880456566c5dfc7102e0dd14bcf2/gettyimages-2310644219.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Thu 7:37 p.m.",
-   "iso": "2026-12-25T00:37:02+00:00",
-   "title": "Landmark flight for Türkiye’s homemade Kaan fighter jet",
-   "summary": "The second prototype version of Turkey’s Kaan stealth fighter carried out its first 15-minute flight Thursday, its developers announced.",
-   "outlet": "CTV News + CP24 (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/world/article/landmark-flight-for-turkiyes-homemade-kaan-fighter-jet/",
-   "img": "live/img/ca-8a3c8ea56c5b.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/MK5DZHRA5NE2REEDLWF5BMG2KQ.JPG?smart=true&auth=301a8a3649ab50914eeb862792b9376664aa4f055cb0f5258571de812d43d77c&width=1200&height=630"
   },
   {
    "desk": "world",
@@ -3325,19 +3352,19 @@
    "ca": true,
    "h": [
     "CBC News - Latest Canada, World, Entertainment and Business News",
-    "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
-    "Using drones to grab whale snot is a new frontier in animal ecology",
-    "Will driverless cars work in Toronto winters? Experts say it'll be a challenge",
-    "Russia, Ukraine swap accusations over Christmas ceasefire",
-    "'Stronger together': Carney celebrates Canadian unity in Christmas message"
+    "The secret AI language that has safety experts raising the alarm",
+    "AI models are making it harder for humans to monitor what they're doing",
+    "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+    "AI agents can now dig up everything from your home address to your secret affair, researchers say",
+    "Russia, Ukraine swap accusations over Christmas ceasefire"
    ],
    "u": [
     "",
-    "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534",
-    "https://www.cbc.ca/news/science/drones-whale-blow-health-dna-9.7457838",
-    "https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990",
-    "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
-    "https://www.cbc.ca/news/canada/carney-christmas-message-9.7474801"
+    "https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280",
+    "",
+    "https://www.cbc.ca/news/business/anthropic-ai-agents-9.7472971",
+    "https://www.cbc.ca/news/world/ai-agents-private-investigators-dossiers-9.7463245",
+    "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828"
    ]
   },
   {
@@ -3427,7 +3454,7 @@
     "Merry Christmas from The Globe and Mail",
     "The Globe and Mail’s 2026 giant holiday crossword puzzle",
     "Here we come a-wassailing: The Globe’s annual collection of updated Christmas carols",
-    "Ukraine, allies call for longer ceasefire as residents make the most of temporary calm",
+    "People Leo XIV laments plight of children in Ukraine, Gaza and Sudan in Christmas address",
     "Snappy, crispy icebox gingersnap cookies",
     "Eight sparkling wines to toast the festive season"
    ],
@@ -3435,7 +3462,7 @@
     "https://www.theglobeandmail.com/culture/article-the-globe-2026-christmas-painting-birches-by-tom-thomson/",
     "https://www.theglobeandmail.com/life/holidays/article-the-globe-and-mails-2026-giant-holiday-crossword-puzzle/",
     "https://www.theglobeandmail.com/opinion/editorials/article-here-we-come-a-wassailing-the-globes-annual-collection-of-updated/",
-    "https://www.theglobeandmail.com/world/article-russia-ukraine-christmas-ceasefire/",
+    "https://www.theglobeandmail.com/world/article-people-leo-xvi-christmas-address/",
     "https://www.theglobeandmail.com/life/food-and-wine/article-holiday-cookie-of-the-week-icebox-gingersnaps/",
     "https://www.theglobeandmail.com/life/style/food-and-drink/article-eight-sparkling-wines-to-toast-the-festive-season/"
    ]
@@ -3448,7 +3475,7 @@
     "‘Everyone can be a hero for animals in need’: Toronto holiday ad campaign pairs pets with first responders",
     "Lack of snow in southern Ontario doesn't mean you should skip winter tires: expert",
     "Woman dead, driver facing impaired charges after two pedestrians struck in downtown Toronto hit-and-run",
-    "U.K. royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
+    "Royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
     "Strong winds expected into Christmas Day as special weather statement remains in effect"
    ],
    "u": [
@@ -3456,7 +3483,7 @@
     "https://www.cp24.com/local/toronto/2026/12/25/everyone-can-be-a-hero-for-animals-in-need-toronto-holiday-ad-campaign-pairs-pets-with-first-responders/",
     "https://www.cp24.com/local/toronto/2026/12/25/lack-of-snow-in-southern-ontario-doesnt-mean-you-should-skip-winter-tires-expert/",
     "https://www.cp24.com/local/toronto/2026/12/24/woman-dead-driver-facing-impaired-charges-after-two-pedestrians-struck-in-downtown-toronto-hit-and-run/",
-    "https://www.cp24.com/news/world/2026/12/25/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
+    "https://www.cp24.com/news/world/2026/12/25/royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
     "https://www.cp24.com/local/toronto/2026/12/25/strong-winds-expected-into-christmas-day-as-special-weather-statement-remains-in-effect/"
    ]
   },
@@ -3514,20 +3541,20 @@
    "o": "CBS News",
    "ca": false,
    "h": [
+    "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
     "In Nazareth, Christmas and a new Israeli government bring some hope",
     "Trump says he will sign export controls bill into law",
     "How Indiana's failed redistricting push may have helped Democrats",
     "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
-    "Megaspeed to face criminal charges in Singapore",
-    "U.S. military to provide planes to support Trump's deportation efforts"
+    "Pope Leo makes appeal for human dignity amid wars, rise in AI"
    ],
    "u": [
+    "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
     "https://www.cbsnews.com/news/nazareth-christmas-israel-new-government-hope/",
     "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
     "https://www.cbsnews.com/news/indiana-redistricting-2026-midterm-elections/",
     "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
-    "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
-    "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/"
+    "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/"
    ]
   },
   {
@@ -3556,16 +3583,16 @@
    "h": [
     "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
     "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "Why the world's seemingly unshakeable powers may be more fragile than they look",
     "Where's Santa? Trump answers kids' calls to Norad tracker",
-    "The Nairobi roundabout home to 50 churches",
-    "Camilla misses traditional service at Sandringham due to flu",
-    "Watch: Royals attend Christmas Day church service without Queen Camilla"
+    "China threatens reprisals as Trump says he'll sign chip controls law",
+    "Camilla misses traditional service at Sandringham due to flu"
    ],
    "u": [
     "https://www.bbc.com/news/articles/c6eww2r589vzo",
     "",
+    "https://www.bbc.com/news/articles/c6rrg41ljqe8o",
     "https://www.bbc.com/news/videos/cmd99ngq5yz0o",
-    "https://www.bbc.com/news/articles/crq88298l0nlo",
     "",
     ""
    ]
@@ -3580,7 +3607,7 @@
     "url": "https://www.youtube.com/watch?v=w7GxZRQISds",
     "img": "https://i.ytimg.com/vi/w7GxZRQISds/hqdefault.jpg",
     "story": "Official White House Yule Log to Relax & Unwrap Gifts To",
-    "watching": "57",
+    "watching": "61",
     "also": [
      {
       "net": "The White House live",
@@ -3596,7 +3623,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "53"
+    "watching": "46"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3605,7 +3632,7 @@
     "url": "https://www.youtube.com/watch?v=OjJpz9yA_58",
     "img": "https://i.ytimg.com/vi/OjJpz9yA_58/hqdefault.jpg",
     "story": "Norad Santa Tracker 2026, Holiday Lights Viewer Takeover",
-    "watching": "220",
+    "watching": "223",
     "reports": [
      {
       "outlet": "The Hill",
@@ -3623,7 +3650,7 @@
     "url": "https://www.youtube.com/watch?v=1ebG5KOXXPI",
     "img": "https://i.ytimg.com/vi/1ebG5KOXXPI/hqdefault.jpg",
     "story": "Nativity Church and Manger Square in Bethlehem",
-    "watching": "12"
+    "watching": "7"
    }
   ],
   "upcoming": [],
@@ -3671,7 +3698,26 @@
   ]
  },
  "pm": [],
- "blogs_auto": [],
+ "blogs_auto": [
+  {
+   "net": "Middle East Eye",
+   "story": "Recap: Iran steps up diplomatic and military messaging over Hormuz",
+   "title": "Recap: Iran steps up diplomatic and military messaging over Hormuz",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/recap-iran-steps-diplomatic-and-military-messaging-over-hormuz",
+   "updated": "2026-12-25T12:38:04+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3BK3NT__v3__HighRes__TopshotPalestinianIsraelConflictGaza.jpg"
+  },
+  {
+   "net": "Middle East Eye",
+   "story": "Iran urges China to help shape ‘new regional order’ without US interfe",
+   "title": "Iran urges China to help shape ‘new regional order’ without US interference",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-urges-china-help-shape-new-regional-order-without-us-interference",
+   "updated": "2026-12-25T12:19:45+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3BK3NT__v3__HighRes__TopshotPalestinianIsraelConflictGaza.jpg"
+  }
+ ],
  "related": {
   "auto-674715c5": {
    "ties": [
@@ -3762,60 +3808,6 @@
   }
  },
  "canangle_live": {
-  "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/": {
-   "story": "Camilla misses U.K. royal family's Christmas Day service due to flu",
-   "us": false,
-   "specific": 5,
-   "stories": [
-    {
-     "t": "Thu 7:09 p.m.",
-     "iso": "2026-12-25T00:09:54+00:00",
-     "outlet": "CTV News",
-     "title": "Thousands in Quebec without power on Christmas Eve",
-     "url": "https://www.ctvnews.ca/montreal/article/nearly-50000-quebecers-without-power-on-christmas-eve/",
-     "ca": true,
-     "tie": ""
-    },
-    {
-     "t": "Thu 4:04 p.m.",
-     "iso": "2026-12-24T21:04:44+00:00",
-     "outlet": "CityNews Montreal",
-     "title": "Christmas Eve lunch brings Montreal seniors together to combat loneliness & social isolation",
-     "url": "https://montreal.citynews.ca/2026/12/24/christmas-eve-montreal-seniors/",
-     "ca": true,
-     "tie": ""
-    },
-    {
-     "t": "Thu 11:11 a.m.",
-     "iso": "2026-12-24T16:11:46+00:00",
-     "outlet": "CBC News",
-     "title": "Fire at troubled Winnipeg apartment building forces residents out on Christmas Eve",
-     "url": "https://www.cbc.ca/news/canada/manitoba/fire-apartment-winnipeg-sherbrook-west-end-9.7474349?cmp=rss",
-     "ca": true,
-     "tie": ""
-    },
-    {
-     "t": "Thu 7:00 a.m.",
-     "iso": "2026-12-24T12:00:00+00:00",
-     "outlet": "National Post",
-     "title": "In a Netherlands cemetery on Christmas Eve, gratitude for Canadian liberators",
-     "url": "https://nationalpost.com/news/canada/in-netherlands-on-christmas-eve-gratitude-for-canadian-liberators/",
-     "ca": true,
-     "tie": ""
-    },
-    {
-     "t": "Thu 5:53 a.m.",
-     "iso": "2026-12-24T10:53:07+00:00",
-     "outlet": "CP24",
-     "title": "Christmas Eve forecast in Toronto calls for up to 45 mm of rain",
-     "url": "https://www.cp24.com/local/toronto/2026/12/24/toronto-wont-get-white-christmas-up-to-45-mm-of-rain-possible-instead/",
-     "ca": true,
-     "tie": ""
-    }
-   ],
-   "official": [],
-   "views": []
-  },
   "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385": {
    "story": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
    "us": false,
@@ -3845,6 +3837,33 @@
      "outlet": "BNN Bloomberg",
      "title": "Russian drone damages Canadian building in Ukraine",
      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/23/officials-respond-to-russian-drone-strikes-damaging-canadian-diplomatic-building-in-ukraine/",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
+  "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/": {
+   "story": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+   "us": false,
+   "specific": 2,
+   "stories": [
+    {
+     "t": "Wed 4:13 p.m.",
+     "iso": "2026-12-23T21:13:16+00:00",
+     "outlet": "BNN Bloomberg",
+     "title": "Russian drone damages Canadian building in Ukraine",
+     "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/23/officials-respond-to-russian-drone-strikes-damaging-canadian-diplomatic-building-in-ukraine/",
+     "ca": true,
+     "tie": ""
+    },
+    {
+     "t": "Wed 4:53 a.m.",
+     "iso": "2026-12-23T09:53:41+00:00",
+     "outlet": "CBC News",
+     "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
+     "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
      "ca": true,
      "tie": ""
     }
@@ -4111,8 +4130,8 @@
    "at": "2026-12-25T12:16:06.368851+00:00"
   },
   "0bLqaqPAt_k": {
-   "v": "unplayable",
-   "at": "2026-12-25T12:50:55.523018+00:00"
+   "v": "ok",
+   "at": "2026-12-25T13:00:56.029858+00:00"
   },
   "0tRhtNBdSb0": {
    "v": "unknown",
@@ -4235,8 +4254,8 @@
    "at": "2026-12-25T12:16:06.368851+00:00"
   },
   "A_p82aTTRbE": {
-   "v": "unplayable",
-   "at": "2026-12-25T12:50:55.523018+00:00"
+   "v": "ok",
+   "at": "2026-12-25T13:00:56.029858+00:00"
   },
   "AjJr_wCVx70": {
    "v": "unknown",
@@ -4299,8 +4318,8 @@
    "at": "2026-12-25T12:16:06.368851+00:00"
   },
   "FmTKu-95k2I": {
-   "v": "unplayable",
-   "at": "2026-12-25T12:50:55.523018+00:00"
+   "v": "ok",
+   "at": "2026-12-25T13:00:56.029858+00:00"
   },
   "Frbtm9UFO9w": {
    "v": "unknown",
@@ -4813,12 +4832,14 @@
  },
  "geo_blocked": [
   "-NabWfv-VdA",
-  "0bLqaqPAt_k",
   "4yU_RBjlbPY",
-  "A_p82aTTRbE",
-  "FmTKu-95k2I",
   "Ka-_-2F_QTo",
   "STYNz1-m_Fk"
  ],
- "noembed": []
+ "noembed": [
+  "0bLqaqPAt_k",
+  "A_p82aTTRbE",
+  "FmTKu-95k2I",
+  "w62lQjhohxA"
+ ]
 }
