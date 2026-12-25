@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-25T12:16:06.368851+00:00",
- "checkedLabel": "Fri 7:16 a.m.",
+ "checked": "2026-12-25T12:26:06.696020+00:00",
+ "checkedLabel": "Fri 7:26 a.m.",
  "stories": [
   {
    "key": "top",
@@ -38,6 +38,15 @@
  ],
  "wire": [
   [
+   "Fri 7:18 a.m.",
+   "Latest",
+   "The burning question at the Duke’s Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/uncategorized/2026/12/25/the-burning-question-at-the-dukes-mayo-bowl-will-bill-belichick-take-a-mayonnaise-bath",
+   "2026-12-25T12:18:08+00:00",
+   1
+  ],
+  [
    "Fri 7:12 a.m.",
    "Latest",
    "Finnish president says downed object was likely a Russian cruise missile",
@@ -53,7 +62,7 @@
    "CBC News",
    "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828",
    "2026-12-25T12:11:28.703000+00:00",
-   8
+   11
   ],
   [
    "Fri 7:00 a.m.",
@@ -152,7 +161,7 @@
    "CTV News",
    "https://www.ctvnews.ca/climate-and-environment/article/stormy-christmas-morning-for-parts-of-canada/",
    "2026-12-25T11:20:57+00:00",
-   9
+   8
   ],
   [
    "Fri 6:17 a.m.",
@@ -252,15 +261,6 @@
    "https://www.winnipegfreepress.com/uncategorized/2026/12/25/tribe-to-miss-rest-of-englands-cricket-tour-of-south-africa-after-eye-surgery",
    "2026-12-25T10:22:43+00:00",
    1
-  ],
-  [
-   "Fri 5:04 a.m.",
-   "World",
-   "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "2026-12-25T10:04:12+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -303,10 +303,10 @@
    "theme": ""
   },
   {
-   "score": 16,
+   "score": 15,
    "title": "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
    "url": "https://www.cbc.ca/news/canada/christmas-weather-canada-us-9.7474197",
-   "outlets": 11,
+   "outlets": 10,
    "why": [
     "CBC News front #6"
    ],
@@ -329,14 +329,6 @@
    "theme": ""
   },
   {
-   "score": 11,
-   "title": "Federal labour board paves way for hearing on remote work for public servants",
-   "url": "https://www.cbc.ca/news/politics/labour-board-prelim-hearing-9.7474519",
-   "outlets": 11,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 10,
    "title": "Judge finds Jeff Rath breached First Nation trust to enrich himself and his firm",
    "url": "https://globalnews.ca/news/12206309/judge-finds-jeff-rath-breached-first-nation-trust-to-enrich-himself-and-his-firm/",
@@ -344,6 +336,14 @@
    "why": [
     "National Newswatch #1"
    ],
+   "theme": ""
+  },
+  {
+   "score": 10,
+   "title": "Federal labour board paves way for hearing on remote work for public servants",
+   "url": "https://www.cbc.ca/news/politics/labour-board-prelim-hearing-9.7474519",
+   "outlets": 10,
+   "why": [],
    "theme": ""
   },
   {
@@ -360,8 +360,8 @@
   },
   {
    "score": 7,
-   "title": "Tribe to miss rest of England’s cricket tour of South Africa after eye surgery",
-   "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/25/tribe-to-miss-rest-of-englands-cricket-tour-of-south-africa-after-eye-surgery",
+   "title": "Woman suffers life-threatening injuries after being hit by vehicle in Etobicoke",
+   "url": "https://torontosun.com/news/woman-injured-hit-by-vehicle-etobicoke/",
    "outlets": 5,
    "why": [],
    "theme": ""
@@ -426,7 +426,7 @@
    "region": "Ontario",
    "title": "Stormy Christmas morning for parts of Canada",
    "summary": "For some Canadians, it is shaping up to be a stormy Christmas Morning.",
-   "outlet": "CP24 + Winnipeg Free Press",
+   "outlet": "CP24 (CP)",
    "n": 1,
    "url": "https://www.cp24.com/news/canada/2026/12/25/stormy-christmas-morning-for-parts-of-canada/",
    "img": "live/img/ca-e43afb29777c.jpg",
@@ -1049,9 +1049,30 @@
     "why_judged": "National: leading 7 front pages (CBC News, CTV News, The Globe and Mail, CP24, NBC News, ABC News)."
    },
    {
+    "title": "Woman suffers life-threatening injuries after being hit by vehicle in Etobicoke",
+    "url": "https://torontosun.com/news/woman-injured-hit-by-vehicle-etobicoke/",
+    "rank": 2,
+    "live": "",
+    "weight": 18.5,
+    "score": 7,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "general",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "CP24"
+    ],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 5,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried only by Toronto desks."
+   },
+   {
     "title": "Calgary’s WinSport ski hill to open on Boxing Day",
     "url": "https://www.ctvnews.ca/calgary/article/calgarys-winsport-ski-hill-to-open-on-boxing-day/",
-    "rank": 2,
+    "rank": 3,
     "live": "",
     "weight": 17.5,
     "score": 5,
@@ -1072,7 +1093,7 @@
    {
     "title": "First Nation police charge man after edged weapon assault",
     "url": "https://www.ctvnews.ca/northern-ontario/article/first-nation-police-charge-man-after-edged-weapon-assault/",
-    "rank": 3,
+    "rank": 4,
     "live": "",
     "weight": 17.0,
     "score": 10,
@@ -1092,7 +1113,7 @@
    },
    {
     "title": "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
-    "score": 16,
+    "score": 15,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
@@ -1107,17 +1128,12 @@
    },
    {
     "title": "Federal labour board paves way for hearing on remote work for public servants",
-    "score": 11,
+    "score": 10,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Liberals ahead with a narrowing political divide: Carney remains the preferred prime minister as economic concerns dominate and the Conservatives narrow the Liberals’ ballot advantage.",
     "score": 9,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Tribe to miss rest of England’s cricket tour of South Africa after eye surgery",
-    "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
@@ -1160,6 +1176,209 @@
   "top_n": 1,
   "more": [
    {
+    "key": "auto-46dedf19",
+    "words": [
+     "etobicoke"
+    ],
+    "score": 7,
+    "outlets": 3,
+    "carriers": 5,
+    "tag": "Developing",
+    "title": "Woman suffers life-threatening injuries after being hit by vehicle in Etobicoke",
+    "url": "https://torontosun.com/news/woman-injured-hit-by-vehicle-etobicoke/",
+    "outlet": "Toronto Sun",
+    "t": "Fri 7:15 a.m.",
+    "iso": "2026-12-25T12:15:11+00:00",
+    "summary": "A 55-year-old woman has been transported to hospital with life-threatening injuries after being hit by a vehicle in Etobicoke on Thursday afternoon.",
+    "first": {
+     "outlet": "CityNews",
+     "url": "https://toronto.citynews.ca/2026/12/24/17-year-old-in-custody-3-others-sought-in-early-morning-home-invasion-in-etobicoke/",
+     "t": "Thu 2:41 p.m.",
+     "title": "17-year-old in custody, 3 others sought in early morning home invasion in Etobicoke",
+     "iso": "2026-12-24T19:41:20+00:00"
+    },
+    "newest": "2026-12-25T12:15:11+00:00",
+    "photo": {
+     "src": "live/img/auto-46dedf19-d5efa95a38.jpg",
+     "orig": "https://torontosun.com/wp-content/uploads/sites/2/2026/12/Toronto-Police-vehicle-files-Dec19-2026.jpg",
+     "caption": "From: Woman suffers life-threatening injuries after being hit by vehicle in Etobicoke. — via Toronto Sun",
+     "alt": "Woman suffers life-threatening injuries after being hit by vehicle in Etobicoke",
+     "outlet": "Toronto Sun",
+     "url": "https://torontosun.com/news/woman-injured-hit-by-vehicle-etobicoke/",
+     "since": "2026-12-25T12:28:02.458578+00:00"
+    },
+    "photo_seen": [
+     "https://torontosun.com/wp-content/uploads/sites/2/2026/12/Toronto-Police-vehicle-files-Dec19-2026.jpg"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-46dedf19-d5efa95a38.jpg",
+      "orig": "https://torontosun.com/wp-content/uploads/sites/2/2026/12/Toronto-Police-vehicle-files-Dec19-2026.jpg",
+      "caption": "From: Woman suffers life-threatening injuries after being hit by vehicle in Etobicoke. — via Toronto Sun",
+      "alt": "Woman suffers life-threatening injuries after being hit by vehicle in Etobicoke",
+      "outlet": "Toronto Sun",
+      "url": "https://torontosun.com/news/woman-injured-hit-by-vehicle-etobicoke/"
+     },
+     {
+      "src": "live/img/auto-46dedf19-b8d5c98041.jpg",
+      "orig": "https://www.ctvnews.ca/resizer/v2/KAEVS554CJF6LARELTJTDRL5LY.jpg?smart=true&auth=79e0183ef5b47b3778978ed458183206f775c9dc5454112f7fc402c14153d767&width=1200&height=630",
+      "caption": "Toronto police are on scene following a collision in Etobicoke Thursday evening. (Jacob Estrin). — via CTV News",
+      "alt": "Toronto police are on scene following a collision in Etobicoke Thursday evening. (Jacob Estrin)",
+      "outlet": "CTV News",
+      "url": "https://www.ctvnews.ca/toronto/article/woman-in-life-threatening-condition-after-being-struck-by-driver-of-vehicle-in-etobicoke/"
+     },
+     {
+      "src": "live/img/auto-46dedf19-1e1efa3fd6.jpg",
+      "orig": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/24/Toronto-police-cruiser-2-CITY-Matt-Wilkins.jpg",
+      "caption": "From: 17-year-old in custody, 3 others sought in early morning home invasion in Etobicoke. — via CityNews",
+      "alt": "17-year-old in custody, 3 others sought in early morning home invasion in Etobicoke",
+      "outlet": "CityNews",
+      "url": "https://toronto.citynews.ca/2026/12/24/17-year-old-in-custody-3-others-sought-in-early-morning-home-invasion-in-etobicoke/"
+     }
+    ],
+    "independent": 3,
+    "reports": [
+     {
+      "t": "Fri 7:15 a.m.",
+      "iso": "2026-12-25T12:15:11+00:00",
+      "outlet": "Toronto Sun",
+      "title": "Woman suffers life-threatening injuries after being hit by vehicle in Etobicoke",
+      "url": "https://torontosun.com/news/woman-injured-hit-by-vehicle-etobicoke/",
+      "desc": "A 55-year-old woman has been transported to hospital with life-threatening injuries after being hit by a vehicle in Etobicoke on Thursday afternoon."
+     },
+     {
+      "t": "Thu 8:30 p.m.",
+      "iso": "2026-12-25T01:30:00+00:00",
+      "outlet": "Toronto Star",
+      "title": "Teen boy arrested after person injured during assault in Etobicoke home invasion",
+      "url": "https://www.thestar.com/news/gta/teen-boy-arrested-after-person-injured-during-assault-in-etobicoke-home-invasion/article_b9da777f-d583-4e81-a069-3e460b92cb50.html",
+      "desc": "Three other suspects are sought after police responded to a robbery call near Royal York Road and Anglesey Boulevard early Thursday."
+     },
+     {
+      "t": "Thu 7:47 p.m.",
+      "iso": "2026-12-25T00:47:49+00:00",
+      "outlet": "CTV News",
+      "title": "Woman in life-threatening condition after being struck by driver of vehicle in Etobicoke",
+      "url": "https://www.ctvnews.ca/toronto/article/woman-in-life-threatening-condition-after-being-struck-by-driver-of-vehicle-in-etobicoke/",
+      "desc": "A woman in her 50s has been taken to hospital with life-threatening injuries after being struck by the driver of a vehicle in Etobicoke Thursday afternoon."
+     },
+     {
+      "t": "Thu 7:47 p.m.",
+      "iso": "2026-12-25T00:47:49+00:00",
+      "outlet": "CP24",
+      "title": "Woman in life-threatening condition after being struck by driver of vehicle in Etobicoke",
+      "url": "https://www.cp24.com/local/toronto/2026/12/25/woman-in-life-threatening-condition-after-being-struck-by-driver-of-vehicle-in-etobicoke/",
+      "desc": ""
+     },
+     {
+      "t": "Thu 2:41 p.m.",
+      "iso": "2026-12-24T19:41:20+00:00",
+      "outlet": "CityNews",
+      "title": "17-year-old in custody, 3 others sought in early morning home invasion in Etobicoke",
+      "url": "https://toronto.citynews.ca/2026/12/24/17-year-old-in-custody-3-others-sought-in-early-morning-home-invasion-in-etobicoke/",
+      "desc": "A 17-year-old is facing half a dozen charges in connection with an early morning home invasion in Etobicoke."
+     }
+    ],
+    "sources": [
+     {
+      "t": "Thu 7:47 p.m.",
+      "primary": false,
+      "outlet": "CTV News",
+      "title": "Woman in life-threatening condition after being struck by driver of vehicle in Etobicoke",
+      "url": "https://www.ctvnews.ca/toronto/article/woman-in-life-threatening-condition-after-being-struck-by-driver-of-vehicle-in-etobicoke/",
+      "desc": "A woman in her 50s has been taken to hospital with life-threatening injuries after being struck by the driver of a vehicle in Etobicoke Thursday afternoon.",
+      "wire": "The Canadian Press",
+      "by": [
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "\" \"\" \"\" \"mediaconvert\" \"Joanna Lavoie\" \"The Canadian Press\" \"Todd Coyne\" \"Isab"
+       },
+       {
+        "outlet": "CP24",
+        "src": "The Canadian Press",
+        "byline": "[ { \"@type\": \"Person\", \"name\": \"Joshua McGinnis\", } ] \"Joshua McGinnis\" \"Joshua McGinnis\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" \"media"
+       },
+       {
+        "outlet": "Toronto Sun",
+        "src": "Postmedia",
+        "byline": "own staff: editor"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/local/toronto/2026/12/25/woman-in-life-threatening-condition-after-being-struck-by-driver-of-vehicle-in-etobicoke/"
+       },
+       {
+        "outlet": "Toronto Sun",
+        "url": "https://torontosun.com/news/woman-injured-hit-by-vehicle-etobicoke/"
+       }
+      ]
+     },
+     {
+      "t": "Thu 8:30 p.m.",
+      "primary": false,
+      "outlet": "Toronto Star",
+      "title": "Teen boy arrested after person injured during assault in Etobicoke home invasion",
+      "url": "https://www.thestar.com/news/gta/teen-boy-arrested-after-person-injured-during-assault-in-etobicoke-home-invasion/article_b9da777f-d583-4e81-a069-3e460b92cb50.html",
+      "desc": "Three other suspects are sought after police responded to a robbery call near Royal York Road and Anglesey Boulevard early Thursday.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Toronto Star",
+        "src": "Torstar",
+        "byline": "own staff: Reporter"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Thu 2:41 p.m.",
+      "primary": false,
+      "outlet": "CityNews",
+      "title": "17-year-old in custody, 3 others sought in early morning home invasion in Etobicoke",
+      "url": "https://toronto.citynews.ca/2026/12/24/17-year-old-in-custody-3-others-sought-in-early-morning-home-invasion-in-etobicoke/",
+      "desc": "A 17-year-old is facing half a dozen charges in connection with an early morning home invasion in Etobicoke.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CityNews",
+        "src": "Rogers",
+        "byline": "[{\"@id\":\"https://toronto.citynews.ca/#/schema/person/image/87fefe3a99ecb5e022a866d00a324628\"}] \"john-marchesan\" John Mar"
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "general",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 1,
+    "fronts_ca": 1,
+    "fronts_who": [
+     "CP24"
+    ],
+    "judgment": "regional",
+    "judgment_why": "Regional: affects some people; carried only by Toronto desks.",
+    "weight": 18.5,
+    "videos": [
+     {
+      "net": "CP24",
+      "url": "https://www.youtube.com/watch?v=UNGMQ5265yg",
+      "title": "Woman in her 50s in life-threatening condition after being struck by a vehicle in Etobicoke",
+      "img": "https://i.ytimg.com/vi/UNGMQ5265yg/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     }
+    ]
+   },
+   {
     "key": "auto-57f2d93a",
     "words": [
      "boxing"
@@ -1189,7 +1408,7 @@
      "alt": "Calgary’s WinSport ski hill to open on Boxing Day",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/calgary/article/calgarys-winsport-ski-hill-to-open-on-boxing-day/",
-     "since": "2026-12-25T12:17:56.965779+00:00"
+     "since": "2026-12-25T12:28:05.905699+00:00"
     },
     "photo_seen": [
      "https://www.ctvnews.ca/resizer/v2/S5MIQ73QCBGRRIEKLEUVY67F5Q.jpg?smart=true&auth=3fdb7b6487014322de3c8c065cae3e9eb590ac77d0e85d334870481d33ae8216&width=1200&height=630"
@@ -1331,7 +1550,7 @@
      "alt": "A member of the Nishnawbe Aski Police Service is shown sitting behind the wheel of a police vehicle in this undated promotional image. (File photo/Nishnawbe Ask",
      "outlet": "CTV News",
      "url": "https://www.ctvnews.ca/northern-ontario/article/first-nation-police-charge-man-after-edged-weapon-assault/",
-     "since": "2026-12-25T12:17:54.822249+00:00"
+     "since": "2026-12-25T12:28:01.196648+00:00"
     },
     "photo_seen": [
      "https://www.ctvnews.ca/resizer/v2/DTJZNZ5GH5GCXAKV6GOFE4KHKE.jpg?smart=true&auth=a9ccdad12600944783a397d78c62fd52d1eda585c12a141be17acd7ad180d959&width=1200&height=630"
@@ -1546,7 +1765,7 @@
    "id": "Bp9eafMtZKo",
    "r": "ca",
    "o": "Global News",
-   "t": "Fragile Christmas ceasefire in effect amid alleged truce violations between Russia and Ukraine",
+   "t": "Ukraine and Russia trade blame over violations as brief Christmas ceasefire begins",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=Bp9eafMtZKo",
@@ -1784,7 +2003,7 @@
    "id": "0D8tMTxKd3Q",
    "r": "us",
    "o": "CNN",
-   "t": "The first annual Red Plastic Cup Awards | Engagement Party",
+   "t": "Engagement Party's 2026 superlatives | Engagement Party",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=0D8tMTxKd3Q",
@@ -1952,7 +2171,7 @@
    "id": "VmxAiswWzoQ",
    "r": "world",
    "o": "BBC News",
-   "t": "A momentous year for King Charles III and the Royal Family | BBC News",
+   "t": "Visiting Trump, battling cancer and dealing with Andrew | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=VmxAiswWzoQ",
@@ -2132,11 +2351,11 @@
   },
   {
    "o": "NPR",
-   "h": "How AI companies can avoid paying their fair share",
-   "u": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-   "img": "",
-   "w": "Fri 7:00 a.m.",
-   "iso": "2026-12-25T12:00:00+00:00"
+   "h": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "u": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2019x1136+0+105/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2F24%2Fe46abc9e45f9b19013849d3251ca%2Fap26359412670323.jpg",
+   "w": "Fri 7:21 a.m.",
+   "iso": "2026-12-25T12:21:37+00:00"
   },
   {
    "o": "The Hill",
@@ -2423,6 +2642,7 @@
    "Shop Amazon’s early Boxing Day deals on tech, beauty and home essentials, including Ray-Ban Meta smart glasses, Biodance skincare and Crock-Pot favourites, Global News reports.",
    "Holiday travelers in the central and eastern U.S. woke up to a stormy Christmas Eve a day after flight delays piled up nationwide, The Associated Press reports.",
    "A man and woman from a First Nation in southern Manitoba have been charged with human trafficking and forcible confinement of a minor for incidents that took place over a nearly two-year period, police say.",
+   "A 55-year-old woman has been transported to hospital with life-threatening injuries after being hit by a vehicle in Etobicoke on Thursday afternoon, The Canadian Press reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -2711,7 +2931,7 @@
    "city": "Ottawa",
    "tz": "America/Toronto",
    "world": false,
-   "w": "Fire",
+   "w": "Christmas",
    "label": "'Stronger together': Carney celebrates Canadian unity in…",
    "u": "https://www.cbc.ca/news/canada/carney-christmas-message-9.7474801",
    "title": "'Stronger together': Carney celebrates Canadian unity in Christmas message",
@@ -2723,7 +2943,7 @@
    "city": "Winnipeg",
    "tz": "America/Winnipeg",
    "world": false,
-   "w": "Fire",
+   "w": "Trade",
    "label": "About 4,500 Manitoba Hydro customers at risk of 'last…",
    "u": "https://www.cbc.ca/news/canada/manitoba/hydro-customers-debt-disconnection-9.7472728?cmp=rss",
    "title": "About 4,500 Manitoba Hydro customers at risk of 'last resort' disconnection this spring",
@@ -2735,12 +2955,12 @@
    "city": "Edmonton",
    "tz": "America/Edmonton",
    "world": false,
-   "w": "Christmas",
-   "label": "A warm and windy Christmas weekend for Calgary",
-   "u": "https://www.ctvnews.ca/calgary/article/a-warm-and-windy-christmas-weekend-for-calgary/",
-   "title": "A warm and windy Christmas weekend for Calgary",
-   "outlet": "CTV News",
-   "t": "Thu 6:24 p.m.",
+   "w": "YK Christmas",
+   "label": "‘I’m still shaking,’ says winner bringing family for 2027…",
+   "u": "https://cabinradio.ca/328548/news/yellowknife/im-still-shaking-says-winner-bringing-family-for-2027-yk-christmas/",
+   "title": "‘I’m still shaking,’ says winner bringing family for 2027 YK Christmas",
+   "outlet": "Cabin Radio",
+   "t": "Fri 7:00 a.m.",
    "hot": false
   },
   {
@@ -2822,15 +3042,15 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Thu 8:30 p.m.",
-   "iso": "2026-12-25T01:30:00+00:00",
-   "title": "Teen boy arrested after person injured during assault in Etobicoke home invasion",
-   "summary": "Three other suspects are sought after police responded to a robbery call near Royal York Road and Anglesey Boulevard early Thursday.",
-   "outlet": "Toronto Star, CTV News + CP24 (CP), CityNews",
+   "t": "Fri 7:15 a.m.",
+   "iso": "2026-12-25T12:15:11+00:00",
+   "title": "Woman suffers life-threatening injuries after being hit by vehicle in Etobicoke",
+   "summary": "A 55-year-old woman has been transported to hospital with life-threatening injuries after being hit by a vehicle in Etobicoke on Thursday afternoon.",
+   "outlet": "Toronto Sun + CTV News + CP24 (CP), Toronto Star, CityNews",
    "n": 3,
-   "url": "https://www.thestar.com/news/gta/teen-boy-arrested-after-person-injured-during-assault-in-etobicoke-home-invasion/article_b9da777f-d583-4e81-a069-3e460b92cb50.html",
-   "img": "live/img/ca-c0e08b215ab2.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/75/27583cb9-1c46-452b-833b-813a69aaae94/6972c887e2906.image.jpg?crop=1744%2C916%2C0%2C136&resize=1200%2C630&order=crop%2Cresize"
+   "url": "https://torontosun.com/news/woman-injured-hit-by-vehicle-etobicoke/",
+   "img": "live/img/ca-d5efa95a38f8.jpg",
+   "img_src": "https://torontosun.com/wp-content/uploads/sites/2/2026/12/Toronto-Police-vehicle-files-Dec19-2026.jpg"
   },
   {
    "desk": "world",
@@ -2949,6 +3169,19 @@
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/AARO-Latest-File-Drop-001.jpg"
   },
   {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Fri 7:00 a.m.",
+   "iso": "2026-12-25T12:00:00+00:00",
+   "title": "How commodities can diversify your portfolio in volatile markets in 2027",
+   "summary": "Commodities are not one trade but many, and they can shine when stocks and bonds struggle",
+   "outlet": "Financial Post",
+   "n": 1,
+   "url": "https://financialpost.com/investing/how-commodities-can-diversify-your-portfolio-in-2027/",
+   "img": "live/img/ca-5dbe59038b08.jpg",
+   "img_src": "https://financialpost.com/wp-content/uploads/sites/3/2026/12/commodities-1222-ph.jpg?resize=1200,800"
+  },
+  {
    "desk": "world",
    "pic": "globe",
    "t": "Fri 6:49 a.m.",
@@ -3065,18 +3298,6 @@
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581063.jpg?v=3.1"
   },
   {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Thu 7:38 p.m.",
-   "iso": "2026-12-25T00:38:42+00:00",
-   "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
-   "summary": "",
-   "outlet": "The Hill",
-   "n": 1,
-   "url": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
-   "img": ""
-  },
-  {
    "desk": "world",
    "pic": "globe",
    "t": "Thu 6:16 p.m.",
@@ -3158,18 +3379,6 @@
   {
    "pic": "city",
    "author": "",
-   "outlet": "CTV News",
-   "date": "Fri 5:00 a.m.",
-   "iso": "2026-12-25T10:00:00+00:00",
-   "hed": "Inside the Alberta ghost town that comes back to life every Christmas",
-   "href": "https://www.ctvnews.ca/lifestyle/article/inside-the-alberta-ghost-town-that-comes-back-to-life-every-christmas/",
-   "img": "https://www.ctvnews.ca/resizer/v2/QF3R5DO36JCRFBWH2FWU6K3PPY.jpg?smart=true&auth=15a961bba921c9e89de9d66b00d2c7d24d99addee65648bc74cebdc7edcad871&width=1200&height=630",
-   "dek": "On a windswept stretch of southern Alberta prairie, a little white church glows against the dark winter sky. Once a year, the sound of Christmas carols spills from its walls as visiting families…",
-   "auto": true
-  },
-  {
-   "pic": "city",
-   "author": "",
    "outlet": "The Tyee",
    "date": "Fri 3:40 a.m.",
    "iso": "2026-12-25T08:40:00+00:00",
@@ -3187,6 +3396,18 @@
    "iso": "2026-12-25T08:30:00+00:00",
    "hed": "The Tyee Podcast: How to Save a Big Tree",
    "href": "https://thetyee.ca/Tyeenews/2026/12/25/Weekender-Podcast-How-Save-Big-Tree/",
+   "img": "",
+   "dek": "",
+   "auto": true
+  },
+  {
+   "pic": "city",
+   "author": "",
+   "outlet": "The Tyee",
+   "date": "Fri 3:10 a.m.",
+   "iso": "2026-12-25T08:10:00+00:00",
+   "hed": "Christmas Is Different After Loss",
+   "href": "https://thetyee.ca/Culture/2026/12/25/Christmas-Is-Different-After-Loss/",
    "img": "",
    "dek": "",
    "auto": true
@@ -3330,19 +3551,19 @@
    "ca": true,
    "h": [
     "Merry Christmas from The Globe and Mail",
-    "Ukraine, allies call for longer ceasefire as residents make the most of temporary calm",
-    "Trump to sign AI chip crackdown bill despite retaliation threats from China",
+    "The Globe and Mail’s 2026 giant holiday crossword puzzle",
     "Here we come a-wassailing: The Globe’s annual collection of updated Christmas carols",
-    "Your favourite recipes of 2026",
-    "The top-read Food for Thought columns of 2026"
+    "Ukraine, allies call for longer ceasefire as residents make the most of temporary calm",
+    "Snappy, crispy icebox gingersnap cookies",
+    "Eight sparkling wines to toast the festive season"
    ],
    "u": [
     "https://www.theglobeandmail.com/culture/article-the-globe-2026-christmas-painting-birches-by-tom-thomson/",
-    "https://www.theglobeandmail.com/world/article-russia-ukraine-christmas-ceasefire/",
-    "https://www.theglobeandmail.com/world/article-trump-to-sign-ai-chip-crackdown-bill/",
+    "https://www.theglobeandmail.com/life/holidays/article-the-globe-and-mails-2026-giant-holiday-crossword-puzzle/",
     "https://www.theglobeandmail.com/opinion/editorials/article-here-we-come-a-wassailing-the-globes-annual-collection-of-updated/",
-    "https://www.theglobeandmail.com/life/style/food-and-drink/article-your-favourite-recipes-of-2026/",
-    "https://www.theglobeandmail.com/life/wellness/article-nutrition-advice-leslie-beck-2026/"
+    "https://www.theglobeandmail.com/world/article-russia-ukraine-christmas-ceasefire/",
+    "https://www.theglobeandmail.com/life/food-and-wine/article-holiday-cookie-of-the-week-icebox-gingersnaps/",
+    "https://www.theglobeandmail.com/life/style/food-and-drink/article-eight-sparkling-wines-to-toast-the-festive-season/"
    ]
   },
   {
@@ -3485,7 +3706,7 @@
     "url": "https://www.youtube.com/watch?v=w7GxZRQISds",
     "img": "https://i.ytimg.com/vi/w7GxZRQISds/hqdefault.jpg",
     "story": "Official White House Yule Log to Relax & Unwrap Gifts To",
-    "watching": "59",
+    "watching": "55",
     "also": [
      {
       "net": "The White House live",
@@ -3495,22 +3716,13 @@
     ]
    },
    {
-    "net": "Fox News",
-    "r": "us",
-    "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-    "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
-    "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
-    "story": "Fox News' All-American Christmas tree",
-    "watching": "36"
-   },
-   {
     "net": "LiveNOW from FOX",
     "r": "us",
     "title": "LIVE: Norad Santa Tracker 2026, Holiday Lights Viewer Takeover",
     "url": "https://www.youtube.com/watch?v=OjJpz9yA_58",
     "img": "https://i.ytimg.com/vi/OjJpz9yA_58/hqdefault.jpg",
     "story": "Norad Santa Tracker 2026, Holiday Lights Viewer Takeover",
-    "watching": "208",
+    "watching": "221",
     "reports": [
      {
       "outlet": "The Hill",
@@ -3528,74 +3740,7 @@
     "url": "https://www.youtube.com/watch?v=1ebG5KOXXPI",
     "img": "https://i.ytimg.com/vi/1ebG5KOXXPI/hqdefault.jpg",
     "story": "Nativity Church and Manger Square in Bethlehem",
-    "watching": "11"
-   },
-   {
-    "net": "Sky News",
-    "r": "world",
-    "title": "Royal family attend Christmas service in Sandringham",
-    "url": "https://www.youtube.com/watch?v=5lLRDQwUc4A",
-    "img": "https://i.ytimg.com/vi/5lLRDQwUc4A/hqdefault.jpg",
-    "story": "Royal family attend Christmas service in Sandringham",
-    "watching": "419",
-    "reports": [
-     {
-      "outlet": "CTV News",
-      "title": "U.K. royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
-      "url": "https://www.ctvnews.ca/canada/royal-family/article/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
-      "t": "Fri 6:45 a.m.",
-      "iso": "2026-12-25T11:45:02+00:00"
-     },
-     {
-      "outlet": "CP24",
-      "title": "U.K. royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
-      "url": "https://www.cp24.com/news/world/2026/12/25/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
-      "t": "Fri 6:45 a.m.",
-      "iso": "2026-12-25T11:45:02+00:00"
-     },
-     {
-      "outlet": "CBS News",
-      "title": "Camilla misses U.K. royal family's Christmas Day service due to flu",
-      "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
-      "t": "Fri 6:31 a.m.",
-      "iso": "2026-12-25T11:31:32+00:00"
-     },
-     {
-      "outlet": "Medicine Hat News",
-      "title": "UK royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
-      "url": "https://medicinehatnews.com/entertainment/entertainment-news/2026/12/25/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
-      "t": "Fri 5:36 a.m.",
-      "iso": "2026-12-25T10:36:05+00:00"
-     },
-     {
-      "outlet": "Lethbridge Herald",
-      "title": "UK royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
-      "url": "https://lethbridgeherald.com/entertainment/entertainment-news/2026/12/25/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
-      "t": "Fri 5:36 a.m.",
-      "iso": "2026-12-25T10:36:05+00:00"
-     },
-     {
-      "outlet": "CityNews Winnipeg",
-      "title": "UK royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
-      "url": "https://winnipeg.citynews.ca/2026/12/25/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
-      "t": "Fri 12:00 a.m.",
-      "iso": "2026-12-25T05:00:43+00:00"
-     },
-     {
-      "outlet": "CityNews Vancouver",
-      "title": "UK royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
-      "url": "https://vancouver.citynews.ca/2026/12/24/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
-      "t": "Fri 12:00 a.m.",
-      "iso": "2026-12-25T05:00:43+00:00"
-     },
-     {
-      "outlet": "CityNews Ottawa",
-      "title": "UK royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
-      "url": "https://ottawa.citynews.ca/2026/12/25/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
-      "t": "Fri 12:00 a.m.",
-      "iso": "2026-12-25T05:00:43+00:00"
-     }
-    ]
+    "watching": "12"
    }
   ],
   "upcoming": [],
@@ -3789,6 +3934,24 @@
   },
   "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385": {
    "story": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+   "us": false,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Wed 4:13 p.m.",
+     "iso": "2026-12-23T21:13:16+00:00",
+     "outlet": "BNN Bloomberg",
+     "title": "Russian drone damages Canadian building in Ukraine",
+     "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/23/officials-respond-to-russian-drone-strikes-damaging-canadian-diplomatic-building-in-ukraine/",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
+  "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message": {
+   "story": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
    "us": false,
    "specific": 1,
    "stories": [
@@ -4774,11 +4937,6 @@
   "0bLqaqPAt_k",
   "A_p82aTTRbE",
   "FmTKu-95k2I",
-  "J3FV4iY8p5w",
-  "L6qtnHZxwEw",
-  "NuEr0Q_AS6U",
-  "ldElU-Q5Qyo",
-  "t_HBrWb84eY",
   "w62lQjhohxA"
  ]
 }
