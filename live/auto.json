@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-26T19:23:38.715776+00:00",
- "checkedLabel": "Sat 2:23 p.m.",
+ "checked": "2026-12-26T19:28:16.518974+00:00",
+ "checkedLabel": "Sat 2:28 p.m.",
  "stories": [
   {
    "key": "top",
@@ -38,6 +38,15 @@
  ],
  "wire": [
   [
+   "Sat 2:27 p.m.",
+   "Latest",
+   "US Navy warship spotted near Cuba",
+   "ABC News",
+   "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+   "2026-12-26T19:27:14+00:00",
+   2
+  ],
+  [
    "Sat 2:17 p.m.",
    "U.S.",
    "Four killed, including three children, in stabbing in Florida apartment",
@@ -63,6 +72,15 @@
    "https://www.ctvnews.ca/world/article/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism/",
    "2026-12-26T19:07:03+00:00",
    3
+  ],
+  [
+   "Sat 2:04 p.m.",
+   "World",
+   "Can the US block China’s access to AI chips?",
+   "Al Jazeera",
+   "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "2026-12-26T19:04:00+00:00",
+   1
   ],
   [
    "Sat 2:03 p.m.",
@@ -92,15 +110,6 @@
    3
   ],
   [
-   "Sat 1:36 p.m.",
-   "Latest",
-   "US Navy warship spotted near Cuba amid mounting tensions",
-   "ABC News",
-   "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
-   "2026-12-26T18:36:41+00:00",
-   2
-  ],
-  [
    "Sat 1:27 p.m.",
    "World",
    "Hezbollah protests hit airport again after Christmas pause in Beirut",
@@ -125,7 +134,7 @@
    "BBC News",
    "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
    "2026-12-26T18:18:43+00:00",
-   7
+   6
   ],
   [
    "Sat 1:07 p.m.",
@@ -252,15 +261,6 @@
    "https://abcnews.com/video/139184757/",
    "2026-12-26T17:20:03+00:00",
    1
-  ],
-  [
-   "Sat 12:19 p.m.",
-   "Latest",
-   "WATCH:  Spectacular holiday light shows in Louisville and Orlando",
-   "ABC News",
-   "https://abcnews.com/video/139184759/",
-   "2026-12-26T17:19:49+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -295,7 +295,7 @@
    "score": 26,
    "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
    "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
-   "outlets": 23,
+   "outlets": 22,
    "why": [
     "National Newswatch #1",
     "CBC News front #3"
@@ -323,16 +323,26 @@
    "theme": ""
   },
   {
-   "score": 13,
+   "score": 12,
    "title": "Liberals ahead with a narrowing political divide: Carney remains the preferred prime minister as economic concerns dominate and the Conservatives narrow the Liberals’ ballot advantage.",
    "url": "https://niknanos.substack.com/p/liberals-ahead-with-a-narrowing-political",
-   "outlets": 1,
+   "outlets": 0,
    "why": [
     "National Newswatch #4",
     "National Newswatch #19",
     "National Newswatch #6",
     "National Newswatch #10",
     "National Newswatch #15"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 9,
+   "title": "One of the world’s greatest geopolitical friendships has been damaged perhaps fatally by one man, Donald Trump",
+   "url": "https://www.hilltimes.com/2026/12/21/one-of-the-greatest-friendships-in-the-geopolitical-world-has-been-damaged-by-one-man-donald-trump/530758/",
+   "outlets": 5,
+   "why": [
+    "National Newswatch #9"
    ],
    "theme": ""
   },
@@ -378,16 +388,6 @@
    "url": "https://www.ctvnews.ca/climate-and-environment/article/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-us-east-and-west-coasts/",
    "outlets": 4,
    "why": [],
-   "theme": ""
-  },
-  {
-   "score": 5,
-   "title": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
-   "url": "https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982",
-   "outlets": 0,
-   "why": [
-    "National Newswatch #2"
-   ],
    "theme": ""
   }
  ],
@@ -1547,19 +1547,41 @@
     "why_judged": "National: affects many people; carried across the country (national desks)."
    },
    {
+    "title": "US Navy warship spotted near Cuba",
+    "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+    "rank": 3,
+    "live": "",
+    "weight": 29.0,
+    "score": 9,
+    "independent": 4,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 2,
+    "fronts_who": [
+     "NBC News",
+     "ABC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 4,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried by a few newsrooms."
+   },
+   {
     "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
     "score": 16,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Liberals ahead with a narrowing political divide: Carney remains the preferred prime minister as economic concerns dominate and the Conservatives narrow the Liberals’ ballot advantage.",
-    "score": 13,
+    "score": 12,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
     "score": 8,
-    "why": "not built: only 1 independent report(s) (4 sites)"
+    "why": "not built: only 2 independent report(s) (4 sites)"
    },
    {
     "title": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
@@ -1610,17 +1632,17 @@
     "title": "Liberals End 2026 with Stable Lead over Conservatives",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Why Nova Scotia said no to joining the American Revolution 250 years ago",
-    "score": 4,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
   "top_n": 2,
   "more": [],
-  "passed_over": []
+  "passed_over": [
+   {
+    "title": "US Navy warship spotted near Cuba",
+    "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+   }
+  ]
  },
  "clips": [
   {
@@ -1856,20 +1878,6 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=Zwg7ylUnxuw",
    "img": "https://i.ytimg.com/vi/Zwg7ylUnxuw/hqdefault.jpg",
-   "up": "2026-12-25",
-   "added": "2026-12-26T14:52:22.700113+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "gzBn5HX9-4I",
-   "r": "us",
-   "o": "CNBC",
-   "t": "Market Close: Stocks Higher, S&P 500 Posts First Back-to-Back Winning Weeks Since September",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=gzBn5HX9-4I",
-   "img": "https://i.ytimg.com/vi/gzBn5HX9-4I/hqdefault.jpg",
    "up": "2026-12-25",
    "added": "2026-12-26T14:52:22.700113+00:00",
    "pic": "globe",
@@ -2128,20 +2136,6 @@
    "geo": "unknown"
   },
   {
-   "id": "C0VVWhNSxGY",
-   "r": "world",
-   "o": "Reuters",
-   "t": "Supporters await Hasina's return to Bangladesh, cars torched",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=C0VVWhNSxGY",
-   "img": "https://i.ytimg.com/vi/C0VVWhNSxGY/hqdefault.jpg",
-   "up": "2026-12-26",
-   "added": "2026-12-26T17:33:04.025997+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "S5l0cFMwyGg",
    "r": "world",
    "o": "Al Jazeera",
@@ -2173,7 +2167,7 @@
    "id": "iEFXZdFMbFo",
    "r": "world",
    "o": "Sky News",
-   "t": "Double killer Simon Levy investigated over nine further alleged sex offences in London",
+   "t": "Double killer Simon Levy a suspect in nine other incidents on public transport",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=iEFXZdFMbFo",
@@ -2208,6 +2202,20 @@
    "img": "https://i.ytimg.com/vi/YHIN6Al0zRc/hqdefault.jpg",
    "up": "2026-12-26",
    "added": "2026-12-26T19:13:38.551826+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "6vFobno41Yo",
+   "r": "world",
+   "o": "Reuters",
+   "t": "Ecuador clears mud as El Niño rains leave at least 17 dead",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=6vFobno41Yo",
+   "img": "https://i.ytimg.com/vi/6vFobno41Yo/hqdefault.jpg",
+   "up": "2026-12-26",
+   "added": "2026-12-26T19:28:16.518974+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -2272,6 +2280,19 @@
  ],
  "papers": [
   {
+   "inst": "Frontier Centre for Public Policy",
+   "place": "Winnipeg",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 26, 2026",
+   "d": "2026-12-26",
+   "pic": "chart",
+   "u": "https://frontiercentre.org/2026/12/26/dont-gamble-ratepayer-money-on-power-lines-we-may-not-need/?utm_source=rss&utm_medium=rss&utm_campaign=dont-gamble-ratepayer-money-on-power-lines-we-may-not-need",
+   "t": "Don’t gamble ratepayer money on power lines we may not need",
+   "g": "Ottawa wants a bigger Saskatchewan-Manitoba power link as drought and expired export contracts squeeze Manitoba Hydro. Joseph Fournier argues the interior could be worthwhile, but only once its costs, financing and load forecasts are public.",
+   "auto": true
+  },
+  {
    "inst": "Pew Research Center",
    "place": "Washington",
    "kind": "Publication",
@@ -2282,6 +2303,19 @@
    "u": "https://www.pewresearch.org/newsletter/weekly-roundup/weekly-12-26-26-striking-findings/",
    "t": "⚡Striking findings from 2026",
    "g": "Weekly Roundup The latest findings from Pew Research Center · Subscribe ↗ Pew Research Center data provided context for some of the biggest news stories of 2026, including the rapid advancement of AI, the rise of prediction markets and Democrats’ sweeping election victories. Here are five charts from our list of 15…",
+   "auto": true
+  },
+  {
+   "inst": "Frontier Centre for Public Policy",
+   "place": "Winnipeg",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 24, 2026",
+   "d": "2026-12-24",
+   "pic": "chart",
+   "u": "https://frontiercentre.org/2026/12/24/merry-christmas-from-frontier-centre/?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-from-frontier-centre",
+   "t": "Merry Christmas from Frontier Centre",
+   "g": "",
    "auto": true
   },
   {
@@ -2425,32 +2459,6 @@
    "u": "https://www.heritage.org/china/commentary/trump-cracking-down-chip-smuggling-china",
    "t": "Trump Is Cracking Down on Chip Smuggling to China",
    "g": "Ask Beijing whether it would sell its best AI chips to its main strategic rival, and the answer is obvious. Chinese officials, former Australian Prime Minister Kevin Rudd said recently , would “roll on the floor laughing” at the question. Yet for the past two years, that is roughly what America has been doing. Through…",
-   "auto": true
-  },
-  {
-   "inst": "Lowy Institute",
-   "place": "Sydney",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 17, 2026",
-   "d": "2026-12-17",
-   "pic": "chart",
-   "u": "https://www.lowyinstitute.org/the-interpreter/icj-ruling-on-rohingya-puts-asean-s-relevance-at-stake",
-   "t": "ICJ ruling on Rohingya puts ASEAN’s relevance at stake",
-   "g": "ASEAN’s non-interference instinct now collides with a genocide verdict it cannot wish away.",
-   "auto": true
-  },
-  {
-   "inst": "Lowy Institute",
-   "place": "Sydney",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 17, 2026",
-   "d": "2026-12-17",
-   "pic": "chart",
-   "u": "https://www.lowyinstitute.org/the-interpreter/south-koreans-learn-to-live-without-the-north-maybe-against-it",
-   "t": "South Koreans learn to live without the North – maybe against it",
-   "g": "As younger South Koreans stop seeing the North as family, the psychological guardrails against conflict might be weakening.",
    "auto": true
   }
  ],
@@ -2748,12 +2756,12 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "Privacy",
-   "label": "Rogers Cybersecurity Breach May Affect Customers in…",
-   "u": "https://vocm.com/2026/12/26/rogers-cybersecurity-breach-may-affect-customers-in-newfoundland-and-labrador/",
-   "title": "Rogers Cybersecurity Breach May Affect Customers in Newfoundland and Labrador",
-   "outlet": "VOCM",
-   "t": "Sat 12:57 p.m.",
+   "w": "Fire",
+   "label": "‘Don't look across the road’",
+   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/chafes-nursing-home-fire-9.7472948?cmp=rss",
+   "title": "‘Don't look across the road’: Remembering the fatal Chafe’s Nursing Home fire 50 years later",
+   "outlet": "CBC News",
+   "t": "Sat 7:22 a.m.",
    "hot": false
   },
   {
@@ -2857,11 +2865,11 @@
    "tz": "America/Havana",
    "world": true,
    "w": "Trump",
-   "label": "US Navy warship spotted near Cuba amid mounting tensions",
+   "label": "US Navy warship spotted near Cuba",
    "u": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
-   "title": "US Navy warship spotted near Cuba amid mounting tensions",
+   "title": "US Navy warship spotted near Cuba",
    "outlet": "ABC News",
-   "t": "Sat 1:36 p.m.",
+   "t": "Sat 2:27 p.m.",
    "hot": true
   }
  ],
@@ -2874,11 +2882,37 @@
    "iso": "2026-12-26T19:17:00+00:00",
    "title": "Four killed, including three children, in stabbing in Florida apartment",
    "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
-   "outlet": "ABC News + Toronto Star + The Canadian Press (via Winnipeg Free Press) + CityNews Vancouver + 1 more, Fox News, Al Jazeera, ABC News, CityNews Montreal",
+   "outlet": "ABC News + Toronto Star + The Canadian Press (via Winnipeg Free Press) + CityNews Vancouver + 1 more, Fox News, Al Jazeera, CityNews Montreal, BBC News",
    "n": 5,
    "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
    "img": "live/img/ca-b1cfc41675c7.jpg",
    "img_src": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 2:27 p.m.",
+   "iso": "2026-12-26T19:27:14+00:00",
+   "title": "US Navy warship spotted near Cuba",
+   "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
+   "outlet": "ABC News, Al Jazeera, NBC News",
+   "n": 3,
+   "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+   "img": "live/img/ca-7ae8cd5b361a.jpg",
+   "img_src": "https://i.abcnewsfe.com/a/68ffa1f3-6dbf-4d62-addb-ebc5c77129a2/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9.jpg?w=1600"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 12:54 p.m.",
+   "iso": "2026-12-26T17:54:47+00:00",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+   "outlet": "Al Jazeera, Times Colonist + CTV News + CP24 + CKOM / PAnow, Toronto Star",
+   "n": 3,
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "img": "live/img/ca-5ce78a2d6611.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26347533450431-1798304958.jpg?resize=1920%2C1440"
   },
   {
    "desk": "world",
@@ -2922,19 +2956,6 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 12:54 p.m.",
-   "iso": "2026-12-26T17:54:47+00:00",
-   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-   "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-   "outlet": "Al Jazeera, Toronto Star + Times Colonist + CTV News + CP24 + 1 more (AP)",
-   "n": 2,
-   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-   "img": "live/img/ca-5ce78a2d6611.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26347533450431-1798304958.jpg?resize=1920%2C1440"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
    "t": "Sat 11:57 a.m.",
    "iso": "2026-12-26T16:57:01+00:00",
    "title": "HelloFresh says AI used to access customer data",
@@ -2957,6 +2978,19 @@
    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
    "img": "live/img/ca-df189ce1da39.jpg",
    "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Sat 2:23 p.m.",
+   "iso": "2026-12-26T19:23:45+00:00",
+   "title": "Former young deputies of the National Assembly share their wisdom",
+   "summary": "Remain naive and idealistic. Trust your little inner voice. Surround yourself well. Here are the advice of former National Assembly deputies who were elected at a very young age and who have the perspective to enlighten the new cohort of young people who entered Parliament last autumn. In October, conservative Éloïse Coulombe became the youngest […]",
+   "outlet": "CityNews Montreal + CTV News (CP)",
+   "n": 1,
+   "url": "https://montreal.citynews.ca/2026/12/26/former-young-deputies-of-the-national-assembly-share-their-wisdom/",
+   "img": "live/img/ca-43f5fc9c16f6.jpg",
+   "img_src": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/hs9cro39.png"
   },
   {
    "desk": "business",
@@ -3010,19 +3044,6 @@
    "img_src": "https://www.ctvnews.ca/resizer/v2/JJTJ7AGW5JF6BOQH2IKKQUSHMA.jpg?smart=true&auth=3bfe84c088c4991da7550d3883e4ba57af67f8d365acf018ef0a9c7bab3c3b62&width=1200&height=630"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 1:03 p.m.",
-   "iso": "2026-12-26T18:03:04+00:00",
-   "title": "Weekend pause in violent storms as skies reload for early week impact on U.S. East and West coasts",
-   "summary": "Severe weather that ravaged holiday travel for days largely took a weekend breather before new storms were expected to snarl travel plans and deal a second blow to start the new week in U.S. coastal communities still recovering from hard rains, winds, floods and a plunge in temperatures.",
-   "outlet": "CTV News + Toronto Star + PBS NewsHour + CP24 (AP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/climate-and-environment/article/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-us-east-and-west-coasts/",
-   "img": "live/img/ca-a64d18a3e582.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/LKVQLCHFZGT7W5X4CLJNTV7GZY.jpg?smart=true&auth=2cbdff82c6e2d91252e3f4e1f2803c7d258c3093aee814bbe45405a0fcdd4596&width=1200&height=630"
-  },
-  {
    "desk": "us",
    "pic": "podium",
    "t": "Sat 12:44 p.m.",
@@ -3072,19 +3093,6 @@
    "n": 1,
    "url": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/",
    "img": ""
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Sat 10:19 a.m.",
-   "iso": "2026-12-26T15:19:59+00:00",
-   "title": "Former young members of Quebec’s National Assembly share their wisdom",
-   "summary": "Here is some advice from former Quebec National Assembly members who were elected at a very young age and now have the benefit of hindsight to guide the new cohort of young lawmakers who entered the legislature last fall.",
-   "outlet": "CTV News (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/montreal/article/former-young-members-of-quebecs-national-assembly-share-their-wisdom/",
-   "img": "live/img/ca-de07dea789f7.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/GTFJXSKLBBHZ7OFHUAEGQXC7EE.jpg?smart=true&auth=bef857674981e34e239389485dec67cb686985ae4bb4ffe6bdca56c3ad3930c2&width=1200&height=630"
   },
   {
    "desk": "business",
@@ -3254,19 +3262,19 @@
    "ca": true,
    "h": [
     "Rogers reports cyber security incident, warns customer data may have been accessed",
-    "Why ‘Home Alone 2’ nostalgia will feel different this year",
-    "E-bike catches fire on Christmas Eve, TCH building evacuated",
-    "Ways to give your Christmas tree a new purpose after Christmas",
+    "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
     "Notable Canadians who died in 2026",
-    "Lotto Max jackpot grows to $90 million for second time in history"
+    "Mexico seizes 1.2 tonnes of cocaine in Pacific waters",
+    "Judge formally charges man accused of throwing twin babies out of window in Paris suburb",
+    "E-bike catches fire on Christmas Eve, TCH building evacuated"
    ],
    "u": [
     "https://www.ctvnews.ca/canada/article/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/",
-    "https://www.ctvnews.ca/entertainment/article/why-home-alone-2-nostalgia-will-feel-different-this-year/",
-    "https://www.ctvnews.ca/toronto/article/toronto-community-housing-building-evacuated-christmas-eve-after-e-bike-catches-fire/",
-    "https://www.ctvnews.ca/ottawa/article/ways-to-give-your-christmas-tree-a-new-purpose-after-christmas/",
+    "https://www.ctvnews.ca/world/article/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism/",
     "https://www.ctvnews.ca/canada/article/notable-canadians-who-died-in-2026/",
-    "https://www.ctvnews.ca/toronto/article/lotto-max-jackpot-grows-to-90-million-for-second-time-in-history/"
+    "https://www.ctvnews.ca/world/article/mexico-seizes-12-tonnes-of-cocaine-in-pacific-waters/",
+    "https://www.ctvnews.ca/world/article/judge-formally-charges-man-accused-of-throwing-twin-babies-out-of-window-in-paris-suburb/",
+    "https://www.ctvnews.ca/toronto/article/toronto-community-housing-building-evacuated-christmas-eve-after-e-bike-catches-fire/"
    ]
   },
   {
@@ -3276,8 +3284,8 @@
     "Add Global News to Home Screen Close",
     "Canadian doctors release new guidelines for prevention of long COVID",
     "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
-    "King Charles walks family to Christmas church, without flu-hit Camilla",
     "Rogers says customer data may have been accessed in cyberattack",
+    "King Charles walks family to Christmas church, without flu-hit Camilla",
     "Judge finds Jeff Rath breached First Nation trust to enrich himself and his firm"
    ],
    "u": [
@@ -3357,7 +3365,7 @@
     "Rogers reports cyber security incident, warns customer data may have been accessed",
     "23-year-old Toronto man charged after allegedly striking pedestrian and fleeing scene",
     "Man in his 80s rushed to hospital after being struck by tow truck in Toronto",
-    "Lotto Max jackpot grows to $90 million for second time in history",
+    "Lotto Max jackpot hits $90 million for only second time in history",
     "‘Everything is on the table’: Here’s what Chow says you can expect for 2027"
    ],
    "u": [
@@ -3365,7 +3373,7 @@
     "https://www.cp24.com/news/canada/2026/12/26/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/",
     "https://www.cp24.com/local/toronto/2026/12/26/23-year-old-toronto-man-charged-after-allegedly-striking-pedestrian-and-fleeing-scene/",
     "https://www.cp24.com/local/toronto/2026/12/26/man-in-his-80s-rushed-to-hospital-after-being-struck-by-tow-truck-in-toronto/",
-    "https://www.cp24.com/local/toronto/2026/12/26/lotto-max-jackpot-grows-to-90-million-for-second-time-in-history/",
+    "https://www.cp24.com/local/toronto/2026/12/26/lotto-max-jackpot-hits-90-million-for-only-second-time-in-history/",
     "https://www.cp24.com/politics/toronto-city-hall/2026/12/26/everything-is-on-the-table-heres-what-chow-says-you-can-expect-for-2027/"
    ]
   },
@@ -3443,20 +3451,20 @@
    "o": "ABC News",
    "ca": false,
    "h": [
-    "US Navy warship spotted near Cuba amid mounting tensions",
-    "ABC News Live Weekend: Saturday",
+    "US Navy warship spotted near Cuba",
     "Russian strikes kill at least 5, injure 20 in Ukraine as Christmas ceasefire expires",
     "Weekend pause in severe weather as new storms approach",
     "DOJ refuses to turn over documents related to Epstein",
-    "Christmas family time: LeBron and Bronny James guard each other in another NBA first"
+    "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
+    "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry"
    ],
    "u": [
     "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
-    "",
     "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
     "https://abcnews.com/US/wireStory/weekend-pause-violent-storms-skies-reload-early-week-139186554",
     "https://abcnews.com/video/139184751/",
-    "https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173"
+    "https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173",
+    "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
    ]
   },
   {
@@ -3489,7 +3497,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "70"
+    "watching": "75"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3498,7 +3506,7 @@
     "url": "https://www.youtube.com/watch?v=wD1SgNMa0I4",
     "img": "https://i.ytimg.com/vi/wD1SgNMa0I4/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "932",
+    "watching": "942",
     "rolling": true
    }
   ],
@@ -3716,16 +3724,16 @@
    {
     "desk": "politics",
     "pic": "parliament",
-    "t": "Sat 10:19 a.m.",
-    "iso": "2026-12-26T15:19:59+00:00",
-    "title": "Former young members of Quebec’s National Assembly share their wisdom",
-    "summary": "Here is some advice from former Quebec National Assembly members who were elected at a very young age and now have the benefit of hindsight to guide the new cohort of young lawmakers who entered the legislature last fall.",
-    "outlet": "CTV News (CP)",
+    "t": "Sat 2:23 p.m.",
+    "iso": "2026-12-26T19:23:45+00:00",
+    "title": "Former young deputies of the National Assembly share their wisdom",
+    "summary": "Remain naive and idealistic. Trust your little inner voice. Surround yourself well. Here are the advice of former National Assembly deputies who were elected at a very young age and who have the perspective to enlighten the new cohort of young people who entered Parliament last autumn. In October, conservative Éloïse Coulombe became the youngest […]",
+    "outlet": "CityNews Montreal + CTV News (CP)",
     "n": 1,
-    "url": "https://www.ctvnews.ca/montreal/article/former-young-members-of-quebecs-national-assembly-share-their-wisdom/",
-    "img": "live/img/ca-de07dea789f7.jpg",
+    "url": "https://montreal.citynews.ca/2026/12/26/former-young-deputies-of-the-national-assembly-share-their-wisdom/",
+    "img": "live/img/ca-43f5fc9c16f6.jpg",
     "level": "provincial",
-    "img_src": "https://www.ctvnews.ca/resizer/v2/GTFJXSKLBBHZ7OFHUAEGQXC7EE.jpg?smart=true&auth=bef857674981e34e239389485dec67cb686985ae4bb4ffe6bdca56c3ad3930c2&width=1200&height=630"
+    "img_src": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/12/hs9cro39.png"
    }
   ],
   "leaders": [
@@ -3918,8 +3926,8 @@
    "at": "2026-12-26T06:55:42.943818+00:00"
   },
   "ATh8mLymzoM": {
-   "v": "unknown",
-   "at": "2026-12-26T06:55:42.943818+00:00"
+   "v": "ok",
+   "at": "2026-12-26T19:28:16.518974+00:00"
   },
   "A_p82aTTRbE": {
    "v": "ok",
@@ -4070,8 +4078,8 @@
    "at": "2026-12-26T06:55:42.943818+00:00"
   },
   "M4ccs471_UM": {
-   "v": "ok",
-   "at": "2026-12-26T13:28:13.162102+00:00"
+   "v": "unknown",
+   "at": "2026-12-26T19:28:16.518974+00:00"
   },
   "MUUjMxNLuT8": {
    "v": "unknown",
@@ -4246,8 +4254,8 @@
    "at": "2026-12-26T06:55:42.943818+00:00"
   },
   "c9v26lW7-j4": {
-   "v": "ok",
-   "at": "2026-12-26T12:52:48.419951+00:00"
+   "v": "unplayable",
+   "at": "2026-12-26T19:28:16.518974+00:00"
   },
   "cXN5OV4NYhI": {
    "v": "unknown",
@@ -4426,8 +4434,8 @@
    "at": "2026-12-26T06:55:42.943818+00:00"
   },
   "uDpAKX0THXg": {
-   "v": "unknown",
-   "at": "2026-12-26T18:43:39.049814+00:00"
+   "v": "ok",
+   "at": "2026-12-26T19:28:16.518974+00:00"
   },
   "uEAcaHFRoMA": {
    "v": "unknown",
@@ -4458,8 +4466,8 @@
    "at": "2026-12-26T06:55:42.943818+00:00"
   },
   "x_Ih9Q3Wru8": {
-   "v": "unknown",
-   "at": "2026-12-26T15:06:45.808688+00:00"
+   "v": "ok",
+   "at": "2026-12-26T19:28:16.518974+00:00"
   },
   "xhVv8I9j3KI": {
    "v": "unknown",
@@ -4499,14 +4507,8 @@
   }
  },
  "geo_blocked": [
-  "-NabWfv-VdA"
+  "-NabWfv-VdA",
+  "c9v26lW7-j4"
  ],
- "noembed": [
-  "J3FV4iY8p5w",
-  "L6qtnHZxwEw",
-  "NuEr0Q_AS6U",
-  "c9v26lW7-j4",
-  "ldElU-Q5Qyo",
-  "t_HBrWb84eY"
- ]
+ "noembed": []
 }
