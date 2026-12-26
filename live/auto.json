@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-26T18:38:30.123544+00:00",
- "checkedLabel": "Sat 1:38 p.m.",
+ "checked": "2026-12-26T18:43:39.049814+00:00",
+ "checkedLabel": "Sat 1:43 p.m.",
  "stories": [
   {
    "key": "top",
@@ -53,7 +53,7 @@
    "BBC News",
    "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
    "2026-12-26T18:27:47+00:00",
-   2
+   1
   ],
   [
    "Sat 1:22 p.m.",
@@ -295,7 +295,7 @@
    "score": 26,
    "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
    "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
-   "outlets": 18,
+   "outlets": 16,
    "why": [
     "National Newswatch #1",
     "CBC News front #3"
@@ -323,10 +323,21 @@
    "theme": ""
   },
   {
-   "score": 13,
+   "score": 14,
+   "title": "One of the world’s greatest geopolitical friendships has been damaged perhaps fatally by one man, Donald Trump",
+   "url": "https://www.hilltimes.com/2026/12/21/one-of-the-greatest-friendships-in-the-geopolitical-world-has-been-damaged-by-one-man-donald-trump/530758/",
+   "outlets": 7,
+   "why": [
+    "National Newswatch #9",
+    "CBC News front #5"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 12,
    "title": "Liberals ahead with a narrowing political divide: Carney remains the preferred prime minister as economic concerns dominate and the Conservatives narrow the Liberals’ ballot advantage.",
    "url": "https://niknanos.substack.com/p/liberals-ahead-with-a-narrowing-political",
-   "outlets": 1,
+   "outlets": 0,
    "why": [
     "National Newswatch #4",
     "National Newswatch #19",
@@ -342,17 +353,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
    "outlets": 6,
    "why": [],
-   "theme": ""
-  },
-  {
-   "score": 6,
-   "title": "One of the world’s greatest geopolitical friendships has been damaged perhaps fatally by one man, Donald Trump",
-   "url": "https://www.hilltimes.com/2026/12/21/one-of-the-greatest-friendships-in-the-geopolitical-world-has-been-damaged-by-one-man-donald-trump/530758/",
-   "outlets": 1,
-   "why": [
-    "National Newswatch #9",
-    "CBC News front #5"
-   ],
    "theme": ""
   },
   {
@@ -1117,8 +1117,8 @@
        },
        {
         "outlet": "CKOM / PAnow",
-        "src": "The Canadian Press",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"The Canadian Press\"}] \"The Canadian Pr"
+        "src": "Rawlco",
+        "byline": ""
        },
        {
         "outlet": "Narcity",
@@ -1524,24 +1524,41 @@
     "why_judged": "National: affects many people; carried across the country (national desks)."
    },
    {
+    "title": "US Navy warship spotted near Cuba amid mounting tensions",
+    "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+    "rank": 3,
+    "live": "",
+    "weight": 35.5,
+    "score": 14,
+    "independent": 5,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 2,
+    "fronts_who": [
+     "NBC News",
+     "ABC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 5,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried by a few newsrooms."
+   },
+   {
     "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
     "score": 16,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Liberals ahead with a narrowing political divide: Carney remains the preferred prime minister as economic concerns dominate and the Conservatives narrow the Liberals’ ballot advantage.",
-    "score": 13,
+    "score": 12,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
     "score": 8,
     "why": "not built: only 1 independent report(s) (4 sites)"
-   },
-   {
-    "title": "One of the world’s greatest geopolitical friendships has been damaged perhaps fatally by one man, Donald Trump",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Hydro-Québec restores power to most customers after Christmas outages across Quebec",
@@ -1597,7 +1614,12 @@
   "moved": [],
   "top_n": 2,
   "more": [],
-  "passed_over": []
+  "passed_over": [
+   {
+    "title": "US Navy warship spotted near Cuba amid mounting tensions",
+    "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+   }
+  ]
  },
  "clips": [
   {
@@ -1651,20 +1673,6 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=tz0fG8Dyl7s",
    "img": "https://i.ytimg.com/vi/tz0fG8Dyl7s/hqdefault.jpg",
-   "up": "2026-12-26",
-   "added": "2026-12-26T14:08:13.179750+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "RLGNqctPgsg",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "Rocket science doesn't have to be that complicated: TWOSE",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=RLGNqctPgsg",
-   "img": "https://i.ytimg.com/vi/RLGNqctPgsg/hqdefault.jpg",
    "up": "2026-12-26",
    "added": "2026-12-26T14:08:13.179750+00:00",
    "pic": "globe",
@@ -1730,7 +1738,7 @@
    "id": "IEKOHDSo5Gs",
    "r": "ca",
    "o": "Global News",
-   "t": "Our stories: A 28-year journey comes to an end",
+   "t": "Looking back on 2026: UK man’s 28-year journey across the globe comes to an end",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=IEKOHDSo5Gs",
@@ -1765,6 +1773,20 @@
    "img": "https://i.ytimg.com/vi/wKP8mRlWXsU/hqdefault.jpg",
    "up": "2026-12-26",
    "added": "2026-12-26T18:28:30.083840+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "caR97AQZLi8",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "What you need to know about incoming e-bike regulations in Ontario",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=caR97AQZLi8",
+   "img": "https://i.ytimg.com/vi/caR97AQZLi8/hqdefault.jpg",
+   "up": "2026-12-26",
+   "added": "2026-12-26T18:43:39.049814+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2052,7 +2074,7 @@
    "id": "lcIUdJdpAmY",
    "r": "world",
    "o": "DW News",
-   "t": "Ukraine war: What to expect in 2027 | DW News",
+   "t": "Russia restarts bombing Ukraine minutes after ceasefire ends | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=lcIUdJdpAmY",
@@ -2164,7 +2186,7 @@
    "id": "mOqAFILnxWI",
    "r": "world",
    "o": "Sky News",
-   "t": "'There could be a massive attack before New Year' | Ukraine war analysis",
+   "t": "Will Russia launch a large scale attack against Ukraine before New Year?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=mOqAFILnxWI",
@@ -2178,7 +2200,7 @@
    "id": "iEFXZdFMbFo",
    "r": "world",
    "o": "Sky News",
-   "t": "Double killer Simon Levy investigated over nine further alleged sex offences in London",
+   "t": "Double killer Simon Levy a suspect in nine other incidents on public transport",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=iEFXZdFMbFo",
@@ -2224,11 +2246,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Betr Promo Code FOXNEWS Unlocks a 50% Deposit Match up to $100 + a Mystery Free Entry for Commanders vs Viking",
-   "u": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-50-deposit-match-up-100-mystery-free-entry-commanders-vs-viking",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/jayden-daniels-commanders-bengals-fox-news_.jpg",
-   "w": "Sat 1:25 p.m.",
-   "iso": "2026-12-26T18:25:26+00:00"
+   "h": "Tennessee Titans vs. Las Vegas Raiders Week 16 preview tips over 51.5 in expected shootout",
+   "u": "https://www.foxnews.com/outkick-betting/tennessee-titans-vs-las-vegas-raiders-week-16-preview-tips-over-51-5-expected-shootout",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/Fernando-Mendoza-Raiders.jpg",
+   "w": "Sat 1:36 p.m.",
+   "iso": "2026-12-26T18:36:42+00:00"
   },
   {
    "o": "NPR",
@@ -2432,6 +2454,13 @@
   }
  ],
  "eds": [
+  [
+   "Toronto Star",
+   "Opinion",
+   "Patrick Corrigan lines up the Boxing Day returns",
+   "https://www.thestar.com/opinion/editorial-cartoons/patrick-corrigan-lines-up-the-boxing-day-returns/article_c11eff26-04d2-453c-98a7-c10c0ed84ba1.html",
+   "2026-12-26T11:00:00+00:00"
+  ],
   [
    "The Globe and Mail (subscribers)",
    "Editorial",
@@ -2725,12 +2754,12 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "Privacy",
-   "label": "Rogers Cybersecurity Breach May Affect Customers in…",
-   "u": "https://vocm.com/2026/12/26/rogers-cybersecurity-breach-may-affect-customers-in-newfoundland-and-labrador/",
-   "title": "Rogers Cybersecurity Breach May Affect Customers in Newfoundland and Labrador",
-   "outlet": "VOCM",
-   "t": "Sat 12:57 p.m.",
+   "w": "Fire",
+   "label": "‘Don't look across the road’",
+   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/chafes-nursing-home-fire-9.7472948?cmp=rss",
+   "title": "‘Don't look across the road’: Remembering the fatal Chafe’s Nursing Home fire 50 years later",
+   "outlet": "CBC News",
+   "t": "Sat 7:22 a.m.",
    "hot": false
   },
   {
@@ -2851,11 +2880,24 @@
    "iso": "2026-12-26T18:36:41+00:00",
    "title": "US Navy warship spotted near Cuba amid mounting tensions",
    "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
-   "outlet": "ABC News, BBC News, CBC News (Reuters), CKOM / PAnow + PBS NewsHour (AP), CBC News, Al Jazeera",
+   "outlet": "ABC News, Al Jazeera, NBC News, Fox News, The Hill, CBC News",
    "n": 6,
    "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
    "img": "live/img/ca-7ae8cd5b361a.jpg",
    "img_src": "https://i.abcnewsfe.com/a/68ffa1f3-6dbf-4d62-addb-ebc5c77129a2/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9.jpg?w=1600"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 1:18 p.m.",
+   "iso": "2026-12-26T18:18:43+00:00",
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+   "outlet": "BBC News, CBC News (Reuters), CTV News + CP24 + CBC News + CKOM / PAnow + 1 more (CP), ABC News",
+   "n": 4,
+   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "img": "live/img/ca-80fe815b7f0b.jpg",
+   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg"
   },
   {
    "desk": "world",
@@ -2925,6 +2967,19 @@
   {
    "desk": "us",
    "pic": "podium",
+   "t": "Sat 1:36 p.m.",
+   "iso": "2026-12-26T18:36:42+00:00",
+   "title": "Tennessee Titans vs. Las Vegas Raiders Week 16 preview tips over 51.5 in expected shootout",
+   "summary": "The Tennessee Titans and Las Vegas Raiders are eliminated, but Cam Ward's 17 touchdowns this season and Fernando Mendoza's rise set up a Week 16 shootout.",
+   "outlet": "Fox News",
+   "n": 1,
+   "url": "https://www.foxnews.com/outkick-betting/tennessee-titans-vs-las-vegas-raiders-week-16-preview-tips-over-51-5-expected-shootout",
+   "img": "live/img/ca-e15044cc2e9e.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/Fernando-Mendoza-Raiders.jpg"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
    "t": "Sat 1:16 p.m.",
    "iso": "2026-12-26T18:16:13+00:00",
    "title": "Texas secures $75 million settlement from Roblox in child safety lawsuit",
@@ -2946,19 +3001,6 @@
    "url": "https://www.ctvnews.ca/world/article/fire-in-a-brazilian-retirement-home-kills-14-people/",
    "img": "live/img/ca-13efc3a5d2bd.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/JJTJ7AGW5JF6BOQH2IKKQUSHMA.jpg?smart=true&auth=3bfe84c088c4991da7550d3883e4ba57af67f8d365acf018ef0a9c7bab3c3b62&width=1200&height=630"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 1:03 p.m.",
-   "iso": "2026-12-26T18:03:04+00:00",
-   "title": "Weekend pause in violent storms as skies reload for early week impact on U.S. East and West coasts",
-   "summary": "Severe weather that ravaged holiday travel for days largely took a weekend breather before new storms were expected to snarl travel plans and deal a second blow to start the new week in U.S. coastal communities still recovering from hard rains, winds, floods and a plunge in temperatures.",
-   "outlet": "CTV News + Toronto Star + PBS NewsHour + CP24 (AP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/climate-and-environment/article/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-us-east-and-west-coasts/",
-   "img": "live/img/ca-a64d18a3e582.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/LKVQLCHFZGT7W5X4CLJNTV7GZY.jpg?smart=true&auth=2cbdff82c6e2d91252e3f4e1f2803c7d258c3093aee814bbe45405a0fcdd4596&width=1200&height=630"
   },
   {
    "desk": "us",
@@ -3023,19 +3065,6 @@
    "n": 1,
    "url": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/",
    "img": ""
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sat 11:36 a.m.",
-   "iso": "2026-12-26T16:36:45+00:00",
-   "title": "Trump administration warns American tourists of reported Christmas ban in Maldives",
-   "summary": "The State Department is vowing to help U.S. citizens after a reported Maldives directive called for banning Christmas celebrations across the island nation.",
-   "outlet": "Fox News",
-   "n": 1,
-   "url": "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives",
-   "img": "live/img/ca-d825f267d9b9.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/maldives-tourists-1.jpg"
   },
   {
    "desk": "politics",
@@ -3453,7 +3482,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "75"
+    "watching": "70"
    },
    {
     "net": "Bloomberg",
@@ -3462,7 +3491,7 @@
     "url": "https://www.youtube.com/watch?v=cJTceLgZSyU",
     "img": "https://i.ytimg.com/vi/cJTceLgZSyU/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "61",
+    "watching": "63",
     "rolling": true
    },
    {
@@ -3472,7 +3501,7 @@
     "url": "https://www.youtube.com/watch?v=wD1SgNMa0I4",
     "img": "https://i.ytimg.com/vi/wD1SgNMa0I4/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "787",
+    "watching": "763",
     "rolling": true
    }
   ],
@@ -3792,8 +3821,8 @@
    "at": "2026-12-26T06:55:42.943818+00:00"
   },
   "1leLGQcaypU": {
-   "v": "ok",
-   "at": "2026-12-26T12:42:49.125657+00:00"
+   "v": "unknown",
+   "at": "2026-12-26T18:43:39.049814+00:00"
   },
   "1zeLsuoF1zg": {
    "v": "unknown",
@@ -4400,8 +4429,8 @@
    "at": "2026-12-26T06:55:42.943818+00:00"
   },
   "uDpAKX0THXg": {
-   "v": "ok",
-   "at": "2026-12-26T12:42:49.125657+00:00"
+   "v": "unknown",
+   "at": "2026-12-26T18:43:39.049814+00:00"
   },
   "uEAcaHFRoMA": {
    "v": "unknown",
@@ -4475,11 +4504,5 @@
  "geo_blocked": [
   "-NabWfv-VdA"
  ],
- "noembed": [
-  "J3FV4iY8p5w",
-  "L6qtnHZxwEw",
-  "NuEr0Q_AS6U",
-  "ldElU-Q5Qyo",
-  "t_HBrWb84eY"
- ]
+ "noembed": []
 }
