@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-26T01:53:44.320283+00:00",
- "checkedLabel": "Fri 8:53 p.m.",
+ "checked": "2026-12-26T02:03:45.205372+00:00",
+ "checkedLabel": "Fri 9:03 p.m.",
  "stories": [
   {
    "key": "top",
@@ -37,6 +37,15 @@
   }
  ],
  "wire": [
+  [
+   "Fri 8:54 p.m.",
+   "Latest",
+   "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day",
+   "Fox News",
+   "https://www.foxnews.com/outkick-sports/lebron-bronny-james-make-history-first-father-son-duo-face-each-other-christmas-day",
+   "2026-12-26T01:54:28+00:00",
+   2
+  ],
   [
    "Fri 8:29 p.m.",
    "Latest",
@@ -242,7 +251,7 @@
    "PBS NewsHour",
    "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
    "2026-12-25T23:57:42+00:00",
-   2
+   4
   ],
   [
    "Fri 6:50 p.m.",
@@ -251,15 +260,6 @@
    "Al Jazeera",
    "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
    "2026-12-25T23:50:58+00:00",
-   1
-  ],
-  [
-   "Fri 6:35 p.m.",
-   "U.S.",
-   "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
-   "PBS NewsHour",
-   "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
-   "2026-12-25T23:35:53+00:00",
    1
   ]
  ],
@@ -292,14 +292,22 @@
  ],
  "leads": [
   {
-   "score": 23,
+   "score": 16,
    "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
    "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
-   "outlets": 12,
+   "outlets": 5,
    "why": [
     "National Newswatch #1",
     "CBC News front #1"
    ],
+   "theme": ""
+  },
+  {
+   "score": 14,
+   "title": "HelloFresh says hackers used AI to access customer data across its brands",
+   "url": "https://www.ctvnews.ca/canada/article/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/",
+   "outlets": 14,
+   "why": [],
    "theme": ""
   },
   {
@@ -317,6 +325,14 @@
    "theme": ""
   },
   {
+   "score": 11,
+   "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+   "outlets": 9,
+   "why": [],
+   "theme": ""
+  },
+  {
    "score": 9,
    "title": "King Charles reflects on state of humanity amid rapid technological change, in holiday message",
    "url": "https://www.cbc.ca/news/world/king-charles-christmas-message-2026-humanity-ai-9.7474207",
@@ -328,9 +344,9 @@
   },
   {
    "score": 9,
-   "title": "HelloFresh says hackers used AI to access customer data across its brands",
-   "url": "https://www.ctvnews.ca/canada/article/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/",
-   "outlets": 9,
+   "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+   "outlets": 7,
    "why": [],
    "theme": ""
   },
@@ -349,22 +365,6 @@
    "title": "Police probing suspicious Christmas Eve fire in Hamilton that sent man to the hospital with burns to his legs",
    "url": "https://www.ctvnews.ca/toronto/local/hamilton/article/police-probing-suspicious-christmas-eve-fire-in-hamilton-that-sent-man-to-the-hospital-with-burns-to-his-legs/",
    "outlets": 6,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 7,
-   "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
-   "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
-   "outlets": 5,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 6,
-   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-   "outlets": 4,
    "why": [],
    "theme": ""
   },
@@ -732,213 +732,6 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
-    "key": "auto-e3585925",
-    "words": [
-     "russian"
-    ],
-    "score": 23,
-    "outlets": 3,
-    "carriers": 5,
-    "tag": "Developing",
-    "title": "Carney condemns what he says was 'highly likely' a Russian cruise missile in Finnish airspace",
-    "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
-    "outlet": "CBC News",
-    "t": "Fri 7:16 p.m.",
-    "iso": "2026-12-26T00:16:12.041000+00:00",
-    "summary": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine.",
-    "first": {
-     "outlet": "Global News",
-     "url": "https://globalnews.ca/news/12206918/russia-ukraine-attack-christmas/",
-     "t": "Fri 3:00 p.m.",
-     "title": "2 killed in Ukraine by Russian attack amid disputed Christmas truce",
-     "iso": "2026-12-25T20:00:03+00:00"
-    },
-    "newest": "2026-12-26T00:16:12.041000+00:00",
-    "photo": {
-     "src": "live/img/auto-e3585925-6f6687cc1b.jpg",
-     "orig": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/vladimir-putin-valery-gerasimov.jpg",
-     "caption": "Putin signs decree drafting 286,000 conscripts for 2027 military service. — via Fox News",
-     "alt": "Putin signs decree drafting 286,000 conscripts for 2027 military service",
-     "outlet": "Fox News",
-     "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
-     "since": "2026-12-26T01:56:25.467533+00:00"
-    },
-    "photo_seen": [
-     "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/vladimir-putin-valery-gerasimov.jpg",
-     "https://globalnews.ca/wp-content/uploads/2026/12/CP177500992-e1798228709849.jpg?quality=65&strip=all&w=720&h=379&crop=1"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-e3585925-6f6687cc1b.jpg",
-      "orig": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/vladimir-putin-valery-gerasimov.jpg",
-      "caption": "Putin signs decree drafting 286,000 conscripts for 2027 military service. — via Fox News",
-      "alt": "Putin signs decree drafting 286,000 conscripts for 2027 military service",
-      "outlet": "Fox News",
-      "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
-     }
-    ],
-    "independent": 3,
-    "reports": [
-     {
-      "t": "Fri 7:16 p.m.",
-      "iso": "2026-12-26T00:16:12.041000+00:00",
-      "outlet": "CBC News",
-      "title": "Carney condemns what he says was 'highly likely' a Russian cruise missile in Finnish airspace",
-      "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
-      "desc": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine."
-     },
-     {
-      "t": "Fri 6:22 p.m.",
-      "iso": "2026-12-25T23:22:46+00:00",
-      "outlet": "Fox News",
-      "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-      "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
-      "desc": "Vladimir Putin ordered 286,000 citizens conscripted in 2027, a 10% jump from 2026, according to The Moscow Times, as a U.S.-brokered truce in Ukraine frays."
-     },
-     {
-      "t": "Fri 6:11 p.m.",
-      "iso": "2026-12-25T23:11:17+00:00",
-      "outlet": "CTV News",
-      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-      "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/",
-      "desc": "Hours after declaring that an object shot down by fighter jets this week was probably a Russian missile carrying explosives, Finland said it had detected a new suspected violation Friday by a Russian military plane."
-     },
-     {
-      "t": "Fri 6:11 p.m.",
-      "iso": "2026-12-25T23:11:17+00:00",
-      "outlet": "CP24",
-      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-      "url": "https://www.cp24.com/news/world/2026/12/25/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/",
-      "desc": ""
-     },
-     {
-      "t": "Fri 3:00 p.m.",
-      "iso": "2026-12-25T20:00:03+00:00",
-      "outlet": "Global News",
-      "title": "2 killed in Ukraine by Russian attack amid disputed Christmas truce",
-      "url": "https://globalnews.ca/news/12206918/russia-ukraine-attack-christmas/",
-      "desc": "The U.S.-brokered ceasefire was scheduled to run from 11:01 p.m. Wednesday to 11:01 p.m. Friday, Christmas Day."
-     }
-    ],
-    "sources": [
-     {
-      "t": "Fri 6:11 p.m.",
-      "primary": false,
-      "outlet": "CTV News",
-      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-      "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/",
-      "desc": "Hours after declaring that an object shot down by fighter jets this week was probably a Russian missile carrying explosives, Finland said it had detected a new suspected violation Friday by a Russian military plane.",
-      "wire": "The Canadian Press",
-      "by": [
-       {
-        "outlet": "CTV News",
-        "src": "The Canadian Press",
-        "byline": "owe\" \"Craig Ellingson\" \"Karyn Mulcahy\" \"The Canadian Press\" \"The Canadian Pres"
-       },
-       {
-        "outlet": "CP24",
-        "src": "AFP",
-        "byline": "\"@type\": \"Person\",\n      \"name\": \"AFP Staff\","
-       },
-       {
-        "outlet": "CBC News",
-        "src": "The Canadian Press",
-        "byline": "\" \"CBC News\"  CBC News  With files from The Canadian Press and The Associated"
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CP24",
-        "url": "https://www.cp24.com/news/world/2026/12/25/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/"
-       },
-       {
-        "outlet": "CBC News",
-        "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885"
-       }
-      ]
-     },
-     {
-      "t": "Fri 6:22 p.m.",
-      "primary": false,
-      "outlet": "Fox News",
-      "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-      "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
-      "desc": "Vladimir Putin ordered 286,000 citizens conscripted in 2027, a 10% jump from 2026, according to The Moscow Times, as a U.S.-brokered truce in Ukraine frays.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Fox News",
-        "src": "Fox News",
-        "byline": "own staff: reporter"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Fri 3:00 p.m.",
-      "primary": false,
-      "outlet": "Global News",
-      "title": "2 killed in Ukraine by Russian attack amid disputed Christmas truce",
-      "url": "https://globalnews.ca/news/12206918/russia-ukraine-attack-christmas/",
-      "desc": "The U.S.-brokered ceasefire was scheduled to run from 11:01 p.m. Wednesday to 11:01 p.m. Friday, Christmas Day.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Global News",
-        "src": "Corus",
-        "byline": "\"Yana Bzot\" Name Not Ben Crusader Anonymous Anonymous Dennis Brady kkk David Best Anonymous Anonymous "
-       }
-      ],
-      "copies": []
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "canada": "canadian",
-    "canus": false,
-    "incoherent": false,
-    "popular": 5,
-    "us_election": false,
-    "fronts": 3,
-    "fronts_ca": 3,
-    "fronts_who": [
-     "CBC News",
-     "CTV News",
-     "The Globe and Mail"
-    ],
-    "leads_ca": true,
-    "judgment": "national",
-    "judgment_why": "National: affects many people; carried across the country (national desks).",
-    "weight": 52.5,
-    "videos": [
-     {
-      "net": "PBS NewsHour",
-      "url": "https://www.youtube.com/watch?v=pRAS4DP1rzQ",
-      "title": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
-      "img": "https://i.ytimg.com/vi/pRAS4DP1rzQ/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "Sky News",
-      "url": "https://www.youtube.com/watch?v=5KwTbAvCJ5c",
-      "title": "How should NATO respond after Finland shoots down suspected Russian cruise missile?",
-      "img": "https://i.ytimg.com/vi/5KwTbAvCJ5c/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
-      "net": "DW News",
-      "url": "https://www.youtube.com/watch?v=W2vxXeJ82iA",
-      "title": "Finland downs likely Russian cruise missile: Accident or provocation? | DW News",
-      "img": "https://i.ytimg.com/vi/W2vxXeJ82iA/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     }
-    ]
-   },
-   {
     "key": "auto-74f9bfae",
     "words": [
      "charles"
@@ -1109,7 +902,6 @@
      "ABC News",
      "BBC News"
     ],
-    "outled_ca": 3,
     "judgment": "national",
     "judgment_why": "National: leading 6 front pages (Global News, The Globe and Mail, NBC News, CBS News, ABC News, BBC News).",
     "weight": 24.5
@@ -1117,32 +909,9 @@
   ],
   "considered": [
    {
-    "title": "Carney condemns what he says was 'highly likely' a Russian cruise missile in Finnish airspace",
-    "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
-    "rank": 1,
-    "live": "",
-    "weight": 52.5,
-    "score": 23,
-    "independent": 3,
-    "most_read": 5,
-    "canada": "canadian",
-    "theme": "",
-    "top": true,
-    "fronts": 3,
-    "fronts_who": [
-     "CBC News",
-     "CTV News",
-     "The Globe and Mail"
-    ],
-    "rule": "Canadian, leading the most Canadian front pages: the story Canada's newsrooms are leading with",
-    "carriers": 5,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (national desks)."
-   },
-   {
     "title": "King Charles reflects on state of humanity amid rapid technological change, in holiday message",
     "url": "https://www.cbc.ca/news/world/king-charles-christmas-message-2026-humanity-ai-9.7474207",
-    "rank": 2,
+    "rank": 1,
     "live": "",
     "weight": 24.5,
     "score": 9,
@@ -1160,10 +929,42 @@
      "ABC News",
      "BBC News"
     ],
-    "rule": "No Canadian tie",
+    "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
     "carriers": 3,
     "judgment": "national",
     "why_judged": "National: leading 6 front pages (Global News, The Globe and Mail, NBC News, CBS News, ABC News, BBC News)."
+   },
+   {
+    "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+    "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+    "rank": 2,
+    "live": "",
+    "weight": 29.5,
+    "score": 9,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 2,
+    "fronts_who": [
+     "CBS News",
+     "ABC News"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 7,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
+   },
+   {
+    "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+    "score": 16,
+    "why": "not built: only 2 independent report(s) (4 sites)"
+   },
+   {
+    "title": "HelloFresh says hackers used AI to access customer data across its brands",
+    "score": 14,
+    "why": "not built: only 1 independent report(s) (14 sites)"
    },
    {
     "title": "Liberals ahead with a narrowing political divide: Carney remains the preferred prime minister as economic concerns dominate and the Conservatives narrow the Liberals’ ballot advantage.",
@@ -1171,9 +972,9 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "HelloFresh says hackers used AI to access customer data across its brands",
-    "score": 9,
-    "why": "not built: only 1 independent report(s) (9 sites)"
+    "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+    "score": 11,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Winter storms in U.S. disrupt Christmas Day travel, with flight delays and road hazards",
@@ -1184,16 +985,6 @@
     "title": "Police probing suspicious Christmas Eve fire in Hamilton that sent man to the hospital with burns to his legs",
     "score": 8,
     "why": "not built: only 1 independent report(s) (2 sites)"
-   },
-   {
-    "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
-    "score": 7,
-    "why": "not built: only 1 independent report(s) (5 sites)"
-   },
-   {
-    "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-    "score": 6,
-    "why": "not built: only 2 independent report(s) (3 sites)"
    },
    {
     "title": "Judge finds Jeff Rath breached First Nation trust to enrich himself and his firm",
@@ -1237,9 +1028,14 @@
    }
   ],
   "moved": [],
-  "top_n": 2,
+  "top_n": 1,
   "more": [],
-  "passed_over": []
+  "passed_over": [
+   {
+    "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+    "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/"
+   }
+  ]
  },
  "clips": [
   {
@@ -1344,7 +1140,7 @@
    "id": "UZ3Zmx2oE_I",
    "r": "ca",
    "o": "Global News",
-   "t": "“Not fatalistic, but determined”: Mark Carney on AI risks in year-end interview",
+   "t": "Carney talks, AI risks, trade disputes, affordability in year-end interview",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=UZ3Zmx2oE_I",
@@ -1461,7 +1257,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=D1oWsuYFpB8",
    "img": "https://i.ytimg.com/vi/D1oWsuYFpB8/hqdefault.jpg",
-   "up": "2026-12-24",
+   "up": "2026-12-25",
    "added": "2026-12-25T13:00:56.029858+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -1621,20 +1417,6 @@
    "geo": "unknown"
   },
   {
-   "id": "YH98fkgZSo4",
-   "r": "us",
-   "o": "Fox News",
-   "t": "WHO DESERVES A LUMP OF COAL? People reveal who’s on their Christmas naughty lists",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=YH98fkgZSo4",
-   "img": "https://i.ytimg.com/vi/YH98fkgZSo4/hqdefault.jpg",
-   "up": "2026-12-25",
-   "added": "2026-12-26T00:01:10.575843+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "7XNzy2TdvJg",
    "r": "us",
    "o": "PBS NewsHour",
@@ -1719,6 +1501,20 @@
    "geo": "unknown"
   },
   {
+   "id": "Sszr3e1ow5s",
+   "r": "us",
+   "o": "Fox News",
+   "t": "Christmas magic or sinister surveillance? Parents weigh in on 'Elf on the Shelf'",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=Sszr3e1ow5s",
+   "img": "https://i.ytimg.com/vi/Sszr3e1ow5s/hqdefault.jpg",
+   "up": "2026-12-25",
+   "added": "2026-12-26T02:03:45.205372+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "crKXLzy7DDM",
    "r": "world",
    "o": "DW News",
@@ -1789,20 +1585,6 @@
    "geo": "unknown"
   },
   {
-   "id": "JSdWemQ-Mgc",
-   "r": "world",
-   "o": "Al Jazeera",
-   "t": "Al Jazeera Pakistan closure shows 'trend to silence independent voices': Analysis",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=JSdWemQ-Mgc",
-   "img": "https://i.ytimg.com/vi/JSdWemQ-Mgc/hqdefault.jpg",
-   "up": "2026-12-25",
-   "added": "2026-12-25T23:31:10.378072+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "bWrG8dWnZ24",
    "r": "world",
    "o": "Al Jazeera",
@@ -1817,34 +1599,6 @@
    "geo": "unknown"
   },
   {
-   "id": "Qxm9dlK0L6A",
-   "r": "world",
-   "o": "Sky News",
-   "t": "UK sees warmest Christmas Day since 1920 as temperatures reach 15.5C",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=Qxm9dlK0L6A",
-   "img": "https://i.ytimg.com/vi/Qxm9dlK0L6A/hqdefault.jpg",
-   "up": "2026-12-25",
-   "added": "2026-12-26T01:19:51.180594+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "Az4c8nqR8po",
-   "r": "world",
-   "o": "Sky News",
-   "t": "King Charles raises concerns about AI in Christmas message",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=Az4c8nqR8po",
-   "img": "https://i.ytimg.com/vi/Az4c8nqR8po/hqdefault.jpg",
-   "up": "2026-12-25",
-   "added": "2026-12-26T01:19:51.180594+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "zXQs1Qo6xU4",
    "r": "world",
    "o": "Reuters",
@@ -1855,6 +1609,20 @@
    "img": "https://i.ytimg.com/vi/zXQs1Qo6xU4/hqdefault.jpg",
    "up": "2026-12-25",
    "added": "2026-12-26T01:29:50.434731+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "sWCwsQOxF4A",
+   "r": "world",
+   "o": "Al Jazeera",
+   "t": "India’s women Gen Z protesters fighting for change | 101 East Documentary",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=sWCwsQOxF4A",
+   "img": "https://i.ytimg.com/vi/sWCwsQOxF4A/hqdefault.jpg",
+   "up": "2026-12-25",
+   "added": "2026-12-26T02:03:45.205372+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -2467,24 +2235,24 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "Alla Melnychuk",
-   "label": "Pianist Alla Melnychuk celebrates a Ukrainian Canadian…",
-   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/pianist-alla-melnychuk-celebrates-a-ukrainian-canadian-christmas-9.7458168?cmp=rss",
-   "title": "Pianist Alla Melnychuk celebrates a Ukrainian Canadian Christmas",
-   "outlet": "CBC News",
-   "t": "Fri 4:30 a.m.",
+   "w": "Funds Will Help",
+   "label": "Pardy: Sinking Funds Will Help Address NL Debt",
+   "u": "https://vocm.com/2026/12/25/pardy-sinking-funds-will-help-address-nl-debt/",
+   "title": "Pardy: Sinking Funds Will Help Address NL Debt",
+   "outlet": "VOCM",
+   "t": "Fri 11:42 a.m.",
    "hot": false
   },
   {
    "city": "Halifax",
    "tz": "America/Halifax",
    "world": false,
-   "w": "New Brunswickers",
-   "label": "More than 40,000 New Brunswickers hit by power outages on…",
-   "u": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-power-outages-storm-christmas-9.7474847?cmp=rss",
-   "title": "More than 40,000 New Brunswickers hit by power outages on Christmas Day",
-   "outlet": "CBC News",
-   "t": "Fri 11:06 a.m.",
+   "w": "Privacy",
+   "label": "HelloFresh reports hackers used AI to access customer data…",
+   "u": "https://halifax.citynews.ca/2026/12/25/hellofresh-reports-hackers-used-ai-to-access-customer-data-across-its-brands/",
+   "title": "HelloFresh reports hackers used AI to access customer data across its brands",
+   "outlet": "CityNews Halifax",
+   "t": "Fri 4:59 p.m.",
    "hot": false
   },
   {
@@ -2503,12 +2271,12 @@
    "city": "Winnipeg",
    "tz": "America/Winnipeg",
    "world": false,
-   "w": "Fire",
-   "label": "Chimney fire forces people from Regina home on Christmas…",
-   "u": "https://www.ckom.com/2026/12/25/chimney-fire-forces-people-from-regina-home-on-christmas-eve/",
-   "title": "Chimney fire forces people from Regina home on Christmas Eve",
-   "outlet": "CKOM / PAnow",
-   "t": "Fri 12:10 p.m.",
+   "w": "Privacy",
+   "label": "HelloFresh reports hackers used AI to access customer data…",
+   "u": "https://winnipeg.citynews.ca/2026/12/25/hellofresh-reports-hackers-used-ai-to-access-customer-data-across-its-brands/",
+   "title": "HelloFresh reports hackers used AI to access customer data across its brands",
+   "outlet": "CityNews Winnipeg",
+   "t": "Fri 4:59 p.m.",
    "hot": false
   },
   {
@@ -2575,29 +2343,42 @@
    "city": "Havana",
    "tz": "America/Havana",
    "world": true,
-   "w": "Tobago",
-   "label": "Trinidad and Tobago pulls diplomats from Cuba as fears of…",
-   "u": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
-   "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
-   "outlet": "PBS NewsHour",
-   "t": "Fri 6:57 p.m.",
-   "hot": false
+   "w": "Attacks",
+   "label": "U.S. warship spotted off Cuba as fears of military strike…",
+   "u": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+   "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+   "outlet": "The Japan Times",
+   "t": "Fri 8:43 p.m.",
+   "hot": true
   }
  ],
  "bigweek": [],
  "desks": [
   {
-   "desk": "politics",
-   "pic": "parliament",
+   "desk": "world",
+   "pic": "globe",
    "t": "Fri 8:29 p.m.",
    "iso": "2026-12-26T01:29:37+00:00",
    "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
    "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-   "outlet": "CBS News, BBC News, CTV News + CP24 + CBC News + The Japan Times (CP), PBS NewsHour, Fox News, Kyiv Independent",
-   "n": 6,
+   "outlet": "CBS News, BBC News, CTV News + CP24 + The Japan Times (CP), PBS NewsHour, Kyiv Independent",
+   "n": 5,
    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
    "img": "live/img/ca-d4a713f00a73.jpg",
    "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Fri 8:43 p.m.",
+   "iso": "2026-12-26T01:43:00+00:00",
+   "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+   "summary": "The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential U.S. strikes unsettling Cubans ahead of Christmas.",
+   "outlet": "The Japan Times (Reuters), ABC News + CTV News + CP24 + CBS News + 1 more (AP), Fox News",
+   "n": 3,
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+   "img": "live/img/ca-1a817dd13a05.jpg",
+   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581231.jpg?v=3.1"
   },
   {
    "desk": "world",
@@ -2641,6 +2422,19 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Fri 8:54 p.m.",
+   "iso": "2026-12-26T01:54:28+00:00",
+   "title": "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day",
+   "summary": "Bronny James forced his father into a miss during their Christmas Day matchup, but Tyrese Maxey's 29 points powered the Philadelphia 76ers past the Lakers.",
+   "outlet": "Fox News, Times Colonist (AP)",
+   "n": 2,
+   "url": "https://www.foxnews.com/outkick-sports/lebron-bronny-james-make-history-first-father-son-duo-face-each-other-christmas-day",
+   "img": "live/img/ca-f20cd54cf1ce.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/bronny-lebron-lakers-christmas-1.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Fri 8:30 p.m.",
    "iso": "2026-12-26T01:30:37+00:00",
    "title": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
@@ -2651,41 +2445,17 @@
    "img": ""
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Fri 5:06 p.m.",
-   "iso": "2026-12-25T22:06:25+00:00",
-   "title": "Top House Democrat clashes with Justice Department over Epstein files",
-   "summary": "",
-   "outlet": "The Hill, NBC News",
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Fri 7:16 p.m.",
+   "iso": "2026-12-26T00:16:12.041000+00:00",
+   "title": "Carney condemns what he says was 'highly likely' a Russian cruise missile in Finnish airspace",
+   "summary": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine.",
+   "outlet": "CBC News + CTV News + CP24 (CP), Fox News",
    "n": 2,
-   "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
-   "img": ""
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Fri 9:00 p.m.",
-   "iso": "2026-12-26T02:00:00+00:00",
-   "title": "Donate to the Times Colonist Christmas Fund",
-   "summary": "",
-   "outlet": "Times Colonist",
-   "n": 1,
-   "url": "https://www.timescolonist.com/christmas-fund/how-to-donate-to-the-times-colonist-christmas-fund-4749403",
-   "img": ""
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Fri 8:43 p.m.",
-   "iso": "2026-12-26T01:43:40+00:00",
-   "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
-   "summary": "Christian Concern warns \"Silent Night\" and \"O Come All Ye Faithful\" may vanish from Scottish school assemblies under new guidance on religious observance.",
-   "outlet": "Fox News",
-   "n": 1,
-   "url": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
-   "img": "live/img/ca-cea3a39bb305.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/scotland-christmas-carols-school-assemblies.jpg"
+   "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
+   "img": "live/img/ca-704dbd86c80f.jpg",
+   "img_src": "https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798239598146/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3BResize%3D620"
   },
   {
    "desk": "us",
@@ -2715,24 +2485,11 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Fri 6:57 p.m.",
-   "iso": "2026-12-25T23:57:42+00:00",
-   "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
-   "summary": "According to the announcement on Thursday night, the downgrade in relations was effective immediately.",
-   "outlet": "PBS NewsHour + ABC News + CTV News + CP24 + 1 more (AP)",
-   "n": 1,
-   "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
-   "img": "live/img/ca-01aa46fa08a1.jpg",
-   "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26359689156091-1024x683.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
    "t": "Fri 6:30 p.m.",
    "iso": "2026-12-25T23:30:58+00:00",
    "title": "HelloFresh says hackers used AI to access customer data across its brands",
    "summary": "HelloFresh Group says unauthorized actors used artificial intelligence to gain access to some customer information across its brands.",
-   "outlet": "CTV News + Times Colonist + CityNews Vancouver + CityNews Edmonton + 5 more",
+   "outlet": "CTV News + Times Colonist + CityNews Winnipeg + CityNews Vancouver + 5 more",
    "n": 1,
    "url": "https://www.ctvnews.ca/canada/article/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/",
    "img": "live/img/ca-a4b1a7d3ba2a.jpg",
@@ -2765,6 +2522,18 @@
    "img_src": "https://www.middleeasteye.net/sites/default/files/2026-12/nablus-christmas.jpg"
   },
   {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Fri 5:06 p.m.",
+   "iso": "2026-12-25T22:06:25+00:00",
+   "title": "Top House Democrat clashes with Justice Department over Epstein files",
+   "summary": "",
+   "outlet": "The Hill",
+   "n": 1,
+   "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
+   "img": ""
+  },
+  {
    "desk": "world",
    "pic": "globe",
    "t": "Fri 4:50 p.m.",
@@ -2776,19 +2545,6 @@
    "url": "https://www.ctvnews.ca/world/article/man-accused-of-throwing-twin-babies-out-of-window-in-paris-suburb-to-face-judge/",
    "img": "live/img/ca-2211c7a16f4f.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/KZRV3GAXRGD5AV2NJYN32NSPBE.jpg?smart=true&auth=5f9887229bcd9483efc28c5ad41de65d515debace3f4a12a200d4f11b6bb2b60&width=1200&height=630"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Fri 2:30 p.m.",
-   "iso": "2026-12-25T19:30:56+00:00",
-   "title": "Carney condemns 'highly likely' cruise missile from Russia into Finnish airspace",
-   "summary": "Prime Minister Mark Carney has condemned Russia for launching what he describes as a “highly likely” cruise missile into Finnish airspace.",
-   "outlet": "CTV News (CP)",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/canada/article/carney-condemns-highly-likely-cruise-missile-from-russia-into-finnish-airspace/",
-   "img": "live/img/ca-bc324865768b.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/HWG6KIVKHPWFMPVH3Q4Q3QM46U.jpg?smart=true&auth=08dd29bb3aeb9a1f69743a21f0abbc99626ddd1c2c7fd5051c78d588254eca85&width=1200&height=630"
   },
   {
    "desk": "business",
@@ -3188,17 +2944,17 @@
     "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
     "Ukrainian mother determined to keep holiday spirit despite war",
     "Pope Leo makes appeal for human dignity amid wars, rise in AI",
+    "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
     "King Charles says tech must not eclipse humanity, compassion",
-    "Trinidad and Tobago recalls its diplomats from Cuba",
-    "Russia attacks Kyiv with missiles after ceasefire ends, mayor says"
+    "Trinidad and Tobago recalls its diplomats from Cuba"
    ],
    "u": [
     "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
     "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
     "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/",
+    "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
     "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
-    "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
-    "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+    "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
    ]
   },
   {
@@ -3206,7 +2962,7 @@
    "ca": false,
    "h": [
     "King Charles, William, Kate and kids step out for Christmas service",
-    "Kids in Custody: Life Inside Dilley",
+    "20/20: Don't Come Looking for Me",
     "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
     "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry",
     "Iran live updates: Tanker hit off Saudi coast, UKMTO says",
@@ -3261,7 +3017,7 @@
     "url": "https://www.youtube.com/watch?v=w7GxZRQISds",
     "img": "https://i.ytimg.com/vi/w7GxZRQISds/hqdefault.jpg",
     "story": "Official White House Yule Log to Relax & Unwrap Gifts To",
-    "watching": "46",
+    "watching": "52",
     "also": [
      {
       "net": "The White House live",
@@ -3295,7 +3051,7 @@
     "url": "https://www.youtube.com/watch?v=udP-1ymodfI",
     "img": "https://i.ytimg.com/vi/udP-1ymodfI/hqdefault.jpg",
     "story": "Holiday lights viewer takeover, Christmas celebrations from around the",
-    "watching": "197",
+    "watching": "195",
     "reports": [
      {
       "outlet": "CTV News",
@@ -3320,7 +3076,7 @@
     "url": "https://www.youtube.com/watch?v=1ebG5KOXXPI",
     "img": "https://i.ytimg.com/vi/1ebG5KOXXPI/hqdefault.jpg",
     "story": "Nativity Church and Manger Square in Bethlehem",
-    "watching": "9"
+    "watching": "12"
    }
   ],
   "upcoming": [],
@@ -3410,7 +3166,7 @@
    "story": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa po",
    "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-   "updated": "2026-12-26T01:40:01+00:00",
+   "updated": "2026-12-26T02:00:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6L2__v1__HighRes__YemenSaudiIsranUsIsraelWar-1-1798235455.jpg?resize=1920%2C1440"
   },
@@ -3436,6 +3192,14 @@
      "outlet": "Fox News",
      "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
      "url": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
+     "tie": "Christmas"
+    },
+    {
+     "t": "Fri 12:17 p.m.",
+     "iso": "2026-12-25T17:17:40+00:00",
+     "outlet": "VOCM",
+     "title": "Trump Speaks With Children and US Troops During Christmas Eve Calls",
+     "url": "https://vocm.com/2026/12/25/trump-speaks-with-children-and-us-troops-during-christmas-eve-calls/",
      "tie": "Christmas"
     },
     {
@@ -3658,6 +3422,20 @@
    {
     "desk": "politics",
     "pic": "parliament",
+    "t": "Fri 7:16 p.m.",
+    "iso": "2026-12-26T00:16:12.041000+00:00",
+    "title": "Carney condemns what he says was 'highly likely' a Russian cruise missile in Finnish airspace",
+    "summary": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine.",
+    "outlet": "CBC News + CTV News + CP24 (CP), Fox News",
+    "n": 2,
+    "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
+    "img": "live/img/ca-704dbd86c80f.jpg",
+    "level": "federal",
+    "img_src": "https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798239598146/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3BResize%3D620"
+   },
+   {
+    "desk": "politics",
+    "pic": "parliament",
     "t": "Fri 9:00 a.m.",
     "iso": "2026-12-25T14:00:26+00:00",
     "title": "Carney highlights Canadian unity in Christmas message to Canadians",
@@ -3668,20 +3446,6 @@
     "img": "live/img/ca-e41dbd669043.jpg",
     "level": "federal",
     "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/736c409121061e6b489607ca30bc516f856cadc467b1c87b197062589977180f_0d1582.jpg?quality=65&strip=all&w=720&h=379&crop=1"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
-    "t": "Fri 8:29 p.m.",
-    "iso": "2026-12-26T01:29:37+00:00",
-    "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-    "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-    "outlet": "CBS News, BBC News, CTV News + CP24 + CBC News + The Japan Times (CP), PBS NewsHour, Fox News, Kyiv Independent",
-    "n": 6,
-    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-    "img": "live/img/ca-d4a713f00a73.jpg",
-    "level": "provincial",
-    "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg"
    }
   ],
   "leaders": [
