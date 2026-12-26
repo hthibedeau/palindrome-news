@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-26T13:48:13.198229+00:00",
- "checkedLabel": "Sat 8:48 a.m.",
+ "checked": "2026-12-26T13:58:12.875024+00:00",
+ "checkedLabel": "Sat 8:58 a.m.",
  "stories": [
   {
    "key": "top",
@@ -38,13 +38,40 @@
  ],
  "wire": [
   [
-   "Sat 8:43 a.m.",
+   "Sat 8:49 a.m.",
+   "World",
+   "Boko Haram raid kills 56 Chad soldiers, 145 injured",
+   "CTV News",
+   "https://www.ctvnews.ca/world/article/a-boko-haram-raid-kills-56-chadian-soldiers/",
+   "2026-12-26T13:49:39+00:00",
+   3
+  ],
+  [
+   "Sat 8:48 a.m.",
+   "Latest",
+   "Rogers reports cyber security incident, warns customer data may have been accessed",
+   "Toronto Star",
+   "https://www.thestar.com/news/canada/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/article_ba78654c-907f-5171-ad5b-01acdc1b6915.html",
+   "2026-12-26T13:48:39+00:00",
+   6
+  ],
+  [
+   "Sat 8:47 a.m.",
    "Latest",
    "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
    "ABC News",
    "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
-   "2026-12-26T13:43:59+00:00",
+   "2026-12-26T13:47:41+00:00",
    7
+  ],
+  [
+   "Sat 8:47 a.m.",
+   "Canada",
+   "Power slowly returning in Atlantic Canada after Christmas Day storms",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/uncategorized/2026/12/26/power-slowly-returning-in-atlantic-canada-after-christmas-day-storms",
+   "2026-12-26T13:47:38+00:00",
+   2
   ],
   [
    "Sat 8:24 a.m.",
@@ -157,7 +184,7 @@
   [
    "Sat 7:38 a.m.",
    "World",
-   "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+   "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
    "Al Jazeera",
    "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
    "2026-12-26T12:38:46+00:00",
@@ -170,7 +197,7 @@
    "CTV News",
    "https://www.ctvnews.ca/canada/article/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/",
    "2026-12-26T12:28:27+00:00",
-   8
+   7
   ],
   [
    "Sat 7:17 a.m.",
@@ -234,33 +261,6 @@
    "https://www.thestar.com/news/gta/2026-was-hell-for-strippers-in-toronto-brass-rail-s-closing-dec-31-makes-it-worse/article_52876936-3528-4e41-b4cb-b8861aa29714.html",
    "2026-12-26T12:00:00+00:00",
    1
-  ],
-  [
-   "Sat 6:50 a.m.",
-   "World",
-   "In the cold dark after Christmas, runners will honor 38 Dakota men executed in 1862",
-   "Toronto Star",
-   "https://www.thestar.com/news/world/united-states/in-the-cold-dark-after-christmas-runners-will-honor-38-dakota-men-executed-in-1862/article_e99280ff-6644-5c2c-ad0b-3ad64149bdc2.html",
-   "2026-12-26T11:50:21+00:00",
-   2
-  ],
-  [
-   "Sat 6:35 a.m.",
-   "World",
-   "Ebola death toll surpasses 7,000 in DR Congo",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-   "2026-12-26T11:35:49+00:00",
-   1
-  ],
-  [
-   "Sat 6:30 a.m.",
-   "World",
-   "India’s women Gen Z protesters fighting for change",
-   "Al Jazeera",
-   "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
-   "2026-12-26T11:30:00+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -303,10 +303,20 @@
    "theme": ""
   },
   {
-   "score": 16,
+   "score": 19,
+   "title": "Congo's Ebola death toll tops 7,000, government says",
+   "url": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
+   "outlets": 14,
+   "why": [
+    "CBC News front #4"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 14,
    "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
    "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
-   "outlets": 14,
+   "outlets": 12,
    "why": [],
    "theme": ""
   },
@@ -321,16 +331,6 @@
     "National Newswatch #6",
     "National Newswatch #10",
     "National Newswatch #15"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 12,
-   "title": "Congo's Ebola death toll tops 7,000, government says",
-   "url": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
-   "outlets": 7,
-   "why": [
-    "CBC News front #4"
    ],
    "theme": ""
   },
@@ -351,10 +351,18 @@
    "theme": ""
   },
   {
-   "score": 10,
-   "title": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
-   "url": "https://www.ctvnews.ca/canada/article/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/",
-   "outlets": 8,
+   "score": 11,
+   "title": "Boko Haram raid kills 56 Chad soldiers, 145 injured",
+   "url": "https://www.ctvnews.ca/world/article/a-boko-haram-raid-kills-56-chadian-soldiers/",
+   "outlets": 9,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 11,
+   "title": "Power slowly returning in Atlantic Canada after Christmas Day storms",
+   "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/26/power-slowly-returning-in-atlantic-canada-after-christmas-day-storms",
+   "outlets": 9,
    "why": [],
    "theme": ""
   },
@@ -376,17 +384,56 @@
     "CBC News front #1"
    ],
    "theme": ""
-  },
-  {
-   "score": 9,
-   "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-   "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-   "outlets": 7,
-   "why": [],
-   "theme": ""
   }
  ],
  "canada": [
+  {
+   "t": "Sat 8:53 a.m.",
+   "iso": "2026-12-26T13:53:26.025000+00:00",
+   "region": "Quebec",
+   "title": "Meet CBC Quebec's 2026 Black Changemakers — and the alumni who passed them the torch",
+   "summary": "The Black Changemakers is a special series recognizing individuals who, regardless of background or industry, are driven to create a positive impact in their community.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/montreal/black-changemakers-cbc-fifth-anniversary-9.7260132",
+   "img": "live/img/ca-7d09c2afbc99.jpg",
+   "img_src": "https://i.cbc.ca/ais/855eb118-4488-4d3a-8ebf-0f9c90b13741,1783372379688/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
+  },
+  {
+   "t": "Sat 8:52 a.m.",
+   "iso": "2026-12-26T13:52:17+00:00",
+   "region": "Ontario",
+   "title": "Woman taken to hospital after two-vehicle crash in Scarborough",
+   "summary": "A woman has been taken to hospital with non-life-threatening injuries after a two-vehicle crash in Scarborough early Saturday morning.",
+   "outlet": "CP24",
+   "n": 1,
+   "url": "https://www.cp24.com/local/toronto/2026/12/26/woman-taken-to-hospital-after-two-vehicle-crash-in-scarborough/",
+   "img": "live/img/ca-07e9c1436768.jpg",
+   "img_src": "https://www.cp24.com/resizer/v2/SSTKGNQC4ICKSWMDKHO5XTL3MA.jpg?smart=true&auth=f3626062ff7effad8c4a9c8a1ccbe5209383861d9ec3ba972986a1e95cfabbed&width=1200&height=630"
+  },
+  {
+   "t": "Sat 8:48 a.m.",
+   "iso": "2026-12-26T13:48:39+00:00",
+   "region": "Manitoba",
+   "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
+   "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers.",
+   "outlet": "Winnipeg Free Press",
+   "n": 1,
+   "url": "https://www.winnipegfreepress.com/canada/2026/12/26/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed",
+   "img": ""
+  },
+  {
+   "t": "Sat 8:47 a.m.",
+   "iso": "2026-12-26T13:47:16.409000+00:00",
+   "region": "Ontario",
+   "title": "Man dead in Stoney Creek house fire",
+   "summary": "One man is dead after a residential fire in Stoney Creek on Christmas Day, according to Hamilton police and firefighters.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/hamilton/man-dead-stoney-creek-house-fire-9.7474975",
+   "img": "live/img/ca-a46c246361c5.jpg",
+   "img_src": "https://i.cbc.ca/ais/f956af79-c75b-4a45-b748-352307d3c159,1798292806854/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3BResize%3D620"
+  },
   {
    "t": "Sat 8:00 a.m.",
    "iso": "2026-12-26T13:00:00+00:00",
@@ -434,18 +481,6 @@
    "url": "https://www.cbc.ca/news/canada/montreal/obstetrics-violence-health-care-9.7212326",
    "img": "live/img/ca-6b3e00b70c38.jpg",
    "img_src": "https://i.cbc.ca/ais/78acec6e-f45c-4128-9f2b-9e40fbcb5c39,1779809696318/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3BResize%3D620"
-  },
-  {
-   "t": "Sat 7:38 a.m.",
-   "iso": "2026-12-26T12:38:19.610000+00:00",
-   "region": "Quebec",
-   "title": "Meet CBC Quebec's 2026 Black Changemakers — and the alumni who passed them the torch",
-   "summary": "The Black Changemakers is a special series recognizing individuals who, regardless of background or industry, are driven to create a positive impact in their community.",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/montreal/black-changemakers-cbc-fifth-anniversary-9.7260132",
-   "img": "live/img/ca-7d09c2afbc99.jpg",
-   "img_src": "https://i.cbc.ca/ais/855eb118-4488-4d3a-8ebf-0f9c90b13741,1783372379688/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
   },
   {
    "t": "Sat 7:28 a.m.",
@@ -618,30 +653,6 @@
   {
    "t": "Sat 5:00 a.m.",
    "iso": "2026-12-26T10:00:00+00:00",
-   "region": "Ontario",
-   "title": "A look back at Toronto's biggest stories in 2026",
-   "summary": "Take a step back to review some of the biggest stories CBC Toronto has covered this year.",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/toronto/top-stories-toronto-ontario-2026-9.7467603",
-   "img": "live/img/ca-615a766a8c5c.jpg",
-   "img_src": "https://i.cbc.ca/ais/b43022c9-bc1e-4f52-ba0a-8396bfc35214,1797612556775/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3BResize%3D620"
-  },
-  {
-   "t": "Sat 5:00 a.m.",
-   "iso": "2026-12-26T10:00:00+00:00",
-   "region": "Ontario",
-   "title": "How London Hydro employees are making sure your lights stay on over the holidays",
-   "summary": "As many are enjoying time at home with their families and loved ones over the holidays, London Hydro employees are monitoring the city's power grid day and night, ready to jump into action in the event of any unexpected interruptions.",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/london/how-london-hydro-employees-are-making-sure-your-lights-stay-on-over-the-holidays-9.7473340",
-   "img": "live/img/ca-b8af12c51bdd.jpg",
-   "img_src": "https://i.cbc.ca/ais/eb425ead-1b3d-45a0-a5d3-5e30fe454c80,1798056205285/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C168%2C5712%2C3213%29%3BResize%3D620"
-  },
-  {
-   "t": "Sat 5:00 a.m.",
-   "iso": "2026-12-26T10:00:00+00:00",
    "region": "New Brunswick",
    "title": "How tree islands could turn clearcuts into diverse and climate-resilient forests",
    "summary": "A forest rehabilitation group in New Brunswick is testing out a way to help regenerate some of the province’s clearcuts with fewer planted trees.",
@@ -681,13 +692,293 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
+    "key": "auto-39250343",
+    "words": [
+     "chadian",
+     "haram",
+     "chad",
+     "boko"
+    ],
+    "score": 11,
+    "outlets": 6,
+    "carriers": 9,
+    "tag": "Breaking",
+    "title": "Boko Haram raid kills 56 Chad soldiers, 145 injured",
+    "url": "https://www.cp24.com/news/world/2026/12/26/a-boko-haram-raid-kills-56-chadian-soldiers/",
+    "outlet": "CP24",
+    "t": "Sat 8:49 a.m.",
+    "iso": "2026-12-26T13:49:39+00:00",
+    "summary": "An attack by the Muslim militant group Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said.",
+    "first": {
+     "outlet": "Toronto Star",
+     "url": "https://www.thestar.com/news/world/africa/an-attack-by-boko-haram-killed-56-chadian-soldiers-and-wounded-145-others-an-army-spokesperson-says/article_d089af59-8658-52d2-b8c0-99ac28973356.html",
+     "t": "Sat 3:20 a.m.",
+     "title": "A Boko Haram raid kills 56 Chadian soldiers",
+     "iso": "2026-12-26T08:20:13+00:00"
+    },
+    "newest": "2026-12-26T13:49:39+00:00",
+    "photo": {
+     "src": "live/img/auto-39250343-1452f071be.jpg",
+     "orig": "https://www.cp24.com/resizer/v2/XUPEUGCSF6ZNLGW7CIZBBU32BQ.jpg?smart=true&auth=fa2a31cc1868cbfbcb1d8b07c1ce4b73503adf5dea5e2c76e6ff8e6a3f2901c2&width=1200&height=630",
+     "caption": "Chadian soldiers patrol in the Lake Chad shore village of N'Gouboua, Chad, March 5, 2015. (AP Photo/Jerome Delay, File). — via CP24",
+     "alt": "Chadian soldiers patrol in the Lake Chad shore village of N'Gouboua, Chad, March 5, 2015. (AP Photo/Jerome Delay, File)",
+     "outlet": "CP24",
+     "url": "https://www.cp24.com/news/world/2026/12/26/a-boko-haram-raid-kills-56-chadian-soldiers/",
+     "since": "2026-12-26T13:59:42.498504+00:00"
+    },
+    "photo_seen": [
+     "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/9a92e090-0338-48a0-9c5b-35519cb3aa7e/thumbnail/1200x630/a997775786b485362cd2af0fb16e5f82/ap26360319236327.jpg"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-39250343-1452f071be.jpg",
+      "orig": "https://www.cp24.com/resizer/v2/XUPEUGCSF6ZNLGW7CIZBBU32BQ.jpg?smart=true&auth=fa2a31cc1868cbfbcb1d8b07c1ce4b73503adf5dea5e2c76e6ff8e6a3f2901c2&width=1200&height=630",
+      "caption": "Chadian soldiers patrol in the Lake Chad shore village of N'Gouboua, Chad, March 5, 2015. (AP Photo/Jerome Delay, File). — via CP24",
+      "alt": "Chadian soldiers patrol in the Lake Chad shore village of N'Gouboua, Chad, March 5, 2015. (AP Photo/Jerome Delay, File)",
+      "outlet": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/26/a-boko-haram-raid-kills-56-chadian-soldiers/"
+     },
+     {
+      "src": "live/img/auto-39250343-df189ce1da.jpg",
+      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "caption": "General view of trees around a lake. — via BBC News",
+      "alt": "General view of trees around a lake",
+      "outlet": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "independent": 6,
+    "reports": [
+     {
+      "t": "Sat 8:49 a.m.",
+      "iso": "2026-12-26T13:49:39+00:00",
+      "outlet": "CTV News",
+      "title": "Boko Haram raid kills 56 Chad soldiers, 145 injured",
+      "url": "https://www.ctvnews.ca/world/article/a-boko-haram-raid-kills-56-chadian-soldiers/",
+      "desc": "An attack by the Muslim militant group Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said."
+     },
+     {
+      "t": "Sat 8:49 a.m.",
+      "iso": "2026-12-26T13:49:39+00:00",
+      "outlet": "CP24",
+      "title": "Boko Haram raid kills 56 Chad soldiers, 145 injured",
+      "url": "https://www.cp24.com/news/world/2026/12/26/a-boko-haram-raid-kills-56-chadian-soldiers/",
+      "desc": ""
+     },
+     {
+      "t": "Sat 8:09 a.m.",
+      "iso": "2026-12-26T13:09:31+00:00",
+      "outlet": "Euronews",
+      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+      "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+      "desc": "He said more than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded."
+     },
+     {
+      "t": "Sat 5:49 a.m.",
+      "iso": "2026-12-26T10:49:23+00:00",
+      "outlet": "CBS News",
+      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+      "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
+      "desc": "The assault happened Thursday in the Lake Chad region when the armed group stormed a military patrol."
+     },
+     {
+      "t": "Sat 5:49 a.m.",
+      "iso": "2026-12-26T10:49:05.625000+00:00",
+      "outlet": "CBC News",
+      "title": "Boko Haram killed 56 soldiers in Lake Chad region, army spokesperson says",
+      "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969",
+      "desc": "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast."
+     },
+     {
+      "t": "Sat 5:33 a.m.",
+      "iso": "2026-12-26T10:33:35+00:00",
+      "outlet": "Times Colonist",
+      "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+      "url": "https://www.timescolonist.com/world-news/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died-13172198",
+      "desc": ""
+     },
+     {
+      "t": "Sat 4:08 a.m.",
+      "iso": "2026-12-26T09:08:28+00:00",
+      "outlet": "Al Jazeera",
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+      "desc": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol."
+     },
+     {
+      "t": "Sat 3:34 a.m.",
+      "iso": "2026-12-26T08:34:20+00:00",
+      "outlet": "BBC News",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+     },
+     {
+      "t": "Sat 3:20 a.m.",
+      "iso": "2026-12-26T08:20:13+00:00",
+      "outlet": "Toronto Star",
+      "title": "A Boko Haram raid kills 56 Chadian soldiers",
+      "url": "https://www.thestar.com/news/world/africa/an-attack-by-boko-haram-killed-56-chadian-soldiers-and-wounded-145-others-an-army-spokesperson-says/article_d089af59-8658-52d2-b8c0-99ac28973356.html",
+      "desc": ""
+     }
+    ],
+    "sources": [
+     {
+      "t": "Sat 3:20 a.m.",
+      "primary": false,
+      "outlet": "Toronto Star",
+      "title": "A Boko Haram raid kills 56 Chadian soldiers",
+      "url": "https://www.thestar.com/news/world/africa/an-attack-by-boko-haram-killed-56-chadian-soldiers-and-wounded-145-others-an-army-spokesperson-says/article_d089af59-8658-52d2-b8c0-99ac28973356.html",
+      "desc": "N'DJAMENA, Chad (AP) — An attack by the Muslim militant group Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said.",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "Toronto Star",
+        "src": "The Associated Press",
+        "byline": "\"The Associated Press\" \"The Associated Pr"
+       },
+       {
+        "outlet": "CBC News",
+        "src": "The Associated Press",
+        "byline": "\"photoURL\":\"\"},\"recentContent\":{}} \"The Associated Press\"  The Associated Pr"
+       },
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "\" \"Steven Dyer\" \"The Associated Press\" \"The Canadian Press\" \"The Canadian Pres"
+       },
+       {
+        "outlet": "CP24",
+        "src": "The Associated Press",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CBC News",
+        "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969"
+       },
+       {
+        "outlet": "CTV News",
+        "url": "https://www.ctvnews.ca/world/article/a-boko-haram-raid-kills-56-chadian-soldiers/"
+       },
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/26/a-boko-haram-raid-kills-56-chadian-soldiers/"
+       }
+      ]
+     },
+     {
+      "t": "Sat 8:09 a.m.",
+      "primary": false,
+      "outlet": "Euronews",
+      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+      "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+      "desc": "He said more than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Euronews",
+        "src": "Euronews",
+        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Augustin\", \"givenName\": \"Mathilde\", \"name\": \"Mathilde Augustin\", , \"worksFor\": { \""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 5:49 a.m.",
+      "primary": false,
+      "outlet": "CBS News",
+      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+      "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
+      "desc": "The assault happened Thursday in the Lake Chad region when the armed group stormed a military patrol.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CBS News",
+        "src": "CBS News",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"The Associated Press\",}] By The Associated Press"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 5:33 a.m.",
+      "primary": false,
+      "outlet": "Times Colonist",
+      "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+      "url": "https://www.timescolonist.com/world-news/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died-13172198",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Times Colonist",
+        "src": "Glacier",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 4:08 a.m.",
+      "primary": false,
+      "outlet": "Al Jazeera",
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+      "desc": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Al Jazeera",
+        "src": "Al Jazeera",
+        "byline": "{\"@id\":\"https://www.aljazeera.com#Organization\"} Add Al Jazeera on Google By "
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 3:34 a.m.",
+      "primary": false,
+      "outlet": "BBC News",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "BBC News",
+        "src": "BBC News",
+        "byline": "[{\"@type\":\"Person\",\"name\":\"Hafsa Khalil\"},{\"@type\":\"Person\",\"name\":\"Makuochi Okafor\"}] https://www.facebook.com/bbcnews"
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "none",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 1,
+    "fronts_ca": 0,
+    "fronts_who": [
+     "BBC News"
+    ],
+    "judgment": "national",
+    "judgment_why": "National: affects many people; carried across the country (national desks).",
+    "weight": 35.5
+   },
+   {
     "key": "auto-cfa0de57",
     "words": [
      "tobago",
      "navy",
      "cuba"
     ],
-    "score": 16,
+    "score": 14,
     "outlets": 5,
     "carriers": 9,
     "tag": "Breaking",
@@ -912,7 +1203,7 @@
        {
         "outlet": "CTV News",
         "src": "The Canadian Press",
-        "byline": "Rowe\" \"Steven Dyer\" \"Craig Ellingson\" \"The Canadian Press\" \"The Canadian Pres"
+        "byline": ". Rowe\" \"Daniel J. Rowe\" \"Steven Dyer\" \"The Canadian Press\" \"The Canadian Pres"
        },
        {
         "outlet": "CP24",
@@ -967,263 +1258,38 @@
     ],
     "judgment": "national",
     "judgment_why": "National: affects many people; carried across the country (national desks).",
-    "weight": 39.5
-   },
-   {
-    "key": "auto-39250343",
-    "words": [
-     "chadian",
-     "haram",
-     "boko",
-     "chad"
-    ],
-    "score": 9,
-    "outlets": 6,
-    "carriers": 7,
-    "tag": "Breaking",
-    "title": "Boko Haram killed 56 soldiers in Lake Chad region, army spokesperson says",
-    "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969",
-    "outlet": "CBC News",
-    "t": "Sat 5:49 a.m.",
-    "iso": "2026-12-26T10:49:05.625000+00:00",
-    "summary": "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast.",
-    "first": {
-     "outlet": "Toronto Star",
-     "url": "https://www.thestar.com/news/world/africa/an-attack-by-boko-haram-killed-56-chadian-soldiers-and-wounded-145-others-an-army-spokesperson-says/article_d089af59-8658-52d2-b8c0-99ac28973356.html",
-     "t": "Sat 3:20 a.m.",
-     "title": "A Boko Haram raid kills 56 Chadian soldiers",
-     "iso": "2026-12-26T08:20:13+00:00"
-    },
-    "newest": "2026-12-26T13:09:31+00:00",
-    "photo": {
-     "src": "live/img/auto-39250343-df189ce1da.jpg",
-     "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-     "caption": "General view of trees around a lake. — via BBC News",
-     "alt": "General view of trees around a lake",
-     "outlet": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-     "since": "2026-12-26T13:32:14.244652+00:00"
-    },
-    "photo_seen": [
-     "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/9a92e090-0338-48a0-9c5b-35519cb3aa7e/thumbnail/1200x630/a997775786b485362cd2af0fb16e5f82/ap26360319236327.jpg"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-39250343-df189ce1da.jpg",
-      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-      "caption": "General view of trees around a lake. — via BBC News",
-      "alt": "General view of trees around a lake",
-      "outlet": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "src": "live/img/auto-39250343-3ff9b7381c.jpg",
-      "orig": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/9a92e090-0338-48a0-9c5b-35519cb3aa7e/thumbnail/1200x630/a997775786b485362cd2af0fb16e5f82/ap26360319236327.jpg",
-      "caption": "From: Boko Haram attack kills 56 Chadian soldiers, army says. — via CBS News",
-      "alt": "Boko Haram attack kills 56 Chadian soldiers, army says",
-      "outlet": "CBS News",
-      "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/"
-     }
-    ],
-    "independent": 6,
-    "reports": [
-     {
-      "t": "Sat 8:09 a.m.",
-      "iso": "2026-12-26T13:09:31+00:00",
-      "outlet": "Euronews",
-      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-      "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-      "desc": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded."
-     },
-     {
-      "t": "Sat 5:49 a.m.",
-      "iso": "2026-12-26T10:49:23+00:00",
-      "outlet": "CBS News",
-      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-      "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
-      "desc": "The assault happened Thursday in the Lake Chad region when the armed group stormed a military patrol."
-     },
-     {
-      "t": "Sat 5:49 a.m.",
-      "iso": "2026-12-26T10:49:05.625000+00:00",
-      "outlet": "CBC News",
-      "title": "Boko Haram killed 56 soldiers in Lake Chad region, army spokesperson says",
-      "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969",
-      "desc": "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast."
-     },
-     {
-      "t": "Sat 5:33 a.m.",
-      "iso": "2026-12-26T10:33:35+00:00",
-      "outlet": "Times Colonist",
-      "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
-      "url": "https://www.timescolonist.com/world-news/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died-13172198",
-      "desc": ""
-     },
-     {
-      "t": "Sat 4:08 a.m.",
-      "iso": "2026-12-26T09:08:28+00:00",
-      "outlet": "Al Jazeera",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "desc": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol."
-     },
-     {
-      "t": "Sat 3:34 a.m.",
-      "iso": "2026-12-26T08:34:20+00:00",
-      "outlet": "BBC News",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
-     },
-     {
-      "t": "Sat 3:20 a.m.",
-      "iso": "2026-12-26T08:20:13+00:00",
-      "outlet": "Toronto Star",
-      "title": "A Boko Haram raid kills 56 Chadian soldiers",
-      "url": "https://www.thestar.com/news/world/africa/an-attack-by-boko-haram-killed-56-chadian-soldiers-and-wounded-145-others-an-army-spokesperson-says/article_d089af59-8658-52d2-b8c0-99ac28973356.html",
-      "desc": "N'DJAMENA, Chad (AP) — An attack by the Muslim militant group Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said."
-     }
-    ],
-    "sources": [
-     {
-      "t": "Sat 8:09 a.m.",
-      "primary": false,
-      "outlet": "Euronews",
-      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-      "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-      "desc": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Euronews",
-        "src": "Euronews",
-        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Augustin\", \"givenName\": \"Mathilde\", \"name\": \"Mathilde Augustin\", , \"worksFor\": { \""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 5:49 a.m.",
-      "primary": false,
-      "outlet": "CBS News",
-      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-      "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
-      "desc": "The assault happened Thursday in the Lake Chad region when the armed group stormed a military patrol.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "CBS News",
-        "src": "CBS News",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"The Associated Press\",}] By The Associated Press"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 3:20 a.m.",
-      "primary": false,
-      "outlet": "Toronto Star",
-      "title": "A Boko Haram raid kills 56 Chadian soldiers",
-      "url": "https://www.thestar.com/news/world/africa/an-attack-by-boko-haram-killed-56-chadian-soldiers-and-wounded-145-others-an-army-spokesperson-says/article_d089af59-8658-52d2-b8c0-99ac28973356.html",
-      "desc": "N'DJAMENA, Chad (AP) — An attack by the Muslim militant group Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said.",
-      "wire": "The Associated Press",
-      "by": [
-       {
-        "outlet": "Toronto Star",
-        "src": "The Associated Press",
-        "byline": "\"The Associated Press\" \"The Associated Pr"
-       },
-       {
-        "outlet": "CBC News",
-        "src": "The Associated Press",
-        "byline": "\"photoURL\":\"\"},\"recentContent\":{}} \"The Associated Press\"  The Associated Pr"
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CBC News",
-        "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969"
-       }
-      ]
-     },
-     {
-      "t": "Sat 5:33 a.m.",
-      "primary": false,
-      "outlet": "Times Colonist",
-      "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
-      "url": "https://www.timescolonist.com/world-news/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died-13172198",
-      "desc": "",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Times Colonist",
-        "src": "Glacier",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 4:08 a.m.",
-      "primary": false,
-      "outlet": "Al Jazeera",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "desc": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Al Jazeera",
-        "src": "Al Jazeera",
-        "byline": "{\"@id\":\"https://www.aljazeera.com#Organization\"} Add Al Jazeera on Google By "
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Sat 3:34 a.m.",
-      "primary": false,
-      "outlet": "BBC News",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "BBC News",
-        "src": "BBC News",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"Hafsa Khalil\"},{\"@type\":\"Person\",\"name\":\"Makuochi Okafor\"}] https://www.facebook.com/bbcnews"
-       }
-      ],
-      "copies": []
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "canada": "none",
-    "canus": true,
-    "incoherent": false,
-    "popular": 0,
-    "us_election": false,
-    "fronts": 1,
-    "fronts_ca": 0,
-    "fronts_who": [
-     "BBC News"
-    ],
-    "judgment": "national",
-    "judgment_why": "National: affects many people; carried across the country (national desks).",
-    "weight": 32.5
+    "weight": 37.5
    }
   ],
   "considered": [
    {
-    "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
-    "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+    "title": "Boko Haram raid kills 56 Chad soldiers, 145 injured",
+    "url": "https://www.cp24.com/news/world/2026/12/26/a-boko-haram-raid-kills-56-chadian-soldiers/",
     "rank": 1,
     "live": "",
-    "weight": 39.5,
-    "score": 16,
+    "weight": 35.5,
+    "score": 11,
+    "independent": 6,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": true,
+    "fronts": 1,
+    "fronts_who": [
+     "BBC News"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 9,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
+   },
+   {
+    "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+    "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+    "rank": 2,
+    "live": "",
+    "weight": 37.5,
+    "score": 14,
     "independent": 5,
     "most_read": 0,
     "canada": "none",
@@ -1237,27 +1303,6 @@
     ],
     "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
     "carriers": 9,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (national desks)."
-   },
-   {
-    "title": "Boko Haram killed 56 soldiers in Lake Chad region, army spokesperson says",
-    "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969",
-    "rank": 2,
-    "live": "",
-    "weight": 32.5,
-    "score": 9,
-    "independent": 6,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": true,
-    "fronts": 1,
-    "fronts_who": [
-     "BBC News"
-    ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 7,
     "judgment": "national",
     "why_judged": "National: affects many people; carried across the country (national desks)."
    },
@@ -1288,14 +1333,14 @@
     "why": "not built: only 1 independent report(s) (13 sites)"
    },
    {
+    "title": "Congo's Ebola death toll tops 7,000, government says",
+    "score": 19,
+    "why": "not built: only 1 independent report(s) (14 sites)"
+   },
+   {
     "title": "Liberals ahead with a narrowing political divide: Carney remains the preferred prime minister as economic concerns dominate and the Conservatives narrow the Liberals’ ballot advantage.",
     "score": 13,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Congo's Ebola death toll tops 7,000, government says",
-    "score": 12,
-    "why": "not built: only 1 independent report(s) (7 sites)"
    },
    {
     "title": "Just like in Netflix's Below, my family had to tow their home across the bay — and find a new way of life",
@@ -1308,9 +1353,9 @@
     "why": "not built: only 1 independent report(s) (12 sites)"
    },
    {
-    "title": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
-    "score": 10,
-    "why": "not built: only 1 independent report(s) (8 sites)"
+    "title": "Power slowly returning in Atlantic Canada after Christmas Day storms",
+    "score": 11,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday",
@@ -1323,8 +1368,13 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
-    "score": 7,
+    "title": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
+    "score": 9,
+    "why": "not built: only 1 independent report(s) (7 sites)"
+   },
+   {
+    "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
+    "score": 8,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
@@ -1335,17 +1385,12 @@
    {
     "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
     "score": 6,
-    "why": "not built: only 1 independent report(s) (3 sites)"
+    "why": "not built: only 2 independent report(s) (3 sites)"
    },
    {
     "title": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
     "score": 5,
     "why": "not built: only 1 independent report(s) (3 sites)"
-   },
-   {
-    "title": "Judge finds Jeff Rath breached First Nation trust to enrich himself and his firm",
-    "score": 4,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
@@ -1528,6 +1573,34 @@
    "geo": "unknown"
   },
   {
+   "id": "kiz4fyMYMvU",
+   "r": "ca",
+   "o": "CBC News",
+   "t": "How wild is The Debut? Just ask actress Julianne Moore",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=kiz4fyMYMvU",
+   "img": "https://i.ytimg.com/vi/kiz4fyMYMvU/hqdefault.jpg",
+   "up": "2026-12-25",
+   "added": "2026-12-26T13:58:12.875024+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "a2B5r-nzjrE",
+   "r": "ca",
+   "o": "CBC News",
+   "t": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=a2B5r-nzjrE",
+   "img": "https://i.ytimg.com/vi/a2B5r-nzjrE/hqdefault.jpg",
+   "up": "2026-12-25",
+   "added": "2026-12-26T13:58:12.875024+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "zXr5wr9orpU",
    "r": "us",
    "o": "CBS News",
@@ -1682,20 +1755,6 @@
    "geo": "unknown"
   },
   {
-   "id": "rxfBQG6wCWs",
-   "r": "us",
-   "o": "ABC News",
-   "t": "Notorious: Ghislaine Maxwell (Rebroadcast)",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=rxfBQG6wCWs",
-   "img": "https://i.ytimg.com/vi/rxfBQG6wCWs/hqdefault.jpg",
-   "up": "2026-12-26",
-   "added": "2026-12-26T08:15:34.399802+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "dQ5rKM9ALP4",
    "r": "us",
    "o": "ABC News",
@@ -1808,10 +1867,24 @@
    "geo": "unknown"
   },
   {
+   "id": "WPl_hHjjJcU",
+   "r": "us",
+   "o": "ABC News",
+   "t": "Cleanup underway following deadly massive storm",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=WPl_hHjjJcU",
+   "img": "https://i.ytimg.com/vi/WPl_hHjjJcU/hqdefault.jpg",
+   "up": "2026-12-26",
+   "added": "2026-12-26T13:58:12.875024+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "yxE-zGGq7cs",
    "r": "world",
    "o": "BBC News",
-   "t": "Is your reality just a hallucination? | BBC Radical",
+   "t": "Is your brain creating your reality? | BBC Radical",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=yxE-zGGq7cs",
@@ -1867,7 +1940,7 @@
    "id": "vuKR_Ix95-I",
    "r": "world",
    "o": "Sky News",
-   "t": "Can AI take your job or crash the banking system? Your questions answered",
+   "t": "Your AI questions, answered",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=vuKR_Ix95-I",
@@ -1881,7 +1954,7 @@
    "id": "0TaEu2Oxlx0",
    "r": "world",
    "o": "BBC News",
-   "t": "Explosions inside Ukraine shortly after Christmas ceasefire with Russia ends | BBC News",
+   "t": "Ukraine-Russia Christmas ceasefire ends with Ballistic missile warning in Kyiv | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=0TaEu2Oxlx0",
@@ -1895,7 +1968,7 @@
    "id": "L7iXToGIWTE",
    "r": "world",
    "o": "Sky News",
-   "t": "Ukraine MP warns of further Russian attacks after Kyiv missile strikes",
+   "t": "Russia launched missiles an hour after ceasefire ended, says Kyiv MP",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=L7iXToGIWTE",
@@ -2249,13 +2322,6 @@
     "outlet": "CBC News",
     "title": "Canadians continue to buy local as trade war drags on",
     "url": "https://www.cbc.ca/player/play/video/9.7464725"
-   },
-   {
-    "t": "Tue 10:01 a.m.",
-    "iso": "2026-12-22T15:01:00+00:00",
-    "outlet": "Toronto Star",
-    "title": "The Canada-U.S. tariff row is The Canadian Press News Story of the Year",
-    "url": "https://www.thestar.com/politics/federal/the-canada-u-s-tariff-row-is-the-canadian-press-news-story-of-the-year/article_97de6568-6ef6-5094-9390-8bf4b8427548.html"
    }
   ],
   "usmedia": []
@@ -2265,7 +2331,7 @@
   "lines": [
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention, The Canadian Press reports.",
-   "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast.",
+   "An attack by the Muslim militant group Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said.",
    "DOJ exposes Rep. Robert Garcia’s Epstein files claim, says Democrat looked at records twice in 11 months, Fox News reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
@@ -2544,12 +2610,12 @@
    "city": "Halifax",
    "tz": "America/Halifax",
    "world": false,
-   "w": "American Revolution",
-   "label": "Why Nova Scotia said no to joining the American Revolution…",
-   "u": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotia-american-revolution-250-years-ago-9.7468887?cmp=rss",
-   "title": "Why Nova Scotia said no to joining the American Revolution 250 years ago",
-   "outlet": "CBC News",
-   "t": "Sat 5:00 a.m.",
+   "w": "Atlantic Canada",
+   "label": "Power slowly returning in Atlantic Canada after Christmas…",
+   "u": "https://halifax.citynews.ca/2026/12/26/power-slowly-returning-in-atlantic-canada-after-christmas-day-storms/",
+   "title": "Power slowly returning in Atlantic Canada after Christmas Day storms",
+   "outlet": "CityNews Halifax",
+   "t": "Sat 8:47 a.m.",
    "hot": false
   },
   {
@@ -2580,12 +2646,12 @@
    "city": "Edmonton",
    "tz": "America/Edmonton",
    "world": false,
-   "w": "Christmas",
-   "label": "Community comes through on Christmas for family targeted…",
-   "u": "https://www.ctvnews.ca/calgary/article/community-comes-through-on-christmas-for-family-targeted-by-cranbrook-crook/",
-   "title": "Community comes through on Christmas for family targeted by Cranbrook crook",
-   "outlet": "CTV News",
-   "t": "Fri 9:48 a.m.",
+   "w": "Cabin Radio",
+   "label": "Read some of Cabin Radio’s best work from 2026",
+   "u": "https://cabinradio.ca/328598/news/read-some-of-cabin-radios-best-work-from-2026/",
+   "title": "Read some of Cabin Radio’s best work from 2026",
+   "outlet": "Cabin Radio",
+   "t": "Sat 7:00 a.m.",
    "hot": false
   },
   {
@@ -2633,7 +2699,7 @@
    "u": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
    "title": "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
    "outlet": "ABC News",
-   "t": "Sat 8:43 a.m.",
+   "t": "Sat 8:47 a.m.",
    "hot": true
   },
   {
@@ -2654,8 +2720,8 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 8:43 a.m.",
-   "iso": "2026-12-26T13:43:59+00:00",
+   "t": "Sat 8:47 a.m.",
+   "iso": "2026-12-26T13:47:41+00:00",
    "title": "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
    "summary": "Russia launched ballistic missiles and 73 drones at Ukraine overnight, killing at least two people and injuring 20 others, Ukrainian authorities said.",
    "outlet": "ABC News, Toronto Star + The Canadian Press (via Winnipeg Free Press) + CBC News, Fox News, BBC News, Al Jazeera, CTV News + CP24, Toronto Star",
@@ -2667,15 +2733,15 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 8:09 a.m.",
-   "iso": "2026-12-26T13:09:31+00:00",
-   "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-   "summary": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
-   "outlet": "Euronews, CBS News, Toronto Star + CBC News (AP), Times Colonist, Al Jazeera, BBC News",
+   "t": "Sat 8:49 a.m.",
+   "iso": "2026-12-26T13:49:39+00:00",
+   "title": "Boko Haram raid kills 56 Chad soldiers, 145 injured",
+   "summary": "An attack by the Muslim militant group Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said.",
+   "outlet": "CTV News + Toronto Star + CBC News + CP24 (AP), Euronews, CBS News, Times Colonist, Al Jazeera, BBC News",
    "n": 6,
-   "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-   "img": "live/img/ca-aa65ae6980cc.jpg",
-   "img_src": "https://images.euronews.com/articles/stories/10/04/89/81/1200x675_cmsv2_9d6fd03d-84b9-5930-a6e0-f0673eb0399d-10048981.jpg"
+   "url": "https://www.ctvnews.ca/world/article/a-boko-haram-raid-kills-56-chadian-soldiers/",
+   "img": "live/img/ca-7342d0f7ea93.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/XUPEUGCSF6ZNLGW7CIZBBU32BQ.jpg?smart=true&auth=fa2a31cc1868cbfbcb1d8b07c1ce4b73503adf5dea5e2c76e6ff8e6a3f2901c2&width=1200&height=630"
   },
   {
    "desk": "world",
@@ -2744,11 +2810,24 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Sat 8:49 a.m.",
+   "iso": "2026-12-26T13:49:02+00:00",
+   "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
+   "summary": "",
+   "outlet": "Narcity + Toronto Star + Times Colonist + The Canadian Press (via Winnipeg Free Press) + 2 more",
+   "n": 1,
+   "url": "https://www.narcity.com/rogers-reports-cyber-security-incident",
+   "img": "live/img/ca-f7878851cf0e.jpg",
+   "img_src": "https://www.narcity.com/media-library/rogers-reports-cyber-security-incident.jpg?id=69016863&width=1200&height=600&coordinates=0%2C166%2C0%2C167"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Sat 8:15 a.m.",
    "iso": "2026-12-26T13:15:23.029000+00:00",
    "title": "Congo's Ebola death toll tops 7,000, government says",
    "summary": "The Ebola outbreak in the Democratic Republic of Congo has killed more than 7,000 people, government data showed on Saturday, as the disease outpaces containment efforts.",
-   "outlet": "CBC News + Toronto Star + CityNews + Times Colonist + 3 more (AP)",
+   "outlet": "CBC News + Toronto Star + CityNews Winnipeg + CityNews Vancouver + 6 more (AP)",
    "n": 1,
    "url": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
    "img": "live/img/ca-936c76b891f5.jpg",
@@ -2766,19 +2845,6 @@
    "url": "https://www.ctvnews.ca/world/article/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved/",
    "img": "live/img/ca-eff42a2438b9.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/V2PWCRGCNNG4ZMWE3KYARWSWIE.jpg?smart=true&auth=3440828d8969b45942a371092469671b5d3dbd5b82423a70319fa699bbf1fdd3&width=1200&height=630"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 8:02 a.m.",
-   "iso": "2026-12-26T13:02:05+00:00",
-   "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
-   "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide.",
-   "outlet": "Toronto Star + Times Colonist (AP)",
-   "n": 1,
-   "url": "https://www.thestar.com/news/world/pelvic-floor-problems-once-shrouded-in-secrecy-affect-millions-of-women-help-is-available/article_48cc8de6-1f68-5502-98f0-0393c632fd8c.html",
-   "img": "live/img/ca-ead5aa8b21bb.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/92/8929f9b2-731f-55a5-b5a6-380ad4d10982/6b2fbb7d6fb16.image.jpg?crop=1722%2C904%2C0%2C87&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "us",
@@ -2813,7 +2879,7 @@
    "iso": "2026-12-26T11:01:07+00:00",
    "title": "Congress' outgoing budget scorekeeper expects US will solve fiscal impasse. It's just unclear when",
    "summary": "WASHINGTON (AP) — Social Security and Medicare are running out of money.",
-   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press)",
+   "outlet": "Toronto Star (AP)",
    "n": 1,
    "url": "https://www.thestar.com/news/world/united-states/congress-outgoing-budget-scorekeeper-expects-us-will-solve-fiscal-impasse-it-s-just-unclear-when/article_a8744b1a-6fc3-5aab-aba0-526297cba07f.html",
    "img": "live/img/ca-fc30df8561ef.jpg",
@@ -3192,18 +3258,18 @@
    "h": [
     "Chow says higher property taxes possible for Toronto in 2027",
     "Experts predict ‘roller coaster’ season for outdoor winter sports",
+    "Woman taken to hospital after two-vehicle crash in Scarborough",
     "Pedestrian believed to have been hit by drivers of 2 vehicles on Christmas Eve in Vaughan has died, police say",
     "E-bike catches fire on Christmas Eve, TCH building evacuated",
-    "Man wanted in deadly 2024 Edmonton hit-and-run arrested at Toronto airport",
-    "‘Don’t just plug it in:’ Safety tips for your holiday tech gifts and gift cards"
+    "Man wanted in deadly 2024 Edmonton hit-and-run arrested at Toronto airport"
    ],
    "u": [
     "https://www.cp24.com/politics/toronto-city-hall/2026/12/26/chow-says-higher-property-taxes-possible-for-toronto-in-2027/",
     "https://www.cp24.com/news/canada/2026/12/26/el-nino-threatens-outdoor-rinks-with-warm-start-to-winter/",
+    "https://www.cp24.com/local/toronto/2026/12/26/woman-taken-to-hospital-after-two-vehicle-crash-in-scarborough/",
     "https://www.cp24.com/local/york/2026/12/25/pedestrian-believed-to-have-been-hit-by-drivers-of-2-vehicles-on-christmas-eve-in-vaughan-has-died-police-say/",
     "https://www.cp24.com/local/toronto/2026/12/25/toronto-community-housing-building-evacuated-christmas-eve-after-e-bike-catches-fire/",
-    "https://www.cp24.com/news/canada/2026/12/24/man-wanted-in-deadly-2024-edmonton-hit-and-run-arrested-at-toronto-airport/",
-    "https://www.cp24.com/local/toronto/2026/12/25/dont-just-plug-it-in-safety-tips-for-your-holiday-tech-gifts-and-gift-cards/"
+    "https://www.cp24.com/news/canada/2026/12/24/man-wanted-in-deadly-2024-edmonton-hit-and-run-arrested-at-toronto-airport/"
    ]
   },
   {
@@ -3281,19 +3347,19 @@
    "ca": false,
    "h": [
     "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
+    "Good Morning America - Top Stories",
     "US warship spotted headed for Cuba",
     "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
     "Iran live updates: Tanker hit off Saudi coast, UKMTO says",
-    "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry",
-    "King Charles, William, Kate and kids step out for Christmas service"
+    "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry"
    ],
    "u": [
     "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
+    "",
     "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
     "https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173",
     "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-    "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781",
-    "https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490"
+    "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
    ]
   },
   {
@@ -3302,16 +3368,16 @@
    "h": [
     "Russia resumes strikes across Ukraine after ceasefire ends",
     "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "Rescuers search for survivors after deadly Ecuador landslides",
-    "Japan's defence minister admits failures over soldier's death",
+    "Bruce Willis' wife calls for US dementia registry",
+    "Harry Potter fans and critics give their verdicts on new TV show",
     "Boko Haram kills 56 Chad soldiers near Niger border, army says",
     "At least 14 elderly people killed in retirement home fire in Brazil"
    ],
    "u": [
     "https://www.bbc.com/news/articles/cqlyyvv34eydo",
     "",
-    "https://www.bbc.com/news/videos/cklyyvr00yvpo",
-    "https://www.bbc.com/news/articles/cwy88y54lv9jo",
+    "https://www.bbc.com/news/articles/cm4ggpd407ljo",
+    "https://www.bbc.com/news/articles/c6dj1vp210eeo",
     "",
     ""
    ]
@@ -3326,7 +3392,7 @@
     "url": "https://www.youtube.com/watch?v=w7GxZRQISds",
     "img": "https://i.ytimg.com/vi/w7GxZRQISds/hqdefault.jpg",
     "story": "Official White House Yule Log to Relax & Unwrap Gifts To",
-    "watching": "18",
+    "watching": "12",
     "also": [
      {
       "net": "The White House live",
@@ -3342,7 +3408,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "43"
+    "watching": "48"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3351,7 +3417,7 @@
     "url": "https://www.youtube.com/watch?v=udP-1ymodfI",
     "img": "https://i.ytimg.com/vi/udP-1ymodfI/hqdefault.jpg",
     "story": "Holiday lights viewer takeover, Christmas celebrations from around the",
-    "watching": "207",
+    "watching": "208",
     "reports": [
      {
       "outlet": "CTV News",
@@ -3376,17 +3442,8 @@
     "url": "https://www.youtube.com/watch?v=cJTceLgZSyU",
     "img": "https://i.ytimg.com/vi/cJTceLgZSyU/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "184",
+    "watching": "187",
     "rolling": true
-   },
-   {
-    "net": "Sky News",
-    "r": "world",
-    "title": "Shoppers head to Oxford Street for Boxing Day sales",
-    "url": "https://www.youtube.com/watch?v=FX57hbfN5Vg",
-    "img": "https://i.ytimg.com/vi/FX57hbfN5Vg/hqdefault.jpg",
-    "story": "Shoppers head to Oxford Street for Boxing Day sales",
-    "watching": "37"
    }
   ],
   "upcoming": [],
@@ -3459,7 +3516,7 @@
   "https://www.youtube.com/watch?v=udP-1ymodfI": {
    "story": "Holiday lights viewer takeover, Christmas celebrations from around the world, top stories",
    "us": false,
-   "specific": 4,
+   "specific": 3,
    "stories": [
     {
      "t": "Fri 6:44 p.m.",
@@ -3485,15 +3542,6 @@
      "outlet": "CP24",
      "title": "Thousands in Quebec without power on Christmas Eve",
      "url": "https://www.cp24.com/news/canada/2026/12/25/thousands-in-quebec-without-power-on-christmas-eve/",
-     "ca": true,
-     "tie": ""
-    },
-    {
-     "t": "Thu 4:04 p.m.",
-     "iso": "2026-12-24T21:04:44+00:00",
-     "outlet": "CityNews Montreal",
-     "title": "Christmas Eve lunch brings Montreal seniors together to combat loneliness & social isolation",
-     "url": "https://montreal.citynews.ca/2026/12/24/christmas-eve-montreal-seniors/",
      "ca": true,
      "tie": ""
     }
