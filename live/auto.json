@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-26T13:38:13.273921+00:00",
- "checkedLabel": "Sat 8:38 a.m.",
+ "checked": "2026-12-26T13:48:13.198229+00:00",
+ "checkedLabel": "Sat 8:48 a.m.",
  "stories": [
   {
    "key": "top",
@@ -38,6 +38,15 @@
  ],
  "wire": [
   [
+   "Sat 8:43 a.m.",
+   "Latest",
+   "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
+   "ABC News",
+   "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
+   "2026-12-26T13:43:59+00:00",
+   7
+  ],
+  [
    "Sat 8:24 a.m.",
    "Latest",
    "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
@@ -53,7 +62,7 @@
    "CBC News",
    "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971",
    "2026-12-26T13:22:13.653000+00:00",
-   5
+   1
   ],
   [
    "Sat 8:15 a.m.",
@@ -62,7 +71,7 @@
    "CBC News",
    "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
    "2026-12-26T13:15:23.029000+00:00",
-   1
+   2
   ],
   [
    "Sat 8:13 a.m.",
@@ -81,15 +90,6 @@
    "https://www.ctvnews.ca/world/article/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved/",
    "2026-12-26T13:06:07+00:00",
    2
-  ],
-  [
-   "Sat 8:05 a.m.",
-   "World",
-   "Russia resumes strikes across Ukraine after ceasefire ends",
-   "BBC News",
-   "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "2026-12-26T13:05:14+00:00",
-   3
   ],
   [
    "Sat 8:02 a.m.",
@@ -295,11 +295,19 @@
    "score": 26,
    "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
    "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
-   "outlets": 26,
+   "outlets": 27,
    "why": [
     "National Newswatch #1",
     "CBC News front #5"
    ],
+   "theme": ""
+  },
+  {
+   "score": 16,
+   "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+   "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+   "outlets": 14,
+   "why": [],
    "theme": ""
   },
   {
@@ -313,6 +321,16 @@
     "National Newswatch #6",
     "National Newswatch #10",
     "National Newswatch #15"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 12,
+   "title": "Congo's Ebola death toll tops 7,000, government says",
+   "url": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
+   "outlets": 7,
+   "why": [
+    "CBC News front #4"
    ],
    "theme": ""
   },
@@ -333,28 +351,18 @@
    "theme": ""
   },
   {
-   "score": 11,
-   "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday",
-   "url": "https://www.ctvnews.ca/canada/article/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/",
-   "outlets": 11,
+   "score": 10,
+   "title": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
+   "url": "https://www.ctvnews.ca/canada/article/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/",
+   "outlets": 8,
    "why": [],
    "theme": ""
   },
   {
    "score": 10,
-   "title": "Congo's Ebola death toll tops 7,000, government says",
-   "url": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
-   "outlets": 5,
-   "why": [
-    "CBC News front #4"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 10,
-   "title": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
-   "url": "https://www.ctvnews.ca/canada/article/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/",
-   "outlets": 8,
+   "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday",
+   "url": "https://www.ctvnews.ca/canada/article/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/",
+   "outlets": 10,
    "why": [],
    "theme": ""
   },
@@ -374,14 +382,6 @@
    "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
    "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
    "outlets": 7,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 8,
-   "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
-   "url": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
-   "outlets": 6,
    "why": [],
    "theme": ""
   }
@@ -681,12 +681,301 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
+    "key": "auto-cfa0de57",
+    "words": [
+     "tobago",
+     "navy",
+     "cuba"
+    ],
+    "score": 16,
+    "outlets": 5,
+    "carriers": 9,
+    "tag": "Breaking",
+    "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+    "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+    "outlet": "Fox News",
+    "t": "Sat 8:32 a.m.",
+    "iso": "2026-12-26T13:32:25+00:00",
+    "summary": "The USS Hershel \"Woody\" Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, fueling invasion fears.",
+    "first": {
+     "outlet": "Toronto Star",
+     "url": "https://www.thestar.com/news/world/americas/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/article_b8f9ce7f-0ab2-5956-999c-5500bf94f8b5.html",
+     "t": "Fri 2:49 p.m.",
+     "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+     "iso": "2026-12-25T19:49:38+00:00"
+    },
+    "newest": "2026-12-26T13:32:25+00:00",
+    "photo": {
+     "src": "live/img/auto-cfa0de57-654c682ed5.jpg",
+     "orig": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/us-warship-cuba.jpg",
+     "caption": "USS Hershel Woody Williams spotted off Cuba coast amid invasion fears. — via Fox News",
+     "alt": "USS Hershel Woody Williams spotted off Cuba coast amid invasion fears",
+     "outlet": "Fox News",
+     "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+     "since": "2026-12-26T13:49:35.291811+00:00"
+    },
+    "photo_seen": [
+     "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/us-warship-cuba.jpg"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-cfa0de57-654c682ed5.jpg",
+      "orig": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/us-warship-cuba.jpg",
+      "caption": "USS Hershel Woody Williams spotted off Cuba coast amid invasion fears. — via Fox News",
+      "alt": "USS Hershel Woody Williams spotted off Cuba coast amid invasion fears",
+      "outlet": "Fox News",
+      "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
+     },
+     {
+      "src": "live/img/auto-cfa0de57-01aa46fa08.jpg",
+      "orig": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26359689156091-1024x683.jpg",
+      "caption": "From: Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow. — via PBS NewsHour",
+      "alt": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+      "outlet": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
+     },
+     {
+      "src": "live/img/auto-cfa0de57-b21ccc03f1.jpg",
+      "orig": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/59253245-cfcd-4765-90dc-ad58fe6d73e7/thumbnail/1200x630/198081176c9a94c3b24adf0b040dbe48/gettyimages-2296090664.jpg",
+      "caption": "From: Trinidad and Tobago recalls its diplomats from Cuba. — via CBS News",
+      "alt": "Trinidad and Tobago recalls its diplomats from Cuba",
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
+     },
+     {
+      "src": "live/img/auto-cfa0de57-0e74a84cd7.jpg",
+      "orig": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/94/6948ba98-d423-5415-a7a5-3c8e45ed8ae2/6b2eca14e024c.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
+      "caption": "From: Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten. — via Toronto Star",
+      "alt": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+      "outlet": "Toronto Star",
+      "url": "https://www.thestar.com/news/world/americas/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/article_b8f9ce7f-0ab2-5956-999c-5500bf94f8b5.html"
+     }
+    ],
+    "independent": 5,
+    "reports": [
+     {
+      "t": "Sat 8:32 a.m.",
+      "iso": "2026-12-26T13:32:25+00:00",
+      "outlet": "Fox News",
+      "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+      "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+      "desc": "The USS Hershel \"Woody\" Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, fueling invasion fears."
+     },
+     {
+      "t": "Fri 11:23 p.m.",
+      "iso": "2026-12-26T04:23:55+00:00",
+      "outlet": "ABC News",
+      "title": "US warship spotted headed for Cuba",
+      "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+      "desc": "The Pentagon said the U.S. is conducting \"training events\" in the area."
+     },
+     {
+      "t": "Fri 11:09 p.m.",
+      "iso": "2026-12-26T04:09:33+00:00",
+      "outlet": "The Hill",
+      "title": "US Navy warship spotted off the coast of Cuba",
+      "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+      "desc": ""
+     },
+     {
+      "t": "Fri 8:43 p.m.",
+      "iso": "2026-12-26T01:43:00+00:00",
+      "outlet": "The Japan Times",
+      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+      "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+      "desc": "The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential U.S. strikes unsettling Cubans ahead of Christmas."
+     },
+     {
+      "t": "Fri 6:57 p.m.",
+      "iso": "2026-12-25T23:57:42+00:00",
+      "outlet": "PBS NewsHour",
+      "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+      "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
+      "desc": "According to the announcement on Thursday night, the downgrade in relations was effective immediately."
+     },
+     {
+      "t": "Fri 6:17 p.m.",
+      "iso": "2026-12-25T23:17:09+00:00",
+      "outlet": "CBS News",
+      "title": "Trinidad and Tobago recalls its diplomats from Cuba",
+      "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
+      "desc": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow."
+     },
+     {
+      "t": "Fri 5:29 p.m.",
+      "iso": "2026-12-25T22:29:01+00:00",
+      "outlet": "CTV News",
+      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
+      "url": "https://www.ctvnews.ca/world/article/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/",
+      "desc": "Trinidad and Tobago’s government said it would withdraw diplomatic personnel from Havana over heightened concerns about a potential U.S. military intervention in Cuba."
+     },
+     {
+      "t": "Fri 5:29 p.m.",
+      "iso": "2026-12-25T22:29:01+00:00",
+      "outlet": "CP24",
+      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
+      "url": "https://www.cp24.com/news/world/2026/12/25/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/",
+      "desc": ""
+     },
+     {
+      "t": "Fri 2:49 p.m.",
+      "iso": "2026-12-25T19:49:38+00:00",
+      "outlet": "Toronto Star",
+      "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+      "url": "https://www.thestar.com/news/world/americas/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/article_b8f9ce7f-0ab2-5956-999c-5500bf94f8b5.html",
+      "desc": ""
+     }
+    ],
+    "sources": [
+     {
+      "t": "Sat 8:32 a.m.",
+      "primary": false,
+      "outlet": "Fox News",
+      "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+      "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+      "desc": "The USS Hershel \"Woody\" Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, fueling invasion fears.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Fox News",
+        "src": "Fox News",
+        "byline": "{\"@id\":\"https://www.foxnews.com/person/c/james-cirrone#author\",\"name\":\"James Cirrone\",} {\"@id\":\"https://www.foxnews.com/"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Fri 11:23 p.m.",
+      "primary": false,
+      "outlet": "ABC News",
+      "title": "US warship spotted headed for Cuba",
+      "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+      "desc": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "ABC News",
+        "src": "ABC News",
+        "byline": "[{\"name\":\"Luis Martinez\",,\"@type\":\"Person\"}] \"Luis Martinez\" [{\"name\":\"Luis Martinez\",,\"@type\":\"Person\"}] \"ABC News\" \"Lu"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Fri 11:09 p.m.",
+      "primary": false,
+      "outlet": "The Hill",
+      "title": "US Navy warship spotted off the coast of Cuba",
+      "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "The Hill",
+        "src": "The Hill",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Fri 8:43 p.m.",
+      "primary": false,
+      "outlet": "The Japan Times",
+      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+      "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+      "desc": "The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential U.S. strikes unsettling Cubans ahead of Christmas.",
+      "wire": "Reuters",
+      "by": [
+       {
+        "outlet": "The Japan Times",
+        "src": "Reuters",
+        "byline": "Reuters \n           By  Ale"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Fri 2:49 p.m.",
+      "primary": false,
+      "outlet": "Toronto Star",
+      "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+      "url": "https://www.thestar.com/news/world/americas/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/article_b8f9ce7f-0ab2-5956-999c-5500bf94f8b5.html",
+      "desc": "PORT-OF-SPAIN, Trinidad (AP) — Trinidad and Tobago’s government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow.",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "Toronto Star",
+        "src": "The Associated Press",
+        "byline": "\"Anselm Gibbs The Associated Press\" \"Anselm Gibbs The"
+       },
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "Rowe\" \"Steven Dyer\" \"Craig Ellingson\" \"The Canadian Press\" \"The Canadian Pres"
+       },
+       {
+        "outlet": "CP24",
+        "src": "The Associated Press",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
+       },
+       {
+        "outlet": "CBS News",
+        "src": "CBS News",
+        "byline": " Angelina Katsanis / Bloomberg via Getty Images "
+       },
+       {
+        "outlet": "PBS NewsHour",
+        "src": "The Associated Press",
+        "byline": "Anselm Gibbs, Associated Press"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "CTV News",
+        "url": "https://www.ctvnews.ca/world/article/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/"
+       },
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/25/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/"
+       },
+       {
+        "outlet": "CBS News",
+        "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
+       },
+       {
+        "outlet": "PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
+       }
+      ]
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "none",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 3,
+    "fronts_ca": 2,
+    "fronts_who": [
+     "CTV News",
+     "CP24",
+     "ABC News"
+    ],
+    "judgment": "national",
+    "judgment_why": "National: affects many people; carried across the country (national desks).",
+    "weight": 39.5
+   },
+   {
     "key": "auto-39250343",
     "words": [
      "chadian",
      "haram",
-     "chad",
-     "boko"
+     "boko",
+     "chad"
     ],
     "score": 9,
     "outlets": 6,
@@ -744,7 +1033,7 @@
       "outlet": "Euronews",
       "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
       "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-      "desc": "He said more than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded."
+      "desc": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded."
      },
      {
       "t": "Sat 5:49 a.m.",
@@ -802,7 +1091,7 @@
       "outlet": "Euronews",
       "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
       "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-      "desc": "He said more than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
+      "desc": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
       "wire": "",
       "by": [
        {
@@ -925,165 +1214,36 @@
     "judgment": "national",
     "judgment_why": "National: affects many people; carried across the country (national desks).",
     "weight": 32.5
-   },
-   {
-    "key": "auto-81f4ee9f",
-    "words": [
-     "democrat",
-     "epstein",
-     "doj"
-    ],
-    "score": 5,
-    "outlets": 3,
-    "carriers": 3,
-    "tag": "Developing",
-    "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
-    "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
-    "outlet": "Fox News",
-    "t": "Fri 9:42 p.m.",
-    "iso": "2026-12-26T02:42:18+00:00",
-    "summary": "The Department of Justice says Rep. Robert Garcia visited its Epstein files room twice, calling his records push \"performative political theatre.\"",
-    "first": {
-     "outlet": "NBC News",
-     "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
-     "t": "Fri 2:59 p.m.",
-     "title": "New law on Epstein files sparks fight between Democrats and DOJ",
-     "iso": "2026-12-25T19:59:01+00:00"
-    },
-    "newest": "2026-12-26T02:42:18+00:00",
-    "photo": {
-     "src": "live/img/auto-81f4ee9f-dd0e7b1651.jpg",
-     "orig": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/robert-garcia_001.jpg",
-     "caption": "DOJ rebukes Rep. Robert Garcia over demand for Jeffrey Epstein records. — via Fox News",
-     "alt": "DOJ rebukes Rep. Robert Garcia over demand for Jeffrey Epstein records",
-     "outlet": "Fox News",
-     "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
-     "since": "2026-12-26T13:40:26.292986+00:00"
-    },
-    "photo_seen": [
-     "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/robert-garcia_001.jpg"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-81f4ee9f-dd0e7b1651.jpg",
-      "orig": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/robert-garcia_001.jpg",
-      "caption": "DOJ rebukes Rep. Robert Garcia over demand for Jeffrey Epstein records. — via Fox News",
-      "alt": "DOJ rebukes Rep. Robert Garcia over demand for Jeffrey Epstein records",
-      "outlet": "Fox News",
-      "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
-     },
-     {
-      "src": "live/img/auto-81f4ee9f-4e0bb3f3b4.jpg",
-      "orig": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261225-robert-garcia-Stanley-Woodward-vl-233p-2d9424.jpg",
-      "caption": "From: New law on Epstein files sparks fight between Democrats and DOJ. — via NBC News",
-      "alt": "New law on Epstein files sparks fight between Democrats and DOJ",
-      "outlet": "NBC News",
-      "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414"
-     }
-    ],
-    "independent": 3,
-    "reports": [
-     {
-      "t": "Fri 9:42 p.m.",
-      "iso": "2026-12-26T02:42:18+00:00",
-      "outlet": "Fox News",
-      "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
-      "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
-      "desc": "The Department of Justice says Rep. Robert Garcia visited its Epstein files room twice, calling his records push \"performative political theatre.\""
-     },
-     {
-      "t": "Fri 5:06 p.m.",
-      "iso": "2026-12-25T22:06:25+00:00",
-      "outlet": "The Hill",
-      "title": "Top House Democrat clashes with Justice Department over Epstein files",
-      "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
-      "desc": ""
-     },
-     {
-      "t": "Fri 2:59 p.m.",
-      "iso": "2026-12-25T19:59:01+00:00",
-      "outlet": "NBC News",
-      "title": "New law on Epstein files sparks fight between Democrats and DOJ",
-      "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
-      "desc": "The spat is an early sign of the reception Democrats are likely to face from Trump officials when they investigate the administration after taking control of Congress next month."
-     }
-    ],
-    "sources": [
-     {
-      "t": "Fri 9:42 p.m.",
-      "primary": false,
-      "outlet": "Fox News",
-      "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
-      "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
-      "desc": "The Department of Justice says Rep. Robert Garcia visited its Epstein files room twice, calling his records push \"performative political theatre.\"",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Fox News",
-        "src": "Fox News",
-        "byline": "own staff: reporter"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Fri 5:06 p.m.",
-      "primary": false,
-      "outlet": "The Hill",
-      "title": "Top House Democrat clashes with Justice Department over Epstein files",
-      "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
-      "desc": "",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "The Hill",
-        "src": "The Hill",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Fri 2:59 p.m.",
-      "primary": false,
-      "outlet": "NBC News",
-      "title": "New law on Epstein files sparks fight between Democrats and DOJ",
-      "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
-      "desc": "The spat is an early sign of the reception Democrats are likely to face from Trump officials when they investigate the administration after taking control of Congress next month.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "NBC News",
-        "src": "NBC News",
-        "byline": "own staff: Reporter"
-       }
-      ],
-      "copies": []
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "canada": "none",
-    "canus": false,
-    "incoherent": false,
-    "popular": 0,
-    "us_election": false,
-    "fronts": 1,
-    "fronts_ca": 0,
-    "fronts_who": [
-     "NBC News"
-    ],
-    "judgment": "regional",
-    "judgment_why": "Regional: affects some people; carried by a few newsrooms.",
-    "weight": 5.5
    }
   ],
   "considered": [
    {
+    "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+    "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+    "rank": 1,
+    "live": "",
+    "weight": 39.5,
+    "score": 16,
+    "independent": 5,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": true,
+    "fronts": 3,
+    "fronts_who": [
+     "CTV News",
+     "CP24",
+     "ABC News"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 9,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
+   },
+   {
     "title": "Boko Haram killed 56 soldiers in Lake Chad region, army spokesperson says",
     "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969",
-    "rank": 1,
+    "rank": 2,
     "live": "",
     "weight": 32.5,
     "score": 9,
@@ -1104,7 +1264,7 @@
    {
     "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
     "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
-    "rank": 2,
+    "rank": 3,
     "live": "",
     "weight": 5.5,
     "score": 5,
@@ -1112,7 +1272,7 @@
     "most_read": 0,
     "canada": "none",
     "theme": "",
-    "top": true,
+    "top": false,
     "fronts": 1,
     "fronts_who": [
      "NBC News"
@@ -1133,6 +1293,11 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
+    "title": "Congo's Ebola death toll tops 7,000, government says",
+    "score": 12,
+    "why": "not built: only 1 independent report(s) (7 sites)"
+   },
+   {
     "title": "Just like in Netflix's Below, my family had to tow their home across the bay — and find a new way of life",
     "score": 12,
     "why": "not built: only 2 independent report(s) (10 sites)"
@@ -1143,19 +1308,14 @@
     "why": "not built: only 1 independent report(s) (12 sites)"
    },
    {
-    "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday",
-    "score": 11,
-    "why": "not built: only 1 independent report(s) (11 sites)"
-   },
-   {
-    "title": "Congo's Ebola death toll tops 7,000, government says",
-    "score": 10,
-    "why": "not built: only 2 independent report(s) (5 sites)"
-   },
-   {
     "title": "Canadians claimed $460 million in EV rebates through November but EV sales still lag",
     "score": 10,
     "why": "not built: only 1 independent report(s) (8 sites)"
+   },
+   {
+    "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday",
+    "score": 10,
+    "why": "not built: only 1 independent report(s) (10 sites)"
    },
    {
     "title": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
@@ -1163,13 +1323,13 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
-    "score": 8,
-    "why": "not built: only 2 independent report(s) (6 sites)"
-   },
-   {
     "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
     "score": 7,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "How to limit your kids' screen time over the holidays",
+    "score": 6,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
@@ -1178,25 +1338,25 @@
     "why": "not built: only 1 independent report(s) (3 sites)"
    },
    {
-    "title": "NLTA: School Violence, Recruitment and Retention Top Issues in Classrooms",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
     "score": 5,
     "why": "not built: only 1 independent report(s) (3 sites)"
    },
    {
-    "title": "Coastal flooding warnings issued for parts of Vancouver Island",
-    "score": 5,
+    "title": "Judge finds Jeff Rath breached First Nation trust to enrich himself and his firm",
+    "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
   "top_n": 2,
   "more": [],
-  "passed_over": []
+  "passed_over": [
+   {
+    "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
+    "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
+   }
+  ]
  },
  "clips": [
   {
@@ -1217,7 +1377,7 @@
    "id": "UZ3Zmx2oE_I",
    "r": "ca",
    "o": "Global News",
-   "t": "“Not fatalistic, but determined”: Mark Carney on AI risks in year-end interview",
+   "t": "Carney says “this is the moment for action” on AI in year-end interview",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=UZ3Zmx2oE_I",
@@ -1364,34 +1524,6 @@
    "img": "https://i.ytimg.com/vi/aUpLTTfBW-4/hqdefault.jpg",
    "up": "2026-12-26",
    "added": "2026-12-26T12:37:49.663246+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "kiz4fyMYMvU",
-   "r": "ca",
-   "o": "CBC News",
-   "t": "How wild is The Debut? Just ask actress Julianne Moore",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=kiz4fyMYMvU",
-   "img": "https://i.ytimg.com/vi/kiz4fyMYMvU/hqdefault.jpg",
-   "up": "2026-12-25",
-   "added": "2026-12-26T13:28:13.162102+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "a2B5r-nzjrE",
-   "r": "ca",
-   "o": "CBC News",
-   "t": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=a2B5r-nzjrE",
-   "img": "https://i.ytimg.com/vi/a2B5r-nzjrE/hqdefault.jpg",
-   "up": "2026-12-25",
-   "added": "2026-12-26T13:28:13.162102+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1679,7 +1811,7 @@
    "id": "yxE-zGGq7cs",
    "r": "world",
    "o": "BBC News",
-   "t": "Is your brain creating your reality? | BBC Radical",
+   "t": "Is your reality just a hallucination? | BBC Radical",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=yxE-zGGq7cs",
@@ -1763,7 +1895,7 @@
    "id": "L7iXToGIWTE",
    "r": "world",
    "o": "Sky News",
-   "t": "Russia launched missiles an hour after ceasefire ended, says Kyiv MP",
+   "t": "Ukraine MP warns of further Russian attacks after Kyiv missile strikes",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=L7iXToGIWTE",
@@ -1805,7 +1937,7 @@
    "id": "lcIUdJdpAmY",
    "r": "world",
    "o": "DW News",
-   "t": "Russia restarts bombing Ukraine minutes after ceasefire ends | DW News",
+   "t": "Ukraine war: What to expect in 2027 | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=lcIUdJdpAmY",
@@ -1827,11 +1959,11 @@
   },
   {
    "o": "ABC News",
-   "h": "US warship spotted headed for Cuba",
-   "u": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
-   "img": "https://i.abcnewsfe.com/a/68ffa1f3-6dbf-4d62-addb-ebc5c77129a2/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9.jpg?w=1600",
-   "w": "Fri 10:40 p.m.",
-   "iso": "2026-12-26T03:40:46+00:00"
+   "h": "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
+   "u": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
+   "img": "https://i.abcnewsfe.com/a/7013b7ce-9c41-454a-aec2-59e0742046e5/russia-strike-12-26-26_1798291818945_hpMain_16x9.jpg?w=1600",
+   "w": "Sat 8:47 a.m.",
+   "iso": "2026-12-26T13:47:41+00:00"
   },
   {
    "o": "NBC News",
@@ -1851,11 +1983,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Packers' Zaire Franklin says he and his family received threats after leg twist injury of Bears' Kyle Monangai",
-   "u": "https://www.foxnews.com/outkick-sports/zaire-franklin-family-received-threats-kyle-monangai-leg-twist-injury",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/zaire-franklin-kyle-monangai-collision.jpg",
-   "w": "Sat 8:25 a.m.",
-   "iso": "2026-12-26T13:25:15+00:00"
+   "h": "Timberwolves' Jaden McDaniels shocks arena with his choices in 'This or That' Christmas movie game",
+   "u": "https://www.foxnews.com/outkick-sports/timberwolves-jaden-mcdaniels-shocks-arena-choices-this-or-that-christmas-movie-game",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/jaden-mcdaniels.png",
+   "w": "Sat 8:39 a.m.",
+   "iso": "2026-12-26T13:39:44+00:00"
   },
   {
    "o": "NPR",
@@ -2128,7 +2260,16 @@
   ],
   "usmedia": []
  },
- "brief": null,
+ "brief": {
+  "edition": "Saturday morning, December 26",
+  "lines": [
+   "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
+   "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention, The Canadian Press reports.",
+   "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast.",
+   "DOJ exposes Rep. Robert Garcia’s Epstein files claim, says Democrat looked at records twice in 11 months, Fox News reports.",
+   "That’s your brief. We’ll keep watching, so you don’t have to."
+  ]
+ },
  "otr": [
   {
    "cat": "premier",
@@ -2144,38 +2285,6 @@
    "href": "https://news.ontario.ca/en/statement/1008433/premier_ford_shares_christmas_greetings",
    "report": false,
    "iso": "2026-12-25T14:00:00+00:00",
-   "auto": true
-  },
-  {
-   "cat": "intl",
-   "media": "none",
-   "initials": "UN",
-   "name": "United Nations",
-   "role": "UN News",
-   "date": "Dec 25",
-   "platform": "Official statement",
-   "handle": "news.un.org",
-   "hed": "Christmas in Gaza: Wishes of peace and justice for all",
-   "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in…",
-   "href": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-   "report": false,
-   "iso": "2026-12-25T12:00:00+00:00",
-   "auto": true
-  },
-  {
-   "cat": "intl",
-   "media": "none",
-   "initials": "UN",
-   "name": "United Nations",
-   "role": "UN News",
-   "date": "Dec 25",
-   "platform": "Official statement",
-   "handle": "news.un.org",
-   "hed": "Yemen: Women forced into roadside births amid funding cuts",
-   "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of…",
-   "href": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-   "report": false,
-   "iso": "2026-12-25T12:00:00+00:00",
    "auto": true
   },
   {
@@ -2471,12 +2580,12 @@
    "city": "Edmonton",
    "tz": "America/Edmonton",
    "world": false,
-   "w": "Cabin Radio",
-   "label": "Read some of Cabin Radio’s best work from 2026",
-   "u": "https://cabinradio.ca/328598/news/read-some-of-cabin-radios-best-work-from-2026/",
-   "title": "Read some of Cabin Radio’s best work from 2026",
-   "outlet": "Cabin Radio",
-   "t": "Sat 7:00 a.m.",
+   "w": "Christmas",
+   "label": "Community comes through on Christmas for family targeted…",
+   "u": "https://www.ctvnews.ca/calgary/article/community-comes-through-on-christmas-for-family-targeted-by-cranbrook-crook/",
+   "title": "Community comes through on Christmas for family targeted by Cranbrook crook",
+   "outlet": "CTV News",
+   "t": "Fri 9:48 a.m.",
    "hot": false
   },
   {
@@ -2520,23 +2629,23 @@
    "tz": "Europe/Kyiv",
    "world": true,
    "w": "Ceasefire",
-   "label": "Kyiv hit by Russia after truce ends",
-   "u": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971",
-   "title": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
-   "outlet": "CBC News",
-   "t": "Sat 8:22 a.m.",
+   "label": "Russian strikes kill at least 2",
+   "u": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
+   "title": "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
+   "outlet": "ABC News",
+   "t": "Sat 8:43 a.m.",
    "hot": true
   },
   {
    "city": "Havana",
    "tz": "America/Havana",
    "world": true,
-   "w": "Tobago",
-   "label": "Cassidy, Gallego, Kim lead latest bipartisan push against…",
-   "u": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
-   "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
-   "outlet": "The Hill",
-   "t": "Sat 8:08 a.m.",
+   "w": "Attacks",
+   "label": "US Navy warship spotted off Cuba on Christmas Eve as…",
+   "u": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+   "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+   "outlet": "Fox News",
+   "t": "Sat 8:32 a.m.",
    "hot": true
   }
  ],
@@ -2545,28 +2654,28 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Sat 8:43 a.m.",
+   "iso": "2026-12-26T13:43:59+00:00",
+   "title": "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
+   "summary": "Russia launched ballistic missiles and 73 drones at Ukraine overnight, killing at least two people and injuring 20 others, Ukrainian authorities said.",
+   "outlet": "ABC News, Toronto Star + The Canadian Press (via Winnipeg Free Press) + CBC News, Fox News, BBC News, Al Jazeera, CTV News + CP24, Toronto Star",
+   "n": 7,
+   "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
+   "img": "live/img/ca-a4c24a1da80b.jpg",
+   "img_src": "https://i.abcnewsfe.com/a/7013b7ce-9c41-454a-aec2-59e0742046e5/russia-strike-12-26-26_1798291818945_hpMain_16x9.jpg?w=1600"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Sat 8:09 a.m.",
    "iso": "2026-12-26T13:09:31+00:00",
    "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-   "summary": "He said more than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
+   "summary": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
    "outlet": "Euronews, CBS News, Toronto Star + CBC News (AP), Times Colonist, Al Jazeera, BBC News",
    "n": 6,
    "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
    "img": "live/img/ca-aa65ae6980cc.jpg",
    "img_src": "https://images.euronews.com/articles/stories/10/04/89/81/1200x675_cmsv2_9d6fd03d-84b9-5930-a6e0-f0673eb0399d-10048981.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 8:22 a.m.",
-   "iso": "2026-12-26T13:22:13.653000+00:00",
-   "title": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
-   "summary": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
-   "outlet": "CBC News + ABC News + CTV News + CP24 + 2 more (AP), Fox News, BBC News, Al Jazeera, Toronto Star",
-   "n": 5,
-   "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971",
-   "img": "live/img/ca-dc3b269caf31.jpg",
-   "img_src": "https://i.cbc.ca/ais/ad4dc5d3-b031-4b1e-93ef-6c00b84eb30e,1798288495000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620"
   },
   {
    "desk": "world",
@@ -2584,32 +2693,6 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Fri 11:23 p.m.",
-   "iso": "2026-12-26T04:23:55+00:00",
-   "title": "US warship spotted headed for Cuba",
-   "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
-   "outlet": "ABC News, The Hill, The Japan Times (Reuters)",
-   "n": 3,
-   "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
-   "img": "live/img/ca-7ae8cd5b361a.jpg",
-   "img_src": "https://i.abcnewsfe.com/a/68ffa1f3-6dbf-4d62-addb-ebc5c77129a2/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9.jpg?w=1600"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 8:15 a.m.",
-   "iso": "2026-12-26T13:15:23.029000+00:00",
-   "title": "Congo's Ebola death toll tops 7,000, government says",
-   "summary": "The Ebola outbreak in the Democratic Republic of Congo has killed more than 7,000 people, government data showed on Saturday, as the disease outpaces containment efforts.",
-   "outlet": "CBC News + Toronto Star + CTV News + CP24 (AP), Times Colonist",
-   "n": 2,
-   "url": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
-   "img": "live/img/ca-936c76b891f5.jpg",
-   "img_src": "https://i.cbc.ca/ais/6e996a8d-ee76-426a-962c-f810a41bff08,1798289390450/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C196%2C5472%2C3078%29%3BResize%3D620"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
    "t": "Sat 8:13 a.m.",
    "iso": "2026-12-26T13:13:59+00:00",
    "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
@@ -2619,18 +2702,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
    "img": "live/img/ca-bf0d8ecf3799.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1920%2C1440"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 8:08 a.m.",
-   "iso": "2026-12-26T13:08:10+00:00",
-   "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
-   "summary": "",
-   "outlet": "The Hill, Toronto Star + CTV News + CP24 + CBS News + 1 more (AP)",
-   "n": 2,
-   "url": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
-   "img": ""
   },
   {
    "desk": "business",
@@ -2669,6 +2740,45 @@
    "url": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police",
    "img": "live/img/ca-e1ff18ec1570.jpg",
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/jonathan-heiser.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 8:15 a.m.",
+   "iso": "2026-12-26T13:15:23.029000+00:00",
+   "title": "Congo's Ebola death toll tops 7,000, government says",
+   "summary": "The Ebola outbreak in the Democratic Republic of Congo has killed more than 7,000 people, government data showed on Saturday, as the disease outpaces containment efforts.",
+   "outlet": "CBC News + Toronto Star + CityNews + Times Colonist + 3 more (AP)",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/world/congo-ebola-death-9.7474973",
+   "img": "live/img/ca-936c76b891f5.jpg",
+   "img_src": "https://i.cbc.ca/ais/6e996a8d-ee76-426a-962c-f810a41bff08,1798289390450/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C196%2C5472%2C3078%29%3BResize%3D620"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 8:06 a.m.",
+   "iso": "2026-12-26T13:06:07+00:00",
+   "title": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
+   "summary": "South Korean President Lee Jae Myung said Saturday the country has begun preparations to build its first nuclear-powered submarine but acknowledged that the key issue of securing nuclear fuel from the United States remains unresolved.",
+   "outlet": "CTV News + Toronto Star + CP24 (AP)",
+   "n": 1,
+   "url": "https://www.ctvnews.ca/world/article/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved/",
+   "img": "live/img/ca-eff42a2438b9.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/V2PWCRGCNNG4ZMWE3KYARWSWIE.jpg?smart=true&auth=3440828d8969b45942a371092469671b5d3dbd5b82423a70319fa699bbf1fdd3&width=1200&height=630"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 8:02 a.m.",
+   "iso": "2026-12-26T13:02:05+00:00",
+   "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
+   "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide.",
+   "outlet": "Toronto Star + Times Colonist (AP)",
+   "n": 1,
+   "url": "https://www.thestar.com/news/world/pelvic-floor-problems-once-shrouded-in-secrecy-affect-millions-of-women-help-is-available/article_48cc8de6-1f68-5502-98f0-0393c632fd8c.html",
+   "img": "live/img/ca-ead5aa8b21bb.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/92/8929f9b2-731f-55a5-b5a6-380ad4d10982/6b2fbb7d6fb16.image.jpg?crop=1722%2C904%2C0%2C87&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "us",
@@ -3060,20 +3170,20 @@
    "o": "The Globe and Mail",
    "ca": true,
    "h": [
-    "Missiles hit Kyiv after Christmas ceasefire with Russia ends as Finland probes suspected airspace breach",
+    "Missiles hit Kyiv after Christmas ceasefire ends as Finland probes suspected Russian airspace breach",
+    "Poland builds up border defences as Russia’s war threatens to spread",
     "Fortunes and fiascos: Ten charts capture the year in financial markets",
     "In 2026, Hungary taught the world how to restore democracy",
     "The Globe’s best photos of 2026, from Temagami to Tallinn",
-    "Pentagon pressure campaign on Canada sows confusion and doubt",
-    "Indigenous leaders push for community-based missing-person searches"
+    "Pentagon pressure campaign on Canada sows confusion and doubt"
    ],
    "u": [
     "https://www.theglobeandmail.com/world/article-russia-ukraine-christmas-ceasefire-ends-finland-probe/",
+    "https://www.theglobeandmail.com/world/article-poland-builds-up-border-defences-russia-war/",
     "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-fortunes-and-fiascos-ten-charts-capture-the-year-in-financial-markets/",
     "https://www.theglobeandmail.com/opinion/article-hungary-orban-defeat-election-democracy-lessons/",
     "https://www.theglobeandmail.com/world/article-best-staff-photos-of-2026/",
-    "https://www.theglobeandmail.com/world/us-politics/article-pentagon-pressure-campaign-on-canada-sows-confusion-and-doubt/",
-    "https://www.theglobeandmail.com/canada/article-indigenous-missing-person-searches-community-based-northwestern/"
+    "https://www.theglobeandmail.com/world/us-politics/article-pentagon-pressure-campaign-on-canada-sows-confusion-and-doubt/"
    ]
   },
   {
@@ -3170,20 +3280,20 @@
    "o": "ABC News",
    "ca": false,
    "h": [
+    "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
     "US warship spotted headed for Cuba",
     "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
     "Iran live updates: Tanker hit off Saudi coast, UKMTO says",
     "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry",
-    "King Charles, William, Kate and kids step out for Christmas service",
-    "Pope Leo XIV laments suffering of children in Ukraine, Gaza in Christmas message"
+    "King Charles, William, Kate and kids step out for Christmas service"
    ],
    "u": [
+    "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
     "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
     "https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173",
     "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
     "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781",
-    "https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490",
-    "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324"
+    "https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490"
    ]
   },
   {
@@ -3216,7 +3326,7 @@
     "url": "https://www.youtube.com/watch?v=w7GxZRQISds",
     "img": "https://i.ytimg.com/vi/w7GxZRQISds/hqdefault.jpg",
     "story": "Official White House Yule Log to Relax & Unwrap Gifts To",
-    "watching": "13",
+    "watching": "18",
     "also": [
      {
       "net": "The White House live",
@@ -3232,7 +3342,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "62"
+    "watching": "43"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3241,7 +3351,7 @@
     "url": "https://www.youtube.com/watch?v=udP-1ymodfI",
     "img": "https://i.ytimg.com/vi/udP-1ymodfI/hqdefault.jpg",
     "story": "Holiday lights viewer takeover, Christmas celebrations from around the",
-    "watching": "193",
+    "watching": "207",
     "reports": [
      {
       "outlet": "CTV News",
@@ -3266,7 +3376,7 @@
     "url": "https://www.youtube.com/watch?v=cJTceLgZSyU",
     "img": "https://i.ytimg.com/vi/cJTceLgZSyU/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "152",
+    "watching": "184",
     "rolling": true
    },
    {
@@ -3276,7 +3386,7 @@
     "url": "https://www.youtube.com/watch?v=FX57hbfN5Vg",
     "img": "https://i.ytimg.com/vi/FX57hbfN5Vg/hqdefault.jpg",
     "story": "Shoppers head to Oxford Street for Boxing Day sales",
-    "watching": "35"
+    "watching": "37"
    }
   ],
   "upcoming": [],
@@ -3384,6 +3494,24 @@
      "outlet": "CityNews Montreal",
      "title": "Christmas Eve lunch brings Montreal seniors together to combat loneliness & social isolation",
      "url": "https://montreal.citynews.ca/2026/12/24/christmas-eve-montreal-seniors/",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
+  "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448": {
+   "story": "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
+   "us": false,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Wed 12:09 p.m.",
+     "iso": "2026-12-23T17:09:10+00:00",
+     "outlet": "Global News",
+     "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
+     "url": "https://globalnews.ca/news/12204303/russia-drone-strike-canada-diplomatic-building-kyiv/",
      "ca": true,
      "tie": ""
     }
@@ -4321,7 +4449,6 @@
   "L6qtnHZxwEw",
   "NuEr0Q_AS6U",
   "ldElU-Q5Qyo",
-  "nfy6JJILPJI",
   "t_HBrWb84eY"
  ]
 }
