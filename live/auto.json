@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-26T06:00:54.529806+00:00",
- "checkedLabel": "Sat 1:00 a.m.",
+ "checked": "2026-12-26T06:10:54.327774+00:00",
+ "checkedLabel": "Sat 1:10 a.m.",
  "stories": [
   {
    "key": "top",
@@ -130,11 +130,11 @@
   [
    "Fri 11:59 p.m.",
    "World",
-   "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+   "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
    "BBC News",
    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "2026-12-26T04:59:12+00:00",
-   2
+   1
   ],
   [
    "Fri 11:53 p.m.",
@@ -188,7 +188,7 @@
    "The Canadian Press (via Winnipeg Free Press)",
    "https://www.winnipegfreepress.com/uncategorized/2026/12/25/tribeca-loyal-first-out-of-sydney-harbour-in-the-annual-sydney-to-hobart-yacht-race",
    "2026-12-26T03:33:52+00:00",
-   1
+   2
   ],
   [
    "Fri 10:30 p.m.",
@@ -200,12 +200,12 @@
    1
   ],
   [
-   "Fri 10:06 p.m.",
-   "Latest",
-   "The secret AI language that has safety experts raising the alarm",
-   "CBC News",
-   "https://www.cbc.ca/player/play/9.7471000",
-   "2026-12-26T03:06:45.151000+00:00",
+   "Fri 10:26 p.m.",
+   "World",
+   "Kyiv attacked by missiles as Christmas ceasefire ends",
+   "Al Jazeera",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+   "2026-12-26T03:26:31+00:00",
    1
   ]
  ],
@@ -308,6 +308,14 @@
   },
   {
    "score": 7,
+   "title": "Tribeca Loyal first out of the harbour in Sydney to Hobart yacht race",
+   "url": "https://www.timescolonist.com/national-sports/tribeca-loyal-first-out-of-the-harbour-in-sydney-to-hobart-yacht-race-13172146",
+   "outlets": 5,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 7,
    "title": "Man found dead after Hamilton emergency crews respond to Christmas day home fire",
    "url": "https://toronto.citynews.ca/2026/12/25/hamilton-stoney-creek-greenstem-house-fire/",
    "outlets": 7,
@@ -322,14 +330,6 @@
    "why": [
     "National Newswatch #2"
    ],
-   "theme": ""
-  },
-  {
-   "score": 5,
-   "title": "Japan's defence minister admits communication failures in soldier's death",
-   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "outlets": 3,
-   "why": [],
    "theme": ""
   }
  ],
@@ -874,11 +874,12 @@
      "alt": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
      "outlet": "PBS NewsHour",
      "url": "https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances",
-     "since": "2026-12-26T05:38:29.255461+00:00"
+     "since": "2026-12-26T06:14:01.381183+00:00"
     },
     "photo_seen": [
      "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26357626118681-1024x683.jpg",
-     "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798244334.jpg?resize=1920%2C1080&quality=80"
+     "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798244334.jpg?resize=1920%2C1080&quality=80",
+     "https://i.cbc.ca/ais/4c5ef29c-e53f-4d6b-a68c-5a28f6eaedd3,1798139445915/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620"
     ],
     "photos": [
      {
@@ -1090,6 +1091,11 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
+    "title": "Tribeca Loyal first out of the harbour in Sydney to Hobart yacht race",
+    "score": 7,
+    "why": "not built: only 1 independent report(s) (3 sites)"
+   },
+   {
     "title": "Man found dead after Hamilton emergency crews respond to Christmas day home fire",
     "score": 7,
     "why": "not built: only 1 independent report(s) (2 sites)"
@@ -1106,11 +1112,6 @@
    },
    {
     "title": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
-    "score": 5,
-    "why": "not built: only 1 independent report(s) (3 sites)"
-   },
-   {
-    "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
     "score": 5,
     "why": "not built: only 1 independent report(s) (3 sites)"
    },
@@ -1229,7 +1230,7 @@
    "id": "UZ3Zmx2oE_I",
    "r": "ca",
    "o": "Global News",
-   "t": "“Not fatalistic, but determined”: Mark Carney on AI risks in year-end interview",
+   "t": "Carney says “this is the moment for action” on AI in year-end interview",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=UZ3Zmx2oE_I",
@@ -1733,7 +1734,7 @@
    "id": "yxE-zGGq7cs",
    "r": "world",
    "o": "BBC News",
-   "t": "Is your brain creating your reality? | BBC Radical",
+   "t": "Is your reality just a hallucination? | BBC Radical",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=yxE-zGGq7cs",
@@ -2420,7 +2421,7 @@
    "w": "City hall",
    "label": "Russia strikes leave much of Kyiv without water after…",
    "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
    "outlet": "BBC News",
    "t": "Fri 11:59 p.m.",
    "hot": false
@@ -2457,7 +2458,7 @@
    "pic": "parliament",
    "t": "Fri 11:59 p.m.",
    "iso": "2026-12-26T04:59:12+00:00",
-   "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
    "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
    "outlet": "BBC News, CBC News (CP), CBS News, Al Jazeera, CTV News + CP24 + The Japan Times, PBS NewsHour, Fox News",
    "n": 7,
@@ -3092,7 +3093,7 @@
    "o": "BBC News",
    "ca": false,
    "h": [
-    "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+    "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
     "China warns of global economic chaos over US chip law",
     "Technology must never eclipse light of humanity, King says in Christmas broadcast",
     "US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -3118,7 +3119,7 @@
     "url": "https://www.youtube.com/watch?v=w7GxZRQISds",
     "img": "https://i.ytimg.com/vi/w7GxZRQISds/hqdefault.jpg",
     "story": "Official White House Yule Log to Relax & Unwrap Gifts To",
-    "watching": "20",
+    "watching": "21",
     "also": [
      {
       "net": "The White House live",
@@ -3143,7 +3144,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "39"
+    "watching": "37"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3152,7 +3153,7 @@
     "url": "https://www.youtube.com/watch?v=udP-1ymodfI",
     "img": "https://i.ytimg.com/vi/udP-1ymodfI/hqdefault.jpg",
     "story": "Holiday lights viewer takeover, Christmas celebrations from around the",
-    "watching": "154",
+    "watching": "152",
     "reports": [
      {
       "outlet": "CTV News",
@@ -3489,7 +3490,7 @@
     "pic": "parliament",
     "t": "Fri 11:59 p.m.",
     "iso": "2026-12-26T04:59:12+00:00",
-    "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
     "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
     "outlet": "BBC News, CBC News (CP), CBS News, Al Jazeera, CTV News + CP24 + The Japan Times, PBS NewsHour, Fox News",
     "n": 7,
@@ -4008,8 +4009,8 @@
    "at": "2026-12-25T12:16:06.368851+00:00"
   },
   "c9v26lW7-j4": {
-   "v": "unplayable",
-   "at": "2026-12-26T06:00:54.529806+00:00"
+   "v": "ok",
+   "at": "2026-12-26T06:10:54.327774+00:00"
   },
   "cXN5OV4NYhI": {
    "v": "unknown",
@@ -4264,8 +4265,14 @@
   "-NabWfv-VdA",
   "4yU_RBjlbPY",
   "Ka-_-2F_QTo",
-  "STYNz1-m_Fk",
-  "c9v26lW7-j4"
+  "STYNz1-m_Fk"
  ],
- "noembed": []
+ "noembed": [
+  "J3FV4iY8p5w",
+  "L6qtnHZxwEw",
+  "NuEr0Q_AS6U",
+  "c9v26lW7-j4",
+  "ldElU-Q5Qyo",
+  "t_HBrWb84eY"
+ ]
 }
