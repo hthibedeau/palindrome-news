@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-27T02:19:59.707360+00:00",
- "checkedLabel": "Sat 9:19 p.m.",
+ "checked": "2026-12-27T02:29:59.489587+00:00",
+ "checkedLabel": "Sat 9:29 p.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,15 @@
   }
  ],
  "wire": [
+  [
+   "Sat 9:18 p.m.",
+   "U.S.",
+   "New York City's iconic Plaza Hotel to close for at least 4 years for repairs",
+   "CBS News",
+   "https://www.cbsnews.com/video/new-york-citys-iconic-plaza-hotel-to-close-for-at-least-4-years-for-repairs/",
+   "2026-12-27T02:18:37+00:00",
+   1
+  ],
   [
    "Sat 9:14 p.m.",
    "Latest",
@@ -73,7 +82,7 @@
    "CBS News",
    "https://www.cbsnews.com/video/russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends/",
    "2026-12-27T02:00:57+00:00",
-   2
+   1
   ],
   [
    "Sat 8:59 p.m.",
@@ -226,7 +235,7 @@
    "Al Jazeera",
    "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
    "2026-12-27T00:00:02+00:00",
-   3
+   1
   ],
   [
    "Sat 7:00 p.m.",
@@ -244,15 +253,6 @@
    "CTV News",
    "https://www.ctvnews.ca/regina/article/sask-family-away-for-holidays-finds-out-house-burned-down-on-christmas-morning/",
    "2026-12-26T23:53:21+00:00",
-   2
-  ],
-  [
-   "Sat 6:53 p.m.",
-   "Latest",
-   "Kwanzaa marks 60 years as Detroit and other cities plan public celebrations",
-   "Times Colonist",
-   "https://www.timescolonist.com/the-mix/kwanzaa-marks-60-years-as-detroit-and-other-cities-plan-public-celebrations-13172128",
-   "2026-12-26T23:53:10+00:00",
    2
   ]
  ],
@@ -340,22 +340,20 @@
   },
   {
    "score": 7,
-   "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
-   "url": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997",
-   "outlets": 2,
-   "why": [
-    "CBC News front #1"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 7,
    "title": "Nelson Skalbania, Vancouver businessman who signed Gretzky to 1st pro contract, dies at 88",
    "url": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082",
    "outlets": 4,
    "why": [
     "CBC News front #5"
    ],
+   "theme": ""
+  },
+  {
+   "score": 7,
+   "title": "Jamieson takes 3 wickets as Australia slumps to 195-7 at lunch on Day 2 of the Boxing Day test",
+   "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/26/jamieson-takes-3-wickets-as-australia-slumps-to-195-7-at-lunch-on-day-2-of-the-boxing-day-test",
+   "outlets": 5,
+   "why": [],
    "theme": ""
   },
   {
@@ -378,10 +376,12 @@
   },
   {
    "score": 5,
-   "title": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
-   "url": "https://www.cbsnews.com/video/russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends/",
-   "outlets": 3,
-   "why": [],
+   "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
+   "url": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997",
+   "outlets": 2,
+   "why": [
+    "CBC News front #1"
+   ],
    "theme": ""
   }
  ],
@@ -1111,6 +1111,27 @@
     "why_judged": "Regional: affects some people; carried by a few newsrooms."
    },
    {
+    "title": "Jamieson takes 3 wickets as Australia slumps to 195-7 at lunch on Day 2 of the Boxing Day test",
+    "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/26/jamieson-takes-3-wickets-as-australia-slumps-to-195-7-at-lunch-on-day-2-of-the-boxing-day-test",
+    "rank": 3,
+    "live": "",
+    "weight": 19.0,
+    "score": 7,
+    "independent": 4,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "CTV News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 4,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
     "title": "Liberals ahead with a narrowing political divide: Carney remains the preferred prime minister as economic concerns dominate and the Conservatives narrow the Liberals’ ballot advantage.",
     "score": 12,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1123,11 +1144,6 @@
    {
     "title": "Canada cruises past Switzerland in world junior opener",
     "score": 8,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
-    "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
@@ -1146,7 +1162,7 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
+    "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1157,11 +1173,6 @@
    },
    {
     "title": "Clashes erupt at anti-government protests in Israel",
-    "score": 5,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1177,6 +1188,11 @@
    },
    {
     "title": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
+    "score": 4,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Why Nova Scotia said no to joining the American Revolution 250 years ago",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
@@ -1214,7 +1230,7 @@
      "alt": "Poland and Finland report new Russian military airspace violations",
      "outlet": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-     "since": "2026-12-27T02:21:53.992600+00:00"
+     "since": "2026-12-27T02:32:19.899916+00:00"
     },
     "photo_seen": [
      "https://assets.kyivindependent.com/content/images/2026/12/Screenshot-2026-12-26-193610_20261227-003638_20261227-003640-16x9.png"
@@ -1356,25 +1372,30 @@
       "up": ""
      },
      {
-      "net": "Sky News",
-      "url": "https://www.youtube.com/watch?v=5KwTbAvCJ5c",
-      "title": "How should NATO respond after Finland shoots down suspected Russian cruise missile?",
-      "img": "https://i.ytimg.com/vi/5KwTbAvCJ5c/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
       "net": "DW News",
       "url": "https://www.youtube.com/watch?v=W2vxXeJ82iA",
       "title": "Finland downs likely Russian cruise missile: Accident or provocation? | DW News",
       "img": "https://i.ytimg.com/vi/W2vxXeJ82iA/hqdefault.jpg",
       "rec": false,
       "up": ""
+     },
+     {
+      "net": "Sky News",
+      "url": "https://www.youtube.com/watch?v=5KwTbAvCJ5c",
+      "title": "How should NATO respond after Finland shoots down suspected Russian cruise missile?",
+      "img": "https://i.ytimg.com/vi/5KwTbAvCJ5c/hqdefault.jpg",
+      "rec": false,
+      "up": ""
      }
     ]
    }
   ],
-  "passed_over": []
+  "passed_over": [
+   {
+    "title": "Jamieson takes 3 wickets as Australia slumps to 195-7 at lunch on Day 2 of the Boxing Day test",
+    "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/26/jamieson-takes-3-wickets-as-australia-slumps-to-195-7-at-lunch-on-day-2-of-the-boxing-day-test"
+   }
+  ]
  },
  "clips": [
   {
@@ -1658,20 +1679,6 @@
    "geo": "unknown"
   },
   {
-   "id": "jOnatQk-xx8",
-   "r": "us",
-   "o": "Fox News",
-   "t": "AOC on Supreme Court reform: ‘This is not about PACKING anything’",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=jOnatQk-xx8",
-   "img": "https://i.ytimg.com/vi/jOnatQk-xx8/hqdefault.jpg",
-   "up": "2026-12-26",
-   "added": "2026-12-27T00:35:10.248825+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "dy_ZvUlNRf0",
    "r": "us",
    "o": "C-SPAN",
@@ -1731,7 +1738,7 @@
    "id": "0Cw5PBUDX2o",
    "r": "us",
    "o": "Fox News",
-   "t": "Trump calls Cuba a ‘FAILED NATION’",
+   "t": "US Navy warship SPOTTED just miles off of Cuba’s coast",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=0Cw5PBUDX2o",
@@ -1766,6 +1773,48 @@
    "img": "https://i.ytimg.com/vi/RAeVDYzjnFw/hqdefault.jpg",
    "up": "2026-12-26",
    "added": "2026-12-27T02:04:35.556307+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "64Ag47hIcBQ",
+   "r": "us",
+   "o": "CBS News",
+   "t": "Russia bombards Kyiv as Christmas truce ends",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=64Ag47hIcBQ",
+   "img": "https://i.ytimg.com/vi/64Ag47hIcBQ/hqdefault.jpg",
+   "up": "2026-12-26",
+   "added": "2026-12-27T02:29:59.489587+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "Vvf02Fu_f14",
+   "r": "us",
+   "o": "CBS News",
+   "t": "Trump to limit China's AI chip access; Pentagon pressures Cuba",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=Vvf02Fu_f14",
+   "img": "https://i.ytimg.com/vi/Vvf02Fu_f14/hqdefault.jpg",
+   "up": "2026-12-26",
+   "added": "2026-12-27T02:29:59.489587+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "SDQI7Q7XpC0",
+   "r": "us",
+   "o": "Fox News",
+   "t": "Investment is BOOMING: Heritage Foundation chief economist",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=SDQI7Q7XpC0",
+   "img": "https://i.ytimg.com/vi/SDQI7Q7XpC0/hqdefault.jpg",
+   "up": "2026-12-26",
+   "added": "2026-12-27T02:29:59.489587+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1899,7 +1948,7 @@
    "id": "7Vxu2mhcOPM",
    "r": "world",
    "o": "Sky News",
-   "t": "Boxing Day hunts meet as Labour MPs push for a ban on trail hunting",
+   "t": "Should trail hunting be banned?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=7Vxu2mhcOPM",
@@ -2154,6 +2203,13 @@
  ],
  "eds": [
   [
+   "Toronto Star",
+   "Opinion",
+   "Patrick Corrigan lines up the Boxing Day returns",
+   "https://www.thestar.com/opinion/editorial-cartoons/patrick-corrigan-lines-up-the-boxing-day-returns/article_c11eff26-04d2-453c-98a7-c10c0ed84ba1.html",
+   "2026-12-26T11:00:00+00:00"
+  ],
+  [
    "The Globe and Mail (subscribers)",
    "Editorial",
    "In defence of dumb tech (and simplicity)",
@@ -2208,7 +2264,16 @@
   ],
   "usmedia": []
  },
- "brief": null,
+ "brief": {
+  "edition": "Saturday night, December 26",
+  "lines": [
+   "Good evening. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
+   "Is Boxing Day still popular? Here’s what shoppers across Canada have to say, Times Colonist reports.",
+   "Poland says Russian drone crashed on its territory, Reuters reports.",
+   "U.S. lawmakers warn Trump against military action in Cuba, CBS News reports.",
+   "That’s your brief. We’ll keep watching, so you don’t have to."
+  ]
+ },
  "otr": [
   {
    "cat": "intl",
@@ -2441,7 +2506,7 @@
    "world": false,
    "w": "Privacy",
    "label": "Rogers Cybersecurity Breach May Affect Customers in…",
-   "u": "https://vocm.com/2026/12/26/rogers-cybersecurity-breach-may-affect-customers-in-newfoundland-and-labrador/",
+   "u": "http://vocm.com/2026/12/26/rogers-cybersecurity-breach-may-affect-customers-in-newfoundland-and-labrador/",
    "title": "Rogers Cybersecurity Breach May Affect Customers in Newfoundland and Labrador",
    "outlet": "VOCM",
    "t": "Sat 12:57 p.m.",
@@ -2530,18 +2595,6 @@
    "outlet": "Al Jazeera",
    "t": "Sat 8:53 p.m.",
    "hot": true
-  },
-  {
-   "city": "Kyiv",
-   "tz": "Europe/Kyiv",
-   "world": true,
-   "w": "Ceasefire",
-   "label": "Russia launches fresh strikes on Ukraine after Christmas…",
-   "u": "https://www.cbsnews.com/video/russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends/",
-   "title": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
-   "outlet": "CBS News",
-   "t": "Sat 9:00 p.m.",
-   "hot": true
   }
  ],
  "bigweek": [],
@@ -2618,7 +2671,7 @@
    "iso": "2026-12-27T00:00:02+00:00",
    "title": "Dominican Republic seizes Cuba-bound fuel shipment",
    "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
-   "outlet": "Al Jazeera, Toronto Star + CTV News + CP24",
+   "outlet": "Al Jazeera, Toronto Star + CTV News + CP24 (AP)",
    "n": 2,
    "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
    "img": "live/img/ca-0664cf787eda.jpg",
@@ -3130,7 +3183,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "61"
+    "watching": "68"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3139,7 +3192,7 @@
     "url": "https://www.youtube.com/watch?v=wD1SgNMa0I4",
     "img": "https://i.ytimg.com/vi/wD1SgNMa0I4/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "573",
+    "watching": "584",
     "rolling": true
    }
   ],
@@ -3194,7 +3247,7 @@
    "story": "Iran war live: Israel claims killing Hezbollah official; Iraq on high ",
    "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-   "updated": "2026-12-27T02:19:30+00:00",
+   "updated": "2026-12-27T02:30:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440"
   }
@@ -4144,8 +4197,8 @@
   "J3FV4iY8p5w",
   "L6qtnHZxwEw",
   "NuEr0Q_AS6U",
-  "c9v26lW7-j4",
   "ldElU-Q5Qyo",
+  "nfy6JJILPJI",
   "t_HBrWb84eY"
  ]
 }
