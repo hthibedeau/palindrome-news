@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-27T02:39:59.523382+00:00",
- "checkedLabel": "Sat 9:39 p.m.",
+ "checked": "2026-12-27T02:50:00.186875+00:00",
+ "checkedLabel": "Sat 9:50 p.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,24 @@
   }
  ],
  "wire": [
+  [
+   "Sat 9:43 p.m.",
+   "World",
+   "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "CTV News",
+   "https://www.ctvnews.ca/world/article/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/",
+   "2026-12-27T02:43:01+00:00",
+   2
+  ],
+  [
+   "Sat 9:30 p.m.",
+   "World",
+   "Could Sudan’s eastern front trigger a wider regional conflict?",
+   "Al Jazeera",
+   "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+   "2026-12-27T02:30:37+00:00",
+   1
+  ],
   [
    "Sat 9:25 p.m.",
    "Canada",
@@ -100,7 +118,7 @@
    "CBS News",
    "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
    "2026-12-27T01:59:00+00:00",
-   2
+   1
   ],
   [
    "Sat 8:53 p.m.",
@@ -150,9 +168,9 @@
   [
    "Sat 8:33 p.m.",
    "Canada",
-   "Approximately 80 people stranded on Toronto Islands following incident near Jack Layton Ferry Terminal",
+   "Around 80 people stuck on Toronto Islands following ferry incident heading back to mainland: police",
    "CTV News",
-   "https://www.ctvnews.ca/toronto/article/approximately-80-people-stranded-on-toronto-islands-following-incident-near-jack-layton-ferry-terminal/",
+   "https://www.ctvnews.ca/toronto/article/around-80-people-stuck-on-toronto-islands-following-ferry-incident-heading-back-to-mainland-police/",
    "2026-12-27T01:33:59+00:00",
    2
   ],
@@ -202,15 +220,6 @@
    2
   ],
   [
-   "Sat 7:24 p.m.",
-   "World",
-   "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-   "CTV News",
-   "https://www.ctvnews.ca/world/article/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/",
-   "2026-12-27T00:24:06+00:00",
-   2
-  ],
-  [
    "Sat 7:12 p.m.",
    "World",
    "Arab bus driver attacked by group of yeshiva Jews",
@@ -245,23 +254,9 @@
    "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
    "2026-12-27T00:00:02+00:00",
    1
-  ],
-  [
-   "Sat 7:00 p.m.",
-   "World",
-   "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-   "2026-12-27T00:00:00+00:00",
-   1
   ]
  ],
  "blogs": [
-  {
-   "url": "https://www.thestar.com/news/gta/toronto-election-results-live/article_3ec1c84c-3d92-4440-b764-ac02c6602fb0.html",
-   "updated": "2026-12-27T01:44:25+00:00",
-   "ended": true
-  },
   {
    "url": "https://www.aljazeera.com/news/liveblog/2026/10/27/israel-election-results-live-exit-polls-soon-as-netanyahu-faces-tight-race",
    "updated": "2026-10-28T22:40:53+00:00",
@@ -299,16 +294,6 @@
    "theme": ""
   },
   {
-   "score": 11,
-   "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
-   "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
-   "outlets": 3,
-   "why": [
-    "National Newswatch #1"
-   ],
-   "theme": ""
-  },
-  {
    "score": 10,
    "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
    "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171",
@@ -319,11 +304,21 @@
    "theme": ""
   },
   {
-   "score": 9,
+   "score": 10,
    "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
    "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-   "outlets": 7,
+   "outlets": 8,
    "why": [],
+   "theme": ""
+  },
+  {
+   "score": 9,
+   "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+   "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885",
+   "outlets": 3,
+   "why": [
+    "National Newswatch #1"
+   ],
    "theme": ""
   },
   {
@@ -887,9 +882,10 @@
     "key": "auto-35da510b",
     "words": [
      "hezbollah",
-     "lebanese"
+     "lebanese",
+     "beirut"
     ],
-    "score": 9,
+    "score": 10,
     "outlets": 3,
     "carriers": 6,
     "tag": "Developing",
@@ -1093,7 +1089,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: affects many people; carried across the country (national desks).",
-    "weight": 29.0
+    "weight": 30.0
    },
    {
     "key": "auto-5d4dbfa4",
@@ -1125,11 +1121,12 @@
      "alt": "U.S. lawmakers warn Trump against military action in Cuba",
      "outlet": "CBS News",
      "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-     "since": "2026-12-27T02:21:54.415080+00:00"
+     "since": "2026-12-27T02:52:04.937022+00:00"
     },
     "photo_seen": [
      "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/fe825a8e-fa0c-4613-a2ee-7dc868c53ff6/thumbnail/1200x630/3372ee0731237c71147b4b392c9e8921/gettyimages-2308965824.jpg",
-     "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1798328456828_wnn_jts_cuba_us_tensions_261226_S3_1920x1080-yd5z69.jpg"
+     "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1798328456828_wnn_jts_cuba_us_tensions_261226_S3_1920x1080-yd5z69.jpg",
+     "https://i.abcnewsfe.com/a/68ffa1f3-6dbf-4d62-addb-ebc5c77129a2/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9.jpg?w=1600"
     ],
     "photos": [
      {
@@ -1262,10 +1259,9 @@
     "incoherent": false,
     "popular": 0,
     "us_election": false,
-    "fronts": 4,
-    "fronts_ca": 1,
+    "fronts": 3,
+    "fronts_ca": 0,
     "fronts_who": [
-     "CTV News",
      "NBC News",
      "CBS News",
      "ABC News"
@@ -1281,8 +1277,8 @@
     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
     "rank": 1,
     "live": "",
-    "weight": 29.0,
-    "score": 9,
+    "weight": 30.0,
+    "score": 10,
     "independent": 3,
     "most_read": 0,
     "canada": "none",
@@ -1310,9 +1306,8 @@
     "canada": "none",
     "theme": "",
     "top": true,
-    "fronts": 4,
+    "fronts": 3,
     "fronts_who": [
-     "CTV News",
      "NBC News",
      "CBS News",
      "ABC News"
@@ -1323,8 +1318,8 @@
     "why_judged": "National: affects many people; carried by a few newsrooms."
    },
    {
-    "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
-    "url": "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says",
+    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
     "rank": 3,
     "live": "",
     "weight": 20.5,
@@ -1348,8 +1343,8 @@
     "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
     "rank": 4,
     "live": "",
-    "weight": 18.5,
-    "score": 11,
+    "weight": 16.5,
+    "score": 9,
     "independent": 3,
     "most_read": 0,
     "canada": "tie",
@@ -1377,10 +1372,8 @@
     "canada": "none",
     "theme": "",
     "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "CTV News"
-    ],
+    "fronts": 0,
+    "fronts_who": [],
     "rule": "No Canadian tie",
     "carriers": 4,
     "judgment": "regional",
@@ -1412,6 +1405,11 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
+    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "score": 5,
+    "why": "not built: only 2 independent report(s) (3 sites)"
+   },
+   {
     "title": "Boxing Day still a big deal, but shoppers cite social time as driving force rather than great deals",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1435,11 +1433,6 @@
     "title": "Why Nova Scotia said no to joining the American Revolution 250 years ago",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
-    "score": 4,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
@@ -1450,7 +1443,7 @@
     "words": [
      "russian"
     ],
-    "score": 11,
+    "score": 9,
     "outlets": 3,
     "carriers": 3,
     "tag": "Developing",
@@ -1475,7 +1468,7 @@
      "alt": "Poland and Finland report new Russian military airspace violations",
      "outlet": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-     "since": "2026-12-27T02:41:54.036606+00:00"
+     "since": "2026-12-27T02:52:04.605972+00:00"
     },
     "photo_seen": [
      "https://assets.kyivindependent.com/content/images/2026/12/Screenshot-2026-12-26-193610_20261227-003638_20261227-003640-16x9.png"
@@ -1598,7 +1591,7 @@
     ],
     "judgment": "regional",
     "judgment_why": "Regional: affects some people; carried by a few newsrooms.",
-    "weight": 18.5,
+    "weight": 16.5,
     "videos": [
      {
       "net": "CBC News",
@@ -1617,10 +1610,10 @@
       "up": ""
      },
      {
-      "net": "DW News",
-      "url": "https://www.youtube.com/watch?v=W2vxXeJ82iA",
-      "title": "Finland downs likely Russian cruise missile: Accident or provocation? | DW News",
-      "img": "https://i.ytimg.com/vi/W2vxXeJ82iA/hqdefault.jpg",
+      "net": "Sky News",
+      "url": "https://www.youtube.com/watch?v=L7iXToGIWTE",
+      "title": "Ukraine MP warns of further Russian attacks after Kyiv missile strikes",
+      "img": "https://i.ytimg.com/vi/L7iXToGIWTE/hqdefault.jpg",
       "rec": false,
       "up": ""
      },
@@ -1637,8 +1630,8 @@
   ],
   "passed_over": [
    {
-    "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
-    "url": "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says"
+    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
    },
    {
     "title": "Jamieson takes 3 wickets as Australia slumps to 195-7 at lunch on Day 2 of the Boxing Day test",
@@ -1833,7 +1826,7 @@
    "id": "OhJA1rxx86I",
    "r": "us",
    "o": "CNN",
-   "t": "SpaceX comes clean, lawmakers tackle chip smuggling & more | Anderson Cooper 360 this week",
+   "t": "Trump meets new Israeli PM, SpaceX comes clean & more | Anderson Cooper 360 this week",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=OhJA1rxx86I",
@@ -2155,7 +2148,7 @@
    "id": "MTd61TCk82I",
    "r": "world",
    "o": "Al Jazeera",
-   "t": "Beirut strike: Israel says it killed Hezbollah chief of staff, response possible",
+   "t": "Hezbollah, Iran may respond as Israel says it killed chief of staff Bilal Abu Issa: Analysis",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=MTd61TCk82I",
@@ -2197,7 +2190,7 @@
    "id": "7Vxu2mhcOPM",
    "r": "world",
    "o": "Sky News",
-   "t": "Boxing Day hunts meet as Labour MPs push for a ban on trail hunting",
+   "t": "Trail hunting supporters fear a ban would end a centuries-old Boxing Day tradition",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=7Vxu2mhcOPM",
@@ -2211,11 +2204,11 @@
  "ledes": [
   {
    "o": "CBS News",
-   "h": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-   "u": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-   "img": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
-   "w": "Sat 9:05 p.m.",
-   "iso": "2026-12-27T02:05:49+00:00"
+   "h": "Pending closure of New York City's Plaza Hotel raises questions",
+   "u": "https://www.cbsnews.com/news/new-york-city-plaza-hotel-pending-closure-repairs/",
+   "img": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/703ab1b6-e085-4580-aba8-52985e4da1d2/thumbnail/1200x630/7cd79f019ed061c18ffd0451115dc632/gettyimages-2304204202.jpg",
+   "w": "Sat 9:50 p.m.",
+   "iso": "2026-12-27T02:50:00+00:00"
   },
   {
    "o": "ABC News",
@@ -2243,11 +2236,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
-   "u": "https://www.foxnews.com/health/illinois-man-23-dies-contracting-rare-powassan-virus-single-tick-bite",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/blacklegged-tick-ixodes-scapularis.jpg",
-   "w": "Sat 9:11 p.m.",
-   "iso": "2026-12-27T02:11:01+00:00"
+   "h": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+   "u": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/idf-beirut-strike-aftermath.jpg",
+   "w": "Sat 9:42 p.m.",
+   "iso": "2026-12-27T02:42:33+00:00"
   },
   {
    "o": "NPR",
@@ -2511,9 +2504,9 @@
   "lines": [
    "Good evening. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "Is Boxing Day still popular? Here’s what shoppers across Canada have to say, Times Colonist reports.",
-   "Poland says Russian drone crashed on its territory, Reuters reports.",
-   "Khalil al-Hayya was shifted to a fortified facility in Istanbul and barred from using electronic communications after being told that intercepted messages pointed to plans to kill Hamas leaders in Turkey, Middle East Eye reports.",
+   "Turkey shielded Hamas chief from Israeli plot in Netanyahu’s final weeks, report says, Middle East Eye reports.",
    "The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months, The Associated Press reports.",
+   "Poland says Russian drone crashed on its territory, Reuters reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -2845,28 +2838,28 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 9:04 p.m.",
-   "iso": "2026-12-27T02:04:08+00:00",
-   "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
-   "summary": "Khalil al-Hayya was shifted to a fortified facility in Istanbul and barred from using electronic communications after being told that intercepted messages pointed to plans to kill Hamas leaders in Turkey",
-   "outlet": "Middle East Eye, CBC News (AP), The Hill, The Japan Times (AFP)",
-   "n": 4,
-   "url": "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says",
-   "img": "live/img/ca-ebe80203531f.jpg",
-   "img_src": "https://www.middleeasteye.net/sites/default/files/images-story/AFP__20210422__98G8N2__v1__MidRes__PalestinianPoliticsElection.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
    "t": "Sat 8:53 p.m.",
    "iso": "2026-12-27T01:53:44+00:00",
    "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
    "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
-   "outlet": "Al Jazeera, Middle East Eye, PBS NewsHour + Times Colonist + CTV News + CP24 (AP), CBS News",
-   "n": 4,
+   "outlet": "Al Jazeera, BBC News, Middle East Eye, PBS NewsHour + Times Colonist + CTV News + CP24 (AP), CBS News",
+   "n": 5,
    "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
    "img": "live/img/ca-c9f02d8db685.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 9:43 p.m.",
+   "iso": "2026-12-27T02:43:20+00:00",
+   "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+   "summary": "",
+   "outlet": "Middle East Eye, CBC News (AP), The Hill, The Japan Times (AFP)",
+   "n": 4,
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report",
+   "img": "live/img/ca-d7e538fabe58.jpg",
+   "img_src": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG"
   },
   {
    "desk": "world",
@@ -2897,8 +2890,8 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 7:24 p.m.",
-   "iso": "2026-12-27T00:24:06+00:00",
+   "t": "Sat 9:43 p.m.",
+   "iso": "2026-12-27T02:43:01+00:00",
    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
    "summary": "Israeli police reported “severe violence” as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv’s main highway.",
    "outlet": "CTV News + CP24 (CP), Middle East Eye",
@@ -2906,6 +2899,19 @@
    "url": "https://www.ctvnews.ca/world/article/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/",
    "img": "live/img/ca-f311396a4448.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/WRVWHLS5PYMWDSISMGRQGAEPRY.jpg?smart=true&auth=040101140c3dea6c6c53ae06504ca8811b33246840ba3a050f8964831cdccc2e&width=1200&height=630"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 8:12 p.m.",
+   "iso": "2026-12-27T01:12:00+00:00",
+   "title": "Thousands rally against Israel’s new government, sparking clashes with police",
+   "summary": "Police said that 31 officers were wounded and 29 protesters had been arrested during the altercations as protests turned violent.",
+   "outlet": "The Japan Times (AFP), Al Jazeera",
+   "n": 2,
+   "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+   "img": "live/img/ca-b35bd9792c53.jpg",
+   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/581273.jpg?v=3.1"
   },
   {
    "desk": "world",
@@ -2958,19 +2964,6 @@
    "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004",
    "img": "live/img/ca-b7f4c833f6cd.jpg",
    "img_src": "https://i.cbc.ca/ais/bf29769e-ac2a-45f9-86b4-3636a5f8a85b,1798297894190/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3BResize%3D620"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 8:42 p.m.",
-   "iso": "2026-12-27T01:42:56+00:00",
-   "title": "Boxing Day still a big deal, but shoppers cite social time as driving force rather than great deals",
-   "summary": "By the time CTV News caught up with Annette Ejiofor in the early afternoon at the CF Rideau Centre mall, the seasoned Boxing Day shopper had already been at it since 7 a.m., and was at her second mall of the day.",
-   "outlet": "CTV News + CP24 + BNN Bloomberg",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/business/article/boxing-day-still-a-big-deal-but-shoppers-cite-social-time-as-driving-force-rather-than-great-deals/",
-   "img": "live/img/ca-1d6f81a72aee.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/357JUPT4SNMENCGJQT6XBBB25Y.jpg?smart=true&auth=043cf383a0a39444a1b34656a1d617ecbcad72137787cdeee396083ff685f53b&width=1200&height=630"
   },
   {
    "desk": "us",
@@ -3193,18 +3186,18 @@
    "h": [
     "Around 80 people stuck on Toronto Islands following ferry incident heading back to mainland: police",
     "Woman missing in Saskatchewan found dead: RCMP",
-    "Cootes nets hat trick to help lead Canada to win over Switzerland in World Juniors opener",
     "Rogers warns customers of cyberattack. What could hackers do with your account number?",
-    "‘Wow, this is crazy’: Cruise passengers spot U.S. warship off Cuba",
-    "Boxing Day still a big deal, but shoppers cite social time as driving force rather than great deals"
+    "Cootes nets hat trick to help lead Canada to win over Switzerland in World Juniors opener",
+    "Man kills woman, 3 children in stabbing at Florida apartment",
+    "Maldives reassures tourists over Christmas celebrations after ban drew criticism"
    ],
    "u": [
     "https://www.ctvnews.ca/toronto/article/around-80-people-stuck-on-toronto-islands-following-ferry-incident-heading-back-to-mainland-police/",
     "https://www.ctvnews.ca/regina/article/woman-who-went-missing-near-fort-quappelle-found-dead-rcmp/",
-    "https://www.ctvnews.ca/sports/article/cootes-nets-hat-trick-to-help-lead-canada-to-win-over-switzerland-in-world-juniors-opener/",
     "https://www.ctvnews.ca/sci-tech/article/rogers-warns-customers-of-cyberattack-what-could-hackers-do-with-your-account-number/",
-    "https://www.ctvnews.ca/world/article/wow-this-is-crazy-cruise-passengers-spot-us-warship-off-cuba/",
-    "https://www.ctvnews.ca/business/article/boxing-day-still-a-big-deal-but-shoppers-cite-social-time-as-driving-force-rather-than-great-deals/"
+    "https://www.ctvnews.ca/sports/article/cootes-nets-hat-trick-to-help-lead-canada-to-win-over-switzerland-in-world-juniors-opener/",
+    "https://www.ctvnews.ca/world/article/man-kills-woman-3-children-in-stabbing-at-florida-apartment/",
+    "https://www.ctvnews.ca/world/article/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism/"
    ]
   },
   {
@@ -3427,7 +3420,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "60"
+    "watching": "63"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3436,7 +3429,7 @@
     "url": "https://www.youtube.com/watch?v=wD1SgNMa0I4",
     "img": "https://i.ytimg.com/vi/wD1SgNMa0I4/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "548",
+    "watching": "552",
     "rolling": true
    }
   ],
@@ -3497,12 +3490,21 @@
   },
   {
    "net": "Al Jazeera",
-   "story": "Iran war live: Israel claims killing Hezbollah official; Iraq on high ",
-   "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+   "story": "Beirut airport to suspend flights as Hezbollah stages longes",
+   "title": "Iran war live: Israel claims attack on Hezbollah commander near Beirut",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-   "updated": "2026-12-27T02:35:14+00:00",
+   "updated": "2026-12-27T02:50:45+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440"
+  },
+  {
+   "net": "Middle East Eye",
+   "story": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final wee",
+   "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report",
+   "updated": "2026-12-27T02:43:20+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG"
   },
   {
    "net": "Middle East Eye",
