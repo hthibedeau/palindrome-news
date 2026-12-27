@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-27T02:29:59.489587+00:00",
- "checkedLabel": "Sat 9:29 p.m.",
+ "checked": "2026-12-27T02:39:59.523382+00:00",
+ "checkedLabel": "Sat 9:39 p.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,15 @@
   }
  ],
  "wire": [
+  [
+   "Sat 9:25 p.m.",
+   "Canada",
+   "A wave of local moratoriums is testing Ontario's AI data centre push",
+   "CTV News",
+   "https://www.ctvnews.ca/toronto/local/hamilton/article/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/",
+   "2026-12-27T02:25:44+00:00",
+   2
+  ],
   [
    "Sat 9:18 p.m.",
    "U.S.",
@@ -100,7 +109,7 @@
    "Al Jazeera",
    "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
    "2026-12-27T01:53:44+00:00",
-   1
+   2
   ],
   [
    "Sat 8:50 p.m.",
@@ -127,7 +136,7 @@
    "CBC News",
    "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004",
    "2026-12-27T01:46:41.777000+00:00",
-   1
+   2
   ],
   [
    "Sat 8:37 p.m.",
@@ -245,15 +254,6 @@
    "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
    "2026-12-27T00:00:00+00:00",
    1
-  ],
-  [
-   "Sat 6:53 p.m.",
-   "Latest",
-   "Sask. family away for holidays finds out house burned down on Christmas morning",
-   "CTV News",
-   "https://www.ctvnews.ca/regina/article/sask-family-away-for-holidays-finds-out-house-burned-down-on-christmas-morning/",
-   "2026-12-26T23:53:21+00:00",
-   2
   ]
  ],
  "blogs": [
@@ -309,22 +309,30 @@
    "theme": ""
   },
   {
+   "score": 10,
+   "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
+   "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171",
+   "outlets": 5,
+   "why": [
+    "CBC News front #2"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 9,
+   "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+   "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+   "outlets": 7,
+   "why": [],
+   "theme": ""
+  },
+  {
    "score": 8,
    "title": "One of the world’s greatest geopolitical friendships has been damaged perhaps fatally by one man, Donald Trump",
    "url": "https://www.hilltimes.com/2026/12/21/one-of-the-greatest-friendships-in-the-geopolitical-world-has-been-damaged-by-one-man-donald-trump/530758/",
    "outlets": 4,
    "why": [
     "National Newswatch #9"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 8,
-   "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
-   "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171",
-   "outlets": 3,
-   "why": [
-    "CBC News front #2"
    ],
    "theme": ""
   },
@@ -352,14 +360,6 @@
    "score": 7,
    "title": "Jamieson takes 3 wickets as Australia slumps to 195-7 at lunch on Day 2 of the Boxing Day test",
    "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/26/jamieson-takes-3-wickets-as-australia-slumps-to-195-7-at-lunch-on-day-2-of-the-boxing-day-test",
-   "outlets": 5,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 7,
-   "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-   "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
    "outlets": 5,
    "why": [],
    "theme": ""
@@ -884,6 +884,218 @@
   "stale_since": "2026-10-28T00:15:00+00:00",
   "stories": [
    {
+    "key": "auto-35da510b",
+    "words": [
+     "hezbollah",
+     "lebanese"
+    ],
+    "score": 9,
+    "outlets": 3,
+    "carriers": 6,
+    "tag": "Developing",
+    "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+    "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+    "outlet": "Al Jazeera",
+    "t": "Sat 8:53 p.m.",
+    "iso": "2026-12-27T01:53:44+00:00",
+    "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+    "first": {
+     "outlet": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
+     "t": "Sat 4:09 p.m.",
+     "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+     "iso": "2026-12-26T21:09:18+00:00"
+    },
+    "newest": "2026-12-27T01:53:44+00:00",
+    "photo": {
+     "src": "live/img/auto-35da510b-c9f02d8db6.jpg",
+     "orig": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440",
+     "caption": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet. — via Al Jazeera",
+     "alt": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+     "since": "2026-12-27T02:41:54.859948+00:00"
+    },
+    "photo_seen": [
+     "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-35da510b-c9f02d8db6.jpg",
+      "orig": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440",
+      "caption": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet. — via Al Jazeera",
+      "alt": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
+     },
+     {
+      "src": "live/img/auto-35da510b-8a6290bcb9.jpg",
+      "orig": "https://www.ctvnews.ca/resizer/v2/VFUSUNY52KPAPL47E5JMQZQ5CQ.jpg?smart=true&auth=83ad39d5a05e7a5e805ecb48460f177e2c328aa2f5ea0b3b65e9b4213b59cede&width=1200&height=630",
+      "caption": "Rescue workers inspect an apartment building damaged in an Israeli strike that the Israeli military said targeted a senior member of Hezbollah's military wing in Dohet al-Hoss, southeast of Beirut, Lebanon, Saturday, Dec. 26, 2026. (AP Photo/Hussein Malla). — via CTV News",
+      "alt": "Rescue workers inspect an apartment building damaged in an Israeli strike that the Israeli military said targeted a senior member of Hezbollah's military wing i",
+      "outlet": "CTV News",
+      "url": "https://www.ctvnews.ca/world/article/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/"
+     },
+     {
+      "src": "live/img/auto-35da510b-f3b47b3d52.jpg",
+      "orig": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T205442Z_515478180_RC2WFPAMG36T_RTRMADP_3_LEBANON-ISRAEL-1024x683.jpg",
+      "caption": "From: Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months. — via PBS NewsHour",
+      "alt": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+      "outlet": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
+     }
+    ],
+    "independent": 3,
+    "reports": [
+     {
+      "t": "Sat 8:53 p.m.",
+      "iso": "2026-12-27T01:53:44+00:00",
+      "outlet": "Al Jazeera",
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "desc": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport."
+     },
+     {
+      "t": "Sat 7:10 p.m.",
+      "iso": "2026-12-27T00:10:51+00:00",
+      "outlet": "Middle East Eye",
+      "title": "Lebanese airline cancels more than 30 flights due to Hezbollah sit-in",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit",
+      "desc": ""
+     },
+     {
+      "t": "Sat 5:51 p.m.",
+      "iso": "2026-12-26T22:51:59+00:00",
+      "outlet": "CTV News",
+      "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+      "url": "https://www.ctvnews.ca/world/article/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/",
+      "desc": "The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months."
+     },
+     {
+      "t": "Sat 5:51 p.m.",
+      "iso": "2026-12-26T22:51:59+00:00",
+      "outlet": "CP24",
+      "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+      "url": "https://www.cp24.com/news/world/2026/12/26/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/",
+      "desc": ""
+     },
+     {
+      "t": "Sat 5:47 p.m.",
+      "iso": "2026-12-26T22:47:08+00:00",
+      "outlet": "Times Colonist",
+      "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+      "url": "https://www.timescolonist.com/world-news/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months-13172661",
+      "desc": ""
+     },
+     {
+      "t": "Sat 4:09 p.m.",
+      "iso": "2026-12-26T21:09:18+00:00",
+      "outlet": "PBS NewsHour",
+      "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+      "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
+      "desc": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government."
+     }
+    ],
+    "sources": [
+     {
+      "t": "Sat 8:53 p.m.",
+      "primary": false,
+      "outlet": "Al Jazeera",
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "desc": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Al Jazeera",
+        "src": "Al Jazeera",
+        "byline": "{\"@type\":\"Person\",\"name\":\"Al Jazeera Staff\",} Al Jazeera Staff Add Al Jazeera on Google By "
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 7:10 p.m.",
+      "primary": false,
+      "outlet": "Middle East Eye",
+      "title": "Lebanese airline cancels more than 30 flights due to Hezbollah sit-in",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Middle East Eye",
+        "src": "Middle East Eye",
+        "byline": "https://www.facebook.com/middleeasteye/"
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Sat 4:09 p.m.",
+      "primary": false,
+      "outlet": "PBS NewsHour",
+      "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+      "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
+      "desc": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government.",
+      "wire": "The Associated Press",
+      "by": [
+       {
+        "outlet": "PBS NewsHour",
+        "src": "The Associated Press",
+        "byline": "Sally Abou AlJoud, Associated Press"
+       },
+       {
+        "outlet": "Times Colonist",
+        "src": "Glacier",
+        "byline": ""
+       },
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "Press\" \"The Associated Press\" \"\" \"\" \"\" \"The Canadian Press\" \"Jordan Fleguel\" \""
+       },
+       {
+        "outlet": "CP24",
+        "src": "The Associated Press",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
+       }
+      ],
+      "copies": [
+       {
+        "outlet": "Times Colonist",
+        "url": "https://www.timescolonist.com/world-news/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months-13172661"
+       },
+       {
+        "outlet": "CTV News",
+        "url": "https://www.ctvnews.ca/world/article/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/"
+       },
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/26/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/"
+       }
+      ]
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "none",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 2,
+    "fronts_ca": 0,
+    "fronts_who": [
+     "CBS News",
+     "BBC News"
+    ],
+    "judgment": "national",
+    "judgment_why": "National: affects many people; carried across the country (national desks).",
+    "weight": 29.0
+   },
+   {
     "key": "auto-5d4dbfa4",
     "words": [
      "cuba"
@@ -1065,9 +1277,31 @@
   ],
   "considered": [
    {
+    "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+    "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+    "rank": 1,
+    "live": "",
+    "weight": 29.0,
+    "score": 9,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": true,
+    "fronts": 2,
+    "fronts_who": [
+     "CBS News",
+     "BBC News"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 6,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
+   },
+   {
     "title": "U.S. lawmakers warn Trump against military action in Cuba",
     "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-    "rank": 1,
+    "rank": 2,
     "live": "",
     "weight": 28.0,
     "score": 8,
@@ -1089,9 +1323,30 @@
     "why_judged": "National: affects many people; carried by a few newsrooms."
    },
    {
+    "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+    "url": "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says",
+    "rank": 3,
+    "live": "",
+    "weight": 20.5,
+    "score": 10,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "BBC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried by a few newsrooms."
+   },
+   {
     "title": "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
     "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
-    "rank": 2,
+    "rank": 4,
     "live": "",
     "weight": 18.5,
     "score": 11,
@@ -1113,7 +1368,7 @@
    {
     "title": "Jamieson takes 3 wickets as Australia slumps to 195-7 at lunch on Day 2 of the Boxing Day test",
     "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/26/jamieson-takes-3-wickets-as-australia-slumps-to-195-7-at-lunch-on-day-2-of-the-boxing-day-test",
-    "rank": 3,
+    "rank": 5,
     "live": "",
     "weight": 19.0,
     "score": 7,
@@ -1137,11 +1392,6 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
-    "score": 8,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "Canada cruises past Switzerland in world junior opener",
     "score": 8,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1150,11 +1400,6 @@
     "title": "Nelson Skalbania, Vancouver businessman who signed Gretzky to 1st pro contract, dies at 88",
     "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-    "score": 7,
-    "why": "not built: only 2 independent report(s) (5 sites)"
    },
    {
     "title": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
@@ -1168,11 +1413,6 @@
    },
    {
     "title": "Boxing Day still a big deal, but shoppers cite social time as driving force rather than great deals",
-    "score": 5,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Clashes erupt at anti-government protests in Israel",
     "score": 5,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1195,10 +1435,15 @@
     "title": "Why Nova Scotia said no to joining the American Revolution 250 years ago",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
+    "score": 4,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
-  "top_n": 1,
+  "top_n": 2,
   "more": [
    {
     "key": "auto-a3544736",
@@ -1230,7 +1475,7 @@
      "alt": "Poland and Finland report new Russian military airspace violations",
      "outlet": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-     "since": "2026-12-27T02:32:19.899916+00:00"
+     "since": "2026-12-27T02:41:54.036606+00:00"
     },
     "photo_seen": [
      "https://assets.kyivindependent.com/content/images/2026/12/Screenshot-2026-12-26-193610_20261227-003638_20261227-003640-16x9.png"
@@ -1391,6 +1636,10 @@
    }
   ],
   "passed_over": [
+   {
+    "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+    "url": "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says"
+   },
    {
     "title": "Jamieson takes 3 wickets as Australia slumps to 195-7 at lunch on Day 2 of the Boxing Day test",
     "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/26/jamieson-takes-3-wickets-as-australia-slumps-to-195-7-at-lunch-on-day-2-of-the-boxing-day-test"
@@ -1948,7 +2197,7 @@
    "id": "7Vxu2mhcOPM",
    "r": "world",
    "o": "Sky News",
-   "t": "Should trail hunting be banned?",
+   "t": "Boxing Day hunts meet as Labour MPs push for a ban on trail hunting",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=7Vxu2mhcOPM",
@@ -2203,13 +2452,6 @@
  ],
  "eds": [
   [
-   "Toronto Star",
-   "Opinion",
-   "Patrick Corrigan lines up the Boxing Day returns",
-   "https://www.thestar.com/opinion/editorial-cartoons/patrick-corrigan-lines-up-the-boxing-day-returns/article_c11eff26-04d2-453c-98a7-c10c0ed84ba1.html",
-   "2026-12-26T11:00:00+00:00"
-  ],
-  [
    "The Globe and Mail (subscribers)",
    "Editorial",
    "In defence of dumb tech (and simplicity)",
@@ -2270,7 +2512,8 @@
    "Good evening. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "Is Boxing Day still popular? Here’s what shoppers across Canada have to say, Times Colonist reports.",
    "Poland says Russian drone crashed on its territory, Reuters reports.",
-   "U.S. lawmakers warn Trump against military action in Cuba, CBS News reports.",
+   "Khalil al-Hayya was shifted to a fortified facility in Istanbul and barred from using electronic communications after being told that intercepted messages pointed to plans to kill Hamas leaders in Turkey, Middle East Eye reports.",
+   "The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months, The Associated Press reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -2506,7 +2749,7 @@
    "world": false,
    "w": "Privacy",
    "label": "Rogers Cybersecurity Breach May Affect Customers in…",
-   "u": "http://vocm.com/2026/12/26/rogers-cybersecurity-breach-may-affect-customers-in-newfoundland-and-labrador/",
+   "u": "https://vocm.com/2026/12/26/rogers-cybersecurity-breach-may-affect-customers-in-newfoundland-and-labrador/",
    "title": "Rogers Cybersecurity Breach May Affect Customers in Newfoundland and Labrador",
    "outlet": "VOCM",
    "t": "Sat 12:57 p.m.",
@@ -2602,6 +2845,32 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Sat 9:04 p.m.",
+   "iso": "2026-12-27T02:04:08+00:00",
+   "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+   "summary": "Khalil al-Hayya was shifted to a fortified facility in Istanbul and barred from using electronic communications after being told that intercepted messages pointed to plans to kill Hamas leaders in Turkey",
+   "outlet": "Middle East Eye, CBC News (AP), The Hill, The Japan Times (AFP)",
+   "n": 4,
+   "url": "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says",
+   "img": "live/img/ca-ebe80203531f.jpg",
+   "img_src": "https://www.middleeasteye.net/sites/default/files/images-story/AFP__20210422__98G8N2__v1__MidRes__PalestinianPoliticsElection.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Sat 8:53 p.m.",
+   "iso": "2026-12-27T01:53:44+00:00",
+   "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+   "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+   "outlet": "Al Jazeera, Middle East Eye, PBS NewsHour + Times Colonist + CTV News + CP24 (AP), CBS News",
+   "n": 4,
+   "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+   "img": "live/img/ca-c9f02d8db685.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Sat 8:59 p.m.",
    "iso": "2026-12-27T01:59:00+00:00",
    "title": "U.S. lawmakers warn Trump against military action in Cuba",
@@ -2628,41 +2897,15 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Sat 8:53 p.m.",
-   "iso": "2026-12-27T01:53:44+00:00",
-   "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-   "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
-   "outlet": "Al Jazeera, PBS NewsHour + Times Colonist + CTV News + CP24 (AP)",
+   "t": "Sat 7:24 p.m.",
+   "iso": "2026-12-27T00:24:06+00:00",
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "summary": "Israeli police reported “severe violence” as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv’s main highway.",
+   "outlet": "CTV News + CP24 (CP), Middle East Eye",
    "n": 2,
-   "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-   "img": "live/img/ca-c9f02d8db685.jpg",
-   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 8:50 p.m.",
-   "iso": "2026-12-27T01:50:12.542000+00:00",
-   "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
-   "summary": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
-   "outlet": "CBC News (AP), The Hill",
-   "n": 2,
-   "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171",
-   "img": "live/img/ca-6f8177448409.jpg",
-   "img_src": "https://i.cbc.ca/ais/15addf7e-487c-4227-8ddc-c8048f7f07ff,1798334665893/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C66%2C5259%2C2958%29%3BResize%3D620"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 7:38 p.m.",
-   "iso": "2026-12-27T00:38:41+00:00",
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "outlet": "BBC News, CBS News (AFP)",
-   "n": 2,
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "img": "live/img/ca-98b31b6c133d.jpg",
-   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg"
+   "url": "https://www.ctvnews.ca/world/article/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/",
+   "img": "live/img/ca-f311396a4448.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/WRVWHLS5PYMWDSISMGRQGAEPRY.jpg?smart=true&auth=040101140c3dea6c6c53ae06504ca8811b33246840ba3a050f8964831cdccc2e&width=1200&height=630"
   },
   {
    "desk": "world",
@@ -2706,6 +2949,19 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Sat 8:46 p.m.",
+   "iso": "2026-12-27T01:46:41.777000+00:00",
+   "title": "Iraq puts nationwide security forces on highest alert after militia threat",
+   "summary": "Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime Minister Ali al-Zaidi.",
+   "outlet": "CBC News + The Japan Times (Reuters)",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004",
+   "img": "live/img/ca-b7f4c833f6cd.jpg",
+   "img_src": "https://i.cbc.ca/ais/bf29769e-ac2a-45f9-86b4-3636a5f8a85b,1798297894190/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3BResize%3D620"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Sat 8:42 p.m.",
    "iso": "2026-12-27T01:42:56+00:00",
    "title": "Boxing Day still a big deal, but shoppers cite social time as driving force rather than great deals",
@@ -2728,19 +2984,6 @@
    "url": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
    "img": "live/img/ca-42cbcc5e5968.jpg",
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/ilahn-omar-back-on-hill.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Sat 8:01 p.m.",
-   "iso": "2026-12-27T01:01:48+00:00",
-   "title": "What to know after Rogers reports recent cybersecurity incident",
-   "summary": "Rogers says it has identified a cybersecurity incident that may impact some of its internet and television customers in Eastern Canada.",
-   "outlet": "CTV News + CP24 + BNN Bloomberg",
-   "n": 1,
-   "url": "https://www.ctvnews.ca/canada/article/what-to-know-after-rogers-reports-recent-cybersecurity-incident/",
-   "img": "live/img/ca-aa1236dc5e5b.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/7656QGWOQELJ4HY7NRKQNLJ45I.jpg?smart=true&auth=ef175ba118e5f3d382e9e90d0d7e949d70a98d7da0f6cb26c36e31e7f9afa70e&width=1200&height=630"
   },
   {
    "desk": "business",
@@ -2824,11 +3067,12 @@
    "t": "Sat 6:01 a.m.",
    "iso": "2026-12-26T11:01:00+00:00",
    "title": "Congress' outgoing budget scorekeeper expects US will solve fiscal impasse. It's just unclear when",
-   "summary": "",
-   "outlet": "Toronto Star",
+   "summary": "WASHINGTON (AP) — Social Security and Medicare are running out of money.",
+   "outlet": "Toronto Star (AP)",
    "n": 1,
    "url": "https://www.thestar.com/news/world/united-states/congress-outgoing-budget-scorekeeper-expects-us-will-solve-fiscal-impasse-it-s-just-unclear-when/article_a8744b1a-6fc3-5aab-aba0-526297cba07f.html",
-   "img": ""
+   "img": "live/img/ca-fc30df8561ef.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/6/f3/6f364c62-7839-5076-a07f-4adb2e421b65/6b2f9f5e907a1.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "business",
@@ -2947,7 +3191,7 @@
    "o": "CTV News",
    "ca": true,
    "h": [
-    "Approximately 80 people stranded on Toronto Islands following incident near Jack Layton Ferry Terminal",
+    "Around 80 people stuck on Toronto Islands following ferry incident heading back to mainland: police",
     "Woman missing in Saskatchewan found dead: RCMP",
     "Cootes nets hat trick to help lead Canada to win over Switzerland in World Juniors opener",
     "Rogers warns customers of cyberattack. What could hackers do with your account number?",
@@ -2955,7 +3199,7 @@
     "Boxing Day still a big deal, but shoppers cite social time as driving force rather than great deals"
    ],
    "u": [
-    "https://www.ctvnews.ca/toronto/article/approximately-80-people-stranded-on-toronto-islands-following-incident-near-jack-layton-ferry-terminal/",
+    "https://www.ctvnews.ca/toronto/article/around-80-people-stuck-on-toronto-islands-following-ferry-incident-heading-back-to-mainland-police/",
     "https://www.ctvnews.ca/regina/article/woman-who-went-missing-near-fort-quappelle-found-dead-rcmp/",
     "https://www.ctvnews.ca/sports/article/cootes-nets-hat-trick-to-help-lead-canada-to-win-over-switzerland-in-world-juniors-opener/",
     "https://www.ctvnews.ca/sci-tech/article/rogers-warns-customers-of-cyberattack-what-could-hackers-do-with-your-account-number/",
@@ -3047,7 +3291,7 @@
    "o": "CP24",
    "ca": true,
    "h": [
-    "Approximately 80 people stranded on Toronto Islands following incident near Jack Layton Ferry Terminal",
+    "Around 80 people stuck on Toronto Islands following ferry incident heading back to mainland: police",
     "What to know after Rogers reports recent cybersecurity incident",
     "Notable Canadians who died in 2026",
     "Pedestrian seriously hurt in Richmond Hill collision that involved a transit bus",
@@ -3055,7 +3299,7 @@
     "Lotto Max jackpot hits $90 million for only second time in history"
    ],
    "u": [
-    "https://www.cp24.com/local/toronto/2026/12/27/approximately-80-people-stranded-on-toronto-islands-following-incident-near-jack-layton-ferry-terminal/",
+    "https://www.cp24.com/local/toronto/2026/12/27/around-80-people-stuck-on-toronto-islands-following-ferry-incident-heading-back-to-mainland-police/",
     "https://www.cp24.com/news/canada/2026/12/27/what-to-know-after-rogers-reports-recent-cybersecurity-incident/",
     "https://www.cp24.com/news/canada/2026/12/26/notable-canadians-who-died-in-2026/",
     "https://www.cp24.com/local/york/2026/12/26/pedestrian-seriously-hurt-in-richmond-hill-collision-that-involved-a-transit-bus/",
@@ -3183,7 +3427,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "68"
+    "watching": "60"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3192,7 +3436,7 @@
     "url": "https://www.youtube.com/watch?v=wD1SgNMa0I4",
     "img": "https://i.ytimg.com/vi/wD1SgNMa0I4/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "584",
+    "watching": "548",
     "rolling": true
    }
   ],
@@ -3243,13 +3487,31 @@
  "pm": [],
  "blogs_auto": [
   {
+   "net": "Middle East Eye",
+   "story": "Beirut airport to suspend flights as Hezbollah stages longes",
+   "title": "Lebanese airline cancels more than 30 flights due to Hezbollah sit-in",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit",
+   "updated": "2026-12-27T00:10:51+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG"
+  },
+  {
    "net": "Al Jazeera",
    "story": "Iran war live: Israel claims killing Hezbollah official; Iraq on high ",
    "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-   "updated": "2026-12-27T02:30:00+00:00",
+   "updated": "2026-12-27T02:35:14+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440"
+  },
+  {
+   "net": "Middle East Eye",
+   "story": "Israeli police say 29 people arrested in anti-government protests, 31 ",
+   "title": "Israeli police say 29 people arrested in anti-government protests, 31 officers injured",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-say-29-people-arrested-anti-government-protests-31",
+   "updated": "2026-12-27T02:36:47+00:00",
+   "ended": false,
+   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG"
   }
  ],
  "related": {},
