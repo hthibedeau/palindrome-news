@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-28T11:38:43.901758+00:00",
- "checkedLabel": "Mon 6:38 a.m.",
+ "checked": "2026-12-28T11:44:08.696525+00:00",
+ "checkedLabel": "Mon 6:44 a.m.",
  "stories": [
   {
    "key": "top",
@@ -31,13 +31,31 @@
  ],
  "wire": [
   [
+   "Mon 6:41 a.m.",
+   "World",
+   "Why has the US struck Cuba and what do we know so far?",
+   "BBC News",
+   "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "2026-12-28T11:41:32+00:00",
+   1
+  ],
+  [
+   "Mon 6:38 a.m.",
+   "Latest",
+   "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "CTV News",
+   "https://www.ctvnews.ca/sci-tech/article/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+   "2026-12-28T11:38:36+00:00",
+   3
+  ],
+  [
    "Mon 6:37 a.m.",
    "U.S.",
    "US launches 'precision strike against Cuba,' Trump says",
    "ABC News",
    "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
    "2026-12-28T11:37:36+00:00",
-   13
+   15
   ],
   [
    "Mon 6:34 a.m.",
@@ -65,6 +83,15 @@
    "https://www.ctvnews.ca/world/article/cubas-ambassador-to-un-calls-us-military-attack-unacceptable-assault-on-cubas-sovereignty/",
    "2026-12-28T11:25:29+00:00",
    3
+  ],
+  [
+   "Mon 6:24 a.m.",
+   "World",
+   "Bernie Sanders calls for urgent guardrails on AI",
+   "Al Jazeera",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+   "2026-12-28T11:24:12+00:00",
+   1
   ],
   [
    "Mon 6:24 a.m.",
@@ -227,33 +254,6 @@
    "https://nationalpost.com/modern-life/americas-netflix-is-better-than-canadas-heres-why/",
    "2026-12-28T11:00:00+00:00",
    1
-  ],
-  [
-   "Mon 5:54 a.m.",
-   "Business",
-   "U.S.-based Virtus secures US$475 million financing for Congo copper, cobalt mines",
-   "CTV News",
-   "https://www.ctvnews.ca/business/article/us-based-virtus-secures-us475-million-financing-for-congo-copper-cobalt-mines/",
-   "2026-12-28T10:54:57+00:00",
-   3
-  ],
-  [
-   "Mon 5:47 a.m.",
-   "Latest",
-   "Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say: Reuters exclusive",
-   "CTV News",
-   "https://www.ctvnews.ca/sci-tech/article/chinese-banks-to-raise-cybersecurity-spending-in-2027-as-ai-hacking-fears-mount-sources-say-reuters-exclusive/",
-   "2026-12-28T10:47:07+00:00",
-   3
-  ],
-  [
-   "Mon 5:44 a.m.",
-   "World",
-   "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
-   "2026-12-28T10:44:34+00:00",
-   2
   ]
  ],
  "blogs": [
@@ -296,10 +296,18 @@
    "theme": ""
   },
   {
-   "score": 15,
+   "score": 14,
    "title": "Avi Lewis says 2026 was the first step on the NDP's road to recovery",
    "url": "https://www.ctvnews.ca/politics/article/avi-lewis-says-2026-was-the-first-step-on-the-ndps-road-to-recovery/",
-   "outlets": 13,
+   "outlets": 12,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 12,
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "url": "https://www.ctvnews.ca/sci-tech/article/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+   "outlets": 10,
    "why": [],
    "theme": ""
   },
@@ -357,17 +365,9 @@
   },
   {
    "score": 9,
-   "title": "Russian attacks kill at least 10, injure 66 across Ukraine over past day, power outages in 7 oblasts",
-   "url": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts/",
-   "outlets": 7,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 8,
    "title": "Melanie Joly is trying to find Canada’s economic place in the world. Does she have a new philosophy to guide her?",
    "url": "https://www.thestar.com/business/melanie-joly-is-trying-to-find-canada-s-economic-place-in-the-world-does-she-have-a-new-philosophy-to-guide-her/article_3e74cd1f-9aef-441d-ad57-2bfa890adcc7.html",
-   "outlets": 4,
+   "outlets": 5,
    "why": [
     "National Newswatch #14"
    ],
@@ -375,6 +375,18 @@
   }
  ],
  "canada": [
+  {
+   "t": "Mon 6:40 a.m.",
+   "iso": "2026-12-28T11:40:09+00:00",
+   "region": "Ontario",
+   "title": "Firefighter injured during east-end blaze",
+   "summary": "A Toronto firefighter was sent to a hospital after getting injured while responding to a blaze in the east-end early Monday morning.",
+   "outlet": "CityNews",
+   "n": 1,
+   "url": "https://toronto.citynews.ca/2026/12/28/firefighter-injured-during-east-end-blaze/",
+   "img": "live/img/ca-a336bbdde216.jpg",
+   "img_src": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/28/IMG_4919-scaled.jpeg"
+  },
   {
    "t": "Mon 6:28 a.m.",
    "iso": "2026-12-28T11:28:10+00:00",
@@ -531,18 +543,6 @@
    "img_src": "https://i.cbc.ca/ais/6f604265-1fef-4fac-9704-c64430300334,1797520448038/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620"
   },
   {
-   "t": "Mon 5:00 a.m.",
-   "iso": "2026-12-28T10:00:00+00:00",
-   "region": "Ontario",
-   "title": "Majority of Canadians oppose $477M government Stellantis deal: Nanos",
-   "summary": "Three in five Canadians oppose the deal between Stellantis, the federal government, Ontario and Unifor which would give the automaker up to $477 million over three years, according to a new survey by Nanos Research done exclusively for CTV News.",
-   "outlet": "CP24",
-   "n": 1,
-   "url": "https://www.cp24.com/news/canada/2026/12/28/majority-of-canadians-oppose-477m-government-stellantis-deal-nanos/",
-   "img": "live/img/ca-8c0f7ea39e85.jpg",
-   "img_src": "https://www.cp24.com/resizer/v2/R3SMHRPQDJGCHFVLJ24BEYYHMI.JPG?smart=true&auth=ca325edb65af1839db67bf25bc667708fd46c84be354a870347172c0f6b23fb7&width=1200&height=630"
-  },
-  {
    "t": "Mon 4:30 a.m.",
    "iso": "2026-12-28T09:30:00+00:00",
    "region": "N.L.",
@@ -574,9 +574,10 @@
    {
     "key": "auto-e87a2a7a",
     "words": [
-     "caribbean",
      "u.s.-cuba",
+     "caribbean",
      "trump's",
+     "us-cuba",
      "havana",
      "cuba"
     ],
@@ -952,22 +953,21 @@
     "incoherent": false,
     "popular": 9,
     "us_election": false,
-    "fronts": 10,
+    "fronts": 9,
     "fronts_ca": 5,
     "fronts_who": [
      "CBC News",
      "CTV News",
      "Global News",
-     "Toronto Star",
+     "National Post",
      "BNN Bloomberg",
      "CNN",
-     "NBC News",
      "CBS News",
      "ABC News",
      "BBC News"
     ],
     "judgment": "national",
-    "judgment_why": "National: leading 10 front pages (CBC News, CTV News, Global News, Toronto Star, BNN Bloomberg, CNN).",
+    "judgment_why": "National: leading 9 front pages (CBC News, CTV News, Global News, National Post, BNN Bloomberg, CNN).",
     "weight": 64
    }
   ],
@@ -984,15 +984,14 @@
     "canada": "none",
     "theme": "",
     "top": true,
-    "fronts": 10,
+    "fronts": 9,
     "fronts_who": [
      "CBC News",
      "CTV News",
      "Global News",
-     "Toronto Star",
+     "National Post",
      "BNN Bloomberg",
      "CNN",
-     "NBC News",
      "CBS News",
      "ABC News",
      "BBC News"
@@ -1000,12 +999,52 @@
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
     "carriers": 24,
     "judgment": "national",
-    "why_judged": "National: leading 10 front pages (CBC News, CTV News, Global News, Toronto Star, BNN Bloomberg, CNN)."
+    "why_judged": "National: leading 9 front pages (CBC News, CTV News, Global News, National Post, BNN Bloomberg, CNN)."
+   },
+   {
+    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+    "url": "https://www.cp24.com/news/world/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+    "rank": 2,
+    "live": "",
+    "weight": 38.0,
+    "score": 12,
+    "independent": 7,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 10,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
+    "title": "Bangladesh bars former prime minister Sheikh Hasina’s return as deadly violence erupts",
+    "url": "https://www.ctvnews.ca/world/article/bangladesh-bars-former-prime-minister-sheikh-hasinas-return-as-deadly-violence-erupts/",
+    "rank": 3,
+    "live": "",
+    "weight": 30.0,
+    "score": 10,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "BBC News"
+    ],
+    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
+    "carriers": 6,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
    },
    {
     "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
     "url": "https://www.ctvnews.ca/world/article/shooting-at-northern-california-sikh-temple-leaves-6-hospitalized/",
-    "rank": 2,
+    "rank": 4,
     "live": "",
     "weight": 33.0,
     "score": 10,
@@ -1027,7 +1066,7 @@
    {
     "title": "U.S.-based Virtus secures US$475 million financing for Congo copper, cobalt mines",
     "url": "https://www.ctvnews.ca/business/article/us-based-virtus-secures-us475-million-financing-for-congo-copper-cobalt-mines/",
-    "rank": 3,
+    "rank": 5,
     "live": "",
     "weight": 27.5,
     "score": 8,
@@ -1046,7 +1085,7 @@
    {
     "title": "Early official tally confirms student candidate Saicic won Serbia presidency",
     "url": "https://www.thestar.com/news/world/europe/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/article_cbf5ad3e-9981-5618-a72d-32e399bf1600.html",
-    "rank": 4,
+    "rank": 6,
     "live": "",
     "weight": 25.0,
     "score": 8,
@@ -1055,9 +1094,8 @@
     "canada": "none",
     "theme": "",
     "top": false,
-    "fronts": 2,
+    "fronts": 1,
     "fronts_who": [
-     "National Post",
      "The Globe and Mail"
     ],
     "rule": "No Canadian tie",
@@ -1066,49 +1104,9 @@
     "why_judged": "National: affects many people; carried across the country (national desks)."
    },
    {
-    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-    "url": "https://www.thestar.com/news/world/asia/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/article_47ed5a98-0148-5fb3-ba84-b3e002840f3b.html",
-    "rank": 5,
-    "live": "",
-    "weight": 17.5,
-    "score": 7,
-    "independent": 7,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "No Canadian tie",
-    "carriers": 7,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
-    "title": "Bangladesh bars former prime minister Sheikh Hasina’s return as deadly violence erupts",
-    "url": "https://www.ctvnews.ca/world/article/bangladesh-bars-former-prime-minister-sheikh-hasinas-return-as-deadly-violence-erupts/",
-    "rank": 6,
-    "live": "",
-    "weight": 30.0,
-    "score": 10,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "BBC News"
-    ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 6,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (national desks)."
-   },
-   {
     "title": "Avi Lewis says 2026 was the first step on the NDP's road to recovery",
-    "score": 15,
-    "why": "not built: only 1 independent report(s) (13 sites)"
+    "score": 14,
+    "why": "not built: only 1 independent report(s) (12 sites)"
    },
    {
     "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
@@ -1131,13 +1129,13 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Russian attacks kill at least 10, injure 66 across Ukraine over past day, power outages in 7 oblasts",
+    "title": "Melanie Joly is trying to find Canada’s economic place in the world. Does she have a new philosophy to guide her?",
     "score": 9,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Melanie Joly is trying to find Canada’s economic place in the world. Does she have a new philosophy to guide her?",
-    "score": 8,
+    "title": "Russian attacks kill at least 10, injure 66 across Ukraine over past day, power outages in 7 oblasts",
+    "score": 9,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
@@ -1156,24 +1154,14 @@
     "why": "not built: only 1 independent report(s) (8 sites)"
    }
   ],
-  "moved": [
-   {
-    "to": "canangle",
-    "key": "auto-2a98bf37",
-    "title": "Bangladesh bars former prime minister Sheikh Hasina’s return as deadly violence erupts",
-    "url": "https://www.ctvnews.ca/world/article/bangladesh-bars-former-prime-minister-sheikh-hasinas-return-as-deadly-violence-erupts/",
-    "outlet": "CTV News",
-    "t": "Mon 6:34 a.m.",
-    "iso": "2026-12-28T11:34:02+00:00",
-    "summary": "Sheikh Hasina, the ousted former prime minister of Bangladesh, attempted Monday to return to her homeland from exile in India, but was prevented from entering the country. Emotions surrounding her attempted return unleashed violence that killed at least seven people and sent 50 to hospitals, mostly with bullet wounds, according to reports.",
-    "img": "https://www.ctvnews.ca/resizer/v2/4EKGLCNJUX3FV4EVXHVCTWC4WI.jpg?smart=true&auth=e3b764dc60d99069ef056a6cd18e2d50c29af0cdbeef7d4b746c7e1125d29bfc&width=1200&height=630",
-    "scoop": false,
-    "into": "auto-e87a2a7a"
-   }
-  ],
+  "moved": [],
   "top_n": 1,
   "more": [],
   "passed_over": [
+   {
+    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+    "url": "https://www.cp24.com/news/world/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/"
+   },
    {
     "title": "Bangladesh bars former prime minister Sheikh Hasina’s return as deadly violence erupts",
     "url": "https://www.ctvnews.ca/world/article/bangladesh-bars-former-prime-minister-sheikh-hasinas-return-as-deadly-violence-erupts/"
@@ -1189,10 +1177,6 @@
    {
     "title": "Early official tally confirms student candidate Saicic won Serbia presidency",
     "url": "https://www.thestar.com/news/world/europe/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/article_cbf5ad3e-9981-5618-a72d-32e399bf1600.html"
-   },
-   {
-    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-    "url": "https://www.thestar.com/news/world/asia/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/article_47ed5a98-0148-5fb3-ba84-b3e002840f3b.html"
    }
   ]
  },
@@ -1271,7 +1255,7 @@
    "id": "as9AXTA5lXA",
    "r": "ca",
    "o": "Global News",
-   "t": "Climate agencies warn of hottest year on record in 2027",
+   "t": "Canada’s Carney government pulls back on climate targets",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=as9AXTA5lXA",
@@ -1299,7 +1283,7 @@
    "id": "4e7WjEIXei4",
    "r": "ca",
    "o": "CP24",
-   "t": "Where could housing prices in the GTA be heading in 2027?",
+   "t": "Will Toronto’s real estate market bounce back in 2027?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=4e7WjEIXei4",
@@ -1313,7 +1297,7 @@
    "id": "bwc1U9MBuyQ",
    "r": "ca",
    "o": "CP24",
-   "t": "Here's a look at some of the new rules for tenant and landlord rights",
+   "t": "What are your rights as a tenant?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=bwc1U9MBuyQ",
@@ -1383,7 +1367,7 @@
    "id": "PwEQuQYn0ZY",
    "r": "us",
    "o": "CNN",
-   "t": "The dangers of AI are growing, so why aren’t we slowing down the AI race?",
+   "t": "Is the AI race a Prisoner’s Dilemma?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=PwEQuQYn0ZY",
@@ -1439,7 +1423,7 @@
    "id": "X5LMlzByXRQ",
    "r": "us",
    "o": "CNN",
-   "t": "AI is breaking the internet. Here’s how.",
+   "t": "Why AI is a hacker’s best friend",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=X5LMlzByXRQ",
@@ -1548,16 +1532,44 @@
    "geo": "unknown"
   },
   {
-   "id": "vmWjc6iY6ig",
+   "id": "oD_d7I5xBi8",
    "r": "us",
    "o": "NBC News",
-   "t": "Cuban Americans feeling ‘very emotional’ thinking of generations who hoped for a free Cuba",
+   "t": "SPECIAL REPORT: U.S. launches 'precision strike' against Cuba",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=vmWjc6iY6ig",
-   "img": "https://i.ytimg.com/vi/vmWjc6iY6ig/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=oD_d7I5xBi8",
+   "img": "https://i.ytimg.com/vi/oD_d7I5xBi8/hqdefault.jpg",
    "up": "2026-12-28",
-   "added": "2026-12-28T11:18:44.223257+00:00",
+   "added": "2026-12-28T11:44:08.696525+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "nOcW-cDGHoM",
+   "r": "us",
+   "o": "Bloomberg",
+   "t": "US Launches 'Precision Strike' on Cuba",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=nOcW-cDGHoM",
+   "img": "https://i.ytimg.com/vi/nOcW-cDGHoM/hqdefault.jpg",
+   "up": "2026-12-28",
+   "added": "2026-12-28T11:44:08.696525+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "GaCpeq6y9kg",
+   "r": "us",
+   "o": "Bloomberg",
+   "t": "Why Lab-Grown Diamonds Are Disrupting the Diamond Industry",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=GaCpeq6y9kg",
+   "img": "https://i.ytimg.com/vi/GaCpeq6y9kg/hqdefault.jpg",
+   "up": "2026-12-28",
+   "added": "2026-12-28T11:44:08.696525+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1688,16 +1700,16 @@
    "geo": "unknown"
   },
   {
-   "id": "VnUbPwZiXW8",
+   "id": "VX0x41Z8Sh8",
    "r": "world",
    "o": "Reuters",
-   "t": "Sheikh Hasina barred from entering Bangladesh",
+   "t": "Cheer in Miami's Little Havana after US strikes in Cuba",
    "rec": false,
    "d": "",
-   "u": "https://www.youtube.com/watch?v=VnUbPwZiXW8",
-   "img": "https://i.ytimg.com/vi/VnUbPwZiXW8/hqdefault.jpg",
+   "u": "https://www.youtube.com/watch?v=VX0x41Z8Sh8",
+   "img": "https://i.ytimg.com/vi/VX0x41Z8Sh8/hqdefault.jpg",
    "up": "2026-12-28",
-   "added": "2026-12-28T11:18:44.223257+00:00",
+   "added": "2026-12-28T11:44:08.696525+00:00",
    "pic": "globe",
    "geo": "unknown"
   }
@@ -1713,11 +1725,11 @@
   },
   {
    "o": "ABC News",
-   "h": "US launched 'precision strike against Cuba,' Trump says",
-   "u": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
-   "img": "https://s.abcnews.com/images/General/Breaking-News-banner-abc-ps-181024_hpMain_16x9_992.jpg?w=1600",
-   "w": "Mon 2:39 a.m.",
-   "iso": "2026-12-28T07:39:34+00:00"
+   "h": "Cuba strike live updates: Trump says US targeted Cuban drones, missiles in Havana",
+   "u": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+   "img": "https://i.abcnewsfe.com/a/715d0375-3525-4501-a078-0d5e8eb9d0b4/Havana-DB-261228_1798457089711_hpMain_16x9.jpg?w=1600",
+   "w": "Mon 6:32 a.m.",
+   "iso": "2026-12-28T11:32:26+00:00"
   },
   {
    "o": "NBC News",
@@ -1762,6 +1774,32 @@
  ],
  "papers": [
   {
+   "inst": "Frontier Centre for Public Policy",
+   "place": "Winnipeg",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 27, 2026",
+   "d": "2026-12-27",
+   "pic": "chart",
+   "u": "https://frontiercentre.org/2026/12/27/red-tape-is-strangling-canadas-economy/?utm_source=rss&utm_medium=rss&utm_campaign=red-tape-is-strangling-canadas-economy",
+   "t": "Red tape is strangling Canada’s economy",
+   "g": "Ontario expects its first special economic zone to speed up the Highway 7 expansion by three years. Jay Goldberg argues governments should eliminate duplicate reviews for all projects while preserving environmental, labour and Indigenous protections.",
+   "auto": true
+  },
+  {
+   "inst": "Frontier Centre for Public Policy",
+   "place": "Winnipeg",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 26, 2026",
+   "d": "2026-12-26",
+   "pic": "chart",
+   "u": "https://frontiercentre.org/2026/12/26/dont-gamble-ratepayer-money-on-power-lines-we-may-not-need/?utm_source=rss&utm_medium=rss&utm_campaign=dont-gamble-ratepayer-money-on-power-lines-we-may-not-need",
+   "t": "Don’t gamble ratepayer money on power lines we may not need",
+   "g": "Ottawa wants a bigger Saskatchewan-Manitoba power link as drought and expired export contracts squeeze Manitoba Hydro. Joseph Fournier argues the interior could be worthwhile, but only once its costs, financing and load forecasts are public.",
+   "auto": true
+  },
+  {
    "inst": "Pew Research Center",
    "place": "Washington",
    "kind": "Publication",
@@ -1801,19 +1839,6 @@
    "auto": true
   },
   {
-   "inst": "C.D. Howe Institute",
-   "place": "Toronto",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 23, 2026",
-   "d": "2026-12-23",
-   "pic": "chart",
-   "u": "https://cdhowe.org/publication/its-time-to-return-to-canadas-immigration-selection-strengths/",
-   "t": "It’s Time to Return to Canada’s Immigration Selection Strengths",
-   "g": "Current immigration policy is filling short-term gaps, and not very well at that, at the expense of building up Canada’s skills base, which used to be the goal. From: Mikal Skuterud Date: December 23, 2026 As of July, Statistics Canada counted 2.78 million non-permanent residents in Canada, down 7 percent from its…",
-   "auto": true
-  },
-  {
    "inst": "Macdonald-Laurier Institute",
    "place": "Ottawa",
    "kind": "Publication",
@@ -1824,6 +1849,32 @@
    "u": "https://macdonaldlaurier.ca/rethinking-indo-pacific-priorities-a-taiwanese-perspective-on-taiwan-canada-cooperation/",
    "t": "Rethinking Indo-Pacific Priorities: A Taiwanese perspective on Taiwan-Canada cooperation",
    "g": "Taiwan is at the forefront of a rapidly changing geopolitical landscape. At a November 2026 MLI event. Taiwan’s Deputy Foreign Minister Ming-chi Chen shared a Taiwanese perspective on this changing […] The post Rethinking Indo-Pacific Priorities: A Taiwanese perspective on Taiwan-Canada cooperation appeared first on…",
+   "auto": true
+  },
+  {
+   "inst": "AEI",
+   "place": "Washington",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 23, 2026",
+   "d": "2026-12-23",
+   "pic": "chart",
+   "u": "https://www.aei.org/economics/two-new-reports-both-containing-bad-news/",
+   "t": "Two New Reports, Both Containing Bad News",
+   "g": "An official report from the Centers for Medicare and Medicaid Services (CMS) on trends in healthcare spending, shows that total healthcare spending increased 7.6 percent in 2025 to 18.5 percent of GDP, up from 18.1 percent in 2024. The second report—from the Penn Wharton Budget Model (PWBM), on Social Security…",
+   "auto": true
+  },
+  {
+   "inst": "AEI",
+   "place": "Washington",
+   "kind": "Publication",
+   "by": "",
+   "date": "Dec. 23, 2026",
+   "d": "2026-12-23",
+   "pic": "chart",
+   "u": "https://www.aei.org/foreign-and-defense-policy/congress-passes-export-controls-but-no-ndaa/",
+   "t": "Congress Passes Export Controls but No NDAA",
+   "g": "Each year, we publish a list of the most important Asia-related provisions in the National Defense Authorization Act (NDAA). Earlier in the year, we compared the House and Senate NDAA drafts, both of which were full of important Asia-related legislation. The post Congress Passes Export Controls but No NDAA appeared…",
    "auto": true
   },
   {
@@ -1853,16 +1904,16 @@
    "auto": true
   },
   {
-   "inst": "C.D. Howe Institute",
-   "place": "Toronto",
+   "inst": "Fraser Institute",
+   "place": "Vancouver",
    "kind": "Publication",
    "by": "",
    "date": "Dec. 22, 2026",
    "d": "2026-12-22",
    "pic": "chart",
-   "u": "https://cdhowe.org/publication/we-need-more-banking-competition-more-flexible-capital-rules-are-an-answer/",
-   "t": "We Need More Banking Competition. More Flexible Capital Rules Are an Answer",
-   "g": "Proposed rules from the Office of the Superintendent of Financial Institutions are aimed at increasing competition in lending. Credit unions, however, still need more room to grow. Peter MacKenzie has two suggestions. From: Peter MacKenzie Date: December 22, 2026 The federal government says it wants more competition…",
+   "u": "https://www.fraserinstitute.org/commentary/newfoundland-government-should-resolve-reform-broken-health-care-system-2027",
+   "t": "Newfoundland government should resolve to reform broken health-care system in 2027",
+   "g": "Newfoundland government should resolve to reform broken health-care system in 2027 beng Tue, 12/22/2026 - 09:22 EST. READ TIME 3 MIN. Wait times for health care in Newfoundland and Labrador hit another all-time high this year, alongside a new record-high level of spending. If the Wakeham government wants to actually…",
    "auto": true
   },
   {
@@ -1892,55 +1943,16 @@
    "auto": true
   },
   {
-   "inst": "Heritage Foundation",
-   "place": "Washington",
+   "inst": "Fraser Institute",
+   "place": "Vancouver",
    "kind": "Publication",
    "by": "",
    "date": "Dec. 21, 2026",
    "d": "2026-12-21",
    "pic": "chart",
-   "u": "https://www.heritage.org/technology/commentary/ai-and-immigration",
-   "t": "AI and Immigration",
-   "g": "A few years ago, AI was just a super-charged Google. Now it can do many administrative tasks, basic legal analysis, drafting and more. Very soon, advanced robots and machines trained by AI will come for manual labor jobs too. The disruption it will cause in the domestic workforce is political dynamite, but less…",
-   "auto": true
-  },
-  {
-   "inst": "Heritage Foundation",
-   "place": "Washington",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 21, 2026",
-   "d": "2026-12-21",
-   "pic": "chart",
-   "u": "https://www.heritage.org/china/commentary/trump-cracking-down-chip-smuggling-china",
-   "t": "Trump Is Cracking Down on Chip Smuggling to China",
-   "g": "Ask Beijing whether it would sell its best AI chips to its main strategic rival, and the answer is obvious. Chinese officials, former Australian Prime Minister Kevin Rudd said recently , would “roll on the floor laughing” at the question. Yet for the past two years, that is roughly what America has been doing. Through…",
-   "auto": true
-  },
-  {
-   "inst": "Lowy Institute",
-   "place": "Sydney",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 17, 2026",
-   "d": "2026-12-17",
-   "pic": "chart",
-   "u": "https://www.lowyinstitute.org/the-interpreter/icj-ruling-on-rohingya-puts-asean-s-relevance-at-stake",
-   "t": "ICJ ruling on Rohingya puts ASEAN’s relevance at stake",
-   "g": "ASEAN’s non-interference instinct now collides with a genocide verdict it cannot wish away.",
-   "auto": true
-  },
-  {
-   "inst": "Lowy Institute",
-   "place": "Sydney",
-   "kind": "Publication",
-   "by": "",
-   "date": "Dec. 17, 2026",
-   "d": "2026-12-17",
-   "pic": "chart",
-   "u": "https://www.lowyinstitute.org/the-interpreter/south-koreans-learn-to-live-without-the-north-maybe-against-it",
-   "t": "South Koreans learn to live without the North – maybe against it",
-   "g": "As younger South Koreans stop seeing the North as family, the psychological guardrails against conflict might be weakening.",
+   "u": "https://www.fraserinstitute.org/commentary/top-personal-income-tax-rates-texas-now-enjoys-large-competitive-advantage-over-alberta",
+   "t": "Top personal income tax rates—Texas now enjoys large competitive advantage over Alberta",
+   "g": "Top personal income tax rates—Texas now enjoys large competitive advantage over Alberta beng Mon, 12/21/2026 - 08:04 EST. READ TIME 3 MIN. According to a recent study , Alberta’s economy has generally been stagnant in recent years whereas Texas, another jurisdiction with a large energy sector, has prospered. As a…",
    "auto": true
   }
  ],
@@ -1951,6 +1963,13 @@
    "The top 10 takes of 2026",
    "https://www.theglobeandmail.com/opinion/editorials/article-the-top-10-takes-of-2026/",
    "2026-12-27T11:45:00+00:00"
+  ],
+  [
+   "The Hub",
+   "Opinion",
+   "The loonie will fall to 68 cents: The Hub predicts 2027",
+   "https://thehub.ca/2026/12/28/business-investment-will-rise-and-the-loonie-will-fall-to-68-cents-the-hub-predicts-2027/",
+   "2026-12-28T08:00:00+00:00"
   ],
   [
    "The New York Times",
@@ -2006,8 +2025,8 @@
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "Christmas may be over, but Ottawa shoppers are still looking to stretch their dollars with Boxing Week discounts, The Canadian Press reports.",
    "US launches airstrikes on Cuba, a major escalation after threatening the island for months, Times Colonist reports.",
+   "Megaspeed International, which is at the centre of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips, The Associated Press reports.",
    "A shooting at a Sikh temple in northern California left six people hospitalized on Sunday, authorities said.",
-   "Early official results on Monday confirmed a sweeping victory of chemistry academic Radomir Saicic in a weekend presidential election in Serbia, reasserting the dominance of a, The Canadian Press reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -2017,7 +2036,6 @@
    "Toronto Star",
    "Winnipeg Free Press",
    "Global News",
-   "Nunatsiaq News",
    "Daily Hive",
    "Edmonton Journal",
    "Vancouver Sun"
@@ -2053,17 +2071,6 @@
       "Global News",
       1,
       "https://globalnews.ca/news/12208079/us-strikes-cuba-donald-trump/"
-     ]
-    ]
-   },
-   {
-    "h": "Ottawa gives $125M for Indigenous consortium to buy in to Northwestel",
-    "u": "https://nunatsiaq.com/stories/article/ottawa-gives-125m-to-buy-indigenous-minority-ownership-of-northwestel/",
-    "o": [
-     [
-      "Nunatsiaq News",
-      1,
-      "https://nunatsiaq.com/stories/article/ottawa-gives-125m-to-buy-indigenous-minority-ownership-of-northwestel/"
      ]
     ]
    },
@@ -2132,20 +2139,21 @@
       "https://globalnews.ca/news/12207789/cuba-us-tensions-canada-response/"
      ]
     ]
+   },
+   {
+    "h": "Urbanized Vancouver Fairmont sub-penthouse sells for $2M+ below asking price",
+    "u": "https://dailyhive.com/vancouver/vancouver-fairmont-sub-penthouse-suite-sold",
+    "o": [
+     [
+      "Daily Hive",
+      2,
+      "https://dailyhive.com/vancouver/vancouver-fairmont-sub-penthouse-suite-sold"
+     ]
+    ]
    }
   ]
  },
  "smaller": [
-  {
-   "o": "CKLB Radio",
-   "region": "N.W.T.",
-   "arctic": true,
-   "h": "Slipping Arctic ice levels match mild winter outlook",
-   "u": "https://cklbradio.com/2026/12/27/slipping-arctic-ice-levels-match-mild-winter-outlook/",
-   "t": "Sun 10:48 p.m.",
-   "desc": "If the thin ice on Yellowknife’s Frame Lake that’s forced the postponement of New Year’s Eve fireworks has you concerned, then learning that the extent of Arctic sea ice is the lowest since 1978 in all the major analyses might cause further",
-   "img": "https://cklbradio.com/wp-content/uploads/2026/12/Sea-ice-extent-as-of-late-December-2026-2-1000x600.jpg"
-  },
   {
    "o": "Yukon News",
    "region": "Yukon",
@@ -2177,14 +2185,24 @@
    "img": "https://www.vmcdn.ca/f/files/shared/site_images/weather/share_weather_soo.png"
   },
   {
-   "o": "NB Media Co-op",
-   "region": "New Brunswick",
+   "o": "BayToday",
+   "region": "North Bay",
    "arctic": false,
-   "h": "Family of Jeff Houlahan launches website to memorialize Palestinian children killed in Gaza genocide",
-   "u": "https://nbmediacoop.org/2026/12/28/family-of-jeff-houlahan-launches-website-to-memorialize-palestinian-children-killed-in-gaza/",
+   "h": "Good morning, North Bay! Here's today's weather!",
+   "u": "https://www.baytoday.ca/good-morning/good-morning-north-bay-heres-todays-weather-13160182",
    "t": "Mon 6:00 a.m.",
-   "desc": "A few weeks before his sudden death earlier this year, University of New Brunswick professor and activist Jeff Houlahan described",
-   "img": "https://nbmediacoop.org/wp-content/uploads/2026/12/20261028_195148-scaled.jpg"
+   "desc": "Here's a look at the current local weather and gas prices",
+   "img": "https://www.vmcdn.ca/f/files/shared/good-morning/north-bay/2026-12-22goodmorningnorthbaybct-7-yard-decor-north-bay-brenda.jpeg;w=1200;h=800;mode=crop"
+  },
+  {
+   "o": "TimminsToday",
+   "region": "Timmins",
+   "arctic": false,
+   "h": "Good morning, Timmins! Here's today's weather!",
+   "u": "https://www.timminstoday.com/good-morning/good-morning-timmins-heres-todays-weather-13156098",
+   "t": "Mon 6:00 a.m.",
+   "desc": "Here's a look at the current local weather and gas prices",
+   "img": ""
   }
  ],
  "clocks": [
@@ -2314,15 +2332,15 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Mon 3:27 a.m.",
-   "iso": "2026-12-28T08:27:31+00:00",
-   "title": "Singapore brings criminal charges against Megaspeed over alleged illegal transfers of Nvidia chips",
-   "summary": "Megaspeed International, at the centre of a US investigation involving Nvidia, was charged on Monday in Singapore over the alleged illegal transfer of high-value servers containing Nvidia AI chips.",
-   "outlet": "Euronews, The Japan Times (Reuters), CBS News, Toronto Star (AP), NBC News, BBC News, Al Jazeera",
+   "t": "Mon 6:38 a.m.",
+   "iso": "2026-12-28T11:38:36+00:00",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "summary": "Megaspeed International, which is at the centre of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips.",
+   "outlet": "CTV News + Toronto Star + CP24 + BNN Bloomberg, Euronews, The Japan Times (Reuters), CBS News, NBC News, BBC News, Al Jazeera",
    "n": 7,
-   "url": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid",
-   "img": "live/img/ca-ed458ca7eaac.jpg",
-   "img_src": "https://images.euronews.com/articles/stories/10/05/02/63/1200x675_cmsv2_7ea19925-3e51-5239-b6a9-02ce5cc6d143-10050263.jpg"
+   "url": "https://www.ctvnews.ca/sci-tech/article/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+   "img": "live/img/ca-9e4c4e4eab93.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/C4E6ZKSLWM3ML7B2SJGIINSCZI.jpg?smart=true&auth=6797f72f9e6afce1d12d5f94232f06710e6cc4c6e30f3837b8177e4141a76a7e&width=1200&height=630"
   },
   {
    "desk": "world",
@@ -2351,19 +2369,6 @@
    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/e/41/e41b739f-af5f-5e6a-97b4-503b377ec5c2/6b2d8b55204aa.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Mon 6:37 a.m.",
-   "iso": "2026-12-28T11:37:36+00:00",
-   "title": "US launches 'precision strike against Cuba,' Trump says",
-   "summary": "President Donald Trump said in a post to social media early on Monday morning that the U.S. launched \"a precision strike against Cuba.\"",
-   "outlet": "ABC News, PBS NewsHour + CTV News + CP24 + Times Colonist + 1 more (AP), Al Jazeera, Global News (Reuters), Middle East Eye",
-   "n": 5,
-   "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
-   "img": "live/img/ca-6a1a62ca5c0c.jpg",
-   "img_src": "https://i.abcnewsfe.com/a/f4f871cd-461c-46cf-9b94-6e585652c601/GettyImages-2310971956_1798450231012_hpMain_16x9.jpg?w=1600"
-  },
-  {
    "desk": "us",
    "pic": "podium",
    "t": "Mon 6:12 a.m.",
@@ -2375,6 +2380,19 @@
    "url": "https://www.ctvnews.ca/world/article/shooting-at-northern-california-sikh-temple-leaves-6-hospitalized/",
    "img": "live/img/ca-f8757dd80ae6.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/QVZODZP54JQPJIS3FG7Z2C7DT4.jpg?smart=true&auth=c6c40304c5eb04dd97e8be99d3f09ca0e4f9fcb71ee4b9f9c0264785d40f3497&width=1200&height=630"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Mon 6:37 a.m.",
+   "iso": "2026-12-28T11:37:36+00:00",
+   "title": "US launches 'precision strike against Cuba,' Trump says",
+   "summary": "President Donald Trump said in a post to social media early on Monday morning that the U.S. launched \"a precision strike against Cuba.\"",
+   "outlet": "ABC News, PBS NewsHour + CTV News + CP24 + Times Colonist + 1 more (AP), Al Jazeera, Global News (Reuters)",
+   "n": 4,
+   "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+   "img": "live/img/ca-6a1a62ca5c0c.jpg",
+   "img_src": "https://i.abcnewsfe.com/a/f4f871cd-461c-46cf-9b94-6e585652c601/GettyImages-2310971956_1798450231012_hpMain_16x9.jpg?w=1600"
   },
   {
    "desk": "world",
@@ -2461,7 +2479,7 @@
    "iso": "2026-12-28T11:18:33+00:00",
    "title": "World shares are mixed and U.S. futures slip after U.S. launches strikes on Cuba",
    "summary": "U.S. futures slipped Monday and oil prices climbed after the United States announced it launched strikes on Cuba’s drone and missile program.",
-   "outlet": "CTV News + ABC News + CP24 + BNN Bloomberg",
+   "outlet": "CTV News + CP24 + BNN Bloomberg",
    "n": 1,
    "url": "https://www.ctvnews.ca/business/article/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba/",
    "img": "live/img/ca-6a7f84261b71.jpg",
@@ -2653,6 +2671,18 @@
   {
    "pic": "city",
    "author": "",
+   "outlet": "The Logic",
+   "date": "Mon 5:45 a.m.",
+   "iso": "2026-12-28T10:45:16+00:00",
+   "hed": "Kepler’s Mina Mitry tops The Logic’s reader survey as Canada’s innovator of the year in 2026",
+   "href": "https://thelogic.co/intelligence/subscriber-survey/innovation-leader-2026/",
+   "img": "https://thelogic.co/wp-content/uploads/2026/12/Mina_Mitry_Kepler_Toronto_May2026_Sammy_Kogan_CP176362204_1920x1280.jpg",
+   "dek": "From a U of T spinout to a US$430-million capital raise to a constellation of hundreds of satellites, Kepler Communications has become one of the country's most dynamic companies",
+   "auto": true
+  },
+  {
+   "pic": "city",
+   "author": "",
    "outlet": "Canada's National Observer",
    "date": "Mon 3:55 a.m.",
    "iso": "2026-12-28T08:55:13+00:00",
@@ -2791,43 +2821,23 @@
    ]
   },
   {
-   "o": "Toronto Star",
-   "ca": true,
-   "h": [
-    "Toronto Star News - Breaking News Stories",
-    "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
-    "Maple Leafs fire head coach Jim Hiller after 40 games, hire Gerard Gallant",
-    "She was left bruised by an Ontario med spa. Her quest for accountability landed her injectors on a nursing watchdog list",
-    "A legal Ontario gun owner insists: I didn’t point a gun at an OPP officer’s kid — even though the ‘donkey kick’ prank was stupid",
-    "Move over, Queen West: A new wave of cocktail bars is giving Toronto’s east end its own buzz"
-   ],
-   "u": [
-    "",
-    "https://www.thestar.com/news/world/americas/trump-says-us-has-launched-strikes-on-cuba-s-drone-and-missile-program/article_c3b842d0-5f03-5431-b3a1-ec5b508ddace.html",
-    "https://www.thestar.com/sports/leafs/maple-leafs-fire-head-coach-jim-hiller-after-just-40-games/article_1a3930eb-9264-47f5-908c-aa9096a41370.html",
-    "https://www.thestar.com/news/investigations/she-was-left-bruised-by-an-ontario-med-spa-her-quest-for-accountability-landed-her-injectors-on-a-nursing-watchdog-list/article_cac354ca-929e-4381-9598-78a064b34893.html",
-    "https://www.thestar.com/news/ontario/a-legal-ontario-gun-owner-insists-i-didn-t-point-a-gun-at-an-opp-officer-s-kid-even-though-the-donkey-kick-prank-was-stupid/article_8572a036-4982-43a9-a346-9027679d73bc.html",
-    "https://www.thestar.com/life/food-and-drink/for-years-they-had-to-head-west-for-drinks-now-a-cocktail-boom-is-keeping-toronto-s-east-end-local/article_57ffa06f-631d-42a1-939a-6eee897a4579.html"
-   ]
-  },
-  {
    "o": "National Post",
    "ca": true,
    "h": [
     "'A romantic spot': The royal love nest that is Nova Scotia's latest historic property",
     "A wake-up call for Canadians, from NY Times columnist Bret Stephens",
-    "What Canada's lone elected senator thinks about all the upper-house drama",
+    "U.S. launches 'precision strike' on Cuba targeting drone-making facility: Trump",
+    "Trump says Cuba arming up, as Republican senator argues against war calls for economic sanctions",
     "Should holiday guests pay for what they break? 'Tis the season to settle the bill",
-    "Eisenkot warns escalating protest violence threatens Israel's national unity",
-    "Serbian chemistry professor Radomir Saicic elected president on strength of student-led movement"
+    "Eisenkot warns escalating protest violence threatens Israel's national unity"
    ],
    "u": [
     "https://nationalpost.com/news/canada/a-romantic-spot-the-royal-love-nest-that-is-nova-scotias-latest-historic-property/",
     "https://nationalpost.com/news/world/israel-middle-east/a-wake-up-call-for-canadians-from-ny-times-columnist-bret-stephens/",
-    "https://nationalpost.com/news/canada/what-canadas-lone-elected-senator-thinks-about-all-the-upper-house-drama/",
+    "https://nationalpost.com/news/world/united-states/u-s-launches-precision-strike-on-cuba-targeting-drone-making-facility-trump/",
+    "https://nationalpost.com/news/republican-senator-cuba-economic-sanctions-not-war/",
     "https://nationalpost.com/modern-life/should-holiday-guests-pay-for-what-they-break/",
-    "https://nationalpost.com/news/world/israel-middle-east/israel-eisenkot-netanyahu-protest-violent/",
-    "https://nationalpost.com/news/serbia-chemistry-professor-presidential-election/"
+    "https://nationalpost.com/news/world/israel-middle-east/israel-eisenkot-netanyahu-protest-violent/"
    ]
   },
   {
@@ -2910,9 +2920,9 @@
    "h": [
     "Military used F-35 fighter jets to carry out ‘precision strikes,’ Hegseth says",
     "Rubio had been in direct contact with Cuban officials ahead of U.S. strikes",
-    "Cuban Americans describe hope: ‘I feel very emotional thinking about my family’",
+    "Cuban Americans celebrate in Miami’s Little Havana",
     "NBC News’ Tom Llamas sheds light on Cuban strife pre-U.S. strike",
-    "Cuban Americans in Miami's Little Havana react to U.S. ‘precision’ strike on Cuba",
+    "Cubans describe life amid a severe water shortage",
     "NBC News’ José Díaz-Balart examines past U.S.-Cuba military tensions"
    ],
    "u": [
@@ -2920,7 +2930,7 @@
     "https://www.nbcnews.com/video/rubio-had-been-in-direct-contact-with-cuban-officials-ahead-of-u-s-strikes-275942469800",
     "https://www.nbcnews.com/video/cuban-americans-feeling-very-emotional-thinking-of-generations-who-hoped-for-a-free-cuba-275944517563",
     "https://www.nbcnews.com/video/nbc-news-tom-llamas-sheds-light-on-cuban-strife-pre-u-s-strike-275942469534",
-    "https://www.nbcnews.com/video/cuban-americans-in-miami-s-little-havana-react-to-u-s-precision-strike-on-cuba-275942981506",
+    "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
     "https://www.nbcnews.com/video/nbc-news-jose-diaz-balart-examines-past-u-s-cuba-military-tensions-275943493706"
    ]
   },
@@ -2994,7 +3004,7 @@
     "url": "https://www.youtube.com/watch?v=TFySLYy8DZY",
     "img": "https://i.ytimg.com/vi/TFySLYy8DZY/hqdefault.jpg",
     "story": "U.S. launches ‘precision strike' against Cuba",
-    "watching": "12K",
+    "watching": "11K",
     "also": [
      {
       "net": "ABC News",
@@ -3071,7 +3081,7 @@
     "url": "https://www.youtube.com/watch?v=ts3oTDULoOE",
     "img": "https://i.ytimg.com/vi/ts3oTDULoOE/hqdefault.jpg",
     "story": "Cuban airspace after US launches strikes on Cuba",
-    "watching": "662",
+    "watching": "735",
     "also": [
      {
       "net": "Reuters",
@@ -3134,7 +3144,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "68"
+    "watching": "78"
    },
    {
     "net": "Reuters",
@@ -3143,7 +3153,7 @@
     "url": "https://www.youtube.com/watch?v=dW3lesPY9Wk",
     "img": "https://i.ytimg.com/vi/dW3lesPY9Wk/hqdefault.jpg",
     "story": "Havana port after US military strike",
-    "watching": "239"
+    "watching": "308"
    },
    {
     "net": "Sky News",
@@ -3152,10 +3162,37 @@
     "url": "https://www.youtube.com/watch?v=tSGuyI06MGs",
     "img": "https://i.ytimg.com/vi/tSGuyI06MGs/hqdefault.jpg",
     "story": "US attacks Cuba",
-    "watching": "3.2K"
+    "watching": "3.1K"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "net": "Sky News",
+    "r": "world",
+    "title": "President Trump news conference following US strike on Cuba",
+    "url": "https://www.youtube.com/watch?v=07UIz08jCYI",
+    "img": "https://i.ytimg.com/vi/07UIz08jCYI/hqdefault.jpg",
+    "story": "President Trump news conference following US strike on Cuba",
+    "when": "2026-12-28T14:30:00+00:00",
+    "breaking": false,
+    "reports": [
+     {
+      "outlet": "ABC News",
+      "title": "US launches 'precision strike against Cuba,' Trump says",
+      "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+      "t": "Mon 6:37 a.m.",
+      "iso": "2026-12-28T11:37:36+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "US launches strike against Cuba, Trump says",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "t": "Mon 2:14 a.m.",
+      "iso": "2026-12-28T07:14:26+00:00"
+     }
+    ]
+   }
+  ],
   "always": [
    {
     "net": "CBC News",
@@ -3202,6 +3239,15 @@
  "pm": [],
  "blogs_auto": [
   {
+   "net": "ABC News",
+   "story": "Trump says the U.S. has carried out a 'precision strike' on ",
+   "title": "Cuba strike live updates: Trump says US targeted Cuban drones, missiles in Havana",
+   "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+   "updated": "2026-12-28T11:32:31+00:00",
+   "ended": false,
+   "img": "https://i.abcnewsfe.com/a/715d0375-3525-4501-a078-0d5e8eb9d0b4/Havana-DB-261228_1798457089711_hpMain_16x9.jpg?w=1600"
+  },
+  {
    "net": "Middle East Eye",
    "story": "Iran claims 'US defeat on Iran' behind attack on Cuba",
    "title": "Iran claims 'US defeat on Iran' behind attack on Cuba",
@@ -3224,7 +3270,7 @@
    "story": "Trump says the U.S. has carried out a 'precision strike' on ",
    "title": "US strikes Cuba live: Trump announces Havana port attacks",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-   "updated": "2026-12-28T11:40:00+00:00",
+   "updated": "2026-12-28T11:43:27+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261228__E3H88KE__v2__HighRes__TopshotCubaUsPoliticsAttack-1798446218.jpg?resize=1920%2C1440"
   }
@@ -3279,27 +3325,7 @@
    "views": []
   }
  },
- "canangle": {
-  "auto-e87a2a7a": {
-   "story": "",
-   "us": true,
-   "specific": 0,
-   "stories": [
-    {
-     "t": "Mon 6:34 a.m.",
-     "iso": "2026-12-28T11:34:02+00:00",
-     "outlet": "CTV News",
-     "title": "Bangladesh bars former prime minister Sheikh Hasina’s return as deadly violence erupts",
-     "url": "https://www.ctvnews.ca/world/article/bangladesh-bars-former-prime-minister-sheikh-hasinas-return-as-deadly-violence-erupts/",
-     "ca": true,
-     "tie": "Canada and the U.S.",
-     "moved": true
-    }
-   ],
-   "official": [],
-   "views": []
-  }
- },
+ "canangle": {},
  "canangle_live": {
   "https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-us-military-aggression-against-cuba": {
    "story": "Iran condemns US 'military aggression' against Cuba",
@@ -3664,59 +3690,74 @@
    "auto": true,
    "desk": "World",
    "status": "Developing",
-   "at": "2026-12-28T08:27:31+00:00",
+   "at": "2026-12-28T11:38:36+00:00",
    "exact": true,
-   "img": "live/img/auto-f2fba9b4-25c9814767.jpg",
-   "credit": "via Toronto Star",
+   "img": "live/img/auto-f2fba9b4-b6b99f8627.jpg",
+   "credit": "via CP24",
    "pic": "globe",
    "h": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-   "lede": "KUALA LUMPUR, Malaysia (AP) — Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of",
+   "lede": "Megaspeed International, which is at the centre of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips.",
    "newl": "Now carried by 7 independent newsrooms.",
    "rows": [
+    [
+     "CTV News",
+     "Megaspeed International, which is at the centre of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips.",
+     [
+      1
+     ]
+    ],
     [
      "Euronews",
      "Megaspeed International, at the centre of a US investigation involving Nvidia, was charged on Monday in Singapore over the alleged illegal transfer of high-value servers containing Nvidia AI chips.",
      [
-      1
+      4
      ]
     ],
     [
      "The Japan Times",
      "The ​case has drawn scrutiny in Washington, where Nvidia CEO Jensen Huang has faced questions over Megaspeed’s links to ‌the chipmaker.",
      [
-      2
+      5
      ]
     ],
     [
      "CBS News",
      "Singapore has become the first country to charge Megaspeed, the company at the center of a U.S. investigation into the alleged transfer of AI chips.",
      [
-      3
+      6
      ]
     ],
     [
      "Toronto Star",
      "KUALA LUMPUR, Malaysia (AP) — Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of",
      [
-      4
+      7
      ]
     ],
     [
      "NBC News",
      "They are the Southeast Asian city-state’s first criminal charges against Megaspeed, the company at the center of the scandal involving Nvidia CEO Jensen Huang.",
      [
-      5
-     ]
-    ],
-    [
-     "BBC News",
-     "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-     [
-      6
+      8
      ]
     ]
    ],
    "src": [
+    [
+     "CTV News",
+     "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "https://www.ctvnews.ca/sci-tech/article/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/"
+    ],
+    [
+     "CP24",
+     "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "https://www.cp24.com/news/world/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/"
+    ],
+    [
+     "BNN Bloomberg",
+     "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/"
+    ],
     [
      "Euronews",
      "Singapore brings criminal charges against Megaspeed over alleged illegal transfers of Nvidia chips",
@@ -3753,7 +3794,7 @@
      "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
     ]
    ],
-   "lead": 4
+   "lead": 2
   }
  ],
  "geo": {
