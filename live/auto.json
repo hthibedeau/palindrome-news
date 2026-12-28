@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-28T02:31:02.558057+00:00",
- "checkedLabel": "Sun 9:31 p.m.",
+ "checked": "2026-12-28T02:41:02.956160+00:00",
+ "checkedLabel": "Sun 9:41 p.m.",
  "stories": [
   {
    "key": "top",
@@ -31,6 +31,24 @@
  ],
  "wire": [
   [
+   "Sun 9:37 p.m.",
+   "Latest",
+   "Japan executes 2 death row inmates including 2016 care home killer",
+   "ABC News",
+   "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
+   "2026-12-28T02:37:15+00:00",
+   6
+  ],
+  [
+   "Sun 9:16 p.m.",
+   "World",
+   "Three explosions in Beirut’s southern suburbs",
+   "Al Jazeera",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+   "2026-12-28T02:16:37+00:00",
+   1
+  ],
+  [
    "Sun 9:16 p.m.",
    "Canada",
    "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
@@ -38,15 +56,6 @@
    "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-international-space-station-9.7475458",
    "2026-12-28T02:16:33.109000+00:00",
    1
-  ],
-  [
-   "Sun 9:14 p.m.",
-   "World",
-   "Japan executes 2 death row inmates including 2016 care home killer",
-   "CTV News",
-   "https://www.ctvnews.ca/world/article/japan-executes-2-death-row-inmates-including-2016-care-home-killer/",
-   "2026-12-28T02:14:20+00:00",
-   5
   ],
   [
    "Sun 9:04 p.m.",
@@ -245,15 +254,6 @@
    "https://www.ctvnews.ca/toronto/article/suspect-wanted-in-connection-with-unprovoked-stabbing-robbery-at-mississauga-food-franchise/",
    "2026-12-28T00:19:30+00:00",
    2
-  ],
-  [
-   "Sun 7:17 p.m.",
-   "Latest",
-   "Spacewalkers free jammed coolant line, proceed with pump swap out",
-   "CBS News",
-   "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
-   "2026-12-28T00:17:28+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -293,7 +293,7 @@
    "theme": ""
   },
   {
-   "score": 14,
+   "score": 12,
    "title": "Bob Rae urges Ottawa to take stronger stance against U.S. intervention in Cuba",
    "url": "https://www.ctvnews.ca/politics/article/bob-rae-urges-ottawa-to-take-stronger-stance-against-us-intervention-in-cuba/",
    "outlets": 12,
@@ -327,17 +327,9 @@
   },
   {
    "score": 8,
-   "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
-   "url": "https://www.timescolonist.com/world-news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election-13173076",
-   "outlets": 6,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 7,
    "title": "Japan executes 2 death row inmates including 2016 care home killer",
-   "url": "https://www.ctvnews.ca/world/article/japan-executes-2-death-row-inmates-including-2016-care-home-killer/",
-   "outlets": 5,
+   "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
+   "outlets": 6,
    "why": [],
    "theme": ""
   },
@@ -345,6 +337,14 @@
    "score": 7,
    "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
    "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+   "outlets": 5,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 7,
+   "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+   "url": "https://www.timescolonist.com/world-news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election-13173076",
    "outlets": 5,
    "why": [],
    "theme": ""
@@ -820,7 +820,7 @@
    },
    {
     "title": "Bob Rae urges Ottawa to take stronger stance against U.S. intervention in Cuba",
-    "score": 14,
+    "score": 12,
     "why": "not built: only 1 independent report(s) (12 sites)"
    },
    {
@@ -829,17 +829,17 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
-    "score": 8,
-    "why": "not built: only 2 independent report(s) (4 sites)"
-   },
-   {
     "title": "Japan executes 2 death row inmates including 2016 care home killer",
-    "score": 7,
+    "score": 8,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "score": 7,
+    "why": "not built: only 2 independent report(s) (4 sites)"
+   },
+   {
+    "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
     "score": 7,
     "why": "not built: only 2 independent report(s) (4 sites)"
    },
@@ -1100,7 +1100,7 @@
    "id": "PwEQuQYn0ZY",
    "r": "us",
    "o": "CNN",
-   "t": "The dangers of AI are growing, so why aren’t we slowing down the AI race?",
+   "t": "Is the AI race a Prisoner’s Dilemma?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=PwEQuQYn0ZY",
@@ -1939,12 +1939,12 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "Weather",
-   "label": "Special Weather Statement in effect. Labrador City and…",
-   "u": "https://vocm.com/2026/12/27/special-weather-statement-in-effect-churchill-falls-and-vicinity/",
-   "title": "Special Weather Statement in effect. Labrador City and Wabush",
-   "outlet": "VOCM",
-   "t": "Sun 3:52 p.m.",
+   "w": "Water Street",
+   "label": "Oceanex propane leak shuts down section of Water Street in…",
+   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/oceanex-propane-leak-9.7475299?cmp=rss",
+   "title": "Oceanex propane leak shuts down section of Water Street in St. John's",
+   "outlet": "CBC News",
+   "t": "Sun 10:47 a.m.",
    "hot": false
   },
   {
@@ -2042,23 +2042,10 @@
    "iso": "2026-12-28T00:54:37+00:00",
    "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
    "summary": "",
-   "outlet": "Times Colonist + CTV News + CP24 (CP), BBC News, Euronews, Al Jazeera",
-   "n": 4,
+   "outlet": "Times Colonist + CTV News + CP24 (CP), BBC News, Al Jazeera",
+   "n": 3,
    "url": "https://www.timescolonist.com/world-news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election-13173076",
    "img": ""
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Sun 4:44 p.m.",
-   "iso": "2026-12-27T21:44:15+00:00",
-   "title": "Trump says he plans to ban US cash transfers to Somalia",
-   "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
-   "outlet": "BBC News, Euronews, The Hill",
-   "n": 3,
-   "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-   "img": "live/img/ca-b0b6e08bd255.jpg",
-   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b120/live/497e2630-0250-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
    "desk": "world",
@@ -2152,17 +2139,30 @@
    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/custom/image/f84403b8-7d76-11ee-9d02-a72a4951957f.png?resize=600%2C600"
   },
   {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Sun 4:44 p.m.",
+   "iso": "2026-12-27T21:44:15+00:00",
+   "title": "Trump says he plans to ban US cash transfers to Somalia",
+   "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+   "outlet": "BBC News, The Hill",
+   "n": 2,
+   "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+   "img": "live/img/ca-b0b6e08bd255.jpg",
+   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b120/live/497e2630-0250-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
    "desk": "world",
    "pic": "globe",
-   "t": "Sun 9:14 p.m.",
-   "iso": "2026-12-28T02:14:20+00:00",
+   "t": "Sun 9:37 p.m.",
+   "iso": "2026-12-28T02:37:15+00:00",
    "title": "Japan executes 2 death row inmates including 2016 care home killer",
-   "summary": "Japan on Monday executed two death row inmates, including a man convicted of a 2016 mass murder at a care centre near Tokyo, justice officials said.",
-   "outlet": "CTV News + Toronto Star + The Canadian Press (via Winnipeg Free Press) + Times Colonist + 1 more",
+   "summary": "Japanese officials say the country has executed two death row inmates, including a man convicted of a 2016 mass murder at a care center near Tokyo",
+   "outlet": "ABC News + Toronto Star + The Canadian Press (via Winnipeg Free Press) + Times Colonist + 2 more",
    "n": 1,
-   "url": "https://www.ctvnews.ca/world/article/japan-executes-2-death-row-inmates-including-2016-care-home-killer/",
-   "img": "live/img/ca-777013064beb.jpg",
-   "img_src": "https://www.ctvnews.ca/resizer/v2/WYPNCPLFCN6VDUPOV2QSDGFJMI.jpg?smart=true&auth=c4eb884c22b7e646d85b8778261592627267cbb2198397684af15fca860cb10c&width=1200&height=630"
+   "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
+   "img": "live/img/ca-f57fe9fd8817.jpg",
+   "img_src": "https://i.abcnewsfe.com/a/381e60d8-b45f-4ac9-a1cd-10755c6d2d00/wirestory_65c75528a514399b8cda1f1f2468a556_16x9.jpg?w=1600"
   },
   {
    "desk": "business",
@@ -2575,7 +2575,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "59"
+    "watching": "65"
    },
    {
     "net": "LiveNOW from FOX",
@@ -2584,7 +2584,7 @@
     "url": "https://www.youtube.com/watch?v=shzHk3RKDpg",
     "img": "https://i.ytimg.com/vi/shzHk3RKDpg/hqdefault.jpg",
     "story": "TOP STORIES: NASA spacewalk continues, Israel protest turns violent",
-    "watching": "260"
+    "watching": "233"
    }
   ],
   "upcoming": [],
@@ -2610,6 +2610,10 @@
     "url": "https://www.youtube.com/watch?v=QB5BNdBFujE"
    },
    {
+    "net": "Sky News",
+    "url": "https://www.youtube.com/watch?v=53SxFKpbKDE"
+   },
+   {
     "net": "DW News",
     "url": "https://www.youtube.com/watch?v=LuKwFajn37U"
    },
@@ -2624,10 +2628,6 @@
    {
     "net": "FRANCE 24 English",
     "url": "https://www.youtube.com/watch?v=HvZt-nh9sGg"
-   },
-   {
-    "net": "euronews",
-    "url": "https://www.youtube.com/watch?v=pykpO5kQJ98"
    }
   ]
  },
@@ -2638,7 +2638,7 @@
    "story": "Bangladesh on edge before Sheikh Hasina’s potential return from India",
    "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-   "updated": "2026-12-28T02:30:00+00:00",
+   "updated": "2026-12-28T02:42:27+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fcc583fb5-1798294616.jpg?resize=1920%2C1440"
   },
@@ -2647,18 +2647,9 @@
    "story": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protest",
    "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-   "updated": "2026-12-28T02:20:39+00:00",
+   "updated": "2026-12-28T02:35:02+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261228__E3GN9K4__v1__HighRes__LebanonPolitics-1798419220_8ef583-1798419264.jpg?resize=1200%2C630&quality=80"
-  },
-  {
-   "net": "Middle East Eye",
-   "story": "Trump says he ‘liked’ and ‘signed off on’ killing of Hezbollah command",
-   "title": "Trump says he ‘liked’ and ‘signed off on’ killing of Hezbollah commander, report says",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-liked-and-signed-killing-hezbollah-commander-report-says",
-   "updated": "2026-12-27T23:33:49+00:00",
-   "ended": false,
-   "img": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20gather%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%20December%2026%2C%202026%20afp.jpg"
   }
  ],
  "related": {},
