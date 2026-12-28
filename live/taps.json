@@ -1,10 +1,26 @@
 {
- "checked": "2026-12-28T03:00:08.937612+00:00",
- "labels": 160,
+ "checked": "2026-12-28T11:57:54.809745+00:00",
+ "labels": 197,
  "problems": [],
  "guard": {
-  "fixed": [],
-  "disabled": [],
+  "fixed": [
+   {
+    "label": "NBC News",
+    "was": "(card link) nbcnews.com",
+    "now": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+   },
+   {
+    "label": "PBS News",
+    "was": "(card link) pbs.org",
+    "now": "https://www.pbs.org/newshour/politics/a-timeline-of-u-s-cuba-tensions-from-revolution-to-trumps-energy-blockade"
+   }
+  ],
+  "disabled": [
+   {
+    "label": "The Hill Timessubscribers",
+    "href": "https://www.hilltimes.com/2026/10/21/canada-should-continue-to-speak-loudly-and-clearly-despite-u-s-envoys-interference-claims-say-former-diplomats-and-ex-mp/522696/"
+   }
+  ],
   "lifted": []
  }
 }
