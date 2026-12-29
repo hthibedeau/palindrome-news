@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-29T11:43:51.980885+00:00",
- "checkedLabel": "Tue 6:43 a.m.",
+ "checked": "2026-12-29T11:53:51.436697+00:00",
+ "checkedLabel": "Tue 6:53 a.m.",
  "stories": [
   {
    "key": "top",
@@ -104,13 +104,40 @@
  ],
  "wire": [
   [
+   "Tue 6:46 a.m.",
+   "Canada",
+   "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
+   "CBC News",
+   "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960",
+   "2026-12-29T11:46:16.198000+00:00",
+   1
+  ],
+  [
+   "Tue 6:42 a.m.",
+   "World",
+   "Russia and Ukraine set to swap 700 PoWs as Kyiv braces for a major missile strike",
+   "CTV News",
+   "https://www.ctvnews.ca/world/russia-ukraine-war/article/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/",
+   "2026-12-29T11:42:33+00:00",
+   3
+  ],
+  [
+   "Tue 6:41 a.m.",
+   "U.S.",
+   "Critics around the globe rebuke US attack on Cuba as Trump seeks to reassert American dominance",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/americas/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance/article_5cd2d336-40a5-5f7d-b1f5-62b0e3e8f8c0.html",
+   "2026-12-29T11:41:43+00:00",
+   3
+  ],
+  [
    "Tue 6:38 a.m.",
    "Latest",
    "Plane crashes in Nigeria, killing 4",
    "ABC News",
    "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
    "2026-12-29T11:38:12+00:00",
-   1
+   2
   ],
   [
    "Tue 6:34 a.m.",
@@ -122,12 +149,12 @@
    1
   ],
   [
-   "Tue 6:29 a.m.",
-   "Latest",
-   "More than 30K without power in the Maritimes, wind and rain warnings still in effect",
+   "Tue 6:30 a.m.",
+   "Canada",
+   "More than 80,000 Quebec households without power, REM service disrupted during winter storm",
    "CTV News",
-   "https://www.ctvnews.ca/atlantic/article/more-than-30k-without-power-in-the-maritimes-wind-and-rain-warnings-still-in-effect/",
-   "2026-12-29T11:29:47+00:00",
+   "https://www.ctvnews.ca/montreal/article/more-than-70000-quebec-households-without-power-rem-shut-down-during-winter-storm/",
+   "2026-12-29T11:30:48+00:00",
    2
   ],
   [
@@ -300,33 +327,6 @@
    "https://nationalpost.com/modern-life/relentless-requests-for-online-ratings-feedback/",
    "2026-12-29T11:00:00+00:00",
    1
-  ],
-  [
-   "Tue 5:59 a.m.",
-   "World",
-   "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
-   "2026-12-29T10:59:24+00:00",
-   1
-  ],
-  [
-   "Tue 5:58 a.m.",
-   "World",
-   "Catch up on the AP’s coverage of the US airstrikes on Cuba",
-   "Toronto Star",
-   "https://www.thestar.com/news/world/americas/catch-up-on-the-ap-s-coverage-of-the-us-airstrikes-on-cuba/article_3ea3af26-c427-5a40-a465-885c54264cf5.html",
-   "2026-12-29T10:58:23+00:00",
-   2
-  ],
-  [
-   "Tue 5:55 a.m.",
-   "Business",
-   "Singapore’s Seatrium bags over US$2.3 billion contract for Mexico LNG project",
-   "CTV News",
-   "https://www.ctvnews.ca/business/article/singapores-seatrium-bags-over-us23-billion-contract-for-mexico-lng-project/",
-   "2026-12-29T10:55:17+00:00",
-   3
   ]
  ],
  "blogs": [
@@ -402,7 +402,7 @@
   },
   {
    "score": 10,
-   "title": "Why does South Korea get a fancier Tim Hortons than Canada?",
+   "title": "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
    "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960",
    "outlets": 5,
    "why": [
@@ -705,7 +705,7 @@
      "americas",
      "congress",
      "trump’s",
-     "trump's"
+     "stevens"
     ],
     "score": 17,
     "outlets": 18,
@@ -1128,20 +1128,20 @@
     "popular": 5,
     "us_election": false,
     "fronts": 9,
-    "fronts_ca": 6,
+    "fronts_ca": 7,
     "fronts_who": [
      "CBC News",
      "CTV News",
      "Global News",
      "Toronto Star",
      "The Globe and Mail",
+     "CP24",
      "BNN Bloomberg",
      "NBC News",
-     "CBS News",
      "BBC News"
     ],
     "judgment": "national",
-    "judgment_why": "National: leading 9 front pages (CBC News, CTV News, Global News, Toronto Star, The Globe and Mail, BNN Bloomberg).",
+    "judgment_why": "National: leading 9 front pages (CBC News, CTV News, Global News, Toronto Star, The Globe and Mail, CP24).",
     "weight": 52
    }
   ],
@@ -1165,15 +1165,15 @@
      "Global News",
      "Toronto Star",
      "The Globe and Mail",
+     "CP24",
      "BNN Bloomberg",
      "NBC News",
-     "CBS News",
      "BBC News"
     ],
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
     "carriers": 26,
     "judgment": "national",
-    "why_judged": "National: leading 9 front pages (CBC News, CTV News, Global News, Toronto Star, The Globe and Mail, BNN Bloomberg)."
+    "why_judged": "National: leading 9 front pages (CBC News, CTV News, Global News, Toronto Star, The Globe and Mail, CP24)."
    },
    {
     "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
@@ -1187,46 +1187,24 @@
     "canada": "none",
     "theme": "",
     "top": false,
-    "fronts": 7,
+    "fronts": 6,
     "fronts_who": [
      "CBC News",
      "Toronto Star",
      "The Globe and Mail",
      "BNN Bloomberg",
      "NBC News",
-     "CBS News",
      "BBC News"
     ],
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
     "carriers": 3,
     "judgment": "national",
-    "why_judged": "National: leading 7 front pages (CBC News, Toronto Star, The Globe and Mail, BNN Bloomberg, NBC News, CBS News)."
+    "why_judged": "National: leading 6 front pages (CBC News, Toronto Star, The Globe and Mail, BNN Bloomberg, NBC News, BBC News)."
    },
    {
-    "title": "North Korea stole virtual assets worth US$6.9 billion in 2026, Seoul says",
-    "url": "https://www.ctvnews.ca/sci-tech/article/north-korea-stole-virtual-assets-worth-us69-billion-in-2026-seoul-says/",
+    "title": "Finland to buy €80mn anti-drone radar after Russian missile strays across border",
+    "url": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border",
     "rank": 3,
-    "live": "",
-    "weight": 29.0,
-    "score": 10,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "tie",
-    "theme": "",
-    "top": false,
-    "fronts": 1,
-    "fronts_who": [
-     "CTV News"
-    ],
-    "rule": "From abroad, tied to Canada",
-    "carriers": 4,
-    "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (national desks)."
-   },
-   {
-    "title": "Putin admits Russian missile crossed into Finland last week, says it was an ‘unintentional’ incident",
-    "url": "https://www.ctvnews.ca/world/article/putin-admits-russian-missile-crossed-into-finland-last-week-says-it-was-an-unintentional-incident/",
-    "rank": 4,
     "live": "",
     "weight": 29.5,
     "score": 9,
@@ -1243,6 +1221,27 @@
     "carriers": 9,
     "judgment": "national",
     "why_judged": "National: affects many people; carried across the country (national desks)."
+   },
+   {
+    "title": "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
+    "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960",
+    "rank": 4,
+    "live": "",
+    "weight": 37.0,
+    "score": 10,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "canadian",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "CTV News"
+    ],
+    "rule": "Canadian, still developing",
+    "carriers": 4,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
    },
    {
     "title": "Third-grade teacher of Canadian World Juniors star goes viral",
@@ -1353,52 +1352,52 @@
   "top_n": 1,
   "more": [
    {
-    "key": "auto-3af11e6b",
+    "key": "auto-fbc7bc11",
     "words": [
-     "korea",
-     "seoul"
+     "seoul",
+     "korea"
     ],
     "score": 10,
     "outlets": 3,
     "carriers": 4,
     "tag": "Developing",
-    "title": "North Korea stole virtual assets worth US$6.9 billion in 2026, Seoul says",
-    "url": "https://www.ctvnews.ca/sci-tech/article/north-korea-stole-virtual-assets-worth-us69-billion-in-2026-seoul-says/",
-    "outlet": "CTV News",
-    "t": "Tue 5:45 a.m.",
-    "iso": "2026-12-29T10:45:20+00:00",
-    "summary": "North Korea stole virtual assets to the tune of 9.3 trillion won (US$6.95 billion) from overseas firms in 2026, the most on record, South Korea’s National Intelligence Service (NIS) said in a report on Tuesday.",
+    "title": "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
+    "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960",
+    "outlet": "CBC News",
+    "t": "Tue 6:46 a.m.",
+    "iso": "2026-12-29T11:46:16.198000+00:00",
+    "summary": "Tim Hortons is a premium café in South Korea, with freshly baked doughnuts and elaborate Canadian-themed restaurants.",
     "first": {
-     "outlet": "CBC News",
-     "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960",
+     "outlet": "National Post",
+     "url": "https://nationalpost.com/news/canada/from-joining-a-christian-choirs-trip-to-korea-to-lng-to-podcasting-stockwell-day-has-been-keeping-busy/",
      "t": "Tue 4:00 a.m.",
-     "title": "Why does South Korea get a fancier Tim Hortons than Canada?",
+     "title": "From joining a Christian choir’s trip to Korea, to LNG, to podcasting. Stockwell Day has been keeping busy",
      "iso": "2026-12-29T09:00:00+00:00"
     },
-    "newest": "2026-12-29T10:45:20+00:00",
+    "newest": "2026-12-29T11:46:16.198000+00:00",
     "photo": {
-     "src": "live/img/auto-3af11e6b-db2f8bc681.jpg",
-     "orig": "https://www.ctvnews.ca/resizer/v2/ZQWEOZGJ7VFAZBSK4HQQXPI5EE.jpg?smart=true&auth=5f288916bd01f4acec0f10dc398d79ca6b636b1fdc38ae219a2a52c8e6b71928&width=1200&height=630",
-     "caption": "In this photo provided on Nov. 17, 2026, by the North Korean government, its leader Kim Jong Un, center, inspects a tourist zone under development during his Nov. 15-16 visit to Samjiyon city, North Korea. (Korean Central News Agency/Korea News Service via AP). — via CTV News",
-     "alt": "In this photo provided on Nov. 17, 2026, by the North Korean government, its leader Kim Jong Un, center, inspects a tourist zone under development during his No",
-     "outlet": "CTV News",
-     "url": "https://www.ctvnews.ca/sci-tech/article/north-korea-stole-virtual-assets-worth-us69-billion-in-2026-seoul-says/",
-     "since": "2026-12-29T11:45:35.619688+00:00"
+     "src": "live/img/auto-fbc7bc11-446b5507d7.jpg",
+     "orig": "https://i.cbc.ca/ais/d88d1019-2ed7-47f0-b183-34e219f760b9,1798056384736/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C5163%2C2904%29%3BResize%3D620",
+     "caption": "A Tim Hortons worker waits at a drive through window in Scarborough, Ont. on Jan. 16, 2026. (Evan Mitsui/CBC) — via CBC News",
+     "alt": "A Tim Hortons worker waits at a drive through window in Scarborough, Ont. on Jan. 16, 2026.",
+     "outlet": "CBC News",
+     "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960",
+     "since": "2026-12-29T11:56:10.980065+00:00"
     },
     "photo_seen": [
-     "https://www.ctvnews.ca/resizer/v2/ZQWEOZGJ7VFAZBSK4HQQXPI5EE.jpg?smart=true&auth=5f288916bd01f4acec0f10dc398d79ca6b636b1fdc38ae219a2a52c8e6b71928&width=1200&height=630"
+     "https://i.cbc.ca/ais/d88d1019-2ed7-47f0-b183-34e219f760b9,1798056384736/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C5163%2C2904%29%3BResize%3D620"
     ],
     "photos": [
      {
-      "src": "live/img/auto-3af11e6b-db2f8bc681.jpg",
-      "orig": "https://www.ctvnews.ca/resizer/v2/ZQWEOZGJ7VFAZBSK4HQQXPI5EE.jpg?smart=true&auth=5f288916bd01f4acec0f10dc398d79ca6b636b1fdc38ae219a2a52c8e6b71928&width=1200&height=630",
-      "caption": "In this photo provided on Nov. 17, 2026, by the North Korean government, its leader Kim Jong Un, center, inspects a tourist zone under development during his Nov. 15-16 visit to Samjiyon city, North Korea. (Korean Central News Agency/Korea News Service via AP). — via CTV News",
-      "alt": "In this photo provided on Nov. 17, 2026, by the North Korean government, its leader Kim Jong Un, center, inspects a tourist zone under development during his No",
-      "outlet": "CTV News",
-      "url": "https://www.ctvnews.ca/sci-tech/article/north-korea-stole-virtual-assets-worth-us69-billion-in-2026-seoul-says/"
+      "src": "live/img/auto-fbc7bc11-446b5507d7.jpg",
+      "orig": "https://i.cbc.ca/ais/d88d1019-2ed7-47f0-b183-34e219f760b9,1798056384736/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C5163%2C2904%29%3BResize%3D620",
+      "caption": "A Tim Hortons worker waits at a drive through window in Scarborough, Ont. on Jan. 16, 2026. (Evan Mitsui/CBC) — via CBC News",
+      "alt": "A Tim Hortons worker waits at a drive through window in Scarborough, Ont. on Jan. 16, 2026.",
+      "outlet": "CBC News",
+      "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960"
      },
      {
-      "src": "live/img/auto-3af11e6b-c5f6183bf2.jpg",
+      "src": "live/img/auto-fbc7bc11-c5f6183bf2.jpg",
       "orig": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/ted012307day3_292011879.jpg",
       "caption": "From: From joining a Christian choir’s trip to Korea, to LNG, to podcasting. Stockwell Day has been keeping busy. — via National Post",
       "alt": "From joining a Christian choir’s trip to Korea, to LNG, to podcasting. Stockwell Day has been keeping busy",
@@ -1408,6 +1407,14 @@
     ],
     "independent": 3,
     "reports": [
+     {
+      "t": "Tue 6:46 a.m.",
+      "iso": "2026-12-29T11:46:16.198000+00:00",
+      "outlet": "CBC News",
+      "title": "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
+      "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960",
+      "desc": "Tim Hortons is a premium café in South Korea, with freshly baked doughnuts and elaborate Canadian-themed restaurants."
+     },
      {
       "t": "Tue 5:45 a.m.",
       "iso": "2026-12-29T10:45:20+00:00",
@@ -1431,17 +1438,26 @@
       "title": "From joining a Christian choir’s trip to Korea, to LNG, to podcasting. Stockwell Day has been keeping busy",
       "url": "https://nationalpost.com/news/canada/from-joining-a-christian-choirs-trip-to-korea-to-lng-to-podcasting-stockwell-day-has-been-keeping-busy/",
       "desc": "Speaking from Seoul, South Korea, Day was on a trip that unites business and the development of a faith-based, Korean-Canadian choir"
-     },
-     {
-      "t": "Tue 4:00 a.m.",
-      "iso": "2026-12-29T09:00:00+00:00",
-      "outlet": "CBC News",
-      "title": "Why does South Korea get a fancier Tim Hortons than Canada?",
-      "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960",
-      "desc": "Tim Hortons is a premium café in South Korea, with freshly baked doughnuts and elaborate Canadian-themed restaurants."
      }
     ],
     "sources": [
+     {
+      "t": "Tue 6:46 a.m.",
+      "primary": false,
+      "outlet": "CBC News",
+      "title": "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
+      "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960",
+      "desc": "Tim Hortons is a premium café in South Korea, with freshly baked doughnuts and elaborate Canadian-themed restaurants.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CBC News",
+        "src": "CBC",
+        "byline": "own staff: reporter"
+       }
+      ],
+      "copies": []
+     },
      {
       "t": "Tue 5:45 a.m.",
       "primary": false,
@@ -1485,35 +1501,14 @@
        }
       ],
       "copies": []
-     },
-     {
-      "t": "Tue 4:00 a.m.",
-      "primary": false,
-      "outlet": "CBC News",
-      "title": "Why does South Korea get a fancier Tim Hortons than Canada?",
-      "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960",
-      "desc": "Tim Hortons is a premium café in South Korea, with freshly baked doughnuts and elaborate Canadian-themed restaurants.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "CBC News",
-        "src": "CBC",
-        "byline": "own staff: reporter"
-       }
-      ],
-      "copies": []
      }
     ],
     "replaces_top": false,
     "events": [],
     "theme": "",
-    "ca_angle": {
-     "specific": 1,
-     "official": 0
-    },
-    "canada": "tie",
+    "canada": "canadian",
     "canus": true,
-    "incoherent": false,
+    "incoherent": true,
     "popular": 0,
     "us_election": false,
     "fronts": 1,
@@ -1523,7 +1518,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: affects some people; carried across the country (national desks).",
-    "weight": 29.0
+    "weight": 37.0
    },
    {
     "key": "auto-b8db2083",
@@ -1555,7 +1550,7 @@
      "alt": "Third-grade teacher of Canadian World Juniors star goes viral",
      "outlet": "Daily Hive",
      "url": "https://dailyhive.com/vancouver/third-grade-teacher-canadian-world-juniors-star-viral",
-     "since": "2026-12-29T11:45:37.987263+00:00"
+     "since": "2026-12-29T11:56:13.633929+00:00"
     },
     "photo_seen": [
      "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/12/world-juniors-teacher.png?format=auto"
@@ -1717,8 +1712,8 @@
   ],
   "passed_over": [
    {
-    "title": "Putin admits Russian missile crossed into Finland last week, says it was an ‘unintentional’ incident",
-    "url": "https://www.ctvnews.ca/world/article/putin-admits-russian-missile-crossed-into-finland-last-week-says-it-was-an-unintentional-incident/"
+    "title": "Finland to buy €80mn anti-drone radar after Russian missile strays across border",
+    "url": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border"
    },
    {
     "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
@@ -2002,7 +1997,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=-bvJlS7Ny4k",
    "img": "https://i.ytimg.com/vi/-bvJlS7Ny4k/hqdefault.jpg",
-   "up": "2026-12-29",
+   "up": "2026-12-28",
    "added": "2026-12-29T04:54:44.252800+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -2081,7 +2076,7 @@
    "id": "mCeGKqC3oyg",
    "r": "us",
    "o": "CBS News",
-   "t": "Trump says he won’t sign AI chip export bill, but will allow it to become law",
+   "t": "Breaking down the AI chip export bill set to become law",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=mCeGKqC3oyg",
@@ -2319,11 +2314,11 @@
  "ledes": [
   {
    "o": "CBS News",
-   "h": "British couple jailed in Iran plead for release in letter",
-   "u": "https://www.cbsnews.com/news/iran-british-couple-jailed-plead-release-craig-lindsay-foreman/",
-   "img": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/07/15/69421930-74a9-44c1-9d9b-4a08442434cf/thumbnail/1200x630/e23a2e0c97fdeef871cfc5ce462d3c67/foreman-1.jpg",
-   "w": "Tue 6:34 a.m.",
-   "iso": "2026-12-29T11:34:32+00:00"
+   "h": "New details emerge after woman killed by Oregon police officer",
+   "u": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+   "img": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/28c70322-6fac-4310-b1f5-128e3b5151a8/thumbnail/1200x630g2/6018a69af85fe60559df6901a4936edf/timmerman-111249247-1797550068813077-r.jpg",
+   "w": "Tue 6:54 a.m.",
+   "iso": "2026-12-29T11:54:18+00:00"
   },
   {
    "o": "ABC News",
@@ -2568,18 +2563,11 @@
  ],
  "eds": [
   [
-   "Toronto Star",
-   "Editorial",
-   "In our 'post-literate' world, keeping reading alive is a matter of national interest",
-   "https://www.thestar.com/opinion/editorials/in-our-post-literate-world-keeping-reading-alive-is-a-matter-of-national-interest/article_273695e2-850c-4e95-a0b7-ffe4b9e10ca4.html",
-   "2026-12-29T10:00:00+00:00"
-  ],
-  [
    "The Globe and Mail (subscribers)",
    "Editorial",
-   "China can show mercy, and free Jimmy Lai now",
-   "https://www.theglobeandmail.com/opinion/editorials/article-china-can-show-mercy-and-free-jimmy-lai-now/",
-   "2026-12-28T11:45:00+00:00"
+   "Ottawa tiptoes past the surge in antisemitism",
+   "https://www.theglobeandmail.com/opinion/editorials/article-ottawa-tiptoes-past-the-surge-in-antisemitism/",
+   "2026-12-29T11:45:00+00:00"
   ],
   [
    "The Hub",
@@ -2657,22 +2645,6 @@
  },
  "otr": [
   {
-   "cat": "intl",
-   "media": "none",
-   "initials": "UN",
-   "name": "United Nations",
-   "role": "UN News",
-   "date": "Dec 29",
-   "platform": "Official statement",
-   "handle": "news.un.org",
-   "hed": "Haiti: UN deputy chief calls for peace, security and early recovery",
-   "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
-   "href": "https://news.un.org/feed/view/en/story/2026/12/1169084",
-   "report": false,
-   "iso": "2026-12-29T12:00:00+00:00",
-   "auto": true
-  },
-  {
    "cat": "premier",
    "media": "none",
    "initials": "BC",
@@ -2686,22 +2658,6 @@
    "href": "https://news.gov.bc.ca/stories/special-public-avalanche-warning-extended-for-bc-interior-and-western-alberta-backcountry",
    "report": false,
    "iso": "2026-12-28T22:25:00+00:00",
-   "auto": true
-  },
-  {
-   "cat": "intl",
-   "media": "none",
-   "initials": "UN",
-   "name": "United Nations",
-   "role": "UN News",
-   "date": "Dec 28",
-   "platform": "Official statement",
-   "handle": "news.un.org",
-   "hed": "Afghanistan faces deepening humanitarian crisis in 2027",
-   "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
-   "href": "https://news.un.org/feed/view/en/story/2026/12/1169082",
-   "report": false,
-   "iso": "2026-12-28T12:00:00+00:00",
    "auto": true
   }
  ],
@@ -2865,19 +2821,19 @@
    "arctic": false,
    "h": "December 29th Weather Discussion",
    "u": "https://www.sootoday.com/weather/december-29th-weather-discussion-13174004",
-   "t": "Tue 6:30 a.m.",
-   "desc": "Today will remain dry but mostly cloudy across the region. A light northeast to north breeze will develop during the day, associated with low pressure tracking well to the east over New England. Temperatures will again reach a high near +2°",
+   "t": "Tue 6:47 a.m.",
+   "desc": "Quiet, mild conditions continue today across the region, with daytime temperatures reaching near +2°C—well above normal for late December. Skies will be partly cloudy early, becoming mostly cloudy through the afternoon and evening as a nort",
    "img": "https://www.vmcdn.ca/f/files/shared/site_images/weather/share_weather_soo.png"
   },
   {
-   "o": "Thunder Bay Newswatch",
-   "region": "Thunder Bay",
+   "o": "Canada's National Observer",
+   "region": "National",
    "arctic": false,
-   "h": "From Christmas deliveries to new routes, North Star Air connects the North",
-   "u": "https://www.tbnewswatch.com/spotlight/from-christmas-deliveries-to-new-routes-north-star-air-connects-the-north-13175057",
-   "t": "Tue 6:30 a.m.",
-   "desc": "Through its long-standing revenue-sharing program, North Star Air has now returned $15 million to its First Nation strategic partners across Northern Ontario.",
-   "img": "https://www.vmcdn.ca/f/files/tbnewswatch/images/spotlight/north-star-air/north-star-air-3.png;w=960"
+   "h": "Nearly 10,000 without power in Quebec as winter storm warnings in effect",
+   "u": "https://www.nationalobserver.com/2026/12/29/news/nearly-10000-without-power-quebec-winter-storm-warnings-effect",
+   "t": "Tue 6:41 a.m.",
+   "desc": "",
+   "img": ""
   }
  ],
  "clocks": [
@@ -3011,7 +2967,7 @@
    "iso": "2026-12-29T11:45:00+00:00",
    "title": "Strike on Cuban shipyard a continuation of U.S. foreign policy, UVic professor says",
    "summary": "",
-   "outlet": "Times Colonist, Canada's National Observer, CTV News + CP24 (CP), Kyiv Independent, The Hill, Fox News, Toronto Star",
+   "outlet": "Times Colonist, CTV News + CP24 (CP), Canada's National Observer, Kyiv Independent, The Hill, Fox News, Toronto Star",
    "n": 7,
    "url": "https://www.timescolonist.com/local-news/strike-on-cuban-shipyard-a-continuation-of-us-foreign-policy-uvic-prof-13175598",
    "img": ""
@@ -3022,11 +2978,12 @@
    "t": "Tue 4:19 a.m.",
    "iso": "2026-12-29T09:19:22+00:00",
    "title": "Finland to buy €80mn anti-drone radar after Russian missile strays across border",
-   "summary": "",
+   "summary": "Finland shares a 1,340-kilometre border with Russia and ended decades of neutrality by joining the NATO military alliance in 2023. #EuropeNews",
    "outlet": "Euronews, CBS News, Toronto Star + CityNews Vancouver + CBC News + CTV News + 1 more (AP), Kyiv Independent, BBC News",
    "n": 5,
    "url": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border",
-   "img": ""
+   "img": "live/img/ca-fe4eb02ce260.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/05/14/29/1200x675_cmsv2_d198c5fd-6a74-5f2c-9021-17062b24c9f7-10051429.jpg"
   },
   {
    "desk": "world",
@@ -3078,6 +3035,19 @@
    "url": "https://www.ctvnews.ca/ottawa/article/we-dont-have-enough-officers-police-chief-says-force-will-continue-to-ramp-up-traffic-enforcement-in-2027/",
    "img": "live/img/ca-aadf327391af.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/6QDLKBZNHREQXAWGSWIMOZO2MQ.jpg?smart=true&auth=53c4fbf6ceb5d2a7f9996776758bd40101e6ec1642a6d0a6c06c6366a3d4eba6&width=1200&height=630"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Tue 1:37 a.m.",
+   "iso": "2026-12-29T06:37:58+00:00",
+   "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+   "summary": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+   "outlet": "Al Jazeera, Fox News, The Hill",
+   "n": 3,
+   "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+   "img": "live/img/ca-aa6a62f05f67.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-1-1797451987.jpg?resize=1200%2C630"
   },
   {
    "desk": "politics",
@@ -3155,18 +3125,6 @@
    "url": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
    "img": "live/img/ca-b1cfc41675c7.jpg",
    "img_src": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Tue 6:36 a.m.",
-   "iso": "2026-12-29T11:36:50+00:00",
-   "title": "More than 3,200 without power as weather warnings expand across the Maritimes",
-   "summary": "",
-   "outlet": "Canada's National Observer + Toronto Star + CTV News (CP)",
-   "n": 1,
-   "url": "https://www.nationalobserver.com/2026/12/29/news/more-3200-without-power-weather-warnings-expand-across-maritimes",
-   "img": ""
   },
   {
    "desk": "business",
@@ -3329,11 +3287,12 @@
    "t": "Tue 1:01 a.m.",
    "iso": "2026-12-29T06:01:51+00:00",
    "title": "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season",
-   "summary": "",
+   "summary": "With the EU's budget talks on hold until the new year and a busy electoral calendar looming, Euronews explores four scenarios for how the negotiations could unfold in 2027.",
    "outlet": "Euronews",
    "n": 1,
    "url": "https://www.euronews.com/2026/12/29/no-budget-no-deal-four-scenarios-for-the-eu-budget-as-europe-heads-into-election-season",
-   "img": ""
+   "img": "live/img/ca-bab0c236282e.jpg",
+   "img_src": "https://images.euronews.com/articles/stories/10/03/37/21/1200x675_cmsv2_4af0e997-3e3e-5bc6-a51e-3e614a9bb865-10033721.jpg"
   },
   {
    "desk": "politics",
@@ -3393,6 +3352,18 @@
    "pic": "city",
    "author": "",
    "outlet": "Canada's National Observer",
+   "date": "Tue 6:41 a.m.",
+   "iso": "2026-12-29T11:41:26+00:00",
+   "hed": "Nearly 10,000 without power in Quebec as winter storm warnings in effect",
+   "href": "https://www.nationalobserver.com/2026/12/29/news/nearly-10000-without-power-quebec-winter-storm-warnings-effect",
+   "img": "",
+   "dek": "",
+   "auto": true
+  },
+  {
+   "pic": "city",
+   "author": "",
+   "outlet": "Canada's National Observer",
    "date": "Tue 6:36 a.m.",
    "iso": "2026-12-29T11:36:50+00:00",
    "hed": "More than 3,200 without power as weather warnings expand across the Maritimes",
@@ -3421,18 +3392,6 @@
    "iso": "2026-12-29T11:15:38+00:00",
    "hed": "Environment Canada says an 'intense' Pacific storm is tracking toward Haida Gwaii",
    "href": "https://www.nationalobserver.com/2026/12/29/news/environment-canada-says-intense-pacific-storm-tracking-toward-haida-gwaii",
-   "img": "",
-   "dek": "",
-   "auto": true
-  },
-  {
-   "pic": "city",
-   "author": "",
-   "outlet": "Canada's National Observer",
-   "date": "Tue 6:08 a.m.",
-   "iso": "2026-12-29T11:08:37+00:00",
-   "hed": "Canadian Blood Services makes urgent appeal for donors amid cybersecurity incident",
-   "href": "https://www.nationalobserver.com/2026/12/29/news/canadian-blood-services-makes-urgent-appeal-donors-amid-cybersecurity-incident",
    "img": "",
    "dek": "",
    "auto": true
@@ -3586,7 +3545,7 @@
    "ca": true,
    "h": [
     "Trump faces pressure to prove Cuba posed a threat serious enough to justify strikes",
-    "Trump threatens further attacks on Cuba if the regime does not ‘do as we say’",
+    "Washington tells Havana: ‘Do as we say’",
     "Canadians with Cuban ties offer mixed response to U.S. aggression",
     "Canada ‘deeply concerned’ by Washington’s actions, Carney says",
     "Why did the U.S. attack Cuba? What we know so far",
@@ -3608,17 +3567,17 @@
     "Rents are rising in Ontario once again. Here is what tenants need to know",
     "Toronto musician hopes to sing for more than 105 consecutive hours in attempt at world record",
     "With immigration surge coming, some permanent resident applicants are still in limbo",
-    "Cuba defiant as Trump threatens more U.S. attacks",
+    "World leaders decry Trump’s Cuba strike as ‘violation of international law.’ Live updates here.",
     "Ontario man, 20, killed while vacationing with family in Mexico",
-    "Porter pilots deal may strain airline’s finances as it looks to lock in growth"
+    "Cuba defiant as Trump threatens more U.S. attacks"
    ],
    "u": [
     "https://www.cp24.com/local/toronto/2026/12/29/rents-are-rising-in-ontario-once-again-here-is-what-tenants-need-to-know/",
     "https://www.cp24.com/local/toronto/2026/12/29/toronto-musician-hopes-to-sing-for-more-than-105-consecutive-hours-in-attempt-at-world-record/",
     "https://www.cp24.com/news/canada/2026/12/29/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo/",
-    "https://www.cp24.com/news/world/2026/12/29/cuba-defiant-as-trump-threatens-more-us-attacks/",
+    "https://www.cp24.com/news/world/2026/12/28/violation-of-international-law-world-leaders-react-to-us-strikes-on-cuba-live-updates-here/",
     "https://www.cp24.com/news/canada/2026/12/28/ontario-man-20-killed-while-vacationing-with-family-in-mexico/",
-    "https://www.cp24.com/news/money/2026/12/29/porter-pilots-deal-may-strain-airlines-finances-as-it-looks-to-lock-in-growth/"
+    "https://www.cp24.com/news/world/2026/12/29/cuba-defiant-as-trump-threatens-more-us-attacks/"
    ]
   },
   {
@@ -3674,26 +3633,6 @@
    ]
   },
   {
-   "o": "CBS News",
-   "ca": false,
-   "h": [
-    "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
-    "Family of exiles detained in Cuba worried they've been \"disappeared\"",
-    "Democrats call Cuba strikes \"reckless\" as most Republicans approve",
-    "Photos show scenes in Havana after U.S. strikes on Cuba",
-    "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
-    "Maps show where nor'easter could cause holiday travel headache"
-   ],
-   "u": [
-    "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-    "https://www.cbsnews.com/news/cuban-exiles-detained-disappeared-us-military-strikes-trump/",
-    "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
-    "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
-    "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
-    "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
-   ]
-  },
-  {
    "o": "ABC News",
    "ca": false,
    "h": [
@@ -3743,7 +3682,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "34"
+    "watching": "37"
    },
    {
     "net": "Associated Press",
@@ -3752,7 +3691,16 @@
     "url": "https://www.youtube.com/watch?v=iae04YQQTTA",
     "img": "https://i.ytimg.com/vi/iae04YQQTTA/hqdefault.jpg",
     "story": "NASA conducts a spacewalk for repairs on International Space Station",
-    "watching": "311"
+    "watching": "350"
+   },
+   {
+    "net": "LiveNOW from FOX",
+    "r": "us",
+    "title": "LIVE UPDATES: US strikes Cuba, UN emergency meeting on Cuba 10AM ET, Trump-Cuba officials to meet",
+    "url": "https://www.youtube.com/watch?v=YbWyC2BHti0",
+    "img": "https://i.ytimg.com/vi/YbWyC2BHti0/hqdefault.jpg",
+    "story": "LIVE UPDATES: US strikes Cuba, UN emergency meeting on Cuba 10AM ET, T",
+    "watching": "590"
    },
    {
     "net": "Scripps News",
@@ -3761,7 +3709,7 @@
     "url": "https://www.youtube.com/watch?v=VKTXhSKArqo",
     "img": "https://i.ytimg.com/vi/VKTXhSKArqo/hqdefault.jpg",
     "story": "Dec. 29— Breaking News & Top Headlines",
-    "watching": "7"
+    "watching": "4"
    },
    {
     "net": "BBC News",
@@ -3770,7 +3718,16 @@
     "url": "https://www.youtube.com/watch?v=3BOhYvwDJ6Y",
     "img": "https://i.ytimg.com/vi/3BOhYvwDJ6Y/hqdefault.jpg",
     "story": "Cuban President Miguel Díaz-Canel joins protests after US air strikes ",
-    "watching": "2.2K"
+    "watching": "2.3K"
+   },
+   {
+    "net": "Reuters",
+    "r": "world",
+    "title": "LIVE: Astronauts spacewalk outside the ISS",
+    "url": "https://www.youtube.com/watch?v=ZbrY3QWMi40",
+    "img": "https://i.ytimg.com/vi/ZbrY3QWMi40/hqdefault.jpg",
+    "story": "Astronauts spacewalk outside the ISS",
+    "watching": "8"
    }
   ],
   "upcoming": [],
@@ -3845,15 +3802,6 @@
    "updated": "2026-12-29T11:02:38+00:00",
    "ended": false,
    "img": "https://i.abcnewsfe.com/a/b185ea35-d459-4cab-a5cf-cfbd58f57bef/Havana-DB-261229_1798540100242_hpMain_16x9.jpg?w=1600"
-  },
-  {
-   "net": "Al Jazeera",
-   "story": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ship",
-   "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-   "updated": "2026-12-29T11:05:00+00:00",
-   "ended": false,
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ae6036c4b0ab-1793459052.jpg?resize=1920%2C1440"
   }
  ],
  "related": {
@@ -3862,6 +3810,14 @@
     "cuba"
    ],
    "stories": [
+    {
+     "t": "Tue 6:41 a.m.",
+     "iso": "2026-12-29T11:41:43+00:00",
+     "outlet": "Toronto Star",
+     "title": "Critics around the globe rebuke US attack on Cuba as Trump seeks to reassert American dominance",
+     "url": "https://www.thestar.com/news/world/americas/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance/article_5cd2d336-40a5-5f7d-b1f5-62b0e3e8f8c0.html",
+     "tie": "Cuba"
+    },
     {
      "t": "Tue 6:02 a.m.",
      "iso": "2026-12-29T11:02:32+00:00",
@@ -3893,14 +3849,6 @@
      "title": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
      "url": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says",
      "tie": "Cuba"
-    },
-    {
-     "t": "Tue 5:00 a.m.",
-     "iso": "2026-12-29T10:00:00+00:00",
-     "outlet": "CTV News",
-     "title": "Windsor-Essex residents denounce U.S. strikes in Cuba",
-     "url": "https://www.ctvnews.ca/windsor/article/windsor-essex-residents-denounce-us-strikes-in-cuba/",
-     "tie": "Cuba"
     }
    ],
    "views": [
@@ -3931,26 +3879,7 @@
    ]
   }
  },
- "canangle": {
-  "auto-3af11e6b": {
-   "story": "North Korea stole virtual assets worth US$6.9 billion in 2026, Seoul says",
-   "us": true,
-   "specific": 1,
-   "stories": [
-    {
-     "t": "Tue 4:00 a.m.",
-     "iso": "2026-12-29T09:00:00+00:00",
-     "outlet": "CBC News",
-     "title": "Why does South Korea get a fancier Tim Hortons than Canada?",
-     "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960",
-     "ca": true,
-     "tie": ""
-    }
-   ],
-   "official": [],
-   "views": []
-  }
- },
+ "canangle": {},
  "canangle_live": {
   "https://www.ctvnews.ca/world/article/violation-of-international-law-world-leaders-react-to-us-strikes-on-cuba-live-updates-here/": {
    "story": "World leaders decry Trump’s Cuba strike as ‘violation of international law.’ Live updates here.",
@@ -3972,6 +3901,24 @@
   },
   "https://www.cp24.com/news/world/2026/12/28/violation-of-international-law-world-leaders-react-to-us-strikes-on-cuba-live-updates-here/": {
    "story": "World leaders decry Trump’s Cuba strike as ‘violation of international law.’ Live updates here.",
+   "us": true,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Tue 4:00 a.m.",
+     "iso": "2026-12-29T09:00:00+00:00",
+     "outlet": "National Post",
+     "title": "Congress overrode Trump on Epstein. It doesn’t mean Canadian tariffs are next",
+     "url": "https://nationalpost.com/news/congress-overrode-trump-on-epstein-it-doesnt-mean-canadian-tariffs-are-next/",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
+  "https://www.youtube.com/watch?v=YbWyC2BHti0": {
+   "story": "US strikes Cuba, UN emergency meeting on Cuba 10AM ET, Trump-Cuba officials to meet",
    "us": true,
    "specific": 1,
    "stories": [
@@ -4313,7 +4260,7 @@
     "iso": "2026-12-29T11:45:00+00:00",
     "title": "Strike on Cuban shipyard a continuation of U.S. foreign policy, UVic professor says",
     "summary": "",
-    "outlet": "Times Colonist, Canada's National Observer, CTV News + CP24 (CP), Kyiv Independent, The Hill, Fox News, Toronto Star",
+    "outlet": "Times Colonist, CTV News + CP24 (CP), Canada's National Observer, Kyiv Independent, The Hill, Fox News, Toronto Star",
     "n": 7,
     "url": "https://www.timescolonist.com/local-news/strike-on-cuban-shipyard-a-continuation-of-us-foreign-policy-uvic-prof-13175598",
     "img": "",
