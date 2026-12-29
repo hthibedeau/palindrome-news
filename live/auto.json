@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-29T05:30:01.648972+00:00",
- "checkedLabel": "Tue 12:30 a.m.",
+ "checked": "2026-12-29T05:40:01.342198+00:00",
+ "checkedLabel": "Tue 12:40 a.m.",
  "stories": [
   {
    "key": "top",
@@ -104,6 +104,15 @@
  ],
  "wire": [
   [
+   "Tue 12:22 a.m.",
+   "World",
+   "Thousands march in Havana to condemn US military strikes",
+   "Al Jazeera",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+   "2026-12-29T05:22:18+00:00",
+   1
+  ],
+  [
    "Tue 12:18 a.m.",
    "World",
    "Why has the US struck Cuba and what do we know so far?",
@@ -194,15 +203,6 @@
    3
   ],
   [
-   "Mon 11:10 p.m.",
-   "Latest",
-   "Jessica Dimaro posts 10th double-double as No. 18 Virginia Tech beats Charleston",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/uncategorized/2026/12/28/jessica-dimaro-posts-10th-double-double-as-no-18-virginia-tech-beats-charleston",
-   "2026-12-29T04:10:19+00:00",
-   1
-  ],
-  [
    "Mon 10:57 p.m.",
    "World",
    "UK watchdog warns consumers against sharing bank logins with AI agents",
@@ -290,24 +290,6 @@
    "BBC News",
    "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
    "2026-12-29T02:49:28+00:00",
-   1
-  ],
-  [
-   "Mon 9:38 p.m.",
-   "U.S.",
-   "1 dead, 5 injured after Sikh temple shooting in Northern California",
-   "CBS News",
-   "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
-   "2026-12-29T02:38:49+00:00",
-   1
-  ],
-  [
-   "Mon 9:30 p.m.",
-   "World",
-   "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-   "Al Jazeera",
-   "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-   "2026-12-29T02:30:44+00:00",
    1
   ]
  ],
@@ -428,8 +410,8 @@
   },
   {
    "score": 7,
-   "title": "1 dead, 5 injured after Sikh temple shooting in Northern California",
-   "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
+   "title": "Environment Canada says an 'intense' Pacific storm is tracking toward Haida Gwaii",
+   "url": "https://www.timescolonist.com/national-news/environment-canada-says-an-intense-pacific-storm-is-tracking-toward-haida-gwaii-13174815",
    "outlets": 7,
    "why": [],
    "theme": ""
@@ -940,8 +922,8 @@
      "democrats",
      "congress",
      "trump's",
-     "miami’s",
-     "western"
+     "stevens",
+     "trump’s"
     ],
     "score": 23,
     "outlets": 15,
@@ -1347,12 +1329,13 @@
     "incoherent": false,
     "popular": 5,
     "us_election": false,
-    "fronts": 11,
-    "fronts_ca": 7,
+    "fronts": 12,
+    "fronts_ca": 8,
     "fronts_who": [
      "CBC News",
      "CTV News",
      "Global News",
+     "Toronto Star",
      "National Post",
      "The Globe and Mail",
      "CP24",
@@ -1363,7 +1346,7 @@
      "BBC News"
     ],
     "judgment": "national",
-    "judgment_why": "National: leading 11 front pages (CBC News, CTV News, Global News, National Post, The Globe and Mail, CP24).",
+    "judgment_why": "National: leading 12 front pages (CBC News, CTV News, Global News, Toronto Star, National Post, The Globe and Mail).",
     "weight": 58
    }
   ],
@@ -1380,11 +1363,12 @@
     "canada": "none",
     "theme": "",
     "top": true,
-    "fronts": 11,
+    "fronts": 12,
     "fronts_who": [
      "CBC News",
      "CTV News",
      "Global News",
+     "Toronto Star",
      "National Post",
      "The Globe and Mail",
      "CP24",
@@ -1397,31 +1381,12 @@
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
     "carriers": 20,
     "judgment": "national",
-    "why_judged": "National: leading 11 front pages (CBC News, CTV News, Global News, National Post, The Globe and Mail, CP24)."
-   },
-   {
-    "title": "1 dead, 5 injured after Sikh temple shooting in Northern California",
-    "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
-    "rank": 2,
-    "live": "",
-    "weight": 24.5,
-    "score": 7,
-    "independent": 4,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "No Canadian tie",
-    "carriers": 5,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (national desks)."
+    "why_judged": "National: leading 12 front pages (CBC News, CTV News, Global News, Toronto Star, National Post, The Globe and Mail)."
    },
    {
     "title": "Russia’s Putin admits Finland missile incursion, blaming technical fault",
     "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/",
-    "rank": 3,
+    "rank": 2,
     "live": "",
     "weight": 23.5,
     "score": 9,
@@ -1438,6 +1403,25 @@
     "carriers": 7,
     "judgment": "national",
     "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
+    "title": "1 dead, 5 injured after Sikh temple shooting in Northern California",
+    "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
+    "rank": 3,
+    "live": "",
+    "weight": 19.0,
+    "score": 6,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "No Canadian tie",
+    "carriers": 4,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (national desks)."
    },
    {
     "title": "Third-grade teacher of Canadian World Juniors star goes viral",
@@ -1584,7 +1568,7 @@
      "alt": "Third-grade teacher of Canadian World Juniors star goes viral",
      "outlet": "Daily Hive",
      "url": "https://dailyhive.com/vancouver/third-grade-teacher-canadian-world-juniors-star-viral",
-     "since": "2026-12-29T05:32:24.194831+00:00"
+     "since": "2026-12-29T05:42:30.446083+00:00"
     },
     "photo_seen": [
      "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/12/world-juniors-teacher.png?format=auto"
@@ -1916,7 +1900,7 @@
    "id": "KfW-_pdgU_0",
    "r": "ca",
    "o": "CTV News",
-   "t": "Day 2 of CTV Northern’s Good News Series | CTV News Northern Ontario at 11:30 p.m. Dec. 28, 2026",
+   "t": "A look at some of the 'Good News' from 2026 | CTV News Northern Ontario at 11:30 p.m. Dec. 28, 2026",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=KfW-_pdgU_0",
@@ -2123,20 +2107,6 @@
    "geo": "unknown"
   },
   {
-   "id": "K5dWKAYQNbM",
-   "r": "us",
-   "o": "NBC News",
-   "t": "Top Story with Tom Llamas - Dec. 28 | NBC News NOW",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=K5dWKAYQNbM",
-   "img": "https://i.ytimg.com/vi/K5dWKAYQNbM/hqdefault.jpg",
-   "up": "2026-12-28",
-   "added": "2026-12-29T04:19:29.646999+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "0dTT2NAKK5k",
    "r": "us",
    "o": "Fox News",
@@ -2203,6 +2173,20 @@
    "img": "https://i.ytimg.com/vi/CSMD5vhEgf8/hqdefault.jpg",
    "up": "2026-12-29",
    "added": "2026-12-29T05:30:01.648972+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "roYARsV6lNk",
+   "r": "us",
+   "o": "NBC News",
+   "t": "75-year-old man charged in 1970 cold case killing of Colorado teenager",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=roYARsV6lNk",
+   "img": "https://i.ytimg.com/vi/roYARsV6lNk/hqdefault.jpg",
+   "up": "2026-12-29",
+   "added": "2026-12-29T05:40:01.342198+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2599,13 +2583,6 @@
  ],
  "eds": [
   [
-   "Toronto Star",
-   "Opinion",
-   "In bombing Cuba, Trump makes clear he can bomb anyone",
-   "https://www.thestar.com/opinion/star-columnists/in-bombing-cuba-trump-makes-clear-he-can-bomb-anyone/article_34b2a247-2ec8-4374-a4ad-c1e510d53aca.html",
-   "2026-12-28T18:13:00+00:00"
-  ],
-  [
    "The Globe and Mail (subscribers)",
    "Editorial",
    "China can show mercy, and free Jimmy Lai now",
@@ -2673,7 +2650,7 @@
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "Brantford Bulldogs forward Max Calce has been ruled out for the remainder of the 2026 World Junior Hockey Championship after suffering an upper-body injury, The Canadian Press reports.",
    "The U.S. military carried out airstrikes against Cuba starting at 2 a.m. on Monday, Dec. 28, 2026, following weeks of anticipated action by the Trump administration, CBS News reports.",
-   "Russia’s President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week in what he called an “unintentional” incident, The Canadian Press reports.",
+   "Russia’s President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week in what he called an “unintentional” incident, The Associated Press reports.",
    "A weekend shooting wounded at least six people at a Sikh temple in Northern California, authorities said.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
@@ -2735,7 +2712,8 @@
    "Global News",
    "Nunatsiaq News",
    "Daily Hive",
-   "Edmonton Journal"
+   "Edmonton Journal",
+   "Vancouver Sun"
   ],
   "list": [
    {
@@ -2805,6 +2783,17 @@
     ]
    },
    {
+    "h": "Our most-read story in December",
+    "u": "https://vancouversun.com/news/real-estate/bc-developer-sues-presale-buyers-not-completing-purchases-langley-condo-project/",
+    "o": [
+     [
+      "Vancouver Sun",
+      1,
+      "https://vancouversun.com/news/real-estate/bc-developer-sues-presale-buyers-not-completing-purchases-langley-condo-project/"
+     ]
+    ]
+   },
+   {
     "h": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
     "u": "https://www.thestar.com/news/world/americas/trump-says-us-has-launched-strikes-on-cuba-s-drone-and-missile-program/article_c3b842d0-5f03-5431-b3a1-ec5b508ddace.html",
     "o": [
@@ -2839,17 +2828,6 @@
       "Nunatsiaq News",
       2,
       "https://nunatsiaq.com/stories/article/iqaluit-man-convicted-of-sex-assault-appeals-sentence-sees-it-reduced/"
-     ]
-    ]
-   },
-   {
-    "h": "Local French pastry shop closes its only Vancouver location",
-    "u": "https://dailyhive.com/vancouver/mon-paris-vancouver-2026",
-    "o": [
-     [
-      "Daily Hive",
-      2,
-      "https://dailyhive.com/vancouver/mon-paris-vancouver-2026"
      ]
     ]
    }
@@ -3005,6 +2983,18 @@
    "hot": false
   },
   {
+   "city": "Havana",
+   "tz": "America/Havana",
+   "world": true,
+   "w": "Attacks",
+   "label": "Thousands march in Havana to condemn US military strikes",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+   "title": "Thousands march in Havana to condemn US military strikes",
+   "outlet": "Al Jazeera",
+   "t": "Tue 12:22 a.m.",
+   "hot": true
+  },
+  {
    "city": "Mexico City",
    "tz": "America/Mexico_City",
    "world": true,
@@ -3020,27 +3010,14 @@
  "bigweek": [],
  "desks": [
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Tue 12:02 a.m.",
-   "iso": "2026-12-29T05:02:45+00:00",
-   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
-   "summary": "WEST PALM BEACH, Fla. (AP) — The year began with U.S. special forces toppling Venezuela's leader, and it is ending with airstrikes on Cuba as President Donald Trump focuses the",
-   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press), Euronews, CBS News, The Hill, The Japan Times (Reuters), BBC News, Fox News, Politico",
-   "n": 8,
-   "url": "https://www.thestar.com/news/world/united-states/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere/article_c8e50a4e-619c-5b29-a1ed-69b528598f35.html",
-   "img": "live/img/ca-28ad91a46e4e.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/8/30/830dab98-6eee-5700-ac33-7391d8b18580/6b333f7d1dae0.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
    "desk": "us",
    "pic": "podium",
    "t": "Mon 9:38 p.m.",
    "iso": "2026-12-29T02:38:49+00:00",
    "title": "1 dead, 5 injured after Sikh temple shooting in Northern California",
    "summary": "Investigators say there's no indication the Sikh community was intentionally targeted in Sunday's mass shooting at a temple in Northern California.",
-   "outlet": "CBS News, Fox News, Times Colonist, CTV News + CP24 (CP), Al Jazeera, CityNews, CTV News",
-   "n": 7,
+   "outlet": "CBS News, Fox News, CTV News + CP24 (CP), Al Jazeera, CityNews, CTV News",
+   "n": 6,
    "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
    "img": "live/img/ca-f6d16e1e577c.jpg",
    "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/72a1e3ea-d304-4fbe-a614-97df82c4d1e7/thumbnail/1200x630/0370a6c0ad2e843fb210dcacacd7d279/4p-vo-hl-manthey-rd-sik-kmaxgvhu.jpg"
@@ -3052,11 +3029,24 @@
    "iso": "2026-12-29T00:12:00+00:00",
    "title": "Russia’s Putin admits Finland missile incursion, blaming technical fault",
    "summary": "Finland shot down what it said was a Kh-101 cruise missile in its airspace on Dec. 23.",
-   "outlet": "The Japan Times (Reuters), Toronto Star + CityNews Vancouver + CBC News + CTV News + 1 more, Kyiv Independent, BBC News, Euronews",
+   "outlet": "The Japan Times (Reuters), Toronto Star + CityNews Vancouver + CBC News + CTV News + 1 more (AP), Kyiv Independent, BBC News, Euronews",
    "n": 5,
    "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/",
    "img": "live/img/ca-959ffc78c119.jpg",
    "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581555.JPG?v=3.1"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Mon 8:51 p.m.",
+   "iso": "2026-12-29T01:51:00+00:00",
+   "title": "Yen falls as U.S. airstrikes against Cuba fuel dollar rally",
+   "summary": "Most currencies in the Group of 10 declined against the dollar on Monday after news of the strikes were announced.",
+   "outlet": "The Japan Times (Reuters), The Japan Times (AFP), CTV News (CP), CBS News",
+   "n": 4,
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/yen-weakest-since-july/",
+   "img": "live/img/ca-8e3eb25defb7.jpg",
+   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581589.jpg?v=3.1"
   },
   {
    "desk": "politics",
@@ -3091,7 +3081,7 @@
    "iso": "2026-12-29T04:19:23+00:00",
    "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
    "summary": "The defendant was 18 when 15-year-old Marilee Burt was last seen talking to someone who pulled up in a vehicle on Feb. 26, 1970, in Littleton, Colorado, authorities said.",
-   "outlet": "NBC News, Toronto Star + CTV News + CP24",
+   "outlet": "NBC News, Toronto Star + CTV News + CP24 (AP)",
    "n": 2,
    "url": "https://www.nbcnews.com/news/us-news/man-charged-1970-cold-case-killing-colorado-cheerleader-rcna616851",
    "img": "live/img/ca-8b7a638c5fde.jpg",
@@ -3122,6 +3112,19 @@
    "url": "https://www.foxnews.com/media/los-angeles-times-reports-immigrant-smugglers-struggling-after-trump-closed-border",
    "img": "live/img/ca-171932332558.jpg",
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2023/05/Border-Security.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Mon 8:15 p.m.",
+   "iso": "2026-12-29T01:15:45+00:00",
+   "title": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+   "summary": "CENTCOM released video showing U.S. forces destroying an Iranian sea drone suspected of a mine-laying operation in the Strait of Hormuz, a vital oil route.",
+   "outlet": "Fox News, The Hill",
+   "n": 2,
+   "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+   "img": "live/img/ca-8433eeec3c63.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/centcom-us-military-strike-iranian-sea-drone-strait-of-hormuz.png"
   },
   {
    "desk": "politics",
@@ -3368,19 +3371,6 @@
    "img_src": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/11/62514f045b2be5344d411f1ee9e5da6af4a06ee14ad6284c5f7679f1ca63bf52.jpg"
   },
   {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Mon 10:29 a.m.",
-   "iso": "2026-12-28T15:29:28+00:00",
-   "title": "U.S. goods trade deficit hits a record on AI-led imports surge",
-   "summary": "The U.S. trade deficit in goods surged to a record in November as frenetic artificial intelligence investment again drove up imports of the high-tech materials and equipment being used in the buildout, government data published Monday showed.",
-   "outlet": "CP24 (Reuters)",
-   "n": 1,
-   "url": "https://www.cp24.com/news/money/2026/12/28/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge/",
-   "img": "live/img/ca-d5e5965c6f78.jpg",
-   "img_src": "https://www.cp24.com/resizer/v2/6AOB5YLCCIY6X4DGNSFXFQ3FUA.jpg?smart=true&auth=77ba6a4d45eb112c895cd9136707bcd8bb82549b3e0a1d766f32a607a6544768&width=1200&height=630"
-  },
-  {
    "desk": "politics",
    "pic": "parliament",
    "t": "Mon 10:23 a.m.",
@@ -3558,6 +3548,26 @@
     "",
     "",
     ""
+   ]
+  },
+  {
+   "o": "Toronto Star",
+   "ca": true,
+   "h": [
+    "Toronto Star News - Breaking News Stories",
+    "Hundreds rally outside U.S. consulate in Toronto following airstrikes in Havana: ‘Hands off Cuba’",
+    "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+    "Justin Ling: In bombing Cuba, Trump makes clear he can bomb anyone",
+    "World leaders react to U.S. attack on Cuba: ‘We deplore this’",
+    "After recent home invasions, a Toronto enclave is installing private licence plate cameras. Not everyone’s on board"
+   ],
+   "u": [
+    "",
+    "https://www.thestar.com/news/gta/hundreds-rally-outside-u-s-consulate-in-toronto-following-airstrikes-on-cuba/article_2ecde19a-4848-4523-8b2b-903f0c53a22b.html",
+    "https://www.thestar.com/news/world/americas/trump-says-us-has-launched-strikes-on-cuba-s-drone-and-missile-program/article_c3b842d0-5f03-5431-b3a1-ec5b508ddace.html",
+    "https://www.thestar.com/opinion/star-columnists/in-bombing-cuba-trump-makes-clear-he-can-bomb-anyone/article_34b2a247-2ec8-4374-a4ad-c1e510d53aca.html",
+    "https://www.thestar.com/news/world/we-deplore-this-world-leaders-react-to-u-s-attack-on-cuba/article_79f30f16-1f51-44a6-b520-de730984ca06.html",
+    "https://www.thestar.com/news/gta/after-recent-home-invasions-a-toronto-enclave-is-installing-private-licence-plate-cameras-not-everyone-s-on-board/article_2f8077e3-946b-435c-89af-5c70f1d59808.html"
    ]
   },
   {
@@ -3742,7 +3752,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "45"
+    "watching": "46"
    },
    {
     "net": "Reuters",
@@ -3805,7 +3815,7 @@
    "story": "US strikes Cuba live: Havana slams imperial aggression, vows no conces",
    "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
-   "updated": "2026-12-29T05:30:59+00:00",
+   "updated": "2026-12-29T05:40:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26362835773722-1798516649_233bca-1798516696.jpg?resize=1200%2C630&quality=80"
   }
