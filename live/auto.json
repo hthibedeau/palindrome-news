@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-30T04:29:38.997454+00:00",
- "checkedLabel": "Tue 11:29 p.m.",
+ "checked": "2026-12-30T04:39:38.638974+00:00",
+ "checkedLabel": "Tue 11:39 p.m.",
  "stories": [
   {
    "key": "top",
@@ -199,7 +199,7 @@
    "NBC News",
    "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
    "2026-12-30T02:11:45+00:00",
-   2
+   1
   ],
   [
    "Tue 9:10 p.m.",
@@ -217,15 +217,6 @@
    "BBC News",
    "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
    "2026-12-30T02:07:07+00:00",
-   1
-  ],
-  [
-   "Tue 8:33 p.m.",
-   "World",
-   "Cuba backlash puts distance between US and European allies",
-   "BBC News",
-   "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-   "2026-12-30T01:33:11+00:00",
    1
   ]
  ],
@@ -292,16 +283,6 @@
   },
   {
    "score": 8,
-   "title": "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
-   "url": "https://www.cbc.ca/news/canada/montreal/macdonald-park-crash-victims-tajikistan-9.7476724",
-   "outlets": 5,
-   "why": [
-    "CBC News front #3"
-   ],
-   "theme": ""
-  },
-  {
-   "score": 8,
    "title": "Nurse dies following stabbing at Ottawa mental health centre, police say",
    "url": "https://www.cbc.ca/news/canada/ottawa/nurse-hospital-police-9.7476586",
    "outlets": 5,
@@ -312,10 +293,20 @@
   },
   {
    "score": 8,
-   "title": "Isaia Howard scores 16, Iowa beats South Dakota 72-45",
-   "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/29/isaia-howard-scores-16-iowa-beats-south-dakota-72-45",
-   "outlets": 6,
+   "title": "Trump says weapons in Cuba could have come from Iran",
+   "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
+   "outlets": 8,
    "why": [],
+   "theme": ""
+  },
+  {
+   "score": 7,
+   "title": "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
+   "url": "https://www.cbc.ca/news/canada/montreal/macdonald-park-crash-victims-tajikistan-9.7476724",
+   "outlets": 4,
+   "why": [
+    "CBC News front #3"
+   ],
    "theme": ""
   },
   {
@@ -879,8 +870,8 @@
     "key": "auto-df1aff1c",
     "words": [
      "rubio",
-     "cuba",
-     "it’s"
+     "it’s",
+     "cuba"
     ],
     "score": 17,
     "outlets": 10,
@@ -1252,19 +1243,20 @@
     "incoherent": false,
     "popular": 11,
     "us_election": false,
-    "fronts": 7,
-    "fronts_ca": 4,
+    "fronts": 8,
+    "fronts_ca": 5,
     "fronts_who": [
      "CBC News",
      "CTV News",
      "Global News",
+     "Toronto Star",
      "The Globe and Mail",
      "NBC News",
      "CBS News",
      "ABC News"
     ],
     "judgment": "national",
-    "judgment_why": "National: leading 7 front pages (CBC News, CTV News, Global News, The Globe and Mail, NBC News, CBS News).",
+    "judgment_why": "National: leading 8 front pages (CBC News, CTV News, Global News, Toronto Star, The Globe and Mail, NBC News).",
     "weight": 52.0,
     "exclusive": {
      "outlet": "Global News",
@@ -1291,11 +1283,12 @@
     "canada": "none",
     "theme": "",
     "top": true,
-    "fronts": 7,
+    "fronts": 8,
     "fronts_who": [
      "CBC News",
      "CTV News",
      "Global News",
+     "Toronto Star",
      "The Globe and Mail",
      "NBC News",
      "CBS News",
@@ -1304,14 +1297,14 @@
     "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
     "carriers": 12,
     "judgment": "national",
-    "why_judged": "National: leading 7 front pages (CBC News, CTV News, Global News, The Globe and Mail, NBC News, CBS News)."
+    "why_judged": "National: leading 8 front pages (CBC News, CTV News, Global News, Toronto Star, The Globe and Mail, NBC News)."
    },
    {
     "title": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
     "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
     "rank": 2,
     "live": "",
-    "weight": 15.5,
+    "weight": 12.5,
     "score": 5,
     "independent": 3,
     "most_read": 0,
@@ -1330,8 +1323,8 @@
     "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
     "rank": 3,
     "live": "",
-    "weight": 21.0,
-    "score": 5,
+    "weight": 24.0,
+    "score": 8,
     "independent": 3,
     "most_read": 0,
     "canada": "none",
@@ -1347,25 +1340,6 @@
     "why_judged": "National: affects many people; carried by a few newsrooms."
    },
    {
-    "title": "South Korea approves expanded naval mission near Hormuz, drawing Iranian ire",
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/south-korea-navy-hormuz-iran/",
-    "rank": 4,
-    "live": "",
-    "weight": 15.5,
-    "score": 8,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "No Canadian tie",
-    "carriers": 3,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried by a few newsrooms."
-   },
-   {
     "title": "Trump’s Cuba strikes raise questions about Canada-U.S. military partnership",
     "score": 18,
     "why": "not built: only 1 independent report(s) (2 sites)"
@@ -1376,14 +1350,14 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
-    "score": 8,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
     "title": "Nurse dies following stabbing at Ottawa mental health centre, police say",
     "score": 8,
     "why": "not built: only 2 independent report(s) (3 sites)"
+   },
+   {
+    "title": "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
+    "score": 7,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "PAL Airlines pilots ratify collective agreement reached with airline this month",
@@ -1424,6 +1398,11 @@
     "title": "WATCH:  Congressman-elect Luke Bronin: ‘No evidence’ Cuba is imminent threat to US",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Trump’s Attack on Cuba is a Hinge Moment for Variable Geometry",
+    "score": 3,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
   ],
   "moved": [],
@@ -1459,7 +1438,7 @@
      "alt": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
      "outlet": "CBS News",
      "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
-     "since": "2026-12-30T04:32:12.145352+00:00"
+     "since": "2026-12-30T04:42:13.700403+00:00"
     },
     "photo_seen": [
      "https://assets1.cbsnewsstatic.com/hub/i/r/2023/05/30/6280961d-11b7-424d-8154-072272841cf7/thumbnail/1200x630/a17136f033512e7a6e79e8031ca1f403/gettyimages-1248457291.jpg"
@@ -1575,14 +1554,10 @@
     "fronts_who": [],
     "judgment": "regional",
     "judgment_why": "Regional: affects some people; carried by a few newsrooms.",
-    "weight": 15.5
+    "weight": 12.5
    }
   ],
   "passed_over": [
-   {
-    "title": "South Korea approves expanded naval mission near Hormuz, drawing Iranian ire",
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/south-korea-navy-hormuz-iran/"
-   },
    {
     "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
     "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says"
@@ -1703,20 +1678,6 @@
    "geo": "unknown"
   },
   {
-   "id": "FQJhYy97tHQ",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "Search for missing man continues | CTV News Vancouver at Six for December 29, 2026",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=FQJhYy97tHQ",
-   "img": "https://i.ytimg.com/vi/FQJhYy97tHQ/hqdefault.jpg",
-   "up": "2026-12-29",
-   "added": "2026-12-30T04:19:38.952620+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "5fvfxeadqE0",
    "r": "ca",
    "o": "CTV News",
@@ -1727,6 +1688,48 @@
    "img": "https://i.ytimg.com/vi/5fvfxeadqE0/hqdefault.jpg",
    "up": "2026-12-29",
    "added": "2026-12-30T04:29:38.997454+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "xG5u0lzIqDE",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "What landlords and tenants need to know as Ontario rental rules change",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=xG5u0lzIqDE",
+   "img": "https://i.ytimg.com/vi/xG5u0lzIqDE/hqdefault.jpg",
+   "up": "2026-12-29",
+   "added": "2026-12-30T04:39:38.638974+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "jyk-lu-Z3-E",
+   "r": "ca",
+   "o": "Global News",
+   "t": "Messy bicoastal weather blasts Canada, US ahead of New Year",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=jyk-lu-Z3-E",
+   "img": "https://i.ytimg.com/vi/jyk-lu-Z3-E/hqdefault.jpg",
+   "up": "2026-12-29",
+   "added": "2026-12-30T04:39:38.638974+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "n6S_O2Aa5Go",
+   "r": "ca",
+   "o": "Global News",
+   "t": "Canadian airlines avoiding Cuba's airspace after US strikes",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=n6S_O2Aa5Go",
+   "img": "https://i.ytimg.com/vi/n6S_O2Aa5Go/hqdefault.jpg",
+   "up": "2026-12-29",
+   "added": "2026-12-30T04:39:38.638974+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1755,20 +1758,6 @@
    "img": "https://i.ytimg.com/vi/S9fi8LxwXxw/hqdefault.jpg",
    "up": "2026-12-29",
    "added": "2026-12-29T22:57:42.885985+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "l90Eun3TWAQ",
-   "r": "us",
-   "o": "Associated Press",
-   "t": "Satellite images show a destroyed warehouse in Cuba after US strikes",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=l90Eun3TWAQ",
-   "img": "https://i.ytimg.com/vi/l90Eun3TWAQ/hqdefault.jpg",
-   "up": "2026-12-29",
-   "added": "2026-12-29T23:24:08.240059+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2011,6 +2000,20 @@
    "geo": "unknown"
   },
   {
+   "id": "BPLukA9RGqs",
+   "r": "us",
+   "o": "Associated Press",
+   "t": "Trump defends Cuba attack before Latin American group, says Rubio is talking to Cuba",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=BPLukA9RGqs",
+   "img": "https://i.ytimg.com/vi/BPLukA9RGqs/hqdefault.jpg",
+   "up": "2026-12-29",
+   "added": "2026-12-30T04:39:38.638974+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
    "id": "YsynSokupH0",
    "r": "world",
    "o": "DW News",
@@ -2028,7 +2031,7 @@
    "id": "Jo3VxZcPNXE",
    "r": "world",
    "o": "BBC News",
-   "t": "Everything we know about life inside Cuba | BBC News",
+   "t": "Our reporters in Cuba tell us what it's really like there | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=Jo3VxZcPNXE",
@@ -2042,7 +2045,7 @@
    "id": "Ol91XPC2ku0",
    "r": "world",
    "o": "DW News",
-   "t": "Putin issues rare apology after Russian missile enters Finnish airspace | DW News",
+   "t": "Putin apologizes to Finland over 'stray' Russian missile | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=Ol91XPC2ku0",
@@ -2084,7 +2087,7 @@
    "id": "q107OwDEyBU",
    "r": "world",
    "o": "Sky News",
-   "t": "Cuba's economy is facing a major crisis - but will it be enough to topple the regime?",
+   "t": "Trump wants regime change in Cuba - will he get it?",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=q107OwDEyBU",
@@ -2186,11 +2189,11 @@
   },
   {
    "o": "Fox News",
-   "h": "Kentucky's Me'Arah O'Neal, daughter of Shaquille O'Neal, drops career-high with Hall of Fame father courtside",
-   "u": "https://www.foxnews.com/outkick-sports/kentucky-mearah-oneal-daughter-shaquille-oneal-drops-career-high-hall-fame-father-courtside",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/mearah-oneal-kentucky-wildcats-virginia-cavaliers-scaled.jpg",
-   "w": "Tue 11:00 p.m.",
-   "iso": "2026-12-30T04:00:47+00:00"
+   "h": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+   "u": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/vatican-chow-chow-max-gardens-pope-leo-xiv.jpg",
+   "w": "Tue 11:26 p.m.",
+   "iso": "2026-12-30T04:26:43+00:00"
   },
   {
    "o": "NPR",
@@ -2470,16 +2473,7 @@
   ],
   "usmedia": []
  },
- "brief": {
-  "edition": "Tuesday night, December 29",
-  "lines": [
-   "Good evening. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
-   "The U.S. found itself playing defense at the United Nations, facing withering criticism for its attack on military facilities in Havana, PBS NewsHour reports.",
-   "Iran warns South Korea over decision to expand naval mission near Hormuz, Middle East Eye reports.",
-   "Elizabeth Holmes pushes to vacate fraud conviction over data trove, CBS News reports.",
-   "That’s your brief. We’ll keep watching, so you don’t have to."
-  ]
- },
+ "brief": null,
  "otr": [
   {
    "cat": "premier",
@@ -2807,6 +2801,18 @@
    "hot": false
   },
   {
+   "city": "Tehran",
+   "tz": "Asia/Tehran",
+   "world": true,
+   "w": "Hormuz",
+   "label": "Trump says weapons in Cuba could have come from Iran",
+   "u": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
+   "title": "Trump says weapons in Cuba could have come from Iran",
+   "outlet": "NBC News",
+   "t": "Tue 9:11 p.m.",
+   "hot": false
+  },
+  {
    "city": "Havana",
    "tz": "America/Havana",
    "world": true,
@@ -2821,6 +2827,19 @@
  ],
  "bigweek": [],
  "desks": [
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Tue 8:36 p.m.",
+   "iso": "2026-12-30T01:36:00+00:00",
+   "title": "South Korea approves expanded naval mission near Hormuz, drawing Iranian ire",
+   "summary": "Lawmakers attached nonbinding conditions calling for the Cheonghae naval unit to stay out of wars and prioritize troop safety.",
+   "outlet": "The Japan Times + Middle East Eye + CTV News + CP24, Fox News, The Hill, Al Jazeera",
+   "n": 4,
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/south-korea-navy-hormuz-iran/",
+   "img": "live/img/ca-7385670f37b8.jpg",
+   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581742.JPG?v=3.1"
+  },
   {
    "desk": "world",
    "pic": "globe",
@@ -2845,32 +2864,6 @@
    "url": "https://www.ctvnews.ca/regina/article/crews-called-to-house-fire-on-robinson-street/",
    "img": "live/img/ca-733c5a0dec9b.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/6XZ75VRTBVALNBBJSF4QKKWA4U.jpg?smart=true&auth=00e17d0f035d9949dee9736f424c406a2fbfbec13956b0edcdc4228735ee6f7a&width=1200&height=630"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Tue 8:36 p.m.",
-   "iso": "2026-12-30T01:36:00+00:00",
-   "title": "South Korea approves expanded naval mission near Hormuz, drawing Iranian ire",
-   "summary": "Lawmakers attached nonbinding conditions calling for the Cheonghae naval unit to stay out of wars and prioritize troop safety.",
-   "outlet": "The Japan Times + CTV News + CP24 (CP), Al Jazeera, Middle East Eye",
-   "n": 3,
-   "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/south-korea-navy-hormuz-iran/",
-   "img": "live/img/ca-7385670f37b8.jpg",
-   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581742.JPG?v=3.1"
-  },
-  {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Tue 8:32 p.m.",
-   "iso": "2026-12-30T01:32:20+00:00",
-   "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
-   "summary": "Draganfly CEO Cameron Chell says the U.S. strike on a Havana shipyard aimed to stop an Iran-style drone blockade threat in the Straits of Florida.",
-   "outlet": "Fox News, The Hill, Middle East Eye + The Japan Times",
-   "n": 3,
-   "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
-   "img": "live/img/ca-840cee8d5b81.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/cuba-smoke-strike.jpg"
   },
   {
    "desk": "world",
@@ -2923,6 +2916,19 @@
    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
    "img": "live/img/ca-472c1cdbd177.jpg",
    "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b346080d4bd-1798594688.jpg?resize=1920%2C1440"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Tue 11:14 p.m.",
+   "iso": "2026-12-30T04:14:51+00:00",
+   "title": "Canadiens unable to overcome 'brutal' first period in loss to Blue Jackets",
+   "summary": "MONTREAL — Martin St. Louis liked his team's late push Tuesday night. The Montreal Canadiens coach just wished it hadn’t been necessary.",
+   "outlet": "Times Colonist (CP)",
+   "n": 1,
+   "url": "https://www.timescolonist.com/national-sports/canadiens-unable-to-overcome-brutal-first-period-in-loss-to-blue-jackets-13179753",
+   "img": "live/img/ca-cc00421f6c65.jpg",
+   "img_src": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/327fabdc613a081045c397dac4351f747bfefee689df9cd58302b7e886147978.jpg;w=1200;h=800;mode=crop"
   },
   {
    "desk": "us",
@@ -3360,6 +3366,26 @@
    ]
   },
   {
+   "o": "Toronto Star",
+   "ca": true,
+   "h": [
+    "Toronto Star News - Breaking News Stories",
+    "Canadians stuck in Cuba after U.S. strikes ground some flights: ‘I just want to go home’",
+    "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+    "Justin Ling: In bombing Cuba, Trump makes clear he can bomb anyone",
+    "He dropped nearly $10,000 on a long-shot bet. Now this Ontario man is suing FanDuel for his $111,000 payout",
+    "Three Canadians arrested in connection with tourist killed in Cancun hotel"
+   ],
+   "u": [
+    "",
+    "https://www.thestar.com/business/canadian-travel-to-latin-america-caribbean-disrupted-following-u-s-strikes-on-cuba/article_0a10c461-322b-4d5d-b250-6569057158f5.html",
+    "https://www.thestar.com/news/world/americas/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance/article_5cd2d336-40a5-5f7d-b1f5-62b0e3e8f8c0.html",
+    "https://www.thestar.com/opinion/star-columnists/in-bombing-cuba-trump-makes-clear-he-can-bomb-anyone/article_34b2a247-2ec8-4374-a4ad-c1e510d53aca.html",
+    "https://www.thestar.com/news/investigations/he-dropped-nearly-10-000-on-a-longshot-bet-now-this-ontario-man-is-suing-fanduel-for-his-111-000-payout/article_e4109ee2-0ee9-4204-87cc-4466cffa345c.html",
+    "https://www.thestar.com/news/three-canadians-arrested-in-connection-with-tourist-killed-in-cancun-hotel/article_d0e119c4-f360-419e-abc4-39a82d2c5df7.html"
+   ]
+  },
+  {
    "o": "National Post",
    "ca": true,
    "h": [
@@ -3548,7 +3574,7 @@
     "url": "https://www.youtube.com/watch?v=VKTXhSKArqo",
     "img": "https://i.ytimg.com/vi/VKTXhSKArqo/hqdefault.jpg",
     "story": "Dec. 29— Breaking News & Top Headlines",
-    "watching": "3"
+    "watching": "2"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3557,7 +3583,7 @@
     "url": "https://www.youtube.com/watch?v=YbWyC2BHti0",
     "img": "https://i.ytimg.com/vi/YbWyC2BHti0/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "533",
+    "watching": "485",
     "rolling": true
    }
   ],
@@ -3621,7 +3647,7 @@
    "story": "Iran war live: Trump says US ‘not fighting very much, just hanging aro",
    "title": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-   "updated": "2026-12-30T04:31:49+00:00",
+   "updated": "2026-12-30T04:37:14+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b33bf8165ab-1798553473.jpg?resize=1920%2C1440"
   }
