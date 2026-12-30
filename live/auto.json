@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-30T04:09:38.731754+00:00",
- "checkedLabel": "Tue 11:09 p.m.",
+ "checked": "2026-12-30T04:19:38.952620+00:00",
+ "checkedLabel": "Tue 11:19 p.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,24 @@
   }
  ],
  "wire": [
+  [
+   "Tue 11:14 p.m.",
+   "Latest",
+   "Arizona State cruises past Southern Illinois 92-71",
+   "The Canadian Press (via Winnipeg Free Press)",
+   "https://www.winnipegfreepress.com/uncategorized/2026/12/29/arizona-state-cruises-past-southern-illinois-92-71",
+   "2026-12-30T04:14:39+00:00",
+   1
+  ],
+  [
+   "Tue 11:05 p.m.",
+   "World",
+   "At least 41 killed in truck crash in central Nigeria",
+   "Al Jazeera",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+   "2026-12-30T04:05:12+00:00",
+   1
+  ],
   [
    "Tue 11:00 p.m.",
    "Latest",
@@ -190,7 +208,7 @@
    "CTV News",
    "https://www.ctvnews.ca/ottawa/article/suspect-in-custody-after-nurse-fatally-stabbed-at-royal-ottawa-police-say/",
    "2026-12-30T02:10:49+00:00",
-   5
+   2
   ],
   [
    "Tue 9:07 p.m.",
@@ -208,24 +226,6 @@
    "BBC News",
    "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
    "2026-12-30T01:33:11+00:00",
-   1
-  ],
-  [
-   "Tue 8:18 p.m.",
-   "Canada",
-   "‘A lot more winter ahead of us’: Toronto sees lowest snowfall amount in recorded history, second highest December temps",
-   "CTV News",
-   "https://www.ctvnews.ca/toronto/article/a-lot-more-winter-ahead-of-us-toronto-sees-lowest-snowfall-amount-in-recorded-history-second-highest-december-temps/",
-   "2026-12-30T01:18:38+00:00",
-   2
-  ],
-  [
-   "Tue 8:13 p.m.",
-   "World",
-   "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-   "2026-12-30T01:13:25+00:00",
    1
   ]
  ],
@@ -276,18 +276,8 @@
    "score": 17,
    "title": "Carney take notice. Cuba attack shows how much Trump wants to keep China out",
    "url": "https://ca.news.yahoo.com/tasha-kheiriddin-carney-notice-cuba-211606670.html",
-   "outlets": 18,
+   "outlets": 17,
    "why": [],
-   "theme": ""
-  },
-  {
-   "score": 11,
-   "title": "Nurse dies following stabbing at Ottawa mental health centre, police say",
-   "url": "https://www.cbc.ca/news/canada/ottawa/nurse-hospital-police-9.7476586",
-   "outlets": 6,
-   "why": [
-    "CBC News front #6"
-   ],
    "theme": ""
   },
   {
@@ -297,6 +287,16 @@
    "outlets": 5,
    "why": [
     "CBC News front #5"
+   ],
+   "theme": ""
+  },
+  {
+   "score": 9,
+   "title": "Nurse dies following stabbing at Ottawa mental health centre, police say",
+   "url": "https://www.cbc.ca/news/canada/ottawa/nurse-hospital-police-9.7476586",
+   "outlets": 6,
+   "why": [
+    "CBC News front #6"
    ],
    "theme": ""
   },
@@ -319,25 +319,9 @@
    "theme": ""
   },
   {
-   "score": 7,
-   "title": "Trump says weapons in Cuba could have come from Iran",
-   "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
-   "outlets": 5,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 6,
    "title": "PAL Airlines pilots ratify collective agreement reached with airline this month",
    "url": "https://www.thestar.com/news/canada/pal-airlines-pilots-ratify-collective-agreement-reached-with-airline-this-month/article_0f6d852e-243f-5e20-a140-79945514b62f.html",
-   "outlets": 4,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 6,
-   "title": "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
-   "url": "https://www.timescolonist.com/the-mix/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says-13179262",
    "outlets": 4,
    "why": [],
    "theme": ""
@@ -350,6 +334,22 @@
    "why": [
     "National Newswatch #2"
    ],
+   "theme": ""
+  },
+  {
+   "score": 5,
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "outlets": 3,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 5,
+   "title": "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
+   "url": "https://www.timescolonist.com/the-mix/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says-13179262",
+   "outlets": 3,
+   "why": [],
    "theme": ""
   }
  ],
@@ -879,8 +879,8 @@
     "key": "auto-df1aff1c",
     "words": [
      "rubio",
-     "it’s",
-     "cuba"
+     "cuba",
+     "it’s"
     ],
     "score": 17,
     "outlets": 10,
@@ -1250,7 +1250,7 @@
     "canada": "none",
     "canus": false,
     "incoherent": false,
-    "popular": 11,
+    "popular": 5,
     "us_election": false,
     "fronts": 9,
     "fronts_ca": 6,
@@ -1267,7 +1267,7 @@
     ],
     "judgment": "national",
     "judgment_why": "National: leading 9 front pages (CBC News, CTV News, Global News, Toronto Star, National Post, The Globe and Mail).",
-    "weight": 52.0,
+    "weight": 49.0,
     "exclusive": {
      "outlet": "Global News",
      "url": "https://globalnews.ca/news/12208917/us-strikes-cuba-airspace-flights/",
@@ -1286,10 +1286,10 @@
     "url": "https://www.thestar.com/news/world/united-states/trump-says-he-wants-a-free-cuba-it-s-not-clear-if-the-country-has-a-leader-who-agrees-with-him/article_62369567-4320-5333-9b47-158de4dbb78b.html",
     "rank": 1,
     "live": "",
-    "weight": 52.0,
+    "weight": 49.0,
     "score": 17,
     "independent": 10,
-    "most_read": 11,
+    "most_read": 5,
     "canada": "none",
     "theme": "",
     "top": true,
@@ -1311,12 +1311,31 @@
     "why_judged": "National: leading 9 front pages (CBC News, CTV News, Global News, Toronto Star, National Post, The Globe and Mail)."
    },
    {
-    "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
-    "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
+    "title": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
+    "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
     "rank": 2,
     "live": "",
-    "weight": 23.0,
-    "score": 7,
+    "weight": 15.5,
+    "score": 5,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "general",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried by a few newsrooms."
+   },
+   {
+    "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+    "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
+    "rank": 3,
+    "live": "",
+    "weight": 21.0,
+    "score": 5,
     "independent": 3,
     "most_read": 0,
     "canada": "none",
@@ -1330,25 +1349,6 @@
     "carriers": 4,
     "judgment": "national",
     "why_judged": "National: affects many people; carried by a few newsrooms."
-   },
-   {
-    "title": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
-    "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
-    "rank": 3,
-    "live": "",
-    "weight": 17.0,
-    "score": 6,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "No Canadian tie",
-    "carriers": 4,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
     "title": "South Korea approves expanded naval mission near Hormuz, drawing Iranian ire",
@@ -1375,14 +1375,14 @@
     "why": "not built: only 1 independent report(s) (2 sites)"
    },
    {
-    "title": "Nurse dies following stabbing at Ottawa mental health centre, police say",
-    "score": 11,
-    "why": "not built: only 2 independent report(s) (3 sites)"
-   },
-   {
     "title": "Reschny racks up 4 points as Canada wins 7-1 over Norway at world juniors",
     "score": 10,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Nurse dies following stabbing at Ottawa mental health centre, police say",
+    "score": 9,
+    "why": "not built: only 2 independent report(s) (3 sites)"
    },
    {
     "title": "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
@@ -1405,11 +1405,6 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "Trump’s Cuba strikes echo Bay of Pigs as U.S. faces UN criticism",
-    "score": 5,
-    "why": "not built: only 1 independent report(s) (3 sites)"
-   },
-   {
     "title": "A tale of two economic moods: Canadians remain relatively confident about their immediate circumstances, but expectations for the broader economy continue to lag.",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1425,6 +1420,11 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
+    "title": "At least 41 killed in truck crash in central Nigeria",
+    "score": 4,
+    "why": "not built: only 2 independent report(s) (2 sites)"
+   },
+   {
     "title": "Secret report found U.S. Air Force was unprepared for Iran war",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1432,7 +1432,156 @@
   ],
   "moved": [],
   "top_n": 1,
-  "more": [],
+  "more": [
+   {
+    "key": "auto-6d0e2b6c",
+    "words": [
+     "holmes"
+    ],
+    "score": 5,
+    "outlets": 3,
+    "carriers": 3,
+    "tag": "Developing",
+    "title": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
+    "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
+    "outlet": "CBS News",
+    "t": "Tue 6:43 p.m.",
+    "iso": "2026-12-29T23:43:04+00:00",
+    "summary": "A district judge did not make any rulings during a Tuesday status conference on Theranos founder Elizabeth Holmes' attempt to vacate her conviction.",
+    "first": {
+     "outlet": "Toronto Sun",
+     "url": "https://torontosun.com/news/crime/world-crime/elizabeth-holmes-bid-overturning-fraud-conviction-approved/",
+     "t": "Tue 6:31 p.m.",
+     "title": "Elizabeth Holmes’ bid to overturn Theranos fraud conviction gets green light",
+     "iso": "2026-12-29T23:31:21+00:00"
+    },
+    "newest": "2026-12-30T03:34:08+00:00",
+    "photo": {
+     "src": "live/img/auto-6d0e2b6c-5a4a4394f5.jpg",
+     "orig": "https://assets1.cbsnewsstatic.com/hub/i/r/2023/05/30/6280961d-11b7-424d-8154-072272841cf7/thumbnail/1200x630/a17136f033512e7a6e79e8031ca1f403/gettyimages-1248457291.jpg",
+     "caption": "From: Elizabeth Holmes pushes to vacate fraud conviction over data trove. — via CBS News",
+     "alt": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
+     "since": "2026-12-30T04:21:57.488722+00:00"
+    },
+    "photo_seen": [
+     "https://assets1.cbsnewsstatic.com/hub/i/r/2023/05/30/6280961d-11b7-424d-8154-072272841cf7/thumbnail/1200x630/a17136f033512e7a6e79e8031ca1f403/gettyimages-1248457291.jpg"
+    ],
+    "photos": [
+     {
+      "src": "live/img/auto-6d0e2b6c-5a4a4394f5.jpg",
+      "orig": "https://assets1.cbsnewsstatic.com/hub/i/r/2023/05/30/6280961d-11b7-424d-8154-072272841cf7/thumbnail/1200x630/a17136f033512e7a6e79e8031ca1f403/gettyimages-1248457291.jpg",
+      "caption": "From: Elizabeth Holmes pushes to vacate fraud conviction over data trove. — via CBS News",
+      "alt": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/"
+     },
+     {
+      "src": "live/img/auto-6d0e2b6c-87dd67ae3c.jpg",
+      "orig": "https://torontosun.com/wp-content/uploads/sites/2/2026/12/Holmes-e1798586919876.jpg?resize=1200,800",
+      "caption": "From: Elizabeth Holmes’ bid to overturn Theranos fraud conviction gets green light. — via Toronto Sun",
+      "alt": "Elizabeth Holmes’ bid to overturn Theranos fraud conviction gets green light",
+      "outlet": "Toronto Sun",
+      "url": "https://torontosun.com/news/crime/world-crime/elizabeth-holmes-bid-overturning-fraud-conviction-approved/"
+     }
+    ],
+    "independent": 3,
+    "reports": [
+     {
+      "t": "Tue 10:34 p.m.",
+      "iso": "2026-12-30T03:34:08+00:00",
+      "outlet": "Times Colonist",
+      "title": "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
+      "url": "https://www.timescolonist.com/the-mix/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says-13179262",
+      "desc": ""
+     },
+     {
+      "t": "Tue 6:43 p.m.",
+      "iso": "2026-12-29T23:43:04+00:00",
+      "outlet": "CBS News",
+      "title": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
+      "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
+      "desc": "A district judge did not make any rulings during a Tuesday status conference on Theranos founder Elizabeth Holmes' attempt to vacate her conviction."
+     },
+     {
+      "t": "Tue 6:31 p.m.",
+      "iso": "2026-12-29T23:31:21+00:00",
+      "outlet": "Toronto Sun",
+      "title": "Elizabeth Holmes’ bid to overturn Theranos fraud conviction gets green light",
+      "url": "https://torontosun.com/news/crime/world-crime/elizabeth-holmes-bid-overturning-fraud-conviction-approved/",
+      "desc": "Defence team for company founder allege prosecution withheld documents that would have been critical to her defence"
+     }
+    ],
+    "sources": [
+     {
+      "t": "Tue 10:34 p.m.",
+      "primary": false,
+      "outlet": "Times Colonist",
+      "title": "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
+      "url": "https://www.timescolonist.com/the-mix/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says-13179262",
+      "desc": "",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Times Colonist",
+        "src": "Glacier",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 6:43 p.m.",
+      "primary": false,
+      "outlet": "CBS News",
+      "title": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
+      "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
+      "desc": "A district judge did not make any rulings during a Tuesday status conference on Theranos founder Elizabeth Holmes' attempt to vacate her conviction.",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "CBS News",
+        "src": "CBS News",
+        "byline": ""
+       }
+      ],
+      "copies": []
+     },
+     {
+      "t": "Tue 6:31 p.m.",
+      "primary": false,
+      "outlet": "Toronto Sun",
+      "title": "Elizabeth Holmes’ bid to overturn Theranos fraud conviction gets green light",
+      "url": "https://torontosun.com/news/crime/world-crime/elizabeth-holmes-bid-overturning-fraud-conviction-approved/",
+      "desc": "Defence team for company founder allege prosecution withheld documents that would have been critical to her defence",
+      "wire": "",
+      "by": [
+       {
+        "outlet": "Toronto Sun",
+        "src": "Postmedia",
+        "byline": "own staff: editor"
+       }
+      ],
+      "copies": []
+     }
+    ],
+    "replaces_top": false,
+    "events": [],
+    "theme": "",
+    "canada": "general",
+    "canus": false,
+    "incoherent": false,
+    "popular": 0,
+    "us_election": false,
+    "fronts": 0,
+    "fronts_ca": 0,
+    "fronts_who": [],
+    "judgment": "regional",
+    "judgment_why": "Regional: affects some people; carried by a few newsrooms.",
+    "weight": 15.5
+   }
+  ],
   "passed_over": [
    {
     "title": "South Korea approves expanded naval mission near Hormuz, drawing Iranian ire",
@@ -1441,10 +1590,6 @@
    {
     "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
     "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says"
-   },
-   {
-    "title": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
-    "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/"
    }
   ]
  },
@@ -1562,20 +1707,6 @@
    "geo": "unknown"
   },
   {
-   "id": "-7arFnFL2Oo",
-   "r": "ca",
-   "o": "CTV News",
-   "t": "Thieves steal $300k in Pokémon cards",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=-7arFnFL2Oo",
-   "img": "https://i.ytimg.com/vi/-7arFnFL2Oo/hqdefault.jpg",
-   "up": "2026-12-29",
-   "added": "2026-12-30T02:38:48.614351+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "0NWMxGY5nAY",
    "r": "ca",
    "o": "CP24",
@@ -1607,13 +1738,27 @@
    "id": "n6S_O2Aa5Go",
    "r": "ca",
    "o": "Global News",
-   "t": "\"Avoid all travel\" to Cuba, Canada urges after US strikes",
+   "t": "Canadian airlines avoiding Cuba's airspace after US strikes",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=n6S_O2Aa5Go",
    "img": "https://i.ytimg.com/vi/n6S_O2Aa5Go/hqdefault.jpg",
    "up": "2026-12-29",
    "added": "2026-12-30T03:53:53.346403+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "FQJhYy97tHQ",
+   "r": "ca",
+   "o": "CTV News",
+   "t": "Search for missing man continues | CTV News Vancouver at Six for December 29, 2026",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=FQJhYy97tHQ",
+   "img": "https://i.ytimg.com/vi/FQJhYy97tHQ/hqdefault.jpg",
+   "up": "2026-12-29",
+   "added": "2026-12-30T04:19:38.952620+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1733,7 +1878,7 @@
    "id": "EuYKGJZPdMw",
    "r": "us",
    "o": "CNN",
-   "t": "Americans oppose Cuba strikes, Taiwan tensions rise & more | CNN Primetime Roundup",
+   "t": "Sen. Kelly slams ‘reckless’ Cuba strikes, global outrage grows & more | CNN Primetime Roundup",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=EuYKGJZPdMw",
@@ -1814,20 +1959,6 @@
    "geo": "unknown"
   },
   {
-   "id": "92XOxCjs8Fg",
-   "r": "us",
-   "o": "Fox News",
-   "t": "COUNCIL CLASH: Mike Waltz defends US strike on Cuba in UN meeting",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=92XOxCjs8Fg",
-   "img": "https://i.ytimg.com/vi/92XOxCjs8Fg/hqdefault.jpg",
-   "up": "2026-12-29",
-   "added": "2026-12-30T03:13:53.693346+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "_7ZUy7jXZeE",
    "r": "us",
    "o": "CNN",
@@ -1852,20 +1983,6 @@
    "img": "https://i.ytimg.com/vi/ae_Ikrh8-E0/hqdefault.jpg",
    "up": "2026-12-29",
    "added": "2026-12-30T03:53:53.346403+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
-   "id": "FY_tKct7CsQ",
-   "r": "us",
-   "o": "Fox News",
-   "t": "Chicago teen CONFRONTS Mayor Brandon Johnson with one direct question",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=FY_tKct7CsQ",
-   "img": "https://i.ytimg.com/vi/FY_tKct7CsQ/hqdefault.jpg",
-   "up": "2026-12-29",
-   "added": "2026-12-30T03:59:38.934512+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -1929,7 +2046,7 @@
    "id": "Ol91XPC2ku0",
    "r": "world",
    "o": "DW News",
-   "t": "Putin apologizes to Finland over 'stray' Russian missile | DW News",
+   "t": "Russian leader apologizes to Finland for 'stray' missile | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=Ol91XPC2ku0",
@@ -1957,7 +2074,7 @@
    "id": "BQDHqIO50FU",
    "r": "world",
    "o": "Sky News",
-   "t": "US defends Cuba strike after fierce criticism from China and Russia at UN",
+   "t": "China and Russia call emergency meeting of United Nations",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=BQDHqIO50FU",
@@ -2282,13 +2399,6 @@
  ],
  "eds": [
   [
-   "Toronto Star",
-   "Editorial",
-   "In our 'post-literate' world, keeping reading alive is a matter of national interest",
-   "https://www.thestar.com/opinion/editorials/in-our-post-literate-world-keeping-reading-alive-is-a-matter-of-national-interest/article_273695e2-850c-4e95-a0b7-ffe4b9e10ca4.html",
-   "2026-12-29T10:00:00+00:00"
-  ],
-  [
    "The Globe and Mail (subscribers)",
    "Editorial",
    "Ottawa tiptoes past the surge in antisemitism",
@@ -2370,7 +2480,7 @@
    "Good evening. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
    "The U.S. found itself playing defense at the United Nations, facing withering criticism for its attack on military facilities in Havana, PBS NewsHour reports.",
    "North Korea stole virtual assets worth US$6.9 billion in 2026, Seoul says, The Canadian Press reports.",
-   "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says, Times Colonist reports.",
+   "Elizabeth Holmes pushes to vacate fraud conviction over data trove, CBS News reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
  },
@@ -2426,7 +2536,6 @@
  ],
  "mostread": {
   "sites": [
-   "Toronto Star",
    "Winnipeg Free Press",
    "Global News",
    "Daily Hive",
@@ -2434,33 +2543,6 @@
    "Vancouver Sun"
   ],
   "list": [
-   {
-    "h": "Canadians stuck in Cuba after U.S. strikes ground some flights: ‘I just want to go home’",
-    "u": "https://www.thestar.com/business/canadian-travel-to-latin-america-caribbean-disrupted-following-u-s-strikes-on-cuba/article_0a10c461-322b-4d5d-b250-6569057158f5.html",
-    "o": [
-     [
-      "Toronto Star",
-      3,
-      "https://www.thestar.com/business/canadian-travel-to-latin-america-caribbean-disrupted-following-u-s-strikes-on-cuba/article_0a10c461-322b-4d5d-b250-6569057158f5.html"
-     ],
-     [
-      "Global News",
-      3,
-      "https://globalnews.ca/news/12208917/us-strikes-cuba-airspace-flights/"
-     ]
-    ]
-   },
-   {
-    "h": "Three Canadians arrested in connection with tourist killed in Cancun hotel",
-    "u": "https://www.thestar.com/news/three-canadians-arrested-in-connection-with-tourist-killed-in-cancun-hotel/article_d0e119c4-f360-419e-abc4-39a82d2c5df7.html",
-    "o": [
-     [
-      "Toronto Star",
-      1,
-      "https://www.thestar.com/news/three-canadians-arrested-in-connection-with-tourist-killed-in-cancun-hotel/article_d0e119c4-f360-419e-abc4-39a82d2c5df7.html"
-     ]
-    ]
-   },
    {
     "h": "West End restaurant owner out money due to repeated shutdowns caused by water main repairs",
     "u": "https://www.winnipegfreepress.com/breakingnews/2026/12/29/west-end-restaurant-owner-frustrated-out-money-due-to-repeated-shutdowns-caused-by-water-main-repairs",
@@ -2517,17 +2599,6 @@
     ]
    },
    {
-    "h": "He dropped nearly $10,000 on a long-shot bet. Now this Ontario man is suing FanDuel for his $111,000 payout",
-    "u": "https://www.thestar.com/news/investigations/he-dropped-nearly-10-000-on-a-longshot-bet-now-this-ontario-man-is-suing-fanduel-for-his-111-000-payout/article_e4109ee2-0ee9-4204-87cc-4466cffa345c.html",
-    "o": [
-     [
-      "Toronto Star",
-      2,
-      "https://www.thestar.com/news/investigations/he-dropped-nearly-10-000-on-a-longshot-bet-now-this-ontario-man-is-suing-fanduel-for-his-111-000-payout/article_e4109ee2-0ee9-4204-87cc-4466cffa345c.html"
-     ]
-    ]
-   },
-   {
     "h": "Casino losses pile up as workers’ strike cuts through most profitable time of year",
     "u": "https://www.winnipegfreepress.com/breakingnews/2026/12/27/casino-losses-pile-up-as-workers-strike-cuts-through-most-profitable-time-of-year",
     "o": [
@@ -2546,6 +2617,39 @@
       "Daily Hive",
       2,
       "https://dailyhive.com/vancouver/vancouver-concerts-2027"
+     ]
+    ]
+   },
+   {
+    "h": "Rain, referendum among top stories of 2026",
+    "u": "https://edmontonjournal.com/news/edmonton-rain-alberta-separatism-referendum-year-review/",
+    "o": [
+     [
+      "Edmonton Journal",
+      2,
+      "https://edmontonjournal.com/news/edmonton-rain-alberta-separatism-referendum-year-review/"
+     ]
+    ]
+   },
+   {
+    "h": "Promise Tracker: We keep tabs for you in Vancouver and Surrey",
+    "u": "https://vancouversun.com/news/promises-kept-or-broken-our-tracker-will-keep-tabs-for-you-in-vancouver-and-surrey/",
+    "o": [
+     [
+      "Vancouver Sun",
+      2,
+      "https://vancouversun.com/news/promises-kept-or-broken-our-tracker-will-keep-tabs-for-you-in-vancouver-and-surrey/"
+     ]
+    ]
+   },
+   {
+    "h": "Jets duo celebrate Swedish Christmas in Winnipeg",
+    "u": "https://www.winnipegfreepress.com/breakingnews/2026/12/27/jets-duo-celebrate-swedish-christmas-in-winnipeg",
+    "o": [
+     [
+      "Winnipeg Free Press",
+      3,
+      "https://www.winnipegfreepress.com/breakingnews/2026/12/27/jets-duo-celebrate-swedish-christmas-in-winnipeg"
      ]
     ]
    }
@@ -2722,7 +2826,7 @@
    "iso": "2026-12-30T03:34:08+00:00",
    "title": "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
    "summary": "",
-   "outlet": "Times Colonist + Toronto Star (AP), CBS News, Toronto Sun",
+   "outlet": "Times Colonist, CBS News, Toronto Sun",
    "n": 3,
    "url": "https://www.timescolonist.com/the-mix/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says-13179262",
    "img": ""
@@ -2798,12 +2902,11 @@
    "t": "Tue 10:54 p.m.",
    "iso": "2026-12-30T03:54:20+00:00",
    "title": "PAL Airlines pilots ratify collective agreement reached with airline this month",
-   "summary": "ST. JOHN'S - The union for more than 200 pilots at Newfoundland-based PAL Airlines says members have ratified the collective agreement reached earlier this month.",
+   "summary": "",
    "outlet": "Toronto Star + Times Colonist + The Canadian Press (via Winnipeg Free Press), Toronto Star + ABC News (AP)",
    "n": 2,
    "url": "https://www.thestar.com/news/canada/pal-airlines-pilots-ratify-collective-agreement-reached-with-airline-this-month/article_0f6d852e-243f-5e20-a140-79945514b62f.html",
-   "img": "live/img/ca-4c7b88e0e768.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/9/15/91550a31-ce17-59e5-8402-bb5997545a77/6af6543013b16.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+   "img": ""
   },
   {
    "desk": "world",
@@ -2821,14 +2924,40 @@
   {
    "desk": "us",
    "pic": "podium",
-   "t": "Tue 10:53 p.m.",
-   "iso": "2026-12-30T03:53:40+00:00",
-   "title": "Ava Heiden posts double-double in No. 8 Iowa’s rout of No. 19 Illinois",
-   "summary": "CHAMPAIGN, Ill. (AP) — Ava Heiden had 20 points and 10 rebounds to lead No. 8 Iowa to an 85-61 win over previously unbeaten No. 19 Illinois on Tuesday.",
+   "t": "Tue 11:14 p.m.",
+   "iso": "2026-12-30T04:14:39+00:00",
+   "title": "Arizona State cruises past Southern Illinois 92-71",
+   "summary": "TEMPE, Ariz. (AP) — Joel Foxwell scored a season-high 24 points in Arizona State's 92-71 rout over Southern Illinois.",
    "outlet": "The Canadian Press (via Winnipeg Free Press)",
    "n": 1,
-   "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/29/ava-heiden-posts-double-double-in-no-8-iowas-rout-of-no-19-illinois",
+   "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/29/arizona-state-cruises-past-southern-illinois-92-71",
    "img": ""
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Tue 11:01 p.m.",
+   "iso": "2026-12-30T04:01:48+00:00",
+   "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+   "summary": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
+   "outlet": "Al Jazeera",
+   "n": 1,
+   "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+   "img": "live/img/ca-001c72dcc0fb.jpg",
+   "img_src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters-2026-12-29T233206Z_167663932_RC2WHPAC7R0P_RTRMADP_3_USA-CRASH-ARIZONA-landscape-crop-1798602571.jpeg?resize=1920%2C1440"
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Tue 11:00 p.m.",
+   "iso": "2026-12-30T04:00:47+00:00",
+   "title": "Kentucky's Me'Arah O'Neal, daughter of Shaquille O'Neal, drops career-high with Hall of Fame father courtside",
+   "summary": "Me'Arah O'Neal dropped a career-high 27 points as Shaquille O'Neal watched courtside, powering the Kentucky Wildcats to an 81-42 rout of Kent State.",
+   "outlet": "Fox News",
+   "n": 1,
+   "url": "https://www.foxnews.com/outkick-sports/kentucky-mearah-oneal-daughter-shaquille-oneal-drops-career-high-hall-fame-father-courtside",
+   "img": "live/img/ca-7456fe76a640.jpg",
+   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/mearah-oneal-kentucky-wildcats-virginia-cavaliers-scaled.jpg"
   },
   {
    "desk": "us",
@@ -2895,31 +3024,6 @@
    "img_src": "https://i.abcnewsfe.com/a/2a334d53-4a8f-4c8d-ac5b-b3e49fc4b9dd/hippo-richmondzoo-ab-261229_1798580689852_hpMain_16x9.jpg?w=1600"
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Tue 8:05 p.m.",
-   "iso": "2026-12-30T01:05:57+00:00",
-   "title": "Whitmer opts into Trump-backed scholarship tax credit",
-   "summary": "",
-   "outlet": "The Hill",
-   "n": 1,
-   "url": "https://thehill.com/homenews/state-watch/6307092-whitmer-opts-michigan-trump-federal-scholarship/",
-   "img": ""
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Tue 7:46 p.m.",
-   "iso": "2026-12-30T00:46:20+00:00",
-   "title": "New details emerge after woman killed by Oregon police officer",
-   "summary": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
-   "outlet": "CBS News",
-   "n": 1,
-   "url": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
-   "img": "live/img/ca-b463a5d0fd40.jpg",
-   "img_src": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/28c70322-6fac-4310-b1f5-128e3b5151a8/thumbnail/1200x630g2/6018a69af85fe60559df6901a4936edf/timmerman-111249247-1797550068813077-r.jpg"
-  },
-  {
    "desk": "politics",
    "pic": "parliament",
    "t": "Tue 7:36 p.m.",
@@ -2956,6 +3060,19 @@
    "url": "https://www.cbc.ca/news/canada/manitoba/rick-wowchuk-tory-mla-will-not-seek-reelection-9.7476642?cmp=rss",
    "img": "live/img/ca-e46de5893ee2.jpg",
    "img_src": "https://i.cbc.ca/ais/1.3723850,1471385040000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Tue 5:14 p.m.",
+   "iso": "2026-12-29T22:14:43+00:00",
+   "title": "Afternoon front page: Land acknowledgments headed for space; Carney’s posturing abandons Cuban democracy; and more",
+   "summary": "Catch up on the stories we’re following today",
+   "outlet": "National Post",
+   "n": 1,
+   "url": "https://nationalpost.com/editors-notes/afternoon-front-page-108/",
+   "img": "live/img/ca-17e03ce1dd31.jpg",
+   "img_src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/qmi_albertasat2_51527054.jpg?resize=1200,890"
   },
   {
    "desk": "business",
@@ -3439,16 +3556,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "43"
-   },
-   {
-    "net": "Scripps News",
-    "r": "us",
-    "title": "LIVE: Dec. 29— Breaking News & Top Headlines",
-    "url": "https://www.youtube.com/watch?v=VKTXhSKArqo",
-    "img": "https://i.ytimg.com/vi/VKTXhSKArqo/hqdefault.jpg",
-    "story": "Dec. 29— Breaking News & Top Headlines",
-    "watching": "3"
+    "watching": "36"
    },
    {
     "net": "LiveNOW from FOX",
@@ -3457,7 +3565,7 @@
     "url": "https://www.youtube.com/watch?v=YbWyC2BHti0",
     "img": "https://i.ytimg.com/vi/YbWyC2BHti0/hqdefault.jpg",
     "story": "Live news, as it happens",
-    "watching": "508",
+    "watching": "513",
     "rolling": true
    }
   ],
@@ -3521,7 +3629,7 @@
    "story": "Iran war live: Trump says US ‘not fighting very much, just hanging aro",
    "title": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-   "updated": "2026-12-30T04:04:15+00:00",
+   "updated": "2026-12-30T04:15:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b33bf8165ab-1798553473.jpg?resize=1920%2C1440"
   }
@@ -3750,6 +3858,20 @@
    {
     "desk": "politics",
     "pic": "parliament",
+    "t": "Tue 5:14 p.m.",
+    "iso": "2026-12-29T22:14:43+00:00",
+    "title": "Afternoon front page: Land acknowledgments headed for space; Carney’s posturing abandons Cuban democracy; and more",
+    "summary": "Catch up on the stories we’re following today",
+    "outlet": "National Post",
+    "n": 1,
+    "url": "https://nationalpost.com/editors-notes/afternoon-front-page-108/",
+    "img": "live/img/ca-17e03ce1dd31.jpg",
+    "level": "federal",
+    "img_src": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/qmi_albertasat2_51527054.jpg?resize=1200,890"
+   },
+   {
+    "desk": "politics",
+    "pic": "parliament",
     "t": "Tue 2:45 p.m.",
     "iso": "2026-12-29T19:45:14+00:00",
     "title": "Manitoba MP's private member's bill strengthens sanctions against human rights violators",
@@ -3814,20 +3936,6 @@
     "img": "live/img/ca-e46de5893ee2.jpg",
     "level": "provincial",
     "img_src": "https://i.cbc.ca/ais/1.3723850,1471385040000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
-    "t": "Tue 6:28 a.m.",
-    "iso": "2026-12-29T11:28:00+00:00",
-    "title": "P.E.I. premier focusing on energy, Atlantic Canada collaboration in 2027",
-    "summary": "Prince Edward Island Premier Rob Lantz discusses energy and cost of living concerns as 2026 draws to a close.",
-    "outlet": "CTV News (CP)",
-    "n": 1,
-    "url": "https://www.ctvnews.ca/atlantic/prince-edward-island/article/pei-premier-focusing-on-energy-atlantic-canada-collaboration-in-2027/",
-    "img": "live/img/ca-02064ada011d.jpg",
-    "level": "provincial",
-    "img_src": "https://www.ctvnews.ca/resizer/v2/VYTGK45HPJHOZMNAOAVPGUMWC4.jpeg?smart=true&auth=42e7269d814ab95882db9c77b8e2c52e9bea76effdab8b30bd635b35e57ac851&width=1200&height=630"
    }
   ],
   "leaders": [
@@ -3835,16 +3943,7 @@
     "party": "Liberal",
     "leader": "Mark Carney",
     "role": "Prime Minister",
-    "reports": [
-     {
-      "title": "Afternoon front page: Land acknowledgments headed for space; Carney’s posturing abandons Cuban democracy; and more",
-      "url": "https://nationalpost.com/editors-notes/afternoon-front-page-108/",
-      "outlet": "National Post",
-      "t": "Tue 5:14 p.m.",
-      "iso": "2026-12-29T22:14:43+00:00",
-      "sub": false
-     }
-    ]
+    "reports": []
    },
    {
     "party": "Conservative",
