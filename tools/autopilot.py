@@ -107,8 +107,9 @@ SCOOP_SIGNAL = re.compile(r"\b(exclusive|interview|interviewed|told (?:POLITICO|
                           r"documents (?:show|obtained|reveal)|obtained by|has learned|learned that|first reported)\b", re.I)
 # Headlines that end ": sources" or ": source", "CBC has confirmed", "according to sources" (Hannah, Wed Nov 11, 2026:
 # CTV's "Carney government actively involved in talks leading to Stellantis plant sale: sources" was not seen as a scoop)
+# (Dec 31, 2026: "the Workers Compensation Board has confirmed" is an announcement, not a scoop: the newsroom must be the one confirming)
 SCOOP_SIGNAL_MORE = re.compile(r":\s*sources?\b|\bsources?\s+(?:say|says|said|tell|tells|told|confirm|confirms)\b|\baccording to (?:a |two |three |four |several |multiple |senior |government |federal )*(?:sources?|officials?)\b|"
-                               r"\b(?:has|have) confirmed\b|\bconfirmed to (?:CBC|CTV|Global|the Star|POLITICO|The Canadian Press|Reuters)\b|\bobtained by\b|\bscoop\b", re.I)
+                               r"\b(?:CBC(?: News)?|CTV(?: News)?|Global News|the Star|POLITICO|Reuters|Bloomberg|The Canadian Press|Radio-Canada|La Presse) (?:has|have) confirmed\b|\bconfirmed to (?:CBC|CTV|Global|the Star|POLITICO|The Canadian Press|Reuters)\b|\bobtained by\b|\bscoop\b", re.I)
 
 
 def is_scoop_text(text):
@@ -3099,7 +3100,8 @@ def scoops(items, cands, now, imgdir):
 # When several reports qualify, the first one published (in the last SCOOP_FIRST_HOURS) wins: it is the newsroom that
 # broke it; the others are listed as having confirmed it.
 SCOOP_FIRST_HOURS = 24  # the newsroom that broke it keeps the credit for a day, even when others confirm it later
-SCOOP_DOMAINS = [("ctvnews.ca", "CTV News"), ("cp24.com", "CTV News"),  # CP24 runs CTV News's national reporting ("cbc.ca", "CBC News"), ("globalnews.ca", "Global News"), ("thestar.com", "Toronto Star"),
+SCOOP_DOMAINS = [("ctvnews.ca", "CTV News"), ("cp24.com", "CTV News"),  # CP24 runs CTV News's national reporting
+                 ("cbc.ca", "CBC News"), ("globalnews.ca", "Global News"), ("thestar.com", "Toronto Star"),
                  ("politico.com", "Politico"), ("nationalpost.com", "National Post"), ("financialpost.com", "National Post"),
                  ("thecanadianpress.com", "The Canadian Press"), ("reuters.com", "Reuters"), ("apnews.com", "Associated Press"),
                  ("bnnbloomberg.ca", "BNN Bloomberg"), ("bloomberg.com", "Bloomberg"), ("nytimes.com", "The New York Times"),
@@ -3149,6 +3151,15 @@ def exclusive_inside(cands, now):
             continue
         found.sort(key=lambda f: f[0])
         dt, owner, r = found[0]  # the newsroom that broke it
+        # another newsroom had the story first: nobody's exclusive (CityNews had the Manitoba cyberattack an hour before)
+        def _when(x):
+            try:
+                return datetime.fromisoformat(x.get("iso") or "")
+            except Exception:
+                return None
+        if any(_when(x) and _when(x) < dt and scoop_owner(x) != owner and x.get("outlet") != r.get("outlet")
+               and len(_link_words(x.get("title") or "") & _link_words(r.get("title") or "")) >= 3 for x in s.get("reports") or []):
+            continue
         s["scoop"] = True
         s["scoop_outlet"] = owner
         s["exclusive"] = {"outlet": owner, "url": r.get("url"), "title": r.get("title"), "t": r.get("t") or w.eastern(dt), "iso": dt.isoformat(),
@@ -3181,6 +3192,10 @@ def exclusive_inside(cands, now):
 EXCLUSIVES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "live", "exclusives.json")  # a day's exclusives
 
 
+# reports wrongly credited as exclusives, never to be carried over again
+NOT_EXCLUSIVE = {"https://www.winnipegfreepress.com/breakingnews/2026/12/31/workers-compensation-board-says-personal-information-cyberattack"}
+
+
 def _prev_auto_stories():
     out = []
     try:  # the exclusives of the last day, kept on their own so a story keeps its credit even if one edition lost it
@@ -3193,6 +3208,7 @@ def _prev_auto_stories():
             out += ((json.load(f).get("auto") or {}).get("stories") or [])
     except Exception:
         pass
+    out = [x for x in out if ((x.get("exclusive") or {}).get("url") or "") not in NOT_EXCLUSIVE]
     return out
 
 

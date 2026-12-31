@@ -272,6 +272,13 @@ check(len(_tg) == 2 and len(_tg[0]["rows"]) == 3, "the U.S. tariffs on Canada ar
 _rg = {"title": "Man dead after car rammed by street racers in north Edmonton: Police", "canada": "canadian", "judgment": "regional", "independent": 3, "newest": _now.isoformat()}
 _nt = {"title": "Auto sector braces for impact as U.S. tariff deadline approaches", "canada": "tie", "judgment": "national", "independent": 5, "newest": _now.isoformat()}
 check(ap.top_rule(_nt, _now) < ap.top_rule(_rg, _now) and ap.top_rule(dict(_rg, fronts=3), _now) == 7, "a small regional story does not outrank national news, unless front pages carry it")
+check(not ap.is_scoop_text("The Workers Compensation Board of Manitoba has confirmed personal information was shared") and ap.is_scoop_text("CBC News has confirmed the plant will close"),
+      "an organization confirming its own news is not a newsroom's exclusive")
+_wcb = {"title": "Personal information shared in cyberattack, Manitoba board says", "canada": "canadian", "judgment": "regional", "newest": "2026-11-12T00:30:00+00:00", "reports": [
+    {"outlet": "CBC News", "iso": "2026-11-12T00:30:00+00:00", "title": "Personal information shared in Manitoba board cyberattack: sources", "url": "https://www.cbc.ca/news/a"},
+    {"outlet": "CityNews Winnipeg", "iso": "2026-11-11T23:30:00+00:00", "title": "Personal information leaked in Manitoba board cyberattack", "url": "https://winnipeg.citynews.ca/b"}]}
+ap.exclusive_inside([_wcb], _now)
+check(not _wcb.get("scoop"), "no Exclusive when another newsroom had the story first")
 _only = {"title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise", "url": "https://q/1", "outlet": "CBC News", "incoherent": True, "canada": "tie", "popular": 0,
          "judgment": "national", "independent": 3, "newest": "2026-12-31T17:00:00+00:00", "iso": "2026-12-31T17:00:00+00:00", "reports": [
          {"outlet": "CBC News", "url": "https://q/1", "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise", "iso": "2026-12-31T17:00:00+00:00"},
