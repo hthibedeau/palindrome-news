@@ -469,6 +469,8 @@ def _page_info(url):
     info["wire"] = wire_of_page(x, why)
     info["by"] = (why[0] if why else "")[:120]
     info["people"] = people_of_page(x)
+    if CRIME_HEAD.search(info["title"] or ""):
+        info["more"] = _article_photos(x, info["img"])
     acc = []
     for b in ps.ld_blocks(x):
         ps.walk(b, acc)
@@ -477,7 +479,57 @@ def _page_info(url):
             info["caption"] = clean(a.get("caption"))
             info["credit"] = clean(a.get("credit")) if isinstance(a.get("credit"), str) else ""
             break
+    if not info["caption"] and info["img"]:
+        info["caption"] = _near_caption(x, info["img"])
     return info
+
+
+def _article_photos(x, main):
+    """The other captioned photos inside the article itself: [(picture, caption)]. Never a teaser for another story (a
+    figure holding a link, or a caption that is a headline with a byline or "6 hours ago")."""
+    out, seen = [], {ps.key(ps.best_src(main or ""))}
+    for m in re.finditer(r"(?is)<figure\b.*?</figure>", x):
+        f = m.group(0)
+        c = re.search(r"(?is)<figcaption[^>]*>(.*?)</figcaption>", f)
+        i = re.search(r'(?is)<img\b[^>]*?\bsrc="(https?://[^"]+)"', f)
+        if not c or not i or re.search(r"(?i)<a\b[^>]*href", f):
+            continue
+        cap, img = clean(re.sub(r"<[^>]+>", " ", c.group(1))), clean(i.group(1))
+        k = ps.key(ps.best_src(img))
+        if len(cap.split()) < 3 or k in seen or re.search(r"\bago\b|\bBy [A-Z]", cap):
+            continue
+        seen.add(k)
+        out.append((img, cap[:400]))
+    return out[:6]
+
+
+def _near_caption(x, img):
+    """The caption printed with the article's main picture when the page doesn't tie the two together in its data
+    (CityNews, APTN and others; Dec 30, 2026): the <figcaption> of the figure holding the same picture file, the caption
+    in the same data block as the file, then the picture's own alt text."""
+    stem = re.sub(r"(?:-\d+x\d+)?\.\w{3,4}$", "", re.sub(r"[?#].*$", "", img).rsplit("/", 1)[-1])
+    if len(stem) < 5 or stem == "default":
+        return ""
+    for m in re.finditer(r"(?is)<figure\b.*?</figure>", x):
+        if stem in m.group(0):
+            c = re.search(r"(?is)<figcaption[^>]*>(.*?)</figcaption>", m.group(0))
+            if c and "<a " not in c.group(1):
+                c = clean(re.sub(r"<[^>]+>", " ", c.group(1)))
+                if len(c.split()) >= 3:
+                    return c[:400]
+    for m in re.finditer(r"\{[^{}]*" + re.escape(stem) + r"[^{}]*\}", x):
+        c = re.search(r'"caption"\s*:\s*"((?:[^"\\]|\\.)+)"', m.group(0))
+        if c:
+            try:
+                return clean(json.loads('"' + c.group(1) + '"'))[:400]
+            except ValueError:
+                pass
+    for m in re.finditer(r"(?is)<img\b[^>]*>", x):
+        if stem in m.group(0):
+            c = re.search(r'\balt="([^"]*)"', m.group(0))
+            if c and len(c.group(1).split()) >= 3:
+                return clean(c.group(1))[:400]
+    return ""
 
 
 # ===== A FRESH PICTURE ON A BREAKING STORY (Hannah, Tue Nov 3, 2026, U.S. Election Night: "should also try to change
@@ -584,7 +636,7 @@ UNFIT_PHOTO = re.compile(
 # in it (a flood, a war) may still show other photos in the reel, but only ones whose newsroom's own caption says what
 # they show. The page checks it all again (PAL_photoFits in index.html).
 CRIME_HEAD = re.compile(
-    r"\b(murder\w*|homicides?|manslaughter|killers?|slain|slaying|stabb\w+|shoot(?:s|ing|ings)?|shot|gunman|"
+    r"['’]s killing\b|\b(murder\w*|homicides?|manslaughter|killers?|killing of|of killing|suspected (?:of|in)|slaying|slain|slaying|stabb\w+|shoot(?:s|ing|ings)?|shot|gunman|"
     r"accused|charged|charges|arrest\w*|suspects?|convicted|guilty|sentenced|trial|assault\w*|abus\w+|rap(?:e|ed|ist)|"
     r"sex(?:ual)? (?:offen\w+|crimes?|exploitation)|kidnapp\w*|abduct\w*|traffick\w*|fraud\w*|terror\w*|hate crimes?|extremis\w+)\b", re.I)
 DEATH_HEAD = re.compile(r"\b(kill(?:s|ed|ing|ings)?|bod(?:y|ies)|dead|dies|died|deaths?|fatal(?:ly)?|overdos\w*)\b", re.I)
@@ -631,7 +683,7 @@ def file_photo(cap, now=None):
 #   2. a photo of the SCENE (police tape, a cruiser, the building) from another newsroom's report on the same case, with a
 #      caption that describes the scene and names or mentions no person: never a face;
 #   3. a designed Palindrome card with the place and the newsroom's name (drawn by PAL_crimeCard in index.html).
-# Never a screen grab (it carries the same face) and never a stock picture.
+# (Step 1 and 2 were widened later that night: see FEWER CARDS below.) Never a screen grab (it carries the same face) and never a stock picture.
 SCENE = re.compile(r"\b(police (?:tape|cruisers?|cars?|vehicles?|station|headquarters|detachment|presence)|cruisers?|caution tape|crime scene|the scene|"
                    r"aftermath|courthouse|court house|courtroom|law courts|detachment|patrol (?:cars?|vehicles?)|"
                    r"apartment|building|house|home|residence|street|road|avenue|intersection|highway|parking lot|plaza|mall|exterior)\b", re.I)
@@ -693,24 +745,157 @@ def crime_key(t):
     return re.sub(r"[^a-z0-9]+", "", (t or "").lower())
 
 
-def crime_picture(title, url, items):
-    """Steps 1 and 2 for one crime headline: {"how": "own"|"scene", "src", "credit", "caption"} or None (step 3: the card)."""
+# FEWER CARDS, BY LOOKING AT THE PICTURE (Hannah, Wed Dec 30, 2026: "I dont want a lot of palindrome cards. How do we fix
+# this"). Ten of eleven crime stories had a card because their photos had no caption the code could read, yet half of
+# those photos were a police badge, a building or an aerial view. people_in() looks at the picture itself
+# (tools/people/check.cjs, on GitHub's own machine; it identifies nobody): with no face in it, the photo is safe with or
+# without a caption. With a face, a caption is not enough either (CityNews captioned the victim "Gary Wells, 64, of
+# Toronto" under a headline about the accused): the caption must be about the headline (tied()). Cut-offs were set on
+# 280 real news photos, checked by eye. If the check cannot run, every photo counts as having a face in it.
+PEOPLE_DIR = os.path.join(HERE, "people")
+PEOPLE_MODS = os.path.join(os.path.expanduser("~"), ".cache", "palindrome-people")
+_PEOPLE, _PEOPLE_LOCK = {}, __import__("threading").Lock()
+
+
+def _people_ready():
+    with _PEOPLE_LOCK:
+        if "ready" not in _PEOPLE:
+            ok = os.path.exists(os.path.join(PEOPLE_MODS, "node_modules", "@vladmandic", "human", "package.json"))
+            if not ok:
+                try:
+                    import shutil
+                    os.makedirs(PEOPLE_MODS, exist_ok=True)
+                    shutil.copy(os.path.join(PEOPLE_DIR, "package.json"), PEOPLE_MODS)
+                    ok = subprocess.run(["npm", "install", "--silent", "--no-audit", "--no-fund", "--ignore-scripts"], cwd=PEOPLE_MODS, capture_output=True, timeout=240).returncode == 0
+                except Exception as e:
+                    print("people check not installed:", e)
+            _PEOPLE["ready"] = ok
+        return _PEOPLE["ready"]
+
+
+def people_in(path):
+    """Is anyone's face (or a person) in this picture? True when there is, or when it can't be checked."""
+    if path in _PEOPLE:
+        return _PEOPLE[path]
+    res = True
+    try:
+        if _people_ready():
+            import tempfile
+            from PIL import Image
+            im = Image.open(path).convert("RGB")
+            im.thumbnail((800, 800))
+            with tempfile.NamedTemporaryFile(suffix=".rgb") as fh:
+                fh.write(im.tobytes())
+                fh.flush()
+                out = subprocess.run(["node", os.path.join(PEOPLE_DIR, "check.cjs"), os.path.join(PEOPLE_MODS, "node_modules"), fh.name, str(im.size[0]), str(im.size[1])],
+                                     capture_output=True, text=True, timeout=90).stdout
+            v = json.loads(out.strip().splitlines()[-1])
+            res = not (v["face"] < 0.55 and v["part"] < 0.70 and v["person"] < 0.15)
+            if res and v["face"] < 0.65 and v["face2"] < 0.30 and v["part2"] < 0.40 and v["person"] < 0.31:
+                res = "crest"  # looks like a face at first, has no face's features: a police crest or badge, nearly always
+    except Exception as e:
+        print("people check failed:", e)
+    _PEOPLE[path] = res
+    return res
+
+
+_PLACE_WORDS = {w.lower() for n, _ in CRIME_PLACES for w in n.split()}
+
+
+VIOLENT = re.compile(r"\b(murder\w*|homicides?|manslaughter|kill\w*|sla(?:in|ying)|stabb\w+|shoot\w*|shot|assault\w*|abus\w+|rap(?:e|ed|ist)|sex\w*|"
+                     r"kidnapp\w*|abduct\w*|traffick\w*|terror\w*|dead|died|dies|deaths?|bod(?:y|ies)|child\w*|boys?|girls?|teens?|youths?)\b", re.I)
+
+
+def tied(cap, title):
+    """Is this caption, with a person in the picture, plainly about the headline? It names someone the headline names, or
+    shares two specific words with it (never a place, "Toronto", or a word every crime story uses, "charged")."""
+    # "their daughter Christie" in a caption about a fraud is an adult as often as not; in a violent crime it stays out
+    c = cap if VIOLENT.search(title) else re.sub(r"\b(?:son|daughter)s?\b", "", cap, flags=re.I)
+    if not told(cap, title) or unfit_photo(c):
+        return False
+    t = clean(title)
+    for m in re.finditer(r"\b[A-Z][a-zà-ÿ'’-]+(?: [A-Z][a-zà-ÿ'’-]+)+", cap):
+        last = m.group(0).split()[-1]
+        if not SCENE_PROPER.search(m.group(0)) and last.lower() not in _PLACE_WORDS and re.search(r"\b" + re.escape(last) + r"\b", t):
+            return True
+    stock = {re.sub(r"(?<=[a-z]{3})s$", "", x) for x in STOCK_WORDS} | {"rcmp", "opp", "spvm", "officer", "man", "men", "woman", "women"}
+    return len({x for x in _link_words(clean(cap)) & _link_words(t) if x not in stock and x not in _PLACE_WORDS and not is_place(x)}) >= 2
+
+
+GORE = re.compile(r"\b(blood\w*|corpses?|coffins?|morgue|gore|remains)\b", re.I)
+
+
+def _case_search(title):
+    """Other newsrooms' reports on one crime case from the last week, by a news search on its place and main words."""
+    ws = [w_ for w_ in re.findall(r"[A-Za-zÀ-ÿ'’-]{4,}", title) if w_.lower() not in WEAK and w_.lower() not in {"after", "with", "from", "says", "their", "alleged"}]
+    week = datetime.now(timezone.utc) - timedelta(days=7)
+    out = []
+    for q in dict.fromkeys([" ".join(ws[:6]), (crime_place(title).split(",")[0] + " " + " ".join(w_ for w_ in ws if CRIME_HEAD.search(w_) or w_.lower() in {"police", "rcmp"})).strip()]):
+        out += [r_ for r_ in _news_search(q) if r_[0] > week and r_[3] not in {o_[3] for o_ in out}]
+    return out
+
+
+def _flat(path):
+    """A logo or flat graphic; a black-and-white picture (a night camera) has few colours but is a real photo."""
+    if not _graphic(path):
+        return False
+    try:
+        from PIL import Image
+        px = list(Image.open(path).convert("RGB").resize((64, 64)).getdata())
+        return not (sum(1 for p in px if max(p) - min(p) < 14) > 0.95 * len(px) and len({p[0] // 8 for p in px}) >= 20
+                    and sum(1 for p in px if min(p) > 235) < 0.4 * len(px))
+    except Exception:
+        return True
+
+
+def crime_picture(title, url, items, imgdir, search=False):
+    """One crime headline's picture: {"how": "own"|"scene", "src" (saved file), "orig", "credit", "caption", "url"} or None
+    (the card). 1. The report's own photo, when nobody is in it, or its caption is about the headline. 2. A photo with
+    nobody in it from another newsroom's report on the same case. 3. None: the card."""
     import autoupdate as au
-    pi = page_info(url) or {}
-    if not pi.get("img"):  # the page did not load earlier in this run (a busy moment): ask once more
-        pi = INFO_CACHE[url] = _page_info(url) or pi
-    cap = pi.get("caption") or pi.get("alt") or ""
-    if pi.get("img") and not GENERIC_IMG.search(pi["img"]) and told(cap, title) and told(cap, pi.get("title")) and not unfit_photo(cap, pi.get("alt")):
-        return {"how": "own", "src": pi["img"], "credit": "", "caption": cap}
+
+    def judge(img, cap, own, outlet, u):
+        if not img or GENERIC_IMG.search(img) or GORE.search(cap):
+            return None
+        src = au.save_thumb(img, imgdir)
+        if not src:
+            return None
+        path = os.path.join(imgdir, os.path.basename(src))
+        about = own and tied(cap, title)
+        who = None if about else people_in(path)
+        if not about and (_flat(path) or (who and not (who == "crest" and re.search(r"\b(police|RCMP|OPP|SPVM|Mounties)\b", title, re.I)))):
+            return None
+        return {"how": "own" if own else "scene", "src": src, "orig": img, "credit": "" if own else outlet, "url": u,
+                "caption": cap if told(cap, title) and (about or not SCENE_PERSON.search(cap)) else ""}
+
+    def look(u, own, outlet):
+        pi = page_info(u) or {}
+        if not pi.get("img"):  # the page did not load earlier in this run (a busy moment): ask once more
+            pi = INFO_CACHE[u] = _page_info(u) or pi
+        got = judge(pi.get("img"), pi.get("caption") or pi.get("alt") or "", own, outlet, u)
+        for img, cap in ([] if got else pi.get("more") or []):  # another photo inside the same article
+            got = judge(img, cap, own, outlet, u)
+            if got:
+                break
+        return got
+    got = look(url, True, "")
+    if got:
+        return got
     seen = 0
-    for r in sorted((r for r in items if r[3] != url and same_case(title, clean(r[2]))), key=lambda r: r[0], reverse=True):
-        if seen >= 8:
-            break
+    near = [r for r in items if r[3] != url and same_case(title, clean(r[2]))]
+    if search:  # a wider news search for the same case, beyond the newsrooms the page reads every run
+        have = {r[3].split("?")[0] for r in near} | {url.split("?")[0]}
+        try:
+            near += [r for r in _case_search(title) if r[3].split("?")[0] not in have and same_case(title, clean(r[2]))]
+        except Exception as e:
+            print("crime search failed:", e)
+    for r in sorted(near, key=lambda r: r[0], reverse=True):
         seen += 1
-        q = page_info(r[3]) or {}
-        c = q.get("caption") or q.get("alt") or ""
-        if q.get("img") and not GENERIC_IMG.search(q["img"]) and told(c, clean(r[2])) and scene_caption(c):
-            return {"how": "scene", "src": q["img"], "credit": au.clean_outlet(r[1]), "caption": c}
+        if seen > 8:
+            break
+        got = look(r[3], False, au.clean_outlet(r[1]))
+        if got:
+            return got
     return None
 
 
@@ -732,7 +917,7 @@ def crime_pictures(out, items, imgdir):
         if n == "bds":  # built by build_story(), which has already taken the steps
             return {"how": "own", "src": r["img"], "credit": "", "caption": "", "done": True} if r.get("img") else None
         try:
-            return crime_picture(clean(head(r)), link(r), news)
+            return crime_picture(clean(head(r)), link(r), news, imgdir, search=True)
         except Exception as e:  # any doubt: the card
             print("crime picture failed:", e)
             return None
@@ -743,18 +928,16 @@ def crime_pictures(out, items, imgdir):
         who = re.split(r",| \+ | \(", str(r.get("outlet") or r.get("o") or r.get("net") or ""))[0]
         rec = {"how": "card", "img": "", "credit": "", "place": crime_place(clean(head(r)), r.get("region") or ""), "outlet": who}
         if p:
-            src = p["src"] if p.get("done") else au.save_thumb(p["src"], imgdir)
-            if src and (p.get("done") or not _graphic(os.path.join(imgdir, os.path.basename(src)))):
-                rec.update(how=p["how"], img=src, credit=p["credit"], caption=p["caption"][:240])
-                files.add(os.path.basename(src))
+            rec.update(how=p["how"], img=p["src"], credit=p["credit"], caption=p["caption"][:240])
+            files.add(os.path.basename(p["src"]))
         if rec["how"] == "card":  # why, so it is always clear
             pi = INFO_CACHE.get(link(r)) or {}
-            rec["why"] = ("picture could not be saved" if p else "report could not be read" if not pi else "no picture on the report" if not pi.get("img") else
-                          "its photo has no caption" if not told(pi.get("caption") or pi.get("alt"), clean(head(r))) else "its caption shows something unsuitable") + "; no scene photo found"
+            rec["why"] = ("report could not be read" if not pi else "no picture on the report" if not pi.get("img") else
+                          "someone is in its photo and the caption does not tie them to the headline (or the photo could not be checked)") + "; no safe photo elsewhere"
         r["img"] = rec["img"]
         pics[crime_key(head(r))] = rec
     out["crime_pics"] = pics
-    print("crime pictures:", {h: sum(1 for x in pics.values() if x["how"] == h) for h in ("own", "scene", "card")})
+    print("crime pictures (people check " + ("on" if _PEOPLE.get("ready") else "OFF") + "):", {h: sum(1 for x in pics.values() if x["how"] == h) for h in ("own", "scene", "card")})
     return files
 
 
@@ -773,9 +956,13 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
     import autoupdate as au
     crime = bool(CRIME_HEAD.search(clean(rows[0][2])))
     death = bool(DEATH_HEAD.search(clean(rows[0][2])))
-    others = rows[1:PHOTO_LOOK]
-    if crime:
-        rows = rows[:1]  # A CRIME OR DEATH HEADLINE CARRIES ONLY ITS OWN PHOTO
+    if crime:  # A CRIME HEADLINE'S PICTURE COMES FROM crime_picture() (own photo or scene photo with nobody in it), or none
+        p = crime_picture(clean(rows[0][2]), rows[0][3], rows[1:PHOTO_LOOK], imgdir)
+        if not p:
+            return []
+        o = p["credit"] or au.clean_outlet(rows[0][1])
+        return [{"src": p["src"], "orig": p["orig"], "caption": (p["caption"].rstrip(".") + ". — via " if p["caption"] else "Photo: ") + o,
+                 "alt": p["caption"][:160] or "News photo", "outlet": o, "url": p["url"], "checked": True}]
     pkey = lambda u: re.sub(r"\?.*$", "", ps.key(ps.best_src(u)) if u else "").lower()
     capkey = lambda c: re.sub(r"\W+", "", re.sub(r"\s*[—-]\s*via\s+.*$", "", c or "").lower())[:90]
     head = clean(rows[0][2])
@@ -848,8 +1035,6 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
             # Nations" is not about the First Nations Bank (Nov 4, 2026)
             if not (len({phrase.get(w, w) for w in distinct & tw}) >= 2 or any(re.search(r"\b" + re.escape(n) + r"\b", t.lower()) for n in people_named)) or unfit_photo(t):
                 return
-        if crime and re.sub(r"\W+", "", cap.lower()) in ("", re.sub(r"\W+", "", clean(r[2]).lower())):
-            return  # a crime headline: nobody says who is in the picture, so it is not shown
         src = save_photo(img, imgdir, key)
         if not src or _graphic(os.path.join(imgdir, os.path.basename(src))):
             return  # a logo or flat graphic is never a slide, not even the headline's own
@@ -865,19 +1050,10 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
                 people_named and any(re.search(r"\b" + re.escape(n) + r"\b", ((pi.get("caption") or "") + " " + (pi.get("alt") or "")).lower()) for n in people_named)):
             continue  # EVERY PHOTO MATCHES THE HEADLINE
         add(0 if i == 0 else 3, i, pi.get("img"), pi, r)
-    if crime and not cands:  # CRIME PICTURES IN THREE STEPS: 2. a scene photo from another report on the same case
-        for r in others:
-            pi = page_info(r[3]) or {}
-            c = pi.get("caption") or pi.get("alt") or ""
-            if told(c, clean(r[2])) and scene_caption(c):
-                add(0, 0, pi.get("img"), pi, r)
-                if cands:
-                    cands[-1][2]["scene"] = True
-                    break
     # MORE PHOTOS FOR THE REEL (Hannah, Wed Nov 4, 2026: "what happened to the scroll you created?"): beyond the
     # story's own reports, any article read this run whose photo caption matches the headline (the same person, the
     # same subject) can join, credited to its own newsroom and linked to its article.
-    if not crime and len([c for c in cands if c[0] < 9]) < REEL_SIZE:
+    if len([c for c in cands if c[0] < 9]) < REEL_SIZE:
         mine = {r[3] for r in rows}
         for url, pi in list(INFO_CACHE.items()):
             if url in mine or not pi or not pi.get("img") or not pi.get("caption"):
@@ -886,7 +1062,7 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
                 continue
             site = pi.get("site") or re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*", r"\1", url))
             add(4, 99, pi["img"], pi, (None, site, pi.get("title") or pi.get("caption"), url))
-    if not crime and photo and photo.get("src") and matches(photo.get("caption"), photo.get("alt")) and not unfit_photo(photo.get("caption"), photo.get("alt"), photo.get("orig")) and not (photo.get("caption") or "").startswith("From: "):
+    if photo and photo.get("src") and matches(photo.get("caption"), photo.get("alt")) and not unfit_photo(photo.get("caption"), photo.get("alt"), photo.get("orig")) and not (photo.get("caption") or "").startswith("From: "):
         cands.append((2, -1, dict((k, photo.get(k)) for k in ("src", "orig", "caption", "alt", "outlet", "url")), pkey(photo.get("orig") or ""),
                       capkey(re.sub(r"^From: .*", "", photo.get("caption") or ""))))
     reel, ik, ck, outlets, looks = [], set(), set(), {}, []

@@ -314,6 +314,8 @@ def save_thumb(src, outdir, tag="ca"):
     """Save an outlet photo to live/img for the Canada desk (see PHOTOS THAT ALWAYS LOAD in main())."""
     import hashlib as _hl
     import io as _io
+    # NBC sends f_auto pictures in a format that saved as a solid black tile (Dec 30, 2026): ask for a JPEG
+    src = src.replace("f_auto", "f_jpg") if "s-nbcnews.com" in src else src
     fn = f"{tag}-{_hl.md5(src.encode()).hexdigest()[:12]}.jpg"
     path = os.path.join(outdir, fn)
     if os.path.exists(path):
@@ -329,7 +331,7 @@ def save_thumb(src, outdir, tag="ca"):
         im.load()
     except Exception:
         return None
-    if im.size[0] < 280:
+    if im.size[0] < 280 or im.convert("L").getextrema()[1] < 24:  # too small, or solid black
         return None
     if im.size[0] > 960:
         im = im.resize((960, round(im.size[1] * 960 / im.size[0])))

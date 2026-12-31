@@ -246,27 +246,28 @@ _nye = [(_t, o, h, "https://y/%d" % i) for i, (o, h) in enumerate([
 check(len(ap.one_story(_nye)) == 1, "New Year's Eve plans, a Christmas Eve killing and world juniors hockey never join")
 check(len(ap.one_story([(_t, "A", "Toronto man charged with murder", "https://z/1"), (_t, "B", "Toronto police identify man charged with murder in second case", "https://z/2")])) == 1,
       "two killings in one city never join on 'charged with murder'")
-_saved_pi, _saved_sp, _saved_g, _saved_l = ap.page_info, ap.save_photo, ap._graphic, ap._look
-_pics = {}
-ap.page_info = lambda u: {"img": _pics[u], "caption": _caps.get(u, "")} if u in _pics else {}
-ap.save_photo = lambda u, d, k: "live/img/" + u.rsplit("/", 1)[-1]
+import autoupdate as _au  # noqa: E402
+_saved = ap.page_info, ap._page_info, _au.save_thumb, ap._graphic, ap.people_in
+_pics, _caps, _faces = {r[3]: "https://img/%d.jpg" % i for i, r in enumerate(_box)}, {}, set()
+ap.page_info = ap._page_info = lambda u: {"img": _pics[u], "caption": _caps.get(u, "")} if u in _pics else {}
+_au.save_thumb = lambda u, d, tag="ca": "live/img/" + u.rsplit("/", 1)[-1]
 ap._graphic = lambda p: False
-ap._look = lambda p: None
-_pics = {r[3]: "https://img/%d.jpg" % i for i, r in enumerate(_box)}
-_caps = {"https://x/0": "Police tape outside a Scarborough apartment building."}
-check([p["url"] for p in ap.pick_reel("t", _box, None, "/tmp")] == ["https://x/0"], "a murder headline shows only its own report's photo")
-_caps.clear()
-check(ap.pick_reel("t", _box, None, "/tmp") == [], "a murder report's photo with no caption (accused or victim?) is not shown")
-_old = {"src": "live/img/9.jpg", "orig": "https://img/9.jpg", "caption": _box[0][2] + ". — via Toronto Sun", "alt": _box[0][2], "outlet": "Toronto Sun", "url": "https://x/0"}
-check(ap.pick_reel("t", _box, _old, "/tmp") == [], "an earlier photo captioned only with the headline does not slip back in")
-del _pics["https://x/0"]
-check(ap.pick_reel("t", _box, None, "/tmp") == [], "no photo on the murder report: no photo, never another story's")
-# the three steps (Hannah, Wed Dec 30, 2026)
-_pics["https://x/1"], _caps["https://x/1"] = "https://img/1.jpg", "Police tape outside an apartment building in Scarborough on Saturday. (CTV News)"
-_r = ap.pick_reel("t", _box[:2], None, "/tmp")
-check([p["url"] for p in _r] == ["https://x/1"] and _r[0].get("scene"), "step 2: a scene photo from another report on the case, marked as one")
-_caps["https://x/1"] = "Gary Wells, 64, is seen outside his apartment building."
-check(ap.pick_reel("t", _box[:2], None, "/tmp") == [], "step 2 never uses a photo of a person")
+ap.people_in = lambda p: os.path.basename(p) in _faces
+_reel = lambda rows: [p["url"] for p in ap.pick_reel("t", rows, None, "/tmp")]
+check(_reel(_box) == ["https://x/0"], "a murder headline uses its own photo when nobody is in it, caption or not")
+_faces |= {"0.jpg", "2.jpg", "3.jpg", "4.jpg"}
+check(_reel([_box[0]] + _box[2:]) == [], "a face with no caption is not shown, and never another story's photo")
+_caps["https://x/0"] = "Gary Wells, 64, of Toronto."
+check(_reel(_box[:1]) == [], "a caption naming the victim does not put his face under a headline about the accused")
+_case = [(_t, "CityNews", "Toronto man, 36, charged with murder in Scarborough homicide investigation", "https://x/0"), _box[1]]
+check(_reel(_case) == ["https://x/1"], "then a photo with nobody in it from another report on the same case")
+_faces.add("1.jpg")
+check(_reel(_case) == [], "a face in the other report's photo: the card")
+check(all(ap.CRIME_HEAD.search(t) for t in ("Nurse’s killing at Ottawa hospital renews demands", "Quebec man suspected of killing ex-partner was wearing ankle monitor")) and not ap.CRIME_HEAD.search("Frost killing Ontario grape crop"), "a killing or a suspect is a crime headline")
+check(ap.tied("Winnipeg couple Al and Sharon Procter stand in their kitchen after they learned they would be reimbursed.", "Retired Winnipeg couple to be reimbursed after fraudsters took $26K"), "a caption about the headline's own people counts")
+check(not ap.tied("Gary Wells, 64, of Toronto. Toronto police.", "Toronto man, 36, charged with murder in Scarborough homicide investigation"), "a name the headline never mentions does not count")
+check(not ap.tied("Tyrone Lennie. (Photo: Lennie/Facebook)", "Homicide exposes lack of emergency services in Wrigley"), "a bare name does not count")
+ap.page_info, ap._page_info, _au.save_thumb, ap._graphic, ap.people_in = _saved
 for _c, _ok in [("A Toronto Police cruiser is parked on Kingston Road.", True), ("Police tape surrounds a home in Surrey, B.C.", True),
                 ("The aftermath of an incident in Christopher Lake, Sask., where a woman was shot by police.", False),
                 ("Gary Wells outside the building.", False), ("A police officer stands at the scene.", False),
@@ -275,7 +276,6 @@ for _c, _ok in [("A Toronto Police cruiser is parked on Kingston Road.", True), 
 check(ap.same_case("Toronto man, 36, charged with murder in Scarborough homicide investigation", "Toronto man charged with murder after man, 64, found dead in Scarborough"), "two reports on one killing are one case")
 check(not ap.same_case("Toronto man, 36, charged with murder", "Edmonton man charged with murder in downtown killing"), "two killings are two cases")
 check(ap.crime_place("Man, 36, charged in Scarborough homicide", "Ontario") == "Scarborough, Ont." and ap.crime_place("Man charged", "National") == "", "the card names the place")
-ap.page_info, ap.save_photo, ap._graphic, ap._look = _saved_pi, _saved_sp, _saved_g, _saved_l
 check(ap.unfit_photo("12-year-old Ben Thomas") and not ap.unfit_photo("a 36-year-old man"), "a caption giving an age under 18 is a photo of a child")
 
 
