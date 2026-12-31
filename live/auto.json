@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-31T07:15:46.031873+00:00",
- "checkedLabel": "Thu 2:15 a.m.",
+ "checked": "2026-12-31T07:25:45.454116+00:00",
+ "checkedLabel": "Thu 2:25 a.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,24 @@
   }
  ],
  "wire": [
+  [
+   "Thu 2:20 a.m.",
+   "U.S.",
+   "Trump signs legislation to ban Chinese cars from US market",
+   "BBC News",
+   "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "2026-12-31T07:20:23+00:00",
+   2
+  ],
+  [
+   "Thu 2:16 a.m.",
+   "U.S.",
+   "Massive winter storm brings flood, blizzard conditions to California",
+   "CBC News",
+   "https://www.cbc.ca/news/world/california-winter-storm-9.7477473",
+   "2026-12-31T07:16:54.628000+00:00",
+   3
+  ],
   [
    "Thu 2:00 a.m.",
    "Latest",
@@ -69,7 +87,7 @@
   [
    "Thu 1:49 a.m.",
    "World",
-   "New year ceasefire between Russia and Ukraine appears to hold",
+   "New year ceasefire between Russia and Ukraine appears to be holding",
    "BBC News",
    "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
    "2026-12-31T06:49:42+00:00",
@@ -166,15 +184,6 @@
    1
   ],
   [
-   "Thu 12:26 a.m.",
-   "U.S.",
-   "Trump signs legislation to ban Chinese cars from US market",
-   "BBC News",
-   "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "2026-12-31T05:26:06+00:00",
-   2
-  ],
-  [
    "Thu 12:17 a.m.",
    "World",
    "Brazilian footballer Diogenes dies in speedboat accident",
@@ -182,15 +191,6 @@
    "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
    "2026-12-31T05:17:32+00:00",
    1
-  ],
-  [
-   "Thu 12:11 a.m.",
-   "U.S.",
-   "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
-   "NBC News",
-   "https://www.nbcnews.com/weather/storms/rains-hit-california-major-atmospheric-river-storm-new-years-rcna617158",
-   "2026-12-31T05:11:51+00:00",
-   2
   ],
   [
    "Thu 12:07 a.m.",
@@ -296,8 +296,8 @@
   },
   {
    "score": 17,
-   "title": "Rose Parade postponed amid storm, new date to be confirmed",
-   "url": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/",
+   "title": "Massive winter storm brings flood, blizzard conditions to California",
+   "url": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473",
    "outlets": 18,
    "why": [],
    "theme": ""
@@ -1212,9 +1212,30 @@
     "why_judged": "Regional: affects some people; carried beyond one city."
    },
    {
+    "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
+    "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
+    "rank": 5,
+    "live": "",
+    "weight": 16.5,
+    "score": 6,
+    "independent": 4,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 1,
+    "fronts_who": [
+     "ABC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 5,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (national desks)."
+   },
+   {
     "title": "António Guterres reflects on decade leading UN and global challenges that remain",
     "url": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
-    "rank": 5,
+    "rank": 6,
     "live": "",
     "weight": 15.5,
     "score": 8,
@@ -1233,7 +1254,7 @@
    {
     "title": "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence: sources",
     "url": "https://www.ctvnews.ca/world/article/israels-new-prime-minister-is-living-in-a-hotel-because-netanyahu-wont-vacate-the-official-residence-sources/",
-    "rank": 6,
+    "rank": 7,
     "live": "",
     "weight": 5.5,
     "score": 0,
@@ -1280,7 +1301,7 @@
     "why": "not built: only 2 independent report(s) (4 sites)"
    },
    {
-    "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+    "title": "Trump signs legislation to ban Chinese cars from US market",
     "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
@@ -1293,11 +1314,6 @@
     "title": "Nurses sound alarm over safety risks after nurse killed at Ottawa mental health centre",
     "score": 6,
     "why": "not built: only 2 independent report(s) (3 sites)"
-   },
-   {
-    "title": "Brazilian footballer Diogenes dies in speedboat accident",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
     "title": "No New Year's Eve fireworks in Downtown Vancouver for eighth straight year",
@@ -1313,8 +1329,8 @@
     "place": "",
     "words": [
      "epstein’s",
-     "ranch",
-     "zorro"
+     "zorro",
+     "ranch"
     ],
     "score": 15,
     "outlets": 3,
@@ -1342,7 +1358,7 @@
      "outlet": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
      "checked": true,
-     "since": "2026-12-31T07:02:36.564177+00:00"
+     "since": "2026-12-31T07:27:44.102300+00:00"
     },
     "photo_seen": [
      "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3598a3-1798674595.jpg?resize=1920%2C1440"
@@ -1664,10 +1680,10 @@
     "place": "",
     "words": [
      "stellantis",
-     "samsung",
+     "partner",
      "battery",
+     "samsung",
      "stake",
-     "sells",
      "sdi"
     ],
     "score": 8,
@@ -1695,7 +1711,7 @@
      "alt": "Stellantis CEO and Executive Director Antonio Filosa, second from right, talks with guests at the Detroit Auto Show, Wednesday, Jan. 14, 2026, in Detroit. (AP P",
      "outlet": "CP24",
      "url": "https://www.cp24.com/news/money/2026/12/30/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/",
-     "since": "2026-12-31T07:02:40.640829+00:00"
+     "since": "2026-12-31T07:27:48.476425+00:00"
     },
     "photo_seen": [
      "https://www.cp24.com/resizer/v2/OXT4KIY346FXOXXKT7FIVHBXBQ.jpg?smart=true&auth=32f047a1c920aad56dc5d06acaa1c50a29ea4c84d482941313f0bfc8a3cb64cf&width=1200&height=630"
@@ -1817,6 +1833,10 @@
     "url": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain"
    },
    {
+    "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
+    "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss"
+   },
+   {
     "title": "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence: sources",
     "url": "https://www.ctvnews.ca/world/article/israels-new-prime-minister-is-living-in-a-hotel-because-netanyahu-wont-vacate-the-official-residence-sources/"
    }
@@ -1916,7 +1936,7 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=EGbr1uMLkYo",
    "img": "https://i.ytimg.com/vi/EGbr1uMLkYo/hqdefault.jpg",
-   "up": "2026-12-31",
+   "up": "2026-12-30",
    "added": "2026-12-31T04:26:34.307758+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -1925,7 +1945,7 @@
    "id": "RtgiPDbKS6Y",
    "r": "ca",
    "o": "CTV News",
-   "t": "A final look at 'Good News' from 2026",
+   "t": "Ian Campbell takes one last look at 'Good News' from 2026",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=RtgiPDbKS6Y",
@@ -2387,7 +2407,7 @@
    "id": "Yx8DApa5fIA",
    "r": "world",
    "o": "DW News",
-   "t": "California hit by extreme weather. Is El Niño to blame? | DW News",
+   "t": "US west coast hit by extreme weather. Is El Niño to blame? | DW News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=Yx8DApa5fIA",
@@ -3077,12 +3097,12 @@
    "city": "Edmonton",
    "tz": "America/Edmonton",
    "world": false,
-   "w": "Weather",
-   "label": "The January forecast for Alberta is out and the polar…",
-   "u": "https://dailyhive.com/calgary/alberta-weather-forecast-january-2027",
-   "title": "The January forecast for Alberta is out and the polar vortex threat is comatose",
-   "outlet": "Daily Hive",
-   "t": "Wed 3:13 p.m.",
+   "w": "Police",
+   "label": "Driving impaired is not limited to alcohol and drugs",
+   "u": "https://lethbridgeherald.com/news/lethbridge-news/2026/12/30/driving-impaired-is-not-limited-to-alcohol-and-drugs-say-lethbridge-police/",
+   "title": "Driving impaired is not limited to alcohol and drugs, say Lethbridge police",
+   "outlet": "Lethbridge Herald",
+   "t": "Thu 12:06 a.m.",
    "hot": false
   },
   {
@@ -3116,7 +3136,7 @@
    "w": "Ceasefire",
    "label": "New year ceasefire between Russia and Ukraine appears to…",
    "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "title": "New year ceasefire between Russia and Ukraine appears to hold",
+   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
    "outlet": "BBC News",
    "t": "Thu 1:49 a.m.",
    "hot": true
@@ -3149,24 +3169,24 @@
  "bigweek": [],
  "desks": [
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Thu 1:42 a.m.",
-   "iso": "2026-12-31T06:42:37+00:00",
-   "title": "Rose Parade postponed amid storm, new date to be confirmed",
-   "summary": "For the first time in its 138-year history, the Rose Parade in Pasadena will be postponed from its usual Jan. 1 date because of a powerful storm​ expected to impact most of Southern California.",
-   "outlet": "CBS News, NBC News, PBS NewsHour + CTV News + CP24 + Toronto Star (AP), Times Colonist, BBC News, Fox News, CBC News, ABC News",
-   "n": 8,
-   "url": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/",
-   "img": "live/img/ca-f04afe20a4c4.jpg",
-   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/30/455c76f8-b1b5-4b9a-8558-7f2f97185b90/thumbnail/1200x630/e6345b9570ac893b113f4e360174674c/gettyimages-2311490672.jpg"
+   "desk": "us",
+   "pic": "podium",
+   "t": "Thu 2:16 a.m.",
+   "iso": "2026-12-31T07:16:54.628000+00:00",
+   "title": "Massive winter storm brings flood, blizzard conditions to California",
+   "summary": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, powerful winds and blizzard conditions in mountain areas.",
+   "outlet": "CBC News + PBS NewsHour + CTV News + CP24 + 1 more (AP), CBS News, NBC News, Times Colonist, BBC News, Fox News, ABC News",
+   "n": 7,
+   "url": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473",
+   "img": "live/img/ca-2af6ebf7929a.jpg",
+   "img_src": "https://i.cbc.ca/ais/c960dd7e-34a6-4bda-9eb4-06bd5aa9b091,1798663141574/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C356%2C6841%2C3848%29%3BResize%3D620"
   },
   {
    "desk": "world",
    "pic": "globe",
    "t": "Thu 1:49 a.m.",
    "iso": "2026-12-31T06:49:42+00:00",
-   "title": "New year ceasefire between Russia and Ukraine appears to hold",
+   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
    "outlet": "BBC News, Kyiv Independent, CBC News + Toronto Star (AP), CBS News + The Japan Times (AFP), CTV News + CP24 (CP), CBS News, CBC News",
    "n": 7,
@@ -3200,17 +3220,17 @@
    "img": "live/img/ca-5f4ade67edd2.jpg"
   },
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Thu 1:37 a.m.",
-   "iso": "2026-12-31T06:37:00+00:00",
-   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-   "summary": "The measure comes after U.S. lawmakers sounded the alarm on national security and job concerns.",
-   "outlet": "The Japan Times (Reuters), BBC News, CTV News + CP24 (CP), Financial Post",
+   "desk": "business",
+   "pic": "chart",
+   "t": "Thu 2:20 a.m.",
+   "iso": "2026-12-31T07:20:23+00:00",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "outlet": "BBC News, The Japan Times (Reuters), CTV News + CP24 (CP), Financial Post",
    "n": 4,
-   "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
-   "img": "live/img/ca-0e887af17af5.jpg",
-   "img_src": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/581966.JPG?v=3.1"
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "img": "live/img/ca-d7f6127e67e6.jpg",
+   "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
   },
   {
    "desk": "world",
@@ -3224,6 +3244,32 @@
    "url": "https://www.cbsnews.com/news/lindsay-clancy-trial-hearing-livestreaming/",
    "img": "live/img/ca-18efb3e33d4f.jpg",
    "img_src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/592d8662-4edb-4a56-99cd-2838f38415fc/thumbnail/1200x630/9b282b2fcdc6e5ff4bac2b4601d89033/gettyimages-2304946022-1.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 11:03 p.m.",
+   "iso": "2026-12-31T04:03:39+00:00",
+   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+   "summary": "",
+   "outlet": "CBS News, The Hill, BBC News",
+   "n": 3,
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+   "img": "live/img/ca-6b8d788ae8eb.jpg",
+   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/30/0760a39b-89be-4650-8e25-6170aad48abf/thumbnail/1200x630/c1cbc6efdfba4498873452b1d83162e1/gettyimages-2312209055.jpg"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
+   "t": "Wed 10:35 p.m.",
+   "iso": "2026-12-31T03:35:30+00:00",
+   "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+   "summary": "The CIA assessed that Cuban-made drones were not capable of reaching the United States, two U.S. officials confirmed to CBS News on Wednesday.",
+   "outlet": "CBS News, The Japan Times, The Hill",
+   "n": 3,
+   "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
+   "img": "live/img/ca-821532ed747b.jpg",
+   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/a3245d26-adf6-48a4-ab96-2c06890143bf/thumbnail/1200x630/f61adb4c57caaab7891f7e7f98051cc3/38049d71b832866e.jpg"
   },
   {
    "desk": "politics",
@@ -3292,19 +3338,6 @@
   {
    "desk": "business",
    "pic": "chart",
-   "t": "Thu 12:18 a.m.",
-   "iso": "2026-12-31T05:18:47+00:00",
-   "title": "AI, rate hikes and France's presidential race: The big themes shaping markets in 2027",
-   "summary": "AI is set to remain the dominant force for markets and the global economy in 2027, lifting growth hopes while raising fears over jobs, cybersecurity and tech valuations. Interest rate hikes, geopolitical tension and France's presidential election add to the uncertainty.",
-   "outlet": "Euronews",
-   "n": 1,
-   "url": "https://www.euronews.com/2026/12/31/ai-rate-hikes-and-frances-presidential-race-the-big-themes-shaping-markets-in-2027",
-   "img": "live/img/ca-c879b037cea9.jpg",
-   "img_src": "https://images.euronews.com/articles/stories/10/03/64/30/1200x675_cmsv2_1dd93ac6-88dc-5109-be2c-fb2ec0740068-10036430.jpg"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
    "t": "Wed 11:51 p.m.",
    "iso": "2026-12-31T04:51:00+00:00",
    "title": "Takaichi touts stock gain benefits for wider economy",
@@ -3366,19 +3399,6 @@
    "url": "https://www.foxnews.com/politics/hochul-mamdani-announce-1-9m-push-challenge-ice-detentions-federal-court",
    "img": "live/img/ca-8e7895542423.jpg",
    "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/06/kathy-hochul-zohran-mamdani.jpeg"
-  },
-  {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Wed 9:45 p.m.",
-   "iso": "2026-12-31T02:45:01+00:00",
-   "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
-   "summary": "Brandon Johnson sparked backlash from the ADL Midwest and Jewish aldermen after invoking Israel and a \"supremacist view\" claim at a Chicago budget news conference.",
-   "outlet": "Fox News",
-   "n": 1,
-   "url": "https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic",
-   "img": "live/img/ca-3fccdcbf9df1.jpg",
-   "img_src": "https://static.foxnews.com/foxnews.com/content/uploads/2026/03/chicago-mayor-brandon-johnson-slammed-after-loyola-student-murdered-by-venezuelan-illegal-immigrant-fox-news-001.jpg"
   },
   {
    "desk": "business",
@@ -3841,15 +3861,15 @@
    "o": "BBC News",
    "ca": false,
    "h": [
-    "Trump signs legislation to ban Chinese cars from US market",
-    "New year ceasefire between Russia and Ukraine appears to hold",
+    "New year ceasefire between Russia and Ukraine appears to be holding",
+    "Ukrainians hope for respite ahead of new year ceasefire",
     "Watch: On the ground in Cuba after US strikes",
     "California's Rose Parade postponed for first time ever over relentless storm",
-    "Ukrainians hope for respite ahead of new year ceasefire",
+    "Trump signs legislation to ban Chinese cars from US market",
     "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
    ],
    "u": [
-    "https://www.bbc.com/news/articles/cr622xg3x9z9o",
+    "https://www.bbc.com/news/articles/ckz66dxqwvqyo",
     "",
     "https://www.bbc.com/news/videos/c83vv9ry3v1ro",
     "https://www.bbc.com/news/articles/cm2kkvd35dldo",
@@ -3867,7 +3887,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "30"
+    "watching": "28"
    },
    {
     "net": "Scripps News",
@@ -3885,7 +3905,7 @@
     "url": "https://www.youtube.com/watch?v=KspsDySctA0",
     "img": "https://i.ytimg.com/vi/KspsDySctA0/hqdefault.jpg",
     "story": "Mornings",
-    "watching": "664"
+    "watching": "626"
    }
   ],
   "upcoming": [],
@@ -5141,12 +5161,14 @@
   "-NabWfv-VdA"
  ],
  "noembed": [
+  "0bLqaqPAt_k",
+  "A_p82aTTRbE",
+  "FmTKu-95k2I",
   "J3FV4iY8p5w",
   "L6qtnHZxwEw",
   "NuEr0Q_AS6U",
   "RULwyQdlqzA",
   "ldElU-Q5Qyo",
-  "nfy6JJILPJI",
   "t_HBrWb84eY"
  ],
  "crime_pics": {
