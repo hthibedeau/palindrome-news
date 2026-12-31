@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-31T12:14:42.761893+00:00",
- "checkedLabel": "Thu 7:14 a.m.",
+ "checked": "2026-12-31T12:21:10.492386+00:00",
+ "checkedLabel": "Thu 7:21 a.m.",
  "stories": [
   {
    "key": "top",
@@ -30,6 +30,15 @@
   }
  ],
  "wire": [
+  [
+   "Thu 7:12 a.m.",
+   "Latest",
+   "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+   "CTV News",
+   "https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
+   "2026-12-31T12:12:47+00:00",
+   15
+  ],
   [
    "Thu 7:00 a.m.",
    "U.S.",
@@ -136,7 +145,7 @@
    "CTV News",
    "https://www.ctvnews.ca/politics/article/spirit-of-solidarity-brings-canadians-together-governor-general-says/",
    "2026-12-31T11:40:34+00:00",
-   3
+   4
   ],
   [
    "Thu 6:37 a.m.",
@@ -155,15 +164,6 @@
    "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
    "2026-12-31T11:29:04+00:00",
    1
-  ],
-  [
-   "Thu 6:28 a.m.",
-   "Latest",
-   "Avalanche kills at least 65 people in India's Kashmir region",
-   "CBS News",
-   "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-   "2026-12-31T11:28:51+00:00",
-   13
   ],
   [
    "Thu 6:28 a.m.",
@@ -301,17 +301,25 @@
   },
   {
    "score": 17,
-   "title": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
-   "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
-   "outlets": 21,
+   "title": "'Spirit of solidarity' brings Canadians together, Governor General says",
+   "url": "https://www.nationalobserver.com/2026/12/31/news/spirit-solidarity-brings-canadians-together-governor-general-says",
+   "outlets": 15,
    "why": [],
    "theme": ""
   },
   {
    "score": 17,
    "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
-   "url": "https://www.timescolonist.com/world-news/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir-13183694",
-   "outlets": 18,
+   "url": "https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
+   "outlets": 20,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 17,
+   "title": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
+   "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
+   "outlets": 21,
    "why": [],
    "theme": ""
   },
@@ -324,31 +332,11 @@
    "theme": ""
   },
   {
-   "score": 16,
-   "title": "'Spirit of solidarity' brings Canadians together, Governor General says",
-   "url": "https://www.ctvnews.ca/politics/article/spirit-of-solidarity-brings-canadians-together-governor-general-says/",
-   "outlets": 14,
-   "why": [],
-   "theme": ""
-  },
-  {
-   "score": 15,
+   "score": 14,
    "title": "Housing, markets and a possible telecom merger: Business trends to watch in 2027",
    "url": "https://www.ctvnews.ca/business/article/housing-markets-and-a-possible-telecom-merger-business-trends-to-watch-in-2027/",
-   "outlets": 13,
+   "outlets": 12,
    "why": [],
-   "theme": ""
-  },
-  {
-   "score": 13,
-   "title": "Borrowed Support: How Mark Carney Built a Coalition Across the Political Spectrum and Why Much of It Remains Loosely Held",
-   "url": "https://abacusdata.ca/borrowed-support-how-mark-carney-built-a-coalition-across-the-political-spectrum-and-why-much-of-it-remains-loosely-held/",
-   "outlets": 3,
-   "why": [
-    "National Newswatch #4",
-    "National Newswatch #14",
-    "National Newswatch #7"
-   ],
    "theme": ""
   },
   {
@@ -357,6 +345,18 @@
    "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
    "outlets": 13,
    "why": [],
+   "theme": ""
+  },
+  {
+   "score": 12,
+   "title": "Borrowed Support: How Mark Carney Built a Coalition Across the Political Spectrum and Why Much of It Remains Loosely Held",
+   "url": "https://abacusdata.ca/borrowed-support-how-mark-carney-built-a-coalition-across-the-political-spectrum-and-why-much-of-it-remains-loosely-held/",
+   "outlets": 2,
+   "why": [
+    "National Newswatch #4",
+    "National Newswatch #14",
+    "National Newswatch #7"
+   ],
    "theme": ""
   },
   {
@@ -388,6 +388,18 @@
    "url": "https://www.cbc.ca/news/canada/edmonton/proposed-west-central-data-centre-would-encroach-on-wetlands-9.7474535",
    "img": "live/img/ca-527b9ce88270.jpg",
    "img_src": "https://i.cbc.ca/ais/68c599d7-bbfe-437f-a9e0-b0ef66959ff9,1798138934174/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C402%2C226%29%3BResize%3D620"
+  },
+  {
+   "t": "Thu 7:15 a.m.",
+   "iso": "2026-12-31T12:15:14.791000+00:00",
+   "region": "Ontario",
+   "title": "CEO of Toronto's largest food bank shares his wish list to combat food insecurity in 2027",
+   "summary": "After a year of high food prices and low donation numbers, the CEO of Toronto’s largest food bank is sharing his year-end wish list for ways to combat food insecurity in 2027.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/toronto/daily-bread-ceo-food-insecurity-wishlist-2027-9.7477512",
+   "img": "live/img/ca-f9324d3553d7.jpg",
+   "img_src": "https://i.cbc.ca/ais/b47b7f4b-a4fc-4643-bab4-3d362e3c5345,1798666180897/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C211%2C5000%2C2812%29%3BResize%3D620"
   },
   {
    "t": "Thu 7:08 a.m.",
@@ -424,18 +436,6 @@
    "url": "https://www.cbc.ca/news/canada/calgary/lethbridge-mayor-year-end-interview-growth-taxes-airport-third-bridge-9.7470469",
    "img": "live/img/ca-89aa35d96746.jpg",
    "img_src": "https://i.cbc.ca/ais/bebb44fe-22ee-4efd-b103-cc263701d33e,1797882465872/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1500%2C843%29%3BResize%3D620"
-  },
-  {
-   "t": "Thu 7:00 a.m.",
-   "iso": "2026-12-31T12:00:00+00:00",
-   "region": "Ontario",
-   "title": "London woman is making sure that moms start the new year with a gift",
-   "summary": "Jen Fitzgerald has created a holiday gift exchange list on Facebook for moms over the holidays. She has been a single mom and understands what it's like to be thought of last during the holiday season. Individuals post what they'd like to receive on the page and participants can choose to send gifts anonymously.",
-   "outlet": "CBC News",
-   "n": 1,
-   "url": "https://www.cbc.ca/news/canada/london/gift-giving-mom-christmas-9.7476612",
-   "img": "live/img/ca-bcccbcd5e1c0.jpg",
-   "img_src": "https://i.cbc.ca/ais/1.4456734,1513712846000/full/max/0/default.jpg?im=Crop%2Crect%3D%2827%2C93%2C591%2C332%29%3BResize%3D620"
   },
   {
    "t": "Thu 6:50 a.m.",
@@ -728,14 +728,14 @@
     ],
     "score": 17,
     "outlets": 8,
-    "carriers": 18,
+    "carriers": 20,
     "tag": "Breaking",
-    "title": "At least 28 people killed, dozens feared dead after avalanche in Himalayan village in Kashmir",
-    "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876",
-    "outlet": "CBC News",
-    "t": "Thu 5:43 a.m.",
-    "iso": "2026-12-31T10:43:06.490000+00:00",
-    "summary": "Around 60 people were likely killed in an avalanche in Indian Kashmir on Thursday, the Himalayan region's chief minister said, as the heaviest snowfall in decades battered the region.",
+    "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+    "url": "https://www.cp24.com/news/world/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
+    "outlet": "CP24",
+    "t": "Thu 7:12 a.m.",
+    "iso": "2026-12-31T12:12:47+00:00",
+    "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
     "first": {
      "outlet": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
@@ -743,31 +743,47 @@
      "title": "At least 65 dead as avalanche hits village in India-administered Kashmir",
      "iso": "2026-12-31T07:46:48+00:00"
     },
-    "newest": "2026-12-31T11:52:42+00:00",
+    "newest": "2026-12-31T12:12:47+00:00",
     "photo": {
-     "src": "live/img/auto-866ab691-6fc132e5d2.jpg",
-     "orig": "https://i.cbc.ca/ais/370137c2-16ad-4fe7-a52b-ca11ae2c092c,1798712809620/full/max/0/default.jpg?im=Crop%2Crect%3D%2815%2C0%2C3555%2C1999%29%3BResize%3D620",
-     "caption": "Indian Army personnel use long poles as they search for missing security guards trapped in snow, following heavy snowfall in Sonamarg, Indian Kashmir, in this screengrab taken from a handout video released on Thursday. (Indian Army/Handout/Reuters) — via CBC News",
-     "alt": "Indian Army personnel use long poles as they search for missing security guards trapped in snow, following heavy snowfall in Sonamarg, Indian Kashmir, in this s",
-     "outlet": "CBC News",
-     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876",
-     "since": "2026-12-31T12:06:42.618648+00:00"
+     "src": "live/img/auto-866ab691-397536225a.jpg",
+     "orig": "https://www.cp24.com/resizer/v2/LKIV4HENSCLUEVYZ7ACRHHGIBI.jpg?smart=true&auth=09a554058f4c02217057ba9501d0cbbf53033e2608b47d99f55912239dde7b79&width=1200&height=630",
+     "caption": "A view of GG Sheikh village in the mountainous Gurez Valley in Indian controlled Kashmir, Sept. 16, 2026. (AP Photo/Ishtiyaq Rasool). — via CP24",
+     "alt": "A view of GG Sheikh village in the mountainous Gurez Valley in Indian controlled Kashmir, Sept. 16, 2026. (AP Photo/Ishtiyaq Rasool)",
+     "outlet": "CP24",
+     "url": "https://www.cp24.com/news/world/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
+     "since": "2026-12-31T12:23:58.058245+00:00"
     },
     "photo_seen": [
-     "https://i.cbc.ca/ais/370137c2-16ad-4fe7-a52b-ca11ae2c092c,1798712809620/full/max/0/default.jpg?im=Crop%2Crect%3D%2815%2C0%2C3555%2C1999%29%3BResize%3D620"
+     "https://www.cp24.com/resizer/v2/LKIV4HENSCLUEVYZ7ACRHHGIBI.jpg?smart=true&auth=09a554058f4c02217057ba9501d0cbbf53033e2608b47d99f55912239dde7b79&width=1200&height=630"
     ],
     "photos": [
      {
-      "src": "live/img/auto-866ab691-6fc132e5d2.jpg",
-      "orig": "https://i.cbc.ca/ais/370137c2-16ad-4fe7-a52b-ca11ae2c092c,1798712809620/full/max/0/default.jpg?im=Crop%2Crect%3D%2815%2C0%2C3555%2C1999%29%3BResize%3D620",
-      "caption": "Indian Army personnel use long poles as they search for missing security guards trapped in snow, following heavy snowfall in Sonamarg, Indian Kashmir, in this screengrab taken from a handout video released on Thursday. (Indian Army/Handout/Reuters) — via CBC News",
-      "alt": "Indian Army personnel use long poles as they search for missing security guards trapped in snow, following heavy snowfall in Sonamarg, Indian Kashmir, in this s",
-      "outlet": "CBC News",
-      "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876"
+      "src": "live/img/auto-866ab691-397536225a.jpg",
+      "orig": "https://www.cp24.com/resizer/v2/LKIV4HENSCLUEVYZ7ACRHHGIBI.jpg?smart=true&auth=09a554058f4c02217057ba9501d0cbbf53033e2608b47d99f55912239dde7b79&width=1200&height=630",
+      "caption": "A view of GG Sheikh village in the mountainous Gurez Valley in Indian controlled Kashmir, Sept. 16, 2026. (AP Photo/Ishtiyaq Rasool). — via CP24",
+      "alt": "A view of GG Sheikh village in the mountainous Gurez Valley in Indian controlled Kashmir, Sept. 16, 2026. (AP Photo/Ishtiyaq Rasool)",
+      "outlet": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/"
      }
     ],
     "independent": 8,
     "reports": [
+     {
+      "t": "Thu 7:12 a.m.",
+      "iso": "2026-12-31T12:12:47+00:00",
+      "outlet": "CTV News",
+      "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+      "url": "https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
+      "desc": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+     },
+     {
+      "t": "Thu 7:12 a.m.",
+      "iso": "2026-12-31T12:12:47+00:00",
+      "outlet": "CP24",
+      "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+      "url": "https://www.cp24.com/news/world/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
+      "desc": ""
+     },
      {
       "t": "Thu 6:52 a.m.",
       "iso": "2026-12-31T11:52:42+00:00",
@@ -863,22 +879,6 @@
       "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
       "url": "https://calgary.citynews.ca/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
       "desc": ""
-     },
-     {
-      "t": "Thu 4:23 a.m.",
-      "iso": "2026-12-31T09:23:13+00:00",
-      "outlet": "CityNews",
-      "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
-      "url": "https://toronto.citynews.ca/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
-      "desc": ""
-     },
-     {
-      "t": "Thu 4:03 a.m.",
-      "iso": "2026-12-31T09:03:59+00:00",
-      "outlet": "Al Jazeera",
-      "title": "LIVE: At least 65 people dead as avalanche hits India-administered Kashmir",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-      "desc": ""
      }
     ],
     "sources": [
@@ -927,14 +927,19 @@
         "byline": "[] \"The Associated Press,\" News Staff \n\t\t\tBy"
        },
        {
-        "outlet": "CityNews",
-        "src": "The Associated Press",
-        "byline": "94499a31f9b51d48558ebed7c4ad73d\"}] \"The Associated Press,\" News Staff \n\t\t\tBy"
-       },
-       {
         "outlet": "Times Colonist",
         "src": "Glacier",
         "byline": ""
+       },
+       {
+        "outlet": "CTV News",
+        "src": "The Canadian Press",
+        "byline": "e Walker\" \"Lisa Steacy\" \"Ian Holliday\" \"The Canadian Press\" \"Mason DePatie\" \"J"
+       },
+       {
+        "outlet": "CP24",
+        "src": "The Associated Press",
+        "byline": "\"@type\": \"Person\",\n      \"name\": \"The  Associated Press\",\n      \n    }\n  ]"
        }
       ],
       "copies": [
@@ -963,12 +968,16 @@
         "url": "https://calgary.citynews.ca/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/"
        },
        {
-        "outlet": "CityNews",
-        "url": "https://toronto.citynews.ca/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/"
-       },
-       {
         "outlet": "Times Colonist",
         "url": "https://www.timescolonist.com/world-news/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir-13183694"
+       },
+       {
+        "outlet": "CTV News",
+        "url": "https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/"
+       },
+       {
+        "outlet": "CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/"
        }
       ]
      },
@@ -1039,23 +1048,6 @@
        }
       ],
       "copies": []
-     },
-     {
-      "t": "Thu 4:03 a.m.",
-      "primary": false,
-      "outlet": "Al Jazeera",
-      "title": "LIVE: At least 65 people dead as avalanche hits India-administered Kashmir",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-      "desc": "Around 60 people are buried under avalanche that hit Gund Gul Sheikh village in Gurez area of disputed Himalayan region.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "Al Jazeera",
-        "src": "Al Jazeera",
-        "byline": "{\"@type\":\"Person\",\"name\":\"Alex Milan Durie\",} Alex Milan Durie By Add Al Jazeera on Google"
-       }
-      ],
-      "copies": []
      }
     ],
     "replaces_top": false,
@@ -1095,392 +1087,6 @@
     ]
    },
    {
-    "key": "auto-9bf11f6a",
-    "place": "",
-    "words": [
-     "lindsay",
-     "clancy"
-    ],
-    "score": 10,
-    "outlets": 4,
-    "carriers": 5,
-    "tag": "Breaking",
-    "title": "Gen X will outnumber boomers in Congress for first time and Lindsay Clancy judge issues key rulings: Morning Rundown",
-    "url": "https://www.nbcnews.com/news/us-news/gen-x-will-outnumber-boomers-congress-first-time-lindsay-clancy-judge-rcna617155",
-    "outlet": "NBC News",
-    "t": "Thu 7:00 a.m.",
-    "iso": "2026-12-31T12:00:34+00:00",
-    "summary": "Plus, a panel meets on New Year’s Eve to decide on a spate of Trump’s planned construction projects.",
-    "first": {
-     "outlet": "Toronto Star",
-     "url": "https://www.thestar.com/news/world/united-states/no-new-psychiatric-exam-for-lindsay-clancy-before-murder-retrial-judge-says/article_f74588ff-a633-56b0-965e-3750cab3400f.html",
-     "t": "Wed 1:31 p.m.",
-     "title": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says",
-     "iso": "2026-12-30T18:31:03+00:00"
-    },
-    "newest": "2026-12-31T12:00:34+00:00",
-    "photo": {
-     "src": "live/img/auto-9bf11f6a-335a325000.jpg",
-     "orig": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/c241dc5f-69eb-4c49-9aa0-8f476728599d/thumbnail/1200x630/87d42cbdbf50a440344624e8b11092f6/cbsn-fusion-lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial-thumbnail.jpg",
-     "caption": "Lindsay Clancy back in court before retrial. — via CBS News",
-     "alt": "Lindsay Clancy back in court before retrial",
-     "outlet": "CBS News",
-     "url": "https://www.cbsnews.com/video/lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial/",
-     "since": "2026-12-31T12:18:11.494026+00:00"
-    },
-    "photo_seen": [
-     "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261113-congress-new-members-mn-1545-d79302.jpg"
-    ],
-    "photos": [
-     {
-      "src": "live/img/auto-9bf11f6a-335a325000.jpg",
-      "orig": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/c241dc5f-69eb-4c49-9aa0-8f476728599d/thumbnail/1200x630/87d42cbdbf50a440344624e8b11092f6/cbsn-fusion-lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial-thumbnail.jpg",
-      "caption": "Lindsay Clancy back in court before retrial. — via CBS News",
-      "alt": "Lindsay Clancy back in court before retrial",
-      "outlet": "CBS News",
-      "url": "https://www.cbsnews.com/video/lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial/"
-     },
-     {
-      "src": "live/img/auto-9bf11f6a-6e3b241e06.jpg",
-      "orig": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f882/live/e3f1d700-0487-11f2-8bbd-1fb17f04c9ed.jpg",
-      "caption": "Lindsay Clancy seated for a motions hearing in court in Plymouth County, Massachusetts on 30 December. — via BBC News",
-      "alt": "Lindsay Clancy seated for a motions hearing in court in Plymouth County, Massachusetts on 30 December",
-      "outlet": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "src": "live/img/auto-9bf11f6a-70daaa8b99.jpg",
-      "orig": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/a/1c/a1c0aaf0-668c-5dfc-8ae1-984c226e223b/6b354ed51e626.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize",
-      "caption": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says. — via Toronto Star",
-      "alt": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says",
-      "outlet": "Toronto Star",
-      "url": "https://www.thestar.com/news/world/united-states/no-new-psychiatric-exam-for-lindsay-clancy-before-murder-retrial-judge-says/article_f74588ff-a633-56b0-965e-3750cab3400f.html"
-     },
-     {
-      "src": "live/img/auto-9bf11f6a-38ea2f1bb9.jpg",
-      "orig": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261113-congress-new-members-mn-1545-d79302.jpg",
-      "caption": "Freshmen members of the 120th Congress mingle before a group photograph on the steps of the Capitol on Nov. 12, 2026. Anna Moneymaker / Getty. — via NBC News",
-      "alt": "Freshmen members of the 120th Congress mingle before a group photograph on the steps of the Capitol on Nov. 12, 2026. Anna Moneymaker / Getty",
-      "outlet": "NBC News",
-      "url": "https://www.nbcnews.com/news/us-news/gen-x-will-outnumber-boomers-congress-first-time-lindsay-clancy-judge-rcna617155"
-     }
-    ],
-    "independent": 4,
-    "reports": [
-     {
-      "t": "Thu 7:00 a.m.",
-      "iso": "2026-12-31T12:00:34+00:00",
-      "outlet": "NBC News",
-      "title": "Gen X will outnumber boomers in Congress for first time and Lindsay Clancy judge issues key rulings: Morning Rundown",
-      "url": "https://www.nbcnews.com/news/us-news/gen-x-will-outnumber-boomers-congress-first-time-lindsay-clancy-judge-rcna617155",
-      "desc": "Plus, a panel meets on New Year’s Eve to decide on a spate of Trump’s planned construction projects."
-     },
-     {
-      "t": "Wed 7:31 p.m.",
-      "iso": "2026-12-31T00:31:24+00:00",
-      "outlet": "CBS News",
-      "title": "Lindsay Clancy lawyers score several key victories in court ahead of her retrial",
-      "url": "https://www.cbsnews.com/video/lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial/",
-      "desc": "Lindsay Clancy was back in court on Wednesday, ahead of her retrial over the killings of her three children. Her lawyers achieved several key victories at the hearing. Meg Oliver has more details."
-     },
-     {
-      "t": "Wed 4:04 p.m.",
-      "iso": "2026-12-30T21:04:48+00:00",
-      "outlet": "BBC News",
-      "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
-      "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
-      "desc": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court."
-     },
-     {
-      "t": "Wed 2:35 p.m.",
-      "iso": "2026-12-30T19:35:00+00:00",
-      "outlet": "CBC News",
-      "title": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
-      "url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397",
-      "desc": "For now, Lindsay Clancy won't have to undergo another psychiatric examination by prosecutors before her second trial in the killings of her three children begins next year, a Massachusetts judge ruled Wednesday."
-     },
-     {
-      "t": "Wed 1:31 p.m.",
-      "iso": "2026-12-30T18:31:03+00:00",
-      "outlet": "Toronto Star",
-      "title": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says",
-      "url": "https://www.thestar.com/news/world/united-states/no-new-psychiatric-exam-for-lindsay-clancy-before-murder-retrial-judge-says/article_f74588ff-a633-56b0-965e-3750cab3400f.html",
-      "desc": "PLYMOUTH, Mass. (AP) — Lindsay Clancy won't have to undergo another psychiatric examination for prosecutors before her second trial in the killings of her three children — at least for"
-     }
-    ],
-    "sources": [
-     {
-      "t": "Thu 7:00 a.m.",
-      "primary": false,
-      "outlet": "NBC News",
-      "title": "Gen X will outnumber boomers in Congress for first time and Lindsay Clancy judge issues key rulings: Morning Rundown",
-      "url": "https://www.nbcnews.com/news/us-news/gen-x-will-outnumber-boomers-congress-first-time-lindsay-clancy-judge-rcna617155",
-      "desc": "Plus, a panel meets on New Year’s Eve to decide on a spate of Trump’s planned construction projects.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "NBC News",
-        "src": "NBC News",
-        "byline": "own staff: editor"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Wed 7:31 p.m.",
-      "primary": false,
-      "outlet": "CBS News",
-      "title": "Lindsay Clancy lawyers score several key victories in court ahead of her retrial",
-      "url": "https://www.cbsnews.com/video/lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial/",
-      "desc": "Lindsay Clancy was back in court on Wednesday, ahead of her retrial over the killings of her three children. Her lawyers achieved several key victories at the hearing. Meg Oliver has more details.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "CBS News",
-        "src": "CBS News",
-        "byline": ""
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Wed 4:04 p.m.",
-      "primary": false,
-      "outlet": "BBC News",
-      "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
-      "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
-      "desc": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court.",
-      "wire": "",
-      "by": [
-       {
-        "outlet": "BBC News",
-        "src": "BBC News",
-        "byline": "[{\"@type\":\"Person\",\"name\":\"Brandon Drenon\"}] https://www.facebook.com/bbcnews"
-       }
-      ],
-      "copies": []
-     },
-     {
-      "t": "Wed 1:31 p.m.",
-      "primary": false,
-      "outlet": "Toronto Star",
-      "title": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says",
-      "url": "https://www.thestar.com/news/world/united-states/no-new-psychiatric-exam-for-lindsay-clancy-before-murder-retrial-judge-says/article_f74588ff-a633-56b0-965e-3750cab3400f.html",
-      "desc": "PLYMOUTH, Mass. (AP) — Lindsay Clancy won't have to undergo another psychiatric examination for prosecutors before her second trial in the killings of her three children — at least for",
-      "wire": "The Associated Press",
-      "by": [
-       {
-        "outlet": "Toronto Star",
-        "src": "The Associated Press",
-        "byline": "\"Leah Willingham The Associated Press\" \"Leah Willingham T"
-       },
-       {
-        "outlet": "CBC News",
-        "src": "The Associated Press",
-        "byline": "\"photoURL\":\"\"},\"recentContent\":{}} \"The Associated Press\" \"CBC News\" \"CBC Ne"
-       }
-      ],
-      "copies": [
-       {
-        "outlet": "CBC News",
-        "url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397"
-       }
-      ]
-     }
-    ],
-    "replaces_top": false,
-    "events": [],
-    "theme": "",
-    "canada": "none",
-    "canus": false,
-    "incoherent": false,
-    "popular": 0,
-    "us_election": false,
-    "fronts": 0,
-    "fronts_ca": 0,
-    "fronts_who": [],
-    "judgment": "national",
-    "judgment_why": "National: affects some people; carried across the country (national desks).",
-    "weight": 30.5
-   }
-  ],
-  "considered": [
-   {
-    "title": "At least 28 people killed, dozens feared dead after avalanche in Himalayan village in Kashmir",
-    "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876",
-    "rank": 1,
-    "live": "",
-    "weight": 45,
-    "score": 17,
-    "independent": 8,
-    "most_read": 0,
-    "canada": "general",
-    "theme": "",
-    "top": true,
-    "fronts": 2,
-    "fronts_who": [
-     "ABC News",
-     "BBC News"
-    ],
-    "rule": "Big international story, on every front page",
-    "carriers": 18,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried across the country (8 cities)."
-   },
-   {
-    "title": "Gen X will outnumber boomers in Congress for first time and Lindsay Clancy judge issues key rulings: Morning Rundown",
-    "url": "https://www.nbcnews.com/news/us-news/gen-x-will-outnumber-boomers-congress-first-time-lindsay-clancy-judge-rcna617155",
-    "rank": 2,
-    "live": "",
-    "weight": 30.5,
-    "score": 10,
-    "independent": 4,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": true,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 5,
-    "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (national desks)."
-   },
-   {
-    "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
-    "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752",
-    "rank": 3,
-    "live": "",
-    "weight": 26.5,
-    "score": 9,
-    "independent": 3,
-    "most_read": 5,
-    "canada": "tie",
-    "theme": "",
-    "top": false,
-    "fronts": 4,
-    "fronts_who": [
-     "CBC News",
-     "Toronto Star",
-     "CBS News",
-     "ABC News"
-    ],
-    "rule": "From abroad, tied to Canada",
-    "carriers": 3,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried beyond one city."
-   },
-   {
-    "title": "Automaker Stellantis exits U.S. battery plant; sells stake to partner Samsung SDI",
-    "url": "https://www.cp24.com/news/money/2026/12/30/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/",
-    "rank": 4,
-    "live": "",
-    "weight": 12.5,
-    "score": 13,
-    "independent": 2,
-    "most_read": 0,
-    "canada": "general",
-    "theme": "Canadian auto jobs",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "From abroad, tied to Canada",
-    "carriers": 3,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
-    "title": "Rose Parade postponed amid storm, new date to be confirmed",
-    "url": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/",
-    "rank": 5,
-    "live": "",
-    "weight": 22.0,
-    "score": 12,
-    "independent": 4,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 2,
-    "fronts_who": [
-     "NBC News",
-     "ABC News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 6,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
-    "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026",
-    "score": 33,
-    "why": "not built: only 1 independent report(s) (11 sites)"
-   },
-   {
-    "title": "Canada’s auto industry cautiously optimistic as Trump’s tariff increase looms",
-    "score": 33,
-    "why": "not built: only 1 independent report(s) (3 sites)"
-   },
-   {
-    "title": "Former Canadian diplomats challenge Trump’s justification for U.S. strikes on Cuba",
-    "score": 33,
-    "why": "not built: only 1 independent report(s) (2 sites)"
-   },
-   {
-    "title": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
-    "score": 17,
-    "why": "not built: only 1 independent report(s) (1 sites)"
-   },
-   {
-    "title": "Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
-    "score": 17,
-    "why": "not built: only 1 independent report(s) (17 sites)"
-   },
-   {
-    "title": "'Spirit of solidarity' brings Canadians together, Governor General says",
-    "score": 16,
-    "why": "not built: only 1 independent report(s) (14 sites)"
-   },
-   {
-    "title": "Housing, markets and a possible telecom merger: Business trends to watch in 2027",
-    "score": 15,
-    "why": "not built: only 1 independent report(s) (13 sites)"
-   },
-   {
-    "title": "Borrowed Support: How Mark Carney Built a Coalition Across the Political Spectrum and Why Much of It Remains Loosely Held",
-    "score": 13,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-    "score": 13,
-    "why": "not built: only 2 independent report(s) (9 sites)"
-   },
-   {
-    "title": "'An optimistic future': Canadian astronaut reflects on 2027 from 400 km straight up",
-    "score": 12,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "NYE to Y2K: Why some partygoers are ringing in the New Year by turning back the clock",
-    "score": 12,
-    "why": "not built: only 1 independent report(s) (12 sites)"
-   },
-   {
-    "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-    "score": 11,
-    "why": "not built: only 1 independent report(s) (9 sites)"
-   },
-   {
-    "title": "Content creators are shaping the Canadian political conversation. Are guardrails needed?",
-    "score": 9,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   }
-  ],
-  "moved": [],
-  "top_n": 2,
-  "more": [
-   {
     "key": "auto-b8f7a133",
     "place": "",
     "words": [
@@ -1511,11 +1117,10 @@
      "alt": "U.S. President Donald Trump sits between El Salvador's president, Nayib Bukele, left, and Argentine President Javier Milei, right, during a Shield of the Americ",
      "outlet": "CBC News",
      "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752",
-     "since": "2026-12-31T11:47:07.648558+00:00"
+     "since": "2026-12-31T12:24:11.057777+00:00"
     },
     "photo_seen": [
-     "https://i.cbc.ca/ais/8582cf24-af38-4350-8c0f-43f5d8d762ed,1798677586429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C444%2C8527%2C4796%29%3BResize%3D620",
-     "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg"
+     "https://i.cbc.ca/ais/8582cf24-af38-4350-8c0f-43f5d8d762ed,1798677586429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C444%2C8527%2C4796%29%3BResize%3D620"
     ],
     "photos": [
      {
@@ -1635,11 +1240,10 @@
     "incoherent": false,
     "popular": 5,
     "us_election": false,
-    "fronts": 4,
-    "fronts_ca": 2,
+    "fronts": 3,
+    "fronts_ca": 1,
     "fronts_who": [
      "CBC News",
-     "Toronto Star",
      "CBS News",
      "ABC News"
     ],
@@ -1680,19 +1284,181 @@
       "up": ""
      }
     ]
+   }
+  ],
+  "considered": [
+   {
+    "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+    "url": "https://www.cp24.com/news/world/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
+    "rank": 1,
+    "live": "",
+    "weight": 45,
+    "score": 17,
+    "independent": 8,
+    "most_read": 0,
+    "canada": "general",
+    "theme": "",
+    "top": true,
+    "fronts": 2,
+    "fronts_who": [
+     "ABC News",
+     "BBC News"
+    ],
+    "rule": "Big international story, on every front page",
+    "carriers": 20,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried across the country (8 cities)."
    },
+   {
+    "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+    "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752",
+    "rank": 2,
+    "live": "",
+    "weight": 26.5,
+    "score": 9,
+    "independent": 3,
+    "most_read": 5,
+    "canada": "tie",
+    "theme": "",
+    "top": true,
+    "fronts": 3,
+    "fronts_who": [
+     "CBC News",
+     "CBS News",
+     "ABC News"
+    ],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 3,
+    "judgment": "national",
+    "why_judged": "National: affects many people; carried beyond one city."
+   },
+   {
+    "title": "Automaker Stellantis exits U.S. battery plant; sells stake to partner Samsung SDI",
+    "url": "https://www.cp24.com/news/money/2026/12/30/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/",
+    "rank": 3,
+    "live": "",
+    "weight": 11.5,
+    "score": 12,
+    "independent": 2,
+    "most_read": 0,
+    "canada": "general",
+    "theme": "Canadian auto jobs",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
+    "title": "Rose Parade postponed amid storm, new date to be confirmed",
+    "url": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/",
+    "rank": 4,
+    "live": "",
+    "weight": 22.0,
+    "score": 12,
+    "independent": 4,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 2,
+    "fronts_who": [
+     "NBC News",
+     "ABC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 6,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
+    "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026",
+    "score": 33,
+    "why": "not built: only 1 independent report(s) (11 sites)"
+   },
+   {
+    "title": "Canada’s auto industry cautiously optimistic as Trump’s tariff increase looms",
+    "score": 33,
+    "why": "not built: only 1 independent report(s) (3 sites)"
+   },
+   {
+    "title": "Former Canadian diplomats challenge Trump’s justification for U.S. strikes on Cuba",
+    "score": 33,
+    "why": "not built: only 1 independent report(s) (2 sites)"
+   },
+   {
+    "title": "'Spirit of solidarity' brings Canadians together, Governor General says",
+    "score": 17,
+    "why": "not built: only 1 independent report(s) (15 sites)"
+   },
+   {
+    "title": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
+    "score": 17,
+    "why": "not built: only 1 independent report(s) (1 sites)"
+   },
+   {
+    "title": "Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
+    "score": 17,
+    "why": "not built: only 1 independent report(s) (17 sites)"
+   },
+   {
+    "title": "Housing, markets and a possible telecom merger: Business trends to watch in 2027",
+    "score": 14,
+    "why": "not built: only 1 independent report(s) (12 sites)"
+   },
+   {
+    "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+    "score": 13,
+    "why": "not built: only 2 independent report(s) (9 sites)"
+   },
+   {
+    "title": "Borrowed Support: How Mark Carney Built a Coalition Across the Political Spectrum and Why Much of It Remains Loosely Held",
+    "score": 12,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "'An optimistic future': Canadian astronaut reflects on 2027 from 400 km straight up",
+    "score": 12,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "NYE to Y2K: Why some partygoers are ringing in the New Year by turning back the clock",
+    "score": 12,
+    "why": "not built: only 1 independent report(s) (12 sites)"
+   },
+   {
+    "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+    "score": 11,
+    "why": "not built: only 1 independent report(s) (9 sites)"
+   },
+   {
+    "title": "Content creators are shaping the Canadian political conversation. Are guardrails needed?",
+    "score": 9,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "'Do not threaten us': Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+    "score": 9,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   }
+  ],
+  "moved": [],
+  "top_n": 2,
+  "more": [
    {
     "key": "auto-07eb5d3e",
     "place": "",
     "words": [
      "stellantis",
      "battery",
+     "partner",
      "samsung",
-     "sells",
-     "plant",
-     "stake"
+     "stake",
+     "exits"
     ],
-    "score": 13,
+    "score": 12,
     "outlets": 2,
     "carriers": 3,
     "tag": "Developing",
@@ -1717,7 +1483,7 @@
      "alt": "Stellantis CEO and Executive Director Antonio Filosa, second from right, talks with guests at the Detroit Auto Show, Wednesday, Jan. 14, 2026, in Detroit. (AP P",
      "outlet": "CP24",
      "url": "https://www.cp24.com/news/money/2026/12/30/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/",
-     "since": "2026-12-31T12:18:05.170246+00:00"
+     "since": "2026-12-31T12:24:04.963952+00:00"
     },
     "photo_seen": [
      "https://www.cp24.com/resizer/v2/OXT4KIY346FXOXXKT7FIVHBXBQ.jpg?smart=true&auth=32f047a1c920aad56dc5d06acaa1c50a29ea4c84d482941313f0bfc8a3cb64cf&width=1200&height=630"
@@ -1730,6 +1496,14 @@
       "alt": "Stellantis CEO and Executive Director Antonio Filosa, second from right, talks with guests at the Detroit Auto Show, Wednesday, Jan. 14, 2026, in Detroit. (AP P",
       "outlet": "CP24",
       "url": "https://www.cp24.com/news/money/2026/12/30/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/"
+     },
+     {
+      "src": "live/img/auto-07eb5d3e-36a4fdb2ed.jpg",
+      "orig": "https://images.euronews.com/articles/stories/10/05/28/80/1200x675_cmsv2_c49af491-d80d-54ec-b0ba-c9b08009d955-10052880.jpg",
+      "caption": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink. — via Euronews",
+      "alt": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
+      "outlet": "Euronews",
+      "url": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink"
      }
     ],
     "independent": 2,
@@ -1756,7 +1530,7 @@
       "outlet": "Euronews",
       "title": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
       "url": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink",
-      "desc": ""
+      "desc": "The maker of Jeep, Fiat and Peugeot is pulling out of its second North American battery venture this year as it scales back its electric vehicle ambitions amid efforts to return to profitability."
      }
     ],
     "sources": [
@@ -1793,13 +1567,13 @@
       "outlet": "Euronews",
       "title": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
       "url": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink",
-      "desc": "",
+      "desc": "The maker of Jeep, Fiat and Peugeot is pulling out of its second North American battery venture this year as it scales back its electric vehicle ambitions amid efforts to return to profitability.",
       "wire": "",
       "by": [
        {
         "outlet": "Euronews",
         "src": "Euronews",
-        "byline": ""
+        "byline": "[ { \"@type\": \"Person\", \"familyName\": \"Katanich\", \"givenName\": \"Doloresz\", \"name\": \"Doloresz Katanich\", , \"worksFor\": { \""
        }
       ],
       "copies": []
@@ -1818,7 +1592,7 @@
     "fronts_who": [],
     "judgment": "regional",
     "judgment_why": "Regional: affects some people; carried beyond one city.",
-    "weight": 12.5
+    "weight": 11.5
    }
   ],
   "passed_over": [
@@ -2295,7 +2069,7 @@
    "id": "TjaEmrcFM_o",
    "r": "world",
    "o": "BBC News",
-   "t": "The club for people attacked by apex predators | BBC News",
+   "t": "What’s it like to be attacked by a shark? | BBC News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=TjaEmrcFM_o",
@@ -2407,7 +2181,7 @@
    "id": "K3Cpi2YQX30",
    "r": "world",
    "o": "Reuters",
-   "t": "Trump jolts markets with copper tariffs, Iran discussions | Reuters World News",
+   "t": "Gucci owner apologizes after saying big spenders were milked ‘like cows’ | Reuters World News",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=K3Cpi2YQX30",
@@ -2453,11 +2227,11 @@
   },
   {
    "o": "Fox News",
-   "h": "NBA should move games off Christmas Day after NFL ratings domination | BOBBY BURACK",
-   "u": "https://www.foxnews.com/outkick-sports/nba-move-games-off-christmas-day-after-nfl-ratings-domination",
-   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/santa-claus-nba-game-los-angeles.jpg",
-   "w": "Thu 7:16 a.m.",
-   "iso": "2026-12-31T12:16:05+00:00"
+   "h": "FTC sues Roblox and its CEO over child safety concerns",
+   "u": "https://www.foxnews.com/tech/ftc-sues-roblox-ceo-child-safety-concerns",
+   "img": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/roblox-office.jpg",
+   "w": "Thu 7:20 a.m.",
+   "iso": "2026-12-31T12:20:32+00:00"
   },
   {
    "o": "NPR",
@@ -2469,11 +2243,11 @@
   },
   {
    "o": "The Hill",
-   "h": "Which groceries could cost more in 2027: USDA",
-   "u": "https://thehill.com/business/6308933-grocery-prices-could-increase-2027-usda-outlook/",
+   "h": "6 political events that defined 2026",
+   "u": "https://thehill.com/newsletters/morning-report/6309406-2026-moments-politics-washington-trump-administration/",
    "img": "",
-   "w": "Thu 6:19 a.m.",
-   "iso": "2026-12-31T11:19:49+00:00"
+   "w": "Thu 7:13 a.m.",
+   "iso": "2026-12-31T12:13:24+00:00"
   },
   {
    "o": "Politico",
@@ -2764,8 +2538,8 @@
   "edition": "Thursday morning, December 31",
   "lines": [
    "Good morning. I’m Hannah Thibedeau, and this is your Palindrome News brief.",
+   "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
    "How potential 2028 presidential candidates responded to Trump’s Cuba strikes, CBS News reports.",
-   "At least 28 people killed, dozens feared dead after avalanche in Himalayan village in Kashmir, Reuters reports.",
    "The massive winter storm slamming California brought flash flooding to the state’s northern coast on Wednesday, while mountain areas were hit by blinding snow and the threat of avalanches, The Associated Press reports.",
    "That’s your brief. We’ll keep watching, so you don’t have to."
   ]
@@ -3080,12 +2854,12 @@
    "city": "St. John's",
    "tz": "America/St_Johns",
    "world": false,
-   "w": "Rivers Revealed",
-   "label": "Labrador Rivers Revealed as One of World’s Healthiest…",
-   "u": "https://vocm.com/2026/12/30/411305/",
-   "title": "Labrador Rivers Revealed as One of World’s Healthiest Strongholds for Atlantic Salmon",
-   "outlet": "VOCM",
-   "t": "Wed 1:37 p.m.",
+   "w": "Health",
+   "label": "More kids with brain damage, as e-scooter",
+   "u": "https://www.cbc.ca/news/canada/newfoundland-labrador/e-scooter-e-bike-injuries-nl-9.7477335?cmp=rss",
+   "title": "More kids with brain damage, as e-scooter, e-bike injuries quadruple at St. John’s hospital",
+   "outlet": "CBC News",
+   "t": "Thu 4:30 a.m.",
    "hot": false
   },
   {
@@ -3225,29 +2999,17 @@
    "img": ""
   },
   {
-   "desk": "us",
-   "pic": "podium",
-   "t": "Thu 7:00 a.m.",
-   "iso": "2026-12-31T12:00:34+00:00",
-   "title": "Gen X will outnumber boomers in Congress for first time and Lindsay Clancy judge issues key rulings: Morning Rundown",
-   "summary": "Plus, a panel meets on New Year’s Eve to decide on a spate of Trump’s planned construction projects.",
-   "outlet": "NBC News, VOCM, BBC News, Toronto Star + CBC News (AP), CP24 (Reuters)",
-   "n": 5,
-   "url": "https://www.nbcnews.com/news/us-news/gen-x-will-outnumber-boomers-congress-first-time-lindsay-clancy-judge-rcna617155",
-   "img": "live/img/ca-09d2dcec4ee7.jpg",
-   "img_src": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261113-congress-new-members-mn-1545-d79302.jpg"
-  },
-  {
    "desk": "world",
    "pic": "globe",
-   "t": "Thu 6:52 a.m.",
-   "iso": "2026-12-31T11:52:42+00:00",
+   "t": "Thu 7:12 a.m.",
+   "iso": "2026-12-31T12:12:47+00:00",
    "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
-   "summary": "",
-   "outlet": "Times Colonist + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 3 more (AP), CBS News, BBC News, ABC News, CBC News (Reuters)",
+   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+   "outlet": "CTV News + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 3 more (AP), CBS News, BBC News, ABC News, CBC News (Reuters)",
    "n": 5,
-   "url": "https://www.timescolonist.com/world-news/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir-13183694",
-   "img": ""
+   "url": "https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
+   "img": "live/img/ca-a649cb53da2d.jpg",
+   "img_src": "https://www.ctvnews.ca/resizer/v2/LKIV4HENSCLUEVYZ7ACRHHGIBI.jpg?smart=true&auth=09a554058f4c02217057ba9501d0cbbf53033e2608b47d99f55912239dde7b79&width=1200&height=630"
   },
   {
    "desk": "world",
@@ -3273,6 +3035,19 @@
    "n": 5,
    "url": "https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/",
    "img": ""
+  },
+  {
+   "desk": "us",
+   "pic": "podium",
+   "t": "Thu 7:00 a.m.",
+   "iso": "2026-12-31T12:00:34+00:00",
+   "title": "Gen X will outnumber boomers in Congress for first time and Lindsay Clancy judge issues key rulings: Morning Rundown",
+   "summary": "Plus, a panel meets on New Year’s Eve to decide on a spate of Trump’s planned construction projects.",
+   "outlet": "NBC News, BBC News, Toronto Star + CBC News (AP), CP24 (Reuters)",
+   "n": 4,
+   "url": "https://www.nbcnews.com/news/us-news/gen-x-will-outnumber-boomers-congress-first-time-lindsay-clancy-judge-rcna617155",
+   "img": "live/img/ca-09d2dcec4ee7.jpg",
+   "img_src": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261113-congress-new-members-mn-1545-d79302.jpg"
   },
   {
    "desk": "world",
@@ -3326,18 +3101,6 @@
    "img_src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
   },
   {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Thu 7:00 a.m.",
-   "iso": "2026-12-31T12:00:00+00:00",
-   "title": "How ‘Kids in the Hall’ star Mark McKinney learned to play Mark Carney",
-   "summary": "",
-   "outlet": "Politico, National Post, Toronto Star",
-   "n": 3,
-   "url": "https://www.politico.com/news/2026/12/31/how-kids-in-the-hall-star-mark-mckinney-learned-to-play-mark-carney-01231167",
-   "img": ""
-  },
-  {
    "desk": "world",
    "pic": "globe",
    "t": "Wed 6:45 p.m.",
@@ -3349,6 +3112,18 @@
    "url": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
    "img": "live/img/ca-dfb68578ebe0.jpg",
    "img_src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2dec30-1024x683.jpg"
+  },
+  {
+   "desk": "politics",
+   "pic": "parliament",
+   "t": "Thu 7:00 a.m.",
+   "iso": "2026-12-31T12:00:00+00:00",
+   "title": "How ‘Kids in the Hall’ star Mark McKinney learned to play Mark Carney",
+   "summary": "",
+   "outlet": "Politico, National Post",
+   "n": 2,
+   "url": "https://www.politico.com/news/2026/12/31/how-kids-in-the-hall-star-mark-mckinney-learned-to-play-mark-carney-01231167",
+   "img": ""
   },
   {
    "desk": "us",
@@ -3394,12 +3169,11 @@
    "t": "Thu 5:30 a.m.",
    "iso": "2026-12-31T10:30:36+00:00",
    "title": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages",
-   "summary": "Washington will impose a 15% tariff on imports of refined copper from 1 January 2027, in a move aimed at reviving domestic production. Copper futures jumped as much as 9% in London and more than 18% in New York following the announcement.",
-   "outlet": "Euronews (CP), The Japan Times (Reuters)",
+   "summary": "",
+   "outlet": "Euronews, The Japan Times (Reuters)",
    "n": 2,
    "url": "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh",
-   "img": "live/img/ca-d8e0bbf29465.jpg",
-   "img_src": "https://images.euronews.com/articles/stories/10/05/37/20/1200x675_cmsv2_d44a2b4a-6f36-5d1f-837a-0ffb7fcf541c-10053720.jpg"
+   "img": ""
   },
   {
    "desk": "us",
@@ -3446,7 +3220,7 @@
    "iso": "2026-12-31T11:59:55+00:00",
    "title": "Housing, markets and a possible telecom merger: Business trends to watch in 2027",
    "summary": "Here are five things to watch for in the Canadian business world in the coming year.",
-   "outlet": "CTV News + Toronto Star + CityNews Winnipeg + CityNews Vancouver + 8 more (CP)",
+   "outlet": "CTV News + CityNews Winnipeg + CityNews Vancouver + CityNews Ottawa + 8 more (CP)",
    "n": 1,
    "url": "https://www.ctvnews.ca/business/article/housing-markets-and-a-possible-telecom-merger-business-trends-to-watch-in-2027/",
    "img": "live/img/ca-00fe30c13bc9.jpg",
@@ -3519,19 +3293,6 @@
   {
    "desk": "politics",
    "pic": "parliament",
-   "t": "Thu 5:00 a.m.",
-   "iso": "2026-12-31T10:00:00+00:00",
-   "title": "Pierre Poilievre's year went sideways, and his caucus is asking what comes next",
-   "summary": "After a year of caucus discontent, byelection losses and more, the Conservative Party of Canada leader can look to 2027.",
-   "outlet": "Toronto Star",
-   "n": 1,
-   "url": "https://www.thestar.com/politics/pierre-poilievre-s-year-went-sideways-and-his-caucus-is-asking-what-comes-next/article_c14ccea6-0d24-4072-a29b-46bd948f7c4a.html",
-   "img": "live/img/ca-483644831b51.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/c7/1c79da33-7c47-5756-94e5-c2330a941654/6b3576aedd32a.image.jpg?crop=1755%2C921%2C0%2C129&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
    "t": "Wed 5:36 p.m.",
    "iso": "2026-12-30T22:36:22+00:00",
    "title": "Manitoba PC leader unfazed by latest MLAs not seeking re-election, calls it opportunity for rejuvenation",
@@ -3574,6 +3335,18 @@
    "pic": "city",
    "author": "",
    "outlet": "Canada's National Observer",
+   "date": "Thu 7:15 a.m.",
+   "iso": "2026-12-31T12:15:59+00:00",
+   "hed": "'Spirit of solidarity' brings Canadians together, Governor General says",
+   "href": "https://www.nationalobserver.com/2026/12/31/news/spirit-solidarity-brings-canadians-together-governor-general-says",
+   "img": "",
+   "dek": "",
+   "auto": true
+  },
+  {
+   "pic": "city",
+   "author": "",
+   "outlet": "Canada's National Observer",
    "date": "Thu 6:41 a.m.",
    "iso": "2026-12-31T11:41:56+00:00",
    "hed": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026",
@@ -3602,18 +3375,6 @@
    "iso": "2026-12-31T11:19:00+00:00",
    "hed": "Most wind and flood warnings lifted for BC coast, although marine alerts remain",
    "href": "https://www.nationalobserver.com/2026/12/31/news/most-wind-flood-warnings-lifted-bc-coast-although-marine-alerts-remain",
-   "img": "",
-   "dek": "",
-   "auto": true
-  },
-  {
-   "pic": "city",
-   "author": "",
-   "outlet": "Canada's National Observer",
-   "date": "Thu 6:08 a.m.",
-   "iso": "2026-12-31T11:08:35+00:00",
-   "hed": "Alberta NDP leader Naheed Nenshi looks to balance oil and environment heading into election year",
-   "href": "https://www.nationalobserver.com/2026/12/31/news/alberta-ndp-leader-naheed-nenshi-looks-balance-oil-environment-heading-election",
    "img": "",
    "dek": "",
    "auto": true
@@ -3700,26 +3461,6 @@
     "",
     "",
     ""
-   ]
-  },
-  {
-   "o": "Toronto Star",
-   "ca": true,
-   "h": [
-    "Toronto Star News - Breaking News Stories",
-    "Pierre Poilievre’s year went sideways, and his caucus is asking what comes next",
-    "Trump has formally notified Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
-    "Canada’s top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
-    "Canadian Blood Services cyberattack has donors rolling up sleeves. Here’s why it signals disruptions to come",
-    "This couple missed out on the HST rebate. But they still don’t have their new home"
-   ],
-   "u": [
-    "",
-    "https://www.thestar.com/politics/pierre-poilievre-s-year-went-sideways-and-his-caucus-is-asking-what-comes-next/article_c14ccea6-0d24-4072-a29b-46bd948f7c4a.html",
-    "https://www.thestar.com/news/world/united-states/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article_041f228a-40ce-5565-b8e5-852b25624061.html",
-    "https://www.thestar.com/news/canada/canada-s-top-diplomat-and-her-american-counterpart-discuss-u-s-airstrikes-on-cuba/article_cb85a859-cbf3-59c8-b441-f4b8b31a94e8.html",
-    "https://www.thestar.com/news/canadian-blood-services-cyberattack-has-donors-rolling-up-sleeves-here-s-why-it-signals-disruptions-to-come/article_7e161dc1-02f1-48ff-b259-2cd038fdbc62.html",
-    "https://www.thestar.com/real-estate/this-couple-missed-out-on-the-hst-rebate-but-they-still-don-t-have-their-new-home/article_9b20a14f-bc97-4482-9fac-88ab096b9209.html"
    ]
   },
   {
@@ -3902,7 +3643,7 @@
     "url": "https://www.youtube.com/watch?v=JLNGGLCBQDM",
     "img": "https://i.ytimg.com/vi/JLNGGLCBQDM/hqdefault.jpg",
     "story": "New Year's 2027: Fireworks and countdown celebrations from around the ",
-    "watching": "1.2K",
+    "watching": "1.3K",
     "also": [
      {
       "net": "ABC News",
@@ -3934,7 +3675,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "39"
+    "watching": "45"
    },
    {
     "net": "Scripps News",
@@ -3943,7 +3684,7 @@
     "url": "https://www.youtube.com/watch?v=eNyx8PbNepc",
     "img": "https://i.ytimg.com/vi/eNyx8PbNepc/hqdefault.jpg",
     "story": "Dec. 31— Breaking News & Top Headlines",
-    "watching": "5"
+    "watching": "4"
    }
   ],
   "upcoming": [],
@@ -3994,10 +3735,10 @@
  "blogs_auto": [
   {
    "net": "Al Jazeera",
-   "story": "At least 28 people killed, dozens feared dead after avalanch",
+   "story": "At least 65 people killed by avalanche in Himalayan village ",
    "title": "LIVE: At least 65 people dead as avalanche hits India-administered Kashmir",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-   "updated": "2026-12-31T12:14:33+00:00",
+   "updated": "2026-12-31T12:20:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-31T113812Z_1981621928_RC2YIPADJWOR_RTRMADP_3_ASIA-WEATHER-INDIA-1798719195.jpg?resize=1920%2C1440"
   }
@@ -4217,8 +3958,8 @@
     "iso": "2026-12-31T12:00:00+00:00",
     "title": "How ‘Kids in the Hall’ star Mark McKinney learned to play Mark Carney",
     "summary": "",
-    "outlet": "Politico, National Post, Toronto Star",
-    "n": 3,
+    "outlet": "Politico, National Post",
+    "n": 2,
     "url": "https://www.politico.com/news/2026/12/31/how-kids-in-the-hall-star-mark-mckinney-learned-to-play-mark-carney-01231167",
     "img": "",
     "level": "federal"
@@ -4249,20 +3990,6 @@
     "url": "https://www.nationalobserver.com/2026/12/31/news/alberta-ndp-leader-naheed-nenshi-looks-balance-oil-environment-heading-election",
     "img": "",
     "level": "federal"
-   },
-   {
-    "desk": "politics",
-    "pic": "parliament",
-    "t": "Thu 5:00 a.m.",
-    "iso": "2026-12-31T10:00:00+00:00",
-    "title": "Pierre Poilievre's year went sideways, and his caucus is asking what comes next",
-    "summary": "After a year of caucus discontent, byelection losses and more, the Conservative Party of Canada leader can look to 2027.",
-    "outlet": "Toronto Star",
-    "n": 1,
-    "url": "https://www.thestar.com/politics/pierre-poilievre-s-year-went-sideways-and-his-caucus-is-asking-what-comes-next/article_c14ccea6-0d24-4072-a29b-46bd948f7c4a.html",
-    "img": "live/img/ca-483644831b51.jpg",
-    "level": "federal",
-    "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/c7/1c79da33-7c47-5756-94e5-c2330a941654/6b3576aedd32a.image.jpg?crop=1755%2C921%2C0%2C129&resize=1200%2C630&order=crop%2Cresize"
    },
    {
     "desk": "politics",
@@ -4328,14 +4055,6 @@
       "t": "Wed 3:58 p.m.",
       "iso": "2026-12-30T20:58:45+00:00",
       "sub": false
-     },
-     {
-      "title": "Doug Ford repeats call for Carney to ‘toughen up’ laws on home invasions, youth criminals",
-      "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
-      "outlet": "Toronto Star",
-      "t": "Wed 12:15 p.m.",
-      "iso": "2026-12-30T17:15:00+00:00",
-      "sub": false
      }
     ]
    },
@@ -4370,14 +4089,6 @@
       "outlet": "Canada's National Observer",
       "t": "Thu 3:55 a.m.",
       "iso": "2026-12-31T08:55:02+00:00",
-      "sub": false
-     },
-     {
-      "title": "Why NDP leader Avi Lewis faces a test over a proposed pact with the Greens",
-      "url": "https://www.thestar.com/politics/federal/why-ndp-leader-avi-lewis-faces-a-test-over-a-proposed-pact-with-the-greens/article_2d664263-d03d-4580-ac45-ea6d741546d9.html",
-      "outlet": "Toronto Star",
-      "t": "Wed 5:00 a.m.",
-      "iso": "2026-12-30T10:00:00+00:00",
       "sub": false
      }
     ]
@@ -5121,14 +4832,7 @@
  "geo_blocked": [
   "-NabWfv-VdA"
  ],
- "noembed": [
-  "J3FV4iY8p5w",
-  "L6qtnHZxwEw",
-  "NuEr0Q_AS6U",
-  "RULwyQdlqzA",
-  "ldElU-Q5Qyo",
-  "t_HBrWb84eY"
- ],
+ "noembed": [],
  "crime_pics": {
   "allsheeverwantedwastocareforpeoplelovedonesmournnursekilledinroyalottawastabbing": {
    "how": "scene",
