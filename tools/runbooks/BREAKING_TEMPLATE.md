@@ -164,3 +164,5 @@ The Oct. 27 dog rescuer story came back to the top. "Jan. 1" had been read as th
 - Dates and weekdays never name a story (`DATE` in tools/gap_check.py). A story with no person or organization in its headlines is matched on its own words (`core_rows()`).
 - If no story passes, the best one leads as "Top story", with only its own reports (`_select()`); if a run finds nothing, the last run's top stay up to 12 hours.
 - The page never shows a hand-written top story over 24 hours old, whatever fails.
+- The Oct. 27 story was deleted from index.html (Dec 31, 2026, with Hannah's yes); section#breaking is an empty hidden shell (`data-empty`) that never shows.
+- U.S. tariffs on Canada are one story (`CA_TARIFFS`, `_tariff_group()`), always Canadian. A small regional story (`small_regional()`) ranks below national Canadian news.

@@ -265,6 +265,13 @@ _cu = [(_t, o, h, "https://c/%d" % i) for i, (o, h) in enumerate([("CBC News", "
 check(not {"jan", "january", "monday", "dec"} & (gc.names(_cu[0][2]) | gc.names("Storm hits Halifax on Monday, December 7")), "a date is never a story's name")
 _got = ap.core_rows({"rows": _cu})
 check(_got and len(_got[0]) == 5 and "copper" in _got[1], "the copper tariff is one story, all five reports")
+_tg = ap._tariff_group([{"rows": [(_t, o, h, "https://t/%d" % i)], "n": set(), "score": 5} for i, (o, h) in enumerate([
+    ("CTV News", "Auto sector braces for impact as U.S. tariff deadline approaches"), ("CBS News", "Trump's 50% tariffs on Canadian cars, steel to take effect Jan. 1"),
+    ("Global News", "U.S. tariff uncertainty looms over Canadian auto, steel sectors"), ("CBC News", "Trump imposes 15% tariff on refined copper, starting Jan. 1")])])
+check(len(_tg) == 2 and len(_tg[0]["rows"]) == 3, "the U.S. tariffs on Canada are one story; the copper tariff stays its own")
+_rg = {"title": "Man dead after car rammed by street racers in north Edmonton: Police", "canada": "canadian", "judgment": "regional", "independent": 3, "newest": _now.isoformat()}
+_nt = {"title": "Auto sector braces for impact as U.S. tariff deadline approaches", "canada": "tie", "judgment": "national", "independent": 5, "newest": _now.isoformat()}
+check(ap.top_rule(_nt, _now) < ap.top_rule(_rg, _now) and ap.top_rule(dict(_rg, fronts=3), _now) == 7, "a small regional story does not outrank national news, unless front pages carry it")
 _only = {"title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise", "url": "https://q/1", "outlet": "CBC News", "incoherent": True, "canada": "tie", "popular": 0,
          "judgment": "national", "independent": 3, "newest": "2026-12-31T17:00:00+00:00", "iso": "2026-12-31T17:00:00+00:00", "reports": [
          {"outlet": "CBC News", "url": "https://q/1", "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise", "iso": "2026-12-31T17:00:00+00:00"},

@@ -70,7 +70,9 @@ TOP_RULES = [  # (number, name) shown in live/auto.json "considered", so it is a
     (5, "Breaking U.S. election story (with its Canadian angle)"),
     (6, "Canadian, with a live event coming up"),
     (7, "Canadian, still developing"),
+    (7.5, "Canadian and breaking, but one region's story: after national Canadian news"),
     (8, "From abroad, tied to Canada"),
+    (8.5, "Canadian, but one region's story: on no front page or most-read list, under six newsrooms"),
     (9, "Canadian, older"),
     (10, "No Canadian tie"),
 ]
@@ -1349,7 +1351,7 @@ def _split_themes(groups):
     import gap_check as gc
     out = []
     for g in groups:
-        if not g.get("theme") or g["theme"] not in SPLIT_THEMES:
+        if g.get("one") or not g.get("theme") or g["theme"] not in SPLIT_THEMES:
             out.append(g)  # an ordinary story, or a theme that is one event (the Canada-EU summit): kept whole
             continue
         clusters = []
@@ -1379,6 +1381,33 @@ def _split_themes(groups):
     return out
 
 
+# THE TARIFFS ON CANADA ARE ONE STORY (Thu Dec 31, 2026: the day before Trump's 50% tariffs on Canadian cars and steel,
+# six newsrooms' reports were split into one-outlet pieces by their wording, so none qualified, and a street-racing crash
+# and teens on the Lions Gate Bridge led the page). Every report on U.S. tariffs on Canada's goods is one story, like the
+# trade talks. Tariffs on something else (copper from everywhere, China) stay their own story.
+CA_TARIFFS = re.compile(r"(?=.*\btariffs?\b)(?=.*(?:\bCanad|\bauto(?:s|makers?)?\b|\bcars?\b|\bsteel\b|\balumin|\blumber\b|\bfurniture\b|\bOntario\b|\bWindsor\b))"
+                        r"(?!.*\b(?:copper|China|Chinese|EU|Europe\w*|Mexic\w*|Japan\w*|India\w*|Brazil\w*|Korea\w*)\b)", re.I)
+
+
+def _tariff_group(groups):
+    """Pull every report on the U.S. tariffs on Canada out of the groups it was scattered in, into one group."""
+    got, rest, score = {}, [], 0
+    for g in groups:
+        hit = [r for r in g["rows"] if CA_TARIFFS.search(r[2])]
+        for r in hit:
+            got.setdefault(r[3].split("?")[0], r)
+        if hit:
+            score = max(score, g.get("score") or 0)
+        keep = [r for r in g["rows"] if r not in hit]
+        if keep:
+            rest.append(dict(g, rows=keep) if hit else g)
+    rows = sorted(got.values(), reverse=True)
+    if len({r[1] for r in rows}) < MIN_OUTLETS or not any(CAN_TIE.search(r[2]) for r in rows):
+        return groups
+    import gap_check as gc
+    return [{"rows": rows, "n": set().union(*(gc.names(r[2]) for r in rows)), "score": score, "theme": "Canada and the U.S.", "one": True}] + rest
+
+
 def auto_stories(groups, page, breaking, now, imgdir, prev):
     """The two biggest stories, built from the outlets' own reports. Skips a story already in the Breaking segment
     unless the hand-written top story is stale (then the auto version replaces it)."""
@@ -1390,6 +1419,7 @@ def auto_stories(groups, page, breaking, now, imgdir, prev):
         if words:
             rxs.append((st, re.compile("|".join(re.escape(x) for x in words), re.I)))
     out, considered = [], []
+    groups = _tariff_group(groups)
     for g in _split_themes(groups[:16]):
         lead_t = (g.get("lead") or [""])[0] if g.get("lead") else (sorted(g.get("rows") or [], reverse=True)[:1] or [("", "", "")])[0][2]
         hits = [st for st, rx in rxs if sum(1 for r in g["rows"] if rx.search(r[2])) >= 2]
@@ -1411,6 +1441,7 @@ def auto_stories(groups, page, breaking, now, imgdir, prev):
             s["replaces_top"] = on_top
             s["events"] = events
             s["theme"] = g.get("theme") or ""
+            s["on_canada"] = bool(g.get("one"))  # the tariffs on Canada: Canadian, whatever the headline's wording
             out.append(s)
         if len(out) >= CANDIDATES:
             break  # more than two: pick_by_canada() keeps the two with Canadian ties first
@@ -3347,6 +3378,11 @@ def news_judgment(s):
     return s["judgment"]
 
 
+def small_regional(s):
+    return (s.get("judgment") == "regional" and not s.get("fronts") and (s.get("popular") or 0) < 3 and not s.get("live") and not s.get("scoop")
+            and not s.get("leads_ca") and not s.get("event_day") and (s.get("independent") or 0) < SIX_SOURCES)
+
+
 def top_rule(s, now=None):
     """Which rule puts this story where it is (TOP_RULES): the lower the number, the higher on the page. Within one
     rule, the bigger story (weight: coverage, Newswatch and CBC front placement, most-read, freshness) goes first,
@@ -3370,6 +3406,12 @@ def top_rule(s, now=None):
     if ((s.get("fronts") or 0) >= FRONT_CONSENSUS and (s.get("fronts_ca") or 0) >= FRONT_CONSENSUS_CA and not s.get("outled_ca")
             and s.get("judgment") != "local" and not SPORT.search((s.get("title") or "") + " " + (s.get("url") or ""))):
         return 0.5  # the story every other newsroom is leading with (Hannah, Tue Nov 3, 2026)
+    # A SMALL REGIONAL STORY DOES NOT LEAD (Thu Dec 31, 2026: a street-racing crash in Edmonton and teens on the Lions
+    # Gate Bridge were the top two; Hannah, Oct 31, 2026: the top story is about how many people it affects). A regional
+    # story on no front page and no most-read list, under six newsrooms, goes below national news with a Canadian tie.
+    small = small_regional(s)
+    if canadian and small:
+        return 7.5 if breaking and not CRIME_HEAD.search(s.get("title") or "") and not DEATH_HEAD.search(s.get("title") or "") else 8.5
     if canadian and breaking:
         return 1
     if canadian and s.get("leads_ca"):  # Hannah, Tue Nov 10, 2026: the Stellantis plant sale, on 4 Canadian front pages
@@ -3477,12 +3519,12 @@ def _subject(t):
 def coherent(s):
     """The reports that are really about the story's headline: two shared subject words or more. Returns how many
     different newsrooms that is, the headline's own included."""
-    head = _subject(s.get("title") or "")
+    head = _link_words(s.get("title") or "")
     outs = {s.get("outlet")}
     for r in s.get("reports") or []:
         if r.get("url") == s.get("url"):
             continue
-        if len(head & _subject(r.get("title") or "")) >= 2:
+        if len(head & _link_words(r.get("title") or "")) >= 2:
             outs.add(r.get("outlet"))
     return len(outs)
 
@@ -3721,6 +3763,8 @@ def third_worthy(s, top2, tier):
     from datetime import datetime, timezone
     if tier(s) >= 2 or s.get("judgment") == "local" or top_rule(s) >= 9 or SPORT.search((s.get("title") or "") + " " + (s.get("url") or "")):
         return False
+    if small_regional(s):
+        return False
     if s.get("incoherent"):  # not one story (ONE STORY, NOT A PILE OF HEADLINES)
         return False
     if big_news_day(top2) and not (s.get("judgment") == "national" and (s.get("live") or (s.get("independent") or 0) >= BREAKING_INDEPENDENT)):
@@ -3752,7 +3796,7 @@ def pick_by_canada(auto, items, now, eds, papers, otr, canus_, mostread=None):
     cands = (auto or {}).get("stories") or []
     for s in cands:
         try:
-            s["canada"] = canada_tie(s, items, now, eds, papers, otr, canus_)
+            s["canada"] = "canadian" if s.get("on_canada") else canada_tie(s, items, now, eds, papers, otr, canus_)
         except Exception as e:
             print("canada tie failed:", e)
             s["canada"] = "canadian"
@@ -3773,9 +3817,9 @@ def pick_by_canada(auto, items, now, eds, papers, otr, canus_, mostread=None):
             # "incoherent" because Poilievre's, the Roshel CEO's and Unifor's headlines use different words, and fell
             # under a Lethbridge obituary). The split Canada-U.S. theme is still checked.
             one_event = bool(s.get("theme") and s["theme"] not in SPLIT_THEMES and (s.get("independent") or 0) >= 2)
-            s["incoherent"] = bool(not s.get("event_day") and not one_event and not (s.get("theme") and (s.get("independent") or 0) >= SIX_SOURCES) and n_ < 2)
+            s["incoherent"] = bool(not s.get("on_canada") and not s.get("event_day") and not one_event and not (s.get("theme") and (s.get("independent") or 0) >= SIX_SOURCES) and n_ < 2)
             if s["incoherent"] or FOREIGN_DESK.search(s.get("url") or ""):
-                if s["canada"] == "canadian" and not CAN_TIE.search(s.get("title") or ""):
+                if s["canada"] == "canadian" and not s.get("on_canada") and not CAN_TIE.search(s.get("title") or ""):
                     s["canada"] = "none"  # its "Canadian" reports were other stories grouped with it by mistake
         except Exception as e:
             print("coherence check failed:", e)
