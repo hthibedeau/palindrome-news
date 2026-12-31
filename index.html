@@ -9459,15 +9459,16 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
 <!-- Bring readers back (Hannah, Sun Nov 29, 2026: "if you go away to another site for the news …is there a good way we
      can convince them to come back to palindrome news"). Every story still opens at the outlet in one tap, in a new
      tab, so Palindrome stays open behind it. When the reader returns to this tab:
-       - a "Welcome back" bar offers the same story from other newsrooms (the card's other outlet links), the next story
-         on the page, and how many stories are new since they left;
+       - a small bar leads with what is new ("3 new stories since you left") or, with another newsroom's version of the
+         story to offer, "Keep reading". Never a greeting, never when it has neither, and at most once in 10 minutes
+         (Hannah, Thu Dec 31, 2026);
        - stories they have opened are marked "Read" (kept in this browser only), so what's left to read stands out. -->
 <style id="come-back">
-#cbBar { position: fixed; left: 50%; bottom: 16px; transform: translate(-50%, 140%); z-index: 9999; width: min(560px, calc(100vw - 32px));
+#cbBar { position: fixed; left: 50%; bottom: 16px; transform: translate(-50%, 140%); z-index: 9999; width: min(460px, calc(100vw - 32px));
   background: var(--surface, #fff); color: var(--body, #222); border: 1px solid var(--line, #d9d2ec); border-radius: 14px;
-  box-shadow: 0 10px 34px rgba(30, 15, 70, .22); padding: 14px 44px 14px 16px; font-size: 14px; line-height: 1.4; transition: transform .35s ease; }
+  box-shadow: 0 10px 34px rgba(30, 15, 70, .22); padding: 10px 40px 11px 14px; font-size: 13.5px; line-height: 1.4; transition: transform .35s ease; }
 #cbBar.on { transform: translate(-50%, 0); }
-#cbBar b.cb-h { display: block; font-family: var(--serif, Georgia, serif); font-size: 17px; color: var(--title, #2B1B54); margin-bottom: 4px; }
+#cbBar b.cb-h { display: block; font-family: var(--serif, Georgia, serif); font-size: 16px; color: var(--title, #2B1B54); margin-bottom: 4px; }
 #cbBar .cb-row { margin-top: 6px; }
 #cbBar .cb-row span { color: var(--muted, #6b6280); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; margin-right: 6px; }
 #cbBar a, #cbBar button.cb-next { color: var(--accent, #6A3FC8); font-weight: 600; text-decoration: none; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; text-align: left; }
@@ -9475,11 +9476,10 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
 #cbBar .cb-x { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 22px; line-height: 1; color: var(--muted, #6b6280); cursor: pointer; padding: 4px; }
 .cb-read { opacity: .62; }
 .cb-read-tag { display: inline-block; margin-left: 6px; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted, #6b6280); vertical-align: middle; }
-/* the bar's arrows in bright red (Hannah, Sun Nov 29, 2026: "could you change the coloour") */
-/* everything in the bar in bright red (Hannah, Sun Nov 29, 2026: "could everything be in red") */
-#cbBar, #cbBar b.cb-h, #cbBar .cb-row, #cbBar .cb-row span, #cbBar a, #cbBar button.cb-next, #cbBar .cb-x { color: #E3121B !important; }
-#cbBar { border: 2px solid #E3121B !important; }
-#cbBar .cb-arr, #cbBar .cb-row .cb-arr { color: #E3121B; font-weight: 800; font-size: 1.15em; text-transform: none; letter-spacing: 0; margin: 0; }
+/* quieter: burgundy and purple, and smaller; bright red is kept for Breaking (Hannah, Thu Dec 31, 2026: "I dont think I
+   like the Welcome back to Palindrome" ... "I like those suggestions") */
+#cbBar { border-top: 3px solid var(--wine, #7A1F3D); }
+#cbBar .cb-arr { font-weight: 700; }
 .cb-new { display: inline-block; margin-right: 7px; padding: 1px 6px; border-radius: 4px; font-family: var(--sans, sans-serif); font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; vertical-align: middle; background: var(--accent, #6A3FC8); color: #fff; }
 .cb-flash { outline: 2px solid var(--accent, #6A3FC8); outline-offset: 4px; border-radius: 6px; transition: outline-color 1.5s; }
 @media (prefers-reduced-motion: reduce) { #cbBar { transition: none; } }
@@ -9527,6 +9527,12 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
   }
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+  // at most one bar every 10 minutes, across visits in this browser
+  const many = (n) => n > 50 ? '50+' : String(n);
+  const BAR_GAP = 10 * 60e3; let barAt = 0;
+  function barOk() { let t = barAt; try { t = Math.max(t, +localStorage.getItem('pal-bar-at') || 0); } catch (e) {} return Date.now() - t > BAR_GAP; }
+  function barShown() { barAt = Date.now(); try { localStorage.setItem('pal-bar-at', String(barAt)); } catch (e) {} }
+
   function show() {
     if (!left || Date.now() - left.at < 4000) return; // a quick back-and-forth isn't a visit
     const card = left.card && document.contains(left.card) ? left.card : null;
@@ -9537,11 +9543,10 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     const nxT = nx ? ([...nx.querySelectorAll('h2, h3, h4, .chl, a, b, strong')].map((e) => (e.textContent || '').replace('✓ Read', '').replace(/\s+/g, ' ').trim())
       .filter((t) => t.length > 18).sort((x, y) => y.length - x.length)[0] || '').slice(0, 110) : '';
     const fresh = newSince(left.had);
-    let html = '<button class="cb-x" aria-label="Close">×</button><b class="cb-h"><span class="cb-arr">↩&#xFE0E;</span> Welcome back to Palindrome News</b>';
-    if (others.length) html += '<div class="cb-row"><span>Same story</span>' + others.map((a) => '<a href="' + esc(a.href) + '" target="_blank" rel="noopener">' + esc((a.textContent || a.host).trim().slice(0, 40) || a.host) + ' <span class="cb-arr">↗&#xFE0E;</span></a>').join(' · ') + '</div>';
+    if ((!fresh && !others.length) || !barOk()) { left = null; mark(); return; }  // nothing useful to say, or shown a moment ago
+    let html = '<button class="cb-x" aria-label="Close">×</button><b class="cb-h">' + (fresh ? many(fresh) + (fresh === 1 ? ' new story' : ' new stories') + ' since you left' : 'Keep reading') + '</b>';
+    if (others.length) html += '<div class="cb-row"><span>Same story</span>' + others.map((a) => '<a href="' + esc(a.href) + '" target="_blank" rel="noopener">' + esc((a.textContent || a.host).replace(/\s*\+\d+\s*$/, '').trim().slice(0, 40) || a.host) + ' <span class="cb-arr">↗&#xFE0E;</span></a>').join(' · ') + '</div>';
     if (nxT) html += '<div class="cb-row"><span>Next</span><button class="cb-next">' + esc(nxT) + ' <span class="cb-arr">↓&#xFE0E;</span></button></div>';
-    if (fresh) html += '<div class="cb-row"><span>New</span>' + fresh + (fresh === 1 ? ' story' : ' stories') + ' since you left</div>';
-    if (!others.length && !nxT && !fresh) html += '<div class="cb-row">Here’s where you left off. Every story, every direction.</div>';
     let bar = document.getElementById('cbBar');
     if (!bar) { bar = document.createElement('div'); bar.id = 'cbBar'; bar.setAttribute('role', 'status'); document.body.appendChild(bar); }
     bar.innerHTML = html;
@@ -9549,7 +9554,7 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     bar.querySelector('.cb-x').onclick = hide;
     const b = bar.querySelector('.cb-next');
     if (b) b.onclick = () => { hide(); nx.scrollIntoView({ behavior: 'smooth', block: 'center' }); nx.classList.add('cb-flash'); setTimeout(() => nx.classList.remove('cb-flash'), 2500); };
-    requestAnimationFrame(() => bar.classList.add('on'));
+    requestAnimationFrame(() => bar.classList.add('on')); barShown();
     clearTimeout(show.t); show.t = setTimeout(hide, 15000);
     left = null;
     mark();
@@ -9614,7 +9619,7 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     const hide = () => bar.classList.remove('on');
     bar.querySelector('.cb-x').onclick = hide;
     const go = bar.querySelector('.cb-next'); if (go && onGo) go.onclick = () => { hide(); onGo(); };
-    requestAnimationFrame(() => bar.classList.add('on'));
+    requestAnimationFrame(() => bar.classList.add('on')); barShown();
     clearTimeout(show.t); show.t = setTimeout(hide, 20000);
   }
   function sinceVisit() {
@@ -9622,8 +9627,8 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     if (lastVisit && now - lastVisit > VISIT_GAP * 3600e3 && Object.keys(seenBefore).length) {
       const fresh = hs.filter((a) => !seenBefore[norm(a.href)]);
       fresh.forEach((a) => { const c = cardOf(a); const h = c && c.querySelector('h2, h3, h4, .chl'); if (h && !h.querySelector('.cb-new')) { const t = document.createElement('span'); t.className = 'cb-new'; t.textContent = 'New'; h.prepend(t); } });
-      const when = new Date(lastVisit).toLocaleString('en-CA', { weekday: 'short', hour: 'numeric', minute: '2-digit', timeZone: 'America/Toronto' });
-      if (fresh.length) bar2('<b class="cb-h"><span class="cb-arr">↩&#xFE0E;</span> Welcome back to Palindrome News</b><div class="cb-row"><span>Since ' + esc(when) + '</span>' + fresh.length + (fresh.length === 1 ? ' new story' : ' new stories') + ', marked “New”</div><div class="cb-row"><button class="cb-next">Start with the top story <span class="cb-arr">↓&#xFE0E;</span></button></div>',
+      const when = new Date(lastVisit).toLocaleString('en-CA', { weekday: 'long', hour: 'numeric', minute: '2-digit', timeZone: 'America/Toronto' }).replace(':00', '').replace(/ at /, ' ').replace(/^(\w+),? /, '$1, ');
+      if (fresh.length && barOk()) bar2('<b class="cb-h">' + many(fresh.length) + (fresh.length === 1 ? ' new story' : ' new stories') + ' since ' + esc(when) + '</b><div class="cb-row"><button class="cb-next">Start with the top story <span class="cb-arr">↓&#xFE0E;</span></button></div>',
         () => { const t = document.getElementById('top') || document.querySelector('main'); if (t) t.scrollIntoView({ behavior: 'smooth' }); });
     } else homeTip();
     const keep = {}; hs.forEach((a) => { keep[norm(a.href)] = 1; }); Object.keys(seenBefore).slice(-600).forEach((k) => { keep[k] = 1; });
