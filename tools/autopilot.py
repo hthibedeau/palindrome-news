@@ -625,6 +625,139 @@ def file_photo(cap, now=None):
     return bool(y and int(y.group(1)) < now.year)
 
 
+# ===== CRIME PICTURES IN THREE STEPS, IN EVERY SECTION (Hannah, Wed Dec 30, 2026: "Is there a better solution instead of
+# having no photo?" ... "built in the 3 steps"). Any story with a crime headline gets, in this order:
+#   1. its own photo, when the newsroom's caption says who or what it shows;
+#   2. a photo of the SCENE (police tape, a cruiser, the building) from another newsroom's report on the same case, with a
+#      caption that describes the scene and names or mentions no person: never a face;
+#   3. a designed Palindrome card with the place and the newsroom's name (drawn by PAL_crimeCard in index.html).
+# Never a screen grab (it carries the same face) and never a stock picture.
+SCENE = re.compile(r"\b(police (?:tape|cruisers?|cars?|vehicles?|station|headquarters|detachment|presence)|cruisers?|caution tape|crime scene|the scene|"
+                   r"aftermath|courthouse|court house|courtroom|law courts|detachment|patrol (?:cars?|vehicles?)|"
+                   r"apartment|building|house|home|residence|street|road|avenue|intersection|highway|parking lot|plaza|mall|exterior)\b", re.I)
+SCENE_PERSON = re.compile(r"\b(man|men|woman|women|person|people|accused|suspects?|victims?|mugshots?|portrait|selfie|handout|facebook|instagram|"
+                          r"officers?|constables?|const|sgt|det|chief|supt|insp|mayor|premier|minister|lawyers?|judge|family|families|relatives?|"
+                          r"mother|father|mom|dad|wife|husband|brother|sister|friends?|neighbou?rs?|residents?|mourners?|crowds?|"
+                          r"he|she|his|her|him|who|speaks?|poses?|smiles?|pictured|surveillance|screen ?(?:grab|capture|shot)|video)\b", re.I)
+SCENE_PROPER = re.compile(r"\b(Police|Service|RCMP|OPP|SPVM|Street|St|Road|Rd|Avenue|Ave|Drive|Boulevard|Blvd|Highway|Hwy|Court|Courthouse|Courts|Square|"
+                          r"Centre|Center|Mall|Plaza|Park|Station|Hospital|University|School|Building|Provincial|Superior|Regional|Region|Division|"
+                          r"Lake|River|Bay|Beach|Island|City|County|North|South|East|West|Ontario|Ont|Quebec|Que|Alberta|Alta|Sask|Saskatchewan|"
+                          r"Manitoba|Man|British|Columbia|Nova|Scotia|Brunswick|Newfoundland|Labrador|Yukon|Nunavut|Territories|Canada|Toronto|"
+                          r"New|San|Los|United|States)\b")
+
+
+def told(cap, title):
+    """The newsroom's caption really says what the picture shows (not empty, not just its headline again)."""
+    k = lambda t: re.sub(r"\W+", "", (t or "").lower())
+    return bool(k(cap)) and k(cap) != k(title) and len((cap or "").split()) >= 3
+
+
+def scene_caption(cap):
+    """A caption that describes a place or scene and mentions no person at all: no person word and no personal name."""
+    c = re.sub(r"\([^)]*\)\s*\.?\s*$", "", cap or "").strip()  # the photographer's credit at the end
+    if len(c.split()) < 4 or not SCENE.search(c) or SCENE_PERSON.search(c) or unfit_photo(c) or file_photo(cap):
+        return False
+    for m in re.finditer(r"\b[A-Z][a-zà-ÿ'’-]+(?: [A-Z][a-zà-ÿ'’-]+)+", c):  # "Gary Wells" is a person; "Toronto Police" is not
+        if not SCENE_PROPER.search(m.group(0)):
+            return False
+    return True
+
+
+def same_case(a, b):
+    """Two crime headlines about one case: the same report, or three shared words with one specific to the case."""
+    if same_report(a, b):
+        return True
+    stock = {re.sub(r"(?<=[a-z]{3})s$", "", x) for x in STOCK_WORDS}
+    both = _link_words(clean(a)) & _link_words(clean(b))
+    return len(both) >= 3 and any(x not in stock and not is_place(x) for x in both)
+
+
+CRIME_PLACES = [(n, p) for p, ns in {
+    "Ont.": "Scarborough,North York,Etobicoke,Mississauga,Brampton,Hamilton,Toronto,Ottawa,Windsor,Barrie,Kingston,Sudbury,Thunder Bay,Oshawa,Markham,Vaughan,Kitchener,Waterloo,Guelph,Peterborough",
+    "Que.": "Montreal,Laval,Longueuil,Gatineau,Quebec City,Sherbrooke", "B.C.": "Vancouver,Surrey,Burnaby,Richmond,Kelowna,Kamloops,Nanaimo,Prince George,Abbotsford,Langley",
+    "Alta.": "Calgary,Edmonton,Red Deer,Lethbridge,Medicine Hat,Fort McMurray", "Sask.": "Saskatoon,Regina,Prince Albert,Moose Jaw,Pelican Narrows,Christopher Lake",
+    "Man.": "Winnipeg,Brandon,Thompson,The Pas", "N.S.": "Halifax,Dartmouth,Sydney,Truro", "N.B.": "Moncton,Fredericton,Saint John",
+    "N.L.": "St. John's,Corner Brook", "P.E.I.": "Charlottetown", "N.W.T.": "Yellowknife,Hay River,Wrigley", "Yukon": "Whitehorse", "Nunavut": "Iqaluit,Rankin Inlet",
+}.items() for n in ns.split(",")]
+
+
+def crime_place(title, region=""):
+    t = (title or "").replace("’", "'")
+    for n, p in CRIME_PLACES:
+        if re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", t):
+            return f"{n}, {p}"
+    return {"National": "", "North": "The North"}.get(region or "", region or "")
+
+
+def crime_key(t):
+    return re.sub(r"[^a-z0-9]+", "", (t or "").lower())
+
+
+def crime_picture(title, url, items):
+    """Steps 1 and 2 for one crime headline: {"how": "own"|"scene", "src", "credit", "caption"} or None (step 3: the card)."""
+    import autoupdate as au
+    pi = page_info(url) or {}
+    if not pi.get("img"):  # the page did not load earlier in this run (a busy moment): ask once more
+        pi = INFO_CACHE[url] = _page_info(url) or pi
+    cap = pi.get("caption") or pi.get("alt") or ""
+    if pi.get("img") and not GENERIC_IMG.search(pi["img"]) and told(cap, title) and told(cap, pi.get("title")) and not unfit_photo(cap, pi.get("alt")):
+        return {"how": "own", "src": pi["img"], "credit": "", "caption": cap}
+    seen = 0
+    for r in sorted((r for r in items if r[3] != url and same_case(title, clean(r[2]))), key=lambda r: r[0], reverse=True):
+        if seen >= 8:
+            break
+        seen += 1
+        q = page_info(r[3]) or {}
+        c = q.get("caption") or q.get("alt") or ""
+        if q.get("img") and not GENERIC_IMG.search(q["img"]) and told(c, clean(r[2])) and scene_caption(c):
+            return {"how": "scene", "src": q["img"], "credit": au.clean_outlet(r[1]), "caption": c}
+    return None
+
+
+def crime_pictures(out, items, imgdir):
+    """Applies the three steps to every section's rows and records what was decided in out["crime_pics"], which the page
+    checks before it draws any picture beside a crime headline (no record: the card)."""
+    import autoupdate as au
+    rows = []
+    for name in ("canada", "desks", "smaller", "ledes", "blogs_auto", "reads", "bds"):
+        rows += [(name, r) for r in out.get(name) or [] if isinstance(r, dict)]
+    rows += [("hill", r) for r in (out.get("hill") or {}).get("stories") or [] if isinstance(r, dict)]
+    head = lambda r: r.get("title") or r.get("h") or r.get("hed") or ""
+    link = lambda r: r.get("url") or r.get("u") or r.get("href") or ""
+    rows = [(n, r) for n, r in rows if CRIME_HEAD.search(clean(head(r)))]
+    news = [(d, o, t, l) for d, o, t, l, *_ in items if CRIME_HEAD.search(t or "") or DEATH_HEAD.search(t or "")]
+
+    def one(nr):
+        n, r = nr
+        if n == "bds":  # built by build_story(), which has already taken the steps
+            return {"how": "own", "src": r["img"], "credit": "", "caption": "", "done": True} if r.get("img") else None
+        try:
+            return crime_picture(clean(head(r)), link(r), news)
+        except Exception as e:  # any doubt: the card
+            print("crime picture failed:", e)
+            return None
+    with ThreadPoolExecutor(5) as ex:
+        picks = list(ex.map(one, rows))
+    pics, files = {}, set()
+    for (n, r), p in zip(rows, picks):
+        who = re.split(r",| \+ | \(", str(r.get("outlet") or r.get("o") or r.get("net") or ""))[0]
+        rec = {"how": "card", "img": "", "credit": "", "place": crime_place(clean(head(r)), r.get("region") or ""), "outlet": who}
+        if p:
+            src = p["src"] if p.get("done") else au.save_thumb(p["src"], imgdir)
+            if src and (p.get("done") or not _graphic(os.path.join(imgdir, os.path.basename(src)))):
+                rec.update(how=p["how"], img=src, credit=p["credit"], caption=p["caption"][:240])
+                files.add(os.path.basename(src))
+        if rec["how"] == "card":  # why, so it is always clear
+            pi = INFO_CACHE.get(link(r)) or {}
+            rec["why"] = ("picture could not be saved" if p else "report could not be read" if not pi else "no picture on the report" if not pi.get("img") else
+                          "its photo has no caption" if not told(pi.get("caption") or pi.get("alt"), clean(head(r))) else "its caption shows something unsuitable") + "; no scene photo found"
+        r["img"] = rec["img"]
+        pics[crime_key(head(r))] = rec
+    out["crime_pics"] = pics
+    print("crime pictures:", {h: sum(1 for x in pics.values() if x["how"] == h) for h in ("own", "scene", "card")})
+    return files
+
+
 def pick_reel(key, rows, photo, imgdir, first_info=None):
     """rows: the story's reports, the HEADLINE'S OWN REPORT FIRST (row[1] outlet, row[2] title, row[3] url).
     THE HEADLINE'S PICTURE ALWAYS LEADS THE REEL (Hannah, Wed Nov 4, 2026: the headline said "LeBlanc says U.S. midterm
@@ -640,6 +773,7 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
     import autoupdate as au
     crime = bool(CRIME_HEAD.search(clean(rows[0][2])))
     death = bool(DEATH_HEAD.search(clean(rows[0][2])))
+    others = rows[1:PHOTO_LOOK]
     if crime:
         rows = rows[:1]  # A CRIME OR DEATH HEADLINE CARRIES ONLY ITS OWN PHOTO
     pkey = lambda u: re.sub(r"\?.*$", "", ps.key(ps.best_src(u)) if u else "").lower()
@@ -731,6 +865,15 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
                 people_named and any(re.search(r"\b" + re.escape(n) + r"\b", ((pi.get("caption") or "") + " " + (pi.get("alt") or "")).lower()) for n in people_named)):
             continue  # EVERY PHOTO MATCHES THE HEADLINE
         add(0 if i == 0 else 3, i, pi.get("img"), pi, r)
+    if crime and not cands:  # CRIME PICTURES IN THREE STEPS: 2. a scene photo from another report on the same case
+        for r in others:
+            pi = page_info(r[3]) or {}
+            c = pi.get("caption") or pi.get("alt") or ""
+            if told(c, clean(r[2])) and scene_caption(c):
+                add(0, 0, pi.get("img"), pi, r)
+                if cands:
+                    cands[-1][2]["scene"] = True
+                    break
     # MORE PHOTOS FOR THE REEL (Hannah, Wed Nov 4, 2026: "what happened to the scroll you created?"): beyond the
     # story's own reports, any article read this run whose photo caption matches the headline (the same person, the
     # same subject) can join, credited to its own newsroom and linked to its article.
@@ -992,7 +1135,7 @@ def build_story(g, now, imgdir, prev):
             seen_d.add(k)
             descs[r[3]] = d if len(d) <= 300 else d[:300].rsplit(" ", 1)[0] + "…"
     return {
-        "key": key, "words": names, "score": g["score"], "outlets": independent(reps), "carriers": len(per),
+        "key": key, "place": crime_place(clean(lead[2])), "words": names, "score": g["score"], "outlets": independent(reps), "carriers": len(per),
         # Breaking only when several newsrooms are reporting it on their own and the newest is under an hour old
         "tag": "Breaking" if independent(reps) >= BREAKING_INDEPENDENT and (now - newest).total_seconds() < BREAKING_MIN * 60 else "Developing",
         "title": clean(lead[2]), "url": lead[3], "outlet": au.clean_outlet(lead[1]), "t": w.eastern(lead[0]), "iso": lead[0].isoformat(),

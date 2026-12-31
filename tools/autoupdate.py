@@ -490,6 +490,10 @@ def main():
     # photo is saved to Palindrome's own storage (live/img) and served from there; the outlet's original address is kept
     # in img_src, and the credit stays with the outlet. A photo that can't be saved keeps its original address.
     kept_desk = set()
+    try:  # CRIME PICTURES IN THREE STEPS, IN EVERY SECTION (Hannah, Wed Dec 30, 2026)
+        kept_desk |= autopilot.crime_pictures(out, items, imgdir)
+    except Exception as e:  # never block the run; with no record the page shows the card
+        print("crime pictures failed:", e)
     def _localize(rows):
         def one(r):
             src = r.get("img") or ""

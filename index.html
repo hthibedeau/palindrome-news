@@ -728,6 +728,14 @@ main { padding-block: 20px 8px; gap: 40px; }
 /* Photos, with the outlet credited; illustrations stand in where a photo can't load */
 .ph { position: relative; display: block; width: 100%; height: 100%; background: #2B1B54; }
 .ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* the crime story card (Hannah, Wed Dec 30, 2026): burgundy into purple, the place and the newsroom, never a face */
+.ph.crimecard { container-type: size; overflow: hidden; background: radial-gradient(110% 120% at 100% 0%, rgba(240, 138, 160, .28), transparent 58%), linear-gradient(135deg, #5E1530, #7A1F3D 42%, #3A2168) !important; }
+.crimecard .cc-in { position: absolute; left: 0; right: 0; bottom: 0; padding: clamp(10px, 6cqw, 28px); display: flex; flex-direction: column; gap: 6px; color: #FFFFFF; text-align: left; }
+.crimecard .cc-in::before { content: ""; width: 34px; height: 3px; background: #F2B8C6; margin-bottom: 4px; }
+.crimecard b { font-family: var(--serif); font-weight: 700; font-size: clamp(15px, 8cqw, 40px); line-height: 1.08; color: #FFFFFF; }
+.crimecard i { font-style: normal; font-weight: 700; font-size: clamp(10px, 3cqw, 14px); letter-spacing: .1em; text-transform: uppercase; color: #F7D3DC; }
+@container (max-width: 130px) { .crimecard .cc-in { padding: 8px; gap: 3px; } .crimecard .cc-in::before { width: 20px; height: 2px; margin: 0; } .crimecard b { font-size: 13px; } .crimecard i { font-size: 9px; letter-spacing: .04em; } }
+.ca-bg .crimecard .cc-in { display: none; }
 .ph .credit { position: absolute; right: 6px; bottom: 6px; max-width: calc(100% - 12px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: .02em; color: #FFFFFF; background: rgba(15, 11, 25, .7); padding: 2px 6px; border-radius: 3px; }
 .read .pic .ph .credit { display: none; }
 nav.sections { justify-content: flex-start; }
@@ -2822,7 +2830,18 @@ header.site { border-bottom: 0; }
   // Screen grabs: the preview uses its stored copy (LOCAL 'grab:' key); the real site uses the file in img/grabs/.
   const grabbed = (u) => (USE_LOCAL && LOCAL['grab:' + u]) ? 'grab:' + u : (GRABS[u] || '');
   const USE_LOCAL = !/(^|\.)github\.io$|^localhost$|^127\./.test(location.hostname);
-  function photo(url, kind, alt, credit) {
+  // CRIME PICTURES IN THREE STEPS, IN EVERY SECTION (Hannah, Wed Dec 30, 2026: "Is there a better solution instead of
+  // having no photo?"). A crime headline shows 1. its own photo when its caption says who or what it shows, 2. a photo
+  // of the scene, with no person in it, from another report on the same case, or 3. this card, with the place and the
+  // newsroom. tools/autopilot.py (crime_pictures) decides and records it in crime_pics; with no record here: the card.
+  window.PAL_CRIME = /\b(murder\w*|homicides?|manslaughter|killers?|slain|slaying|stabb\w+|shoot(?:s|ing|ings)?|shot|gunman|accused|charged|charges|arrest\w*|suspects?|convicted|guilty|sentenced|trial|assault\w*|abus\w+|rap(?:e|ed|ist)|sex(?:ual)? (?:offen\w+|crimes?|exploitation)|kidnapp\w*|abduct\w*|traffick\w*|fraud\w*|terror\w*|hate crimes?|extremis\w+)\b/i;
+  window.PAL_crimeRec = (title) => { if (!window.PAL_CRIME.test(title || '')) return null;
+    const d = (window.PAL_autoupdate && window.PAL_autoupdate.data) || {}, k = String(title).toLowerCase().replace(/[^a-z0-9]+/g, '');
+    return (d.crime_pics || {})[k] || { how: 'card', img: '', place: '', outlet: '' }; };
+  window.PAL_crimeCard = (place, outlet) => '<span class="ph crimecard"><span class="cc-in">' + (place ? '<b>' + esc(place) + '</b>' : '') + (outlet ? '<i>' + esc(outlet) + '</i>' : '') + '</span></span>';
+  function photo(url, kind, alt, credit, video) {
+    const cr = video ? null : window.PAL_crimeRec(alt);  // a newsroom's own video keeps its own thumbnail
+    if (cr) { if (!cr.img) return window.PAL_crimeCard(cr.place, cr.outlet || credit); url = cr.img; if (cr.credit) credit = cr.credit; }
     if (!url) return art(kind, alt);
     const orig = url; url = (USE_LOCAL && LOCAL[url]) || url;
     return '<span class="ph" data-kind="' + esc(kind) + '" data-alt="' + esc(alt || '') + '"><img src="' + esc(url) + '"' + (url !== orig ? ' data-orig="' + esc(orig) + '"' : '') + ' alt="' + esc(alt || '') + '" loading="lazy" decoding="async" referrerpolicy="no-referrer">' + (credit ? '<span class="credit">' + esc(credit) + '</span>' : '') + '</span>';
@@ -2836,7 +2855,7 @@ header.site { border-bottom: 0; }
         if (img.dataset.orig && !img.dataset.triedOrig) { img.dataset.triedOrig = '1'; img.src = img.dataset.orig; return; }
         const ph = img.closest('.ph'); if (!ph) return;
         if (ph.dataset.kind === 'none') { const box = ph.closest('.wthumb, .mrthumb'); if (box) { const li = box.closest('li'); if (li) li.classList.remove('wt'); box.remove(); } else ph.remove(); return; }
-        ph.outerHTML = art(ph.dataset.kind, ph.dataset.alt);
+        ph.outerHTML = window.PAL_crimeRec(ph.dataset.alt) && !ph.closest('.vid') ? window.PAL_crimeCard('', '') : art(ph.dataset.kind, ph.dataset.alt);
       };
       img.addEventListener('error', swap);
       if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) swap();
@@ -3209,12 +3228,12 @@ header.site { border-bottom: 0; }
     // pictured over a murder charge). The same rule as CRIME_HEAD and DEATH_HEAD in tools/autopilot.py, checked again here: only the
     // photo from the headline's own report may show, and only when its caption says who or what it is; else no photo. Its "From: ..." line repeats the headline, so
     // it is not read as a description ("body found" had thrown out the right photo and let the wrong one in).
-    const CRIME = /\b(murder\w*|homicides?|manslaughter|killers?|slain|slaying|stabb\w+|shoot(?:s|ing|ings)?|shot|gunman|accused|charged|charges|arrest\w*|suspects?|convicted|guilty|sentenced|trial|assault\w*|abus\w+|rap(?:e|ed|ist)|sex(?:ual)? (?:offen\w+|crimes?|exploitation)|kidnapp\w*|abduct\w*|traffick\w*|fraud\w*|terror\w*|hate crimes?|extremis\w+)\b/i;
+    const CRIME = window.PAL_CRIME;
     const DEATH = /\b(kill(?:s|ed|ing|ings)?|bod(?:y|ies)|dead|dies|died|deaths?|fatal(?:ly)?|overdos\w*)\b/i;
     window.PAL_photoFits = (s, p) => { if (!p || !p.src) return false; const own = !!p.url && p.url === s.url;
       const nm = (t) => (t || '').replace(/\W+/g, '').toLowerCase(), cap = (p.caption || '').replace(/\s*—\s*via [^—]*$/, '');
       const told = cap && !/^From: /.test(cap) && nm(cap) !== nm(s.title);  // the newsroom says what the picture shows
-      if (CRIME.test(s.title || '')) return own && !!told && !window.PAL_photoUnfit(p);
+      if (CRIME.test(s.title || '')) return (own || p.scene === true) && !!told && !window.PAL_photoUnfit(p);
       if (DEATH.test(s.title || '') && !own && !told) return false;
       return (own && /^From: /.test(p.caption || '')) || !window.PAL_photoUnfit(p); };
     window.PAL_fitPhotos = (s) => { if (!s) return s; s.photos = (s.photos || []).filter((p) => window.PAL_photoFits(s, p));
@@ -3997,7 +4016,7 @@ header.site { border-bottom: 0; }
           const n = src.split(',').length;
           return '<article class="fs' + (i === 0 ? ' top' : img ? ' th' : '') + '">' +
             (i === 0 ? '<a class="fimg" href="' + esc(link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + photo(img, pic, h, src.split(/,| \+ | \(/)[0]) + '</a>' : '') +
-            (i > 0 && (img || wide) ? '<a class="fthumb" href="' + esc(link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + photo(img, pic, h) + '</a>' : '') +
+            (i > 0 && (img || wide || window.PAL_CRIME.test(h)) ? '<a class="fthumb" href="' + esc(link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + photo(img, pic, h) + '</a>' : '') +
             (region ? '<span class="fs-region">' + esc(region) + '</span>' : '') +
             '<h4><a href="' + esc(link) + '" target="_blank" rel="noopener">' + esc(h) + '</a></h4>' +
             ((i === 0 || wide) && sum ? '<p>' + esc(sum) + '</p>' : '') +
@@ -4031,7 +4050,7 @@ header.site { border-bottom: 0; }
         const n = src.split(',').length;
         return '<article class="fs' + (i === 0 ? ' top' : img ? ' th' : '') + '">' +
           (i === 0 ? '<a class="fimg" href="' + esc(link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + photo(img, pic, h, src.split(/,| \+ | \(/)[0]) + '</a>' : '') +
-          (i > 0 && img ? '<a class="fthumb" href="' + esc(link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + photo(img, pic, h) + '</a>' : '') +
+          (i > 0 && (img || window.PAL_CRIME.test(h)) ? '<a class="fthumb" href="' + esc(link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + photo(img, pic, h) + '</a>' : '') +
           '<h4><a href="' + esc(link) + '" target="_blank" rel="noopener">' + esc(h) + '</a></h4>' +
           (sum ? '<p>' + esc(sum) + '</p>' : '') +
           '<div class="fm">' + meter(n) + (time ? '<span class="ts">' + esc(time) + '</span>' : '') + '</div>' +
@@ -5691,7 +5710,7 @@ header.site { border-bottom: 0; }
     el.hidden = false;
   })();
   // one Watch card (used by Watch and by "Watch this story" under the top story)
-  function vidCard(v) { return '<article class="vid"><a class="vt" href="' + esc(v.u) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + (MEDIA[slotId(v.u)] ? shot(slotId(v.u)) : v.img ? photo(v.img, v.pic, v.t, v.o) : netCard(v)) +
+  function vidCard(v) { return '<article class="vid"><a class="vt" href="' + esc(v.u) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + (MEDIA[slotId(v.u)] ? shot(slotId(v.u)) : v.img ? photo(v.img, v.pic, v.t, v.o, true) : netCard(v)) +
       '<span class="pb' + (v.live ? ' live' : '') + '">' + (v.live ? 'Live' : v.d ? esc(v.d) : 'Video') + '</span></a>' +
       '<a class="bigplay" href="' + esc(vurl(v.u)) + '" target="_blank" rel="noopener" aria-label="Play on ' + esc(v.o) + ': ' + esc(vTitle(v)) + '"><svg width="30" height="30" viewBox="0 0 24 24" fill="#2B1B54" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a>' +
       '<span class="src">' + (vNew(v) ? '<b class="vnew">New</b>' : '') + esc(v.o) + ' <span class="plays">· ' + (vRec(v) ? 'recording of a live stream that has ended · ' : '') + 'plays on their site &#8599;</span></span><h3><a href="' + esc(v.u) + '" target="_blank" rel="noopener">' + esc(vTitle(v)) + '</a></h3><span class="when">' + esc(vDay(v)) + '</span>' + addBtn(slotId(v.u)) + '</article>'; }
@@ -5829,7 +5848,7 @@ header.site { border-bottom: 0; }
     { o: 'NBC News', h: 'Exit polls show no clear winner in Israel’s first national election since the Oct. 7 attacks', u: 'https://www.nbcnews.com/world/israel/netanyahu-battles-stay-power-voters-head-polls-rcna605876', img: 'https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-10/261027-tel-aviv-2-rs-18cb5e.jpg', w: 'Updated Tue 5:25 p.m.' },
   ];
   const ledeHost = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
-  function renderLedes(list) { $('ledes').innerHTML = list.map((x) => { const src = (USE_LOCAL && LOCAL[x.img]) || x.img; return '<article class="lede"><span class="lthumb" aria-hidden="true"><span class="lsite"><b>' + esc(x.o) + '</b></span>' + (src ? '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : '') + '<span class="lurl">' + esc(ledeHost(x.u)) + '</span></span><span class="o">' + esc(x.o) + (x.w ? ' <span class="lw">· ' + esc(x.w) + '</span>' : '') + '</span><a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.h) + '</a><span class="lgo">Opens on ' + esc(ledeHost(x.u)) + ' &#8599;</span></article>'; }).join(''); }
+  function renderLedes(list) { $('ledes').innerHTML = list.map((x) => { const cr = window.PAL_crimeRec(x.h); if (cr) x = Object.assign({}, x, { img: cr.img }); const src = (USE_LOCAL && LOCAL[x.img]) || x.img; return '<article class="lede"><span class="lthumb" aria-hidden="true"><span class="lsite"><b>' + esc(x.o) + '</b></span>' + (src ? '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : '') + '<span class="lurl">' + esc(ledeHost(x.u)) + '</span></span><span class="o">' + esc(x.o) + (x.w ? ' <span class="lw">· ' + esc(x.w) + '</span>' : '') + '</span><a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.h) + '</a><span class="lgo">Opens on ' + esc(ledeHost(x.u)) + ' &#8599;</span></article>'; }).join(''); }
   renderLedes(ledes);
   window.PAL_ledes = { render: renderLedes };
 
@@ -7252,7 +7271,7 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
         + (conf.length ? ' · since confirmed by ' + esc(conf.join(', ')) : '') + '</span>' + a(x.url || s.url, 'Read ' + esc(who) + '’s exclusive &#8599;').replace('<a ', '<a class="ab-excl-go" ') + '</p>'; };
     sec.innerHTML = list.map((s, i) => {
       if (window.PAL_fitPhotos) window.PAL_fitPhotos(s);  // NO UNSUITABLE PICTURES; a crime or death headline carries only its own photo
-      const ph = s.photo ? '<div class="bart"><span class="ph"><img src="' + esc(AUTO.base + s.photo.src) + '" alt="' + esc(s.photo.alt || '') + '" decoding="async" onerror="this.closest(\'.bart\').remove()"></span></div><p class="bart-cap">' + esc(s.photo.caption) + '</p>' : '';
+      const ph = s.photo ? '<div class="bart"><span class="ph"><img src="' + esc(AUTO.base + s.photo.src) + '" alt="' + esc(s.photo.alt || '') + '" decoding="async" onerror="this.closest(\'.bart\').remove()"></span></div><p class="bart-cap">' + esc(s.photo.caption) + '</p>' : window.PAL_CRIME.test(s.title || '') ? '<div class="bart">' + window.PAL_crimeCard(s.place, s.outlet) + '</div>' : '';
       const recent = Date.now() - Date.parse(s.newest) < 3600000;
       const firstLine = s.first && s.first.url !== s.url ? '<br>First reported by ' + a(s.first.url, esc(s.first.outlet)) + ' · ' + esc(s.first.t) : '';
       // one line per independent report; a wire story or same-owner copy is listed once, with who else ran it
@@ -7342,7 +7361,7 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
     const outs = []; (s.sources || s.reports || []).forEach((r) => { if (!outs.some((o) => o.outlet === r.outlet)) outs.push(r); });
     const label = s.theme || (s.canada === 'canadian' ? 'Canada' : 'World');
     art.dataset.auto = '1'; art.dataset.key = s.key;
-    art.innerHTML = (s.photo ? '<div class="art hero-art"><span class="ph"><img src="' + esc(AUTO.base + s.photo.src) + '" alt="' + esc(s.photo.alt || '') + '" decoding="async" onerror="this.closest(\'.art\').remove()"><span class="credit">' + esc(s.photo.outlet || '') + '</span></span></div>' : '')
+    art.innerHTML = (s.photo ? '<div class="art hero-art"><span class="ph"><img src="' + esc(AUTO.base + s.photo.src) + '" alt="' + esc(s.photo.alt || '') + '" decoding="async" onerror="this.closest(\'.art\').remove()"><span class="credit">' + esc(s.photo.outlet || '') + '</span></span></div>' : window.PAL_CRIME.test(s.title || '') ? '<div class="art hero-art">' + window.PAL_crimeCard(s.place, s.outlet) + '</div>' : '')
       + '<div style="display: flex; align-items: center; gap: 12px"><span class="eyebrow">' + esc(label) + '</span><span class="pill">Developing</span></div>'
       + '<h1>' + a(s.url, esc(s.title), ' class="card-link"') + '</h1>'
       + (s.summary ? '<p class="dek">' + esc(s.summary) + ' (' + a(s.url, esc(s.outlet), ' style="position: relative; z-index: 2; text-decoration: underline"') + ')</p>' : '')
@@ -7749,7 +7768,7 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
   // Smaller newsrooms: today's top five from independent and northern newsrooms, the Arctic first (their own words).
   function smaller() {
     const S = AUTO.d.smaller || [], ol = document.querySelector('ol.sn'); if (!ol || S.length < 3) return;
-    ol.innerHTML = S.map((x) => '<li class="tap"><a class="snimg" data-o="' + esc(x.o) + '" data-r="' + esc(x.region || '') + '" href="' + esc(x.u) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + (x.img ? '<img src="' + esc(x.img) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : '') + '</a><div class="snt"><span class="snk"><b>' + esc(x.o) + '</b><span>' + esc(x.region) + ' </span>' + (x.arctic ? '<span class="arc">Arctic</span>' : '') + '</span><h3><a class="card-link" href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.h) + '</a></h3>' + (x.desc ? '<p>' + esc(x.desc) + '</p>' : '') + '<span class="snw">' + esc(x.t) + '</span></div></li>').join('');
+    ol.innerHTML = S.map((x) => { const cr = window.PAL_crimeRec && window.PAL_crimeRec(x.h); return cr ? Object.assign({}, x, { img: cr.img }) : x; }).map((x) => '<li class="tap"><a class="snimg" data-o="' + esc(x.o) + '" data-r="' + esc(x.region || '') + '" href="' + esc(x.u) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + (x.img ? '<img src="' + esc(x.img) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">' : '') + '</a><div class="snt"><span class="snk"><b>' + esc(x.o) + '</b><span>' + esc(x.region) + ' </span>' + (x.arctic ? '<span class="arc">Arctic</span>' : '') + '</span><h3><a class="card-link" href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.h) + '</a></h3>' + (x.desc ? '<p>' + esc(x.desc) + '</p>' : '') + '<span class="snw">' + esc(x.t) + '</span></div></li>').join('');
     const n = document.getElementById('snNote'); if (n) n.textContent = 'Today’s top five from independent and northern newsrooms, the Arctic first. Checked automatically at ' + fmt(AUTO.d.checked) + ' ET.';
   }
 

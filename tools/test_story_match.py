@@ -261,6 +261,20 @@ _old = {"src": "live/img/9.jpg", "orig": "https://img/9.jpg", "caption": _box[0]
 check(ap.pick_reel("t", _box, _old, "/tmp") == [], "an earlier photo captioned only with the headline does not slip back in")
 del _pics["https://x/0"]
 check(ap.pick_reel("t", _box, None, "/tmp") == [], "no photo on the murder report: no photo, never another story's")
+# the three steps (Hannah, Wed Dec 30, 2026)
+_pics["https://x/1"], _caps["https://x/1"] = "https://img/1.jpg", "Police tape outside an apartment building in Scarborough on Saturday. (CTV News)"
+_r = ap.pick_reel("t", _box[:2], None, "/tmp")
+check([p["url"] for p in _r] == ["https://x/1"] and _r[0].get("scene"), "step 2: a scene photo from another report on the case, marked as one")
+_caps["https://x/1"] = "Gary Wells, 64, is seen outside his apartment building."
+check(ap.pick_reel("t", _box[:2], None, "/tmp") == [], "step 2 never uses a photo of a person")
+for _c, _ok in [("A Toronto Police cruiser is parked on Kingston Road.", True), ("Police tape surrounds a home in Surrey, B.C.", True),
+                ("The aftermath of an incident in Christopher Lake, Sask., where a woman was shot by police.", False),
+                ("Gary Wells outside the building.", False), ("A police officer stands at the scene.", False),
+                ("The house where the child was found.", False), ("Toronto Police headquarters in 2019.", False), ("Homicide", False)]:
+    check(ap.scene_caption(_c) == _ok, f"scene photo {'yes' if _ok else 'no'}: {_c}")
+check(ap.same_case("Toronto man, 36, charged with murder in Scarborough homicide investigation", "Toronto man charged with murder after man, 64, found dead in Scarborough"), "two reports on one killing are one case")
+check(not ap.same_case("Toronto man, 36, charged with murder", "Edmonton man charged with murder in downtown killing"), "two killings are two cases")
+check(ap.crime_place("Man, 36, charged in Scarborough homicide", "Ontario") == "Scarborough, Ont." and ap.crime_place("Man charged", "National") == "", "the card names the place")
 ap.page_info, ap.save_photo, ap._graphic, ap._look = _saved_pi, _saved_sp, _saved_g, _saved_l
 check(ap.unfit_photo("12-year-old Ben Thomas") and not ap.unfit_photo("a 36-year-old man"), "a caption giving an age under 18 is a photo of a child")
 
