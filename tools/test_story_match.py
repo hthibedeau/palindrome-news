@@ -123,7 +123,7 @@ check(stel["title"].startswith("Carney government actively involved"), "the excl
 check(stel["reports"][0]["exclusive"] and "CBC News" in stel["exclusive"]["confirmed_by"], "its report goes first; CBC is listed as confirming it")
 check(ap.top_rule(stel, _now) == 1.8, "a Canadian exclusive ranks under rule 1.8: ahead of news from abroad, in the top two")
 check(not nv.get("scoop"), "a story from abroad is not made a Canadian exclusive")
-order = [x["title"][:10] for x in sorted([stel, world, nv], key=ap.rank_key)]
+order = [x["title"][:10] for x in sorted([stel, world, nv], key=lambda x: ap.top_rule(x, _now))]
 check(order == [stel["title"][:10], world["title"][:10], nv["title"][:10]], "a big Canadian exclusive goes above news from abroad (Hannah, Nov 11, 2026)")
 ca_bk = dict(world, title="Canadian breaking story", canada="canadian", tag="Breaking")
 check(ap.top_rule(ca_bk, _now) < ap.top_rule(stel, _now) or ap.top_rule(ca_bk, _now) == 10, "Canadian breaking news still ranks above an exclusive")
@@ -259,6 +259,19 @@ _faces |= {"0.jpg", "2.jpg", "3.jpg", "4.jpg"}
 check(_reel([_box[0]] + _box[2:]) == [], "a face with no caption is not shown, and never another story's photo")
 _caps["https://x/0"] = "Gary Wells, 64, of Toronto."
 check(_reel(_box[:1]) == [], "a caption naming the victim does not put his face under a headline about the accused")
+_cu = [(_t, o, h, "https://c/%d" % i) for i, (o, h) in enumerate([("CBC News", "Trump imposes 15% tariff on refined copper, starting Jan. 1"),
+    ("The Hill", "Trump levels 15 percent tariffs on refined copper imports"), ("ABC News", "Trump hits copper with 15% tariff, potentially adding to inflationary pressure"),
+    ("CityNews", "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1"), ("Global News", "Trump to slap 15% tariff on all refined copper imports starting Jan. 1")])]
+check(not {"jan", "january", "monday", "dec"} & (gc.names(_cu[0][2]) | gc.names("Storm hits Halifax on Monday, December 7")), "a date is never a story's name")
+_got = ap.core_rows({"rows": _cu})
+check(_got and len(_got[0]) == 5 and "copper" in _got[1], "the copper tariff is one story, all five reports")
+_only = {"title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise", "url": "https://q/1", "outlet": "CBC News", "incoherent": True, "canada": "tie", "popular": 0,
+         "judgment": "national", "independent": 3, "newest": "2026-12-31T17:00:00+00:00", "iso": "2026-12-31T17:00:00+00:00", "reports": [
+         {"outlet": "CBC News", "url": "https://q/1", "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise", "iso": "2026-12-31T17:00:00+00:00"},
+         {"outlet": "The Hill", "url": "https://q/2", "title": "Former staffer: Vance needs to weigh in or resign", "iso": "2026-12-31T16:00:00+00:00"}]}
+_a = {"stories": [_only]}
+ap._select(_a, [_only], [_only], lambda x: 1)
+check(_a["top_n"] == 1 and len(_a["stories"][0]["reports"]) == 1 and _a["stories"][0]["tag"] == "Top story", "the top is never empty: the best story leads, with only its own reports")
 _case = [(_t, "CityNews", "Toronto man, 36, charged with murder in Scarborough homicide investigation", "https://x/0"), _box[1]]
 check(_reel(_case) == ["https://x/1"], "then a photo with nobody in it from another report on the same case")
 _faces.add("1.jpg")

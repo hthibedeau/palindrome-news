@@ -45,8 +45,15 @@ HOLIDAY = re.compile(
     r"holiday (?:season|weekend)|long weekend)\b", re.I)
 
 
+# So is a calendar date (Thu Dec 31, 2026: "Jan. 1" was read as the name of the copper tariff story, 27 reports, so it
+# never reached the top and the top of the page went empty). "May" and "March" go only beside a number.
+DATE = re.compile(r"\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)(?:uary|ruary|ch|il|e|y|ust|tember|ober|ember)?\.? \d{1,4}\b(?:, \d{4})?|"
+                  r"\b(?:January|February|April|August|September|October|November|December|Jan\.|Feb\.|Aug\.|Sept\.|Oct\.|Nov\.|Dec\.)|"
+                  r"\b(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day\b")
+
+
 def toks(t):
-    return [x for x in re.findall(r"[A-Za-zÀ-ÿ'’.-]+", HOLIDAY.sub(" ", t or ""))]
+    return [x for x in re.findall(r"[A-Za-zÀ-ÿ'’.-]+", DATE.sub(" ", HOLIDAY.sub(" ", t or "")))]
 
 
 ALIAS = [(re.compile(r"\bEuropean (?:Union|Commission|Council)\b|\bEuropean Union's\b"), "eu"),

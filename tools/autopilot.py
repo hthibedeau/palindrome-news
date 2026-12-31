@@ -1161,7 +1161,13 @@ def core_rows(g):
     # (Hannah, Sat Oct 31, 2026: a Halifax fire was grouped into the Trump-Wall Street Journal lawsuit)
     freq = Counter(x for r in rows for x in gc.names(r[2]) if x not in WEAK and not is_place(x) and x not in ANGLE_COMMON and x not in OCCASION)
     if not freq or freq.most_common(1)[0][1] < 3:
-        return None
+        # no person or organization in enough headlines ("Trump imposes 15% tariff on refined copper imports"): the
+        # story is the reports whose headlines share its own words (one_story), three newsrooms or more
+        same = one_story(rows) if rows else []
+        if len({r[1] for r in same}) < (1 if RELAXED else 3):
+            return None
+        kc = Counter(x for r in same for x in _link_words(clean(r[2])) if x not in STOCK_WORDS and not is_place(x) and len(x) > 3 and x not in {"starting", "start", "sign", "signs", "signed", "enter", "impose", "imposes", "import", "hundred", "hundreds", "year"})
+        return same, {x for x, n in kc.most_common(5) if n >= max(1, len(same) * 0.4)} or {x for x, n in kc.most_common(3)}
     anchor = freq.most_common(1)[0][0]
     co = Counter(x for r in rows if anchor in gc.names(r[2]) for x in gc.names(r[2]) if x not in WEAK and not is_place(x) and x not in ANGLE_COMMON and x not in OCCASION)
     core = {anchor} | {x for x, n in co.items() if n >= 2}
@@ -2852,6 +2858,23 @@ def _select(auto, cands, ranked, tier):
                 seen_t.add(t)
         else:
             rest.append(s)
+    # THE TOP IS NEVER EMPTY (Hannah, Thu Dec 31, 2026: "wow something is wrong…look at the top story"). The only story
+    # built that hour was held back as "incoherent", so nothing was shown at the top and the page brought back the Oct. 27
+    # dog rescuer story. When nothing passes, the best story still leads, cut down to the reports that are plainly about
+    # its headline, and labelled "Top story", never "Breaking".
+    if not top2 and rest:
+        s = next((x for x in rest if not SPORT.search((x.get("title") or "") + " " + (x.get("url") or "")) and x.get("judgment") != "local"), rest[0])
+        rest.remove(s)
+        about = lambda r: r.get("url") == s.get("url") or len(_subject(s.get("title") or "") & _subject(r.get("title") or "")) >= 2
+        for k_ in ("reports", "sources"):
+            if s.get(k_):
+                s[k_] = [r for r in s[k_] if about(r)] or s[k_][:1]
+        s.update(incoherent=False, tag="Top story", fallback=True, independent=max(1, len(s.get("sources") or s.get("reports") or [1])))
+        s["outlets"] = s["independent"]
+        if (s.get("first") or {}).get("url") not in {r.get("url") for r in s.get("reports") or []}:
+            s["first"] = {"outlet": s.get("outlet"), "url": s.get("url"), "t": s.get("t"), "title": s.get("title"), "iso": s.get("iso")}
+        s["photos"] = [p for p in s.get("photos") or [] if p.get("url") in {r.get("url") for r in s.get("reports") or []} | {s.get("url")}]
+        top2.append(s)
     # the newer development leads when the two are close (within 8 points): the top of the page is the latest news
     if len(top2) == 2 and top_rule(top2[0]) == top_rule(top2[1]) and top2[0].get("judgment") == top2[1].get("judgment") and (top2[0].get("weight") or 0) - (top2[1].get("weight") or 0) <= 8 and (top2[1].get("newest") or "") > (top2[0].get("newest") or ""):
         top2.reverse()
@@ -6274,6 +6297,16 @@ def run(page, items, groups, breaking, now, imgdir, prev):
         print("autopilot pick failed:", e)
         if res.get("auto"):
             res["auto"]["stories"] = (res["auto"].get("stories") or [])[:2]
+    try:  # THE TOP IS NEVER EMPTY: nothing at all this run (the feeds failed): the last run's top stories stay, up to 12 hours
+        a_, pa = res.get("auto") or {}, prev.get("auto") or {}
+        keep = [s_ for s_ in (pa.get("stories") or [])[:pa.get("top_n") or 2]
+                if s_.get("newest") and (now - datetime.fromisoformat(s_["newest"])).total_seconds() < 12 * 3600]
+        if not (a_.get("stories") and a_.get("top_n", 1)) and keep:
+            a_.update(stories=keep, top_n=len(keep), takeover=True, kept_last=True)
+            res["auto"] = a_
+            print("top stories: none this run, kept the last run's", len(keep))
+    except Exception as e:
+        print("keep-last top failed:", e)
     a = res.get("auto") or {}
     named = [(st["name"], re.compile("|".join(re.escape(x) for x in words), re.I)) for st, words in breaking if words]
     named += [(s_["title"][:60], re.compile(r"\b(" + "|".join(re.escape(x) for x in s_["words"]) + r")\b", re.I), 2) for s_ in a.get("stories", []) if s_.get("words")]
