@@ -27,7 +27,7 @@ Both pages open directly in a web browser. They are previews: the live site will
 
 ## Design preview (Hannah, Sun Nov 1, 2026)
 
-`preview-design.html` is the homepage with Chris T's design review applied on top (`tools/design_layer.html`): photo tiles when a picture fails, old stories and clips tucked under "Show older", unsold sponsor slots without placeholder text, a lighter lead panel with red kept for Breaking, navigation that fits with a More menu, a slimmer clock strip with every clock, long sections folded with "Show all" (nothing removed), a compact phone header with tabs and a menu, the source meter on the lead stories with a one-line legend, Back to top and a "Beta" badge. `index.html` is untouched.
+`preview-design.html` and the other old design previews were deleted on Dec 31, 2026 (Hannah). The design layer is kept in `tools/design_layer.html`; the pages remain in the git history.
 
 - Keep it: `python3 tools/build_design_preview.py --adopt` (puts the layer into index.html).
 - Drop it: `python3 tools/build_design_preview.py --drop`, then delete `tools/design_layer.html`.
