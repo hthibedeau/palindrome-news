@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-31T08:20:03.045368+00:00",
- "checkedLabel": "Thu 3:20 a.m.",
+ "checked": "2026-12-31T08:30:02.526885+00:00",
+ "checkedLabel": "Thu 3:30 a.m.",
  "stories": [
   {
    "key": "top",
@@ -31,13 +31,22 @@
  ],
  "wire": [
   [
+   "Thu 3:27 a.m.",
+   "World",
+   "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+   "BBC News",
+   "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+   "2026-12-31T08:27:19+00:00",
+   1
+  ],
+  [
    "Thu 3:12 a.m.",
    "World",
    "Heavily armed police secure Sydney’s biggest New Year’s Eve fireworks",
-   "The Canadian Press (via Winnipeg Free Press)",
-   "https://www.winnipegfreepress.com/world/2026/12/31/heavily-armed-police-secure-sydneys-biggest-new-years-eve-fireworks",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/heavily-armed-police-secure-sydney-s-biggest-new-year-s-eve-fireworks/article_de11f9a1-7630-53cb-a737-c401493016ff.html",
    "2026-12-31T08:12:50+00:00",
-   1
+   2
   ],
   [
    "Thu 2:55 a.m.",
@@ -334,10 +343,10 @@
    "theme": ""
   },
   {
-   "score": 8,
-   "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
-   "url": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
-   "outlets": 6,
+   "score": 7,
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "outlets": 5,
    "why": [],
    "theme": ""
   }
@@ -1103,17 +1112,18 @@
     "incoherent": false,
     "popular": 0,
     "us_election": false,
-    "fronts": 5,
-    "fronts_ca": 2,
+    "fronts": 6,
+    "fronts_ca": 3,
     "fronts_who": [
      "CTV News",
+     "Toronto Star",
      "BNN Bloomberg",
      "NBC News",
      "CBS News",
      "BBC News"
     ],
     "judgment": "national",
-    "judgment_why": "National: affects some people; carried across the country (national desks).",
+    "judgment_why": "National: leading 6 front pages (CTV News, Toronto Star, BNN Bloomberg, NBC News, CBS News, BBC News).",
     "weight": 31.0,
     "videos": [
      {
@@ -1149,14 +1159,181 @@
       "up": ""
      }
     ]
+   }
+  ],
+  "considered": [
+   {
+    "title": "U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say",
+    "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/",
+    "rank": 1,
+    "live": "",
+    "weight": 31.0,
+    "score": 10,
+    "independent": 4,
+    "most_read": 0,
+    "canada": "tie",
+    "theme": "",
+    "top": true,
+    "fronts": 6,
+    "fronts_who": [
+     "CTV News",
+     "Toronto Star",
+     "BNN Bloomberg",
+     "NBC News",
+     "CBS News",
+     "BBC News"
+    ],
+    "rule": "Leading other newsrooms' front pages (Canadian ones among them): the story everyone is leading with",
+    "carriers": 6,
+    "judgment": "national",
+    "why_judged": "National: leading 6 front pages (CTV News, Toronto Star, BNN Bloomberg, NBC News, CBS News, BBC News)."
    },
+   {
+    "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+    "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+    "rank": 2,
+    "live": "",
+    "weight": 28,
+    "score": 15,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "general",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 14,
+    "judgment": "national",
+    "why_judged": "National: affects some people; carried across the country (8 cities)."
+   },
+   {
+    "title": "Automaker Stellantis exits U.S. battery plant; sells stake to partner Samsung SDI",
+    "url": "https://www.cp24.com/news/money/2026/12/30/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/",
+    "rank": 3,
+    "live": "",
+    "weight": 8.5,
+    "score": 9,
+    "independent": 2,
+    "most_read": 0,
+    "canada": "general",
+    "theme": "Canadian auto jobs",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "From abroad, tied to Canada",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
+    "title": "Wild California weather postpones Rose Parade, brings blizzard conditions, flooding",
+    "url": "https://www.cp24.com/news/world/2026/12/31/wild-california-weather-postpones-rose-parade-brings-blizzard-conditions-flooding/",
+    "rank": 4,
+    "live": "",
+    "weight": 31.5,
+    "score": 17,
+    "independent": 7,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 3,
+    "fronts_who": [
+     "NBC News",
+     "ABC News",
+     "BBC News"
+    ],
+    "rule": "No Canadian tie",
+    "carriers": 9,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried beyond one city."
+   },
+   {
+    "title": "António Guterres reflects on decade leading UN and global challenges that remain",
+    "url": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
+    "rank": 5,
+    "live": "",
+    "weight": 10.5,
+    "score": 6,
+    "independent": 3,
+    "most_read": 0,
+    "canada": "none",
+    "theme": "",
+    "top": false,
+    "fronts": 0,
+    "fronts_who": [],
+    "rule": "No Canadian tie",
+    "carriers": 3,
+    "judgment": "regional",
+    "why_judged": "Regional: affects some people; carried by a few newsrooms."
+   },
+   {
+    "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
+    "score": 18,
+    "why": "not built: only 2 independent report(s) (4 sites)"
+   },
+   {
+    "title": "Former Canadian diplomats challenge Trump’s justification for U.S. strikes on Cuba",
+    "score": 12,
+    "why": "not built: only 1 independent report(s) (2 sites)"
+   },
+   {
+    "title": "Borrowed Support: How Mark Carney Built a Coalition Across the Political Spectrum and Why Much of It Remains Loosely Held",
+    "score": 9,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+    "score": 9,
+    "why": "not built: only 1 independent report(s) (9 sites)"
+   },
+   {
+    "title": "Suspicious Polymarket bets hit big just before the U.S. strike on Cuba",
+    "score": 9,
+    "why": "not built: only 1 independent report(s) (9 sites)"
+   },
+   {
+    "title": "'Where are the parents?': Doug Ford points fingers after Boxing Day fights at Toronto-area mall",
+    "score": 8,
+    "why": "not built: only 2 independent report(s) (4 sites)"
+   },
+   {
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "score": 7,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "The Liberals’ secret weapon in the House of Commons is an MP who never stops talking",
+    "score": 6,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
+    "title": "Nurses sound alarm over safety risks after nurse killed at Ottawa mental health centre",
+    "score": 6,
+    "why": "not built: only 2 independent report(s) (3 sites)"
+   },
+   {
+    "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+    "score": 6,
+    "why": "not built: only 2 independent report(s) (3 sites)"
+   },
+   {
+    "title": "No New Year's Eve fireworks in Downtown Vancouver for eighth straight year",
+    "score": 6,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   }
+  ],
+  "moved": [],
+  "top_n": 1,
+  "more": [
    {
     "key": "auto-f8f259cf",
     "place": "",
     "words": [
      "epstein’s",
-     "ranch",
-     "zorro"
+     "zorro",
+     "ranch"
     ],
     "score": 15,
     "outlets": 3,
@@ -1248,7 +1425,7 @@
       "outlet": "Toronto Star",
       "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
       "url": "https://www.thestar.com/news/world/united-states/staff-at-epstein-s-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article_2cfaa383-0503-5b6b-abca-39568b0c1b79.html",
-      "desc": ""
+      "desc": "ALBUQUERQUE, N.M. (AP) — Interviews with workers at Jeffrey Epstein ’s sprawling ranch in New Mexico reveal they saw young women coming and going but didn’t believe they were underage"
      },
      {
       "t": "Wed 4:56 p.m.",
@@ -1356,13 +1533,13 @@
       "outlet": "Toronto Star",
       "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
       "url": "https://www.thestar.com/news/world/united-states/staff-at-epstein-s-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article_2cfaa383-0503-5b6b-abca-39568b0c1b79.html",
-      "desc": "",
-      "wire": "",
+      "desc": "ALBUQUERQUE, N.M. (AP) — Interviews with workers at Jeffrey Epstein ’s sprawling ranch in New Mexico reveal they saw young women coming and going but didn’t believe they were underage",
+      "wire": "The Associated Press",
       "by": [
        {
         "outlet": "Toronto Star",
-        "src": "Torstar",
-        "byline": ""
+        "src": "The Associated Press",
+        "byline": "\"Susan Montoya Bryan The Associated Press\" \"Susan Montoya Bry"
        },
        {
         "outlet": "CityNews Winnipeg",
@@ -1481,7 +1658,7 @@
     "fronts_who": [],
     "judgment": "national",
     "judgment_why": "National: affects some people; carried across the country (8 cities).",
-    "weight": 32,
+    "weight": 28,
     "videos": [
      {
       "net": "NBC News",
@@ -1500,179 +1677,13 @@
       "up": ""
      }
     ]
-   }
-  ],
-  "considered": [
-   {
-    "title": "U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say",
-    "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/",
-    "rank": 1,
-    "live": "",
-    "weight": 31.0,
-    "score": 10,
-    "independent": 4,
-    "most_read": 0,
-    "canada": "tie",
-    "theme": "",
-    "top": true,
-    "fronts": 5,
-    "fronts_who": [
-     "CTV News",
-     "BNN Bloomberg",
-     "NBC News",
-     "CBS News",
-     "BBC News"
-    ],
-    "rule": "Breaking news from abroad that Canadian newsrooms are carrying",
-    "carriers": 6,
-    "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (national desks)."
    },
-   {
-    "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
-    "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
-    "rank": 2,
-    "live": "",
-    "weight": 32,
-    "score": 15,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "general",
-    "theme": "",
-    "top": true,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "From abroad, tied to Canada",
-    "carriers": 14,
-    "judgment": "national",
-    "why_judged": "National: affects some people; carried across the country (8 cities)."
-   },
-   {
-    "title": "Automaker Stellantis exits U.S. battery plant; sells stake to partner Samsung SDI",
-    "url": "https://www.cp24.com/news/money/2026/12/30/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/",
-    "rank": 3,
-    "live": "",
-    "weight": 8.5,
-    "score": 9,
-    "independent": 2,
-    "most_read": 0,
-    "canada": "general",
-    "theme": "Canadian auto jobs",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "From abroad, tied to Canada",
-    "carriers": 3,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
-    "title": "Wild California weather postpones Rose Parade, brings blizzard conditions, flooding",
-    "url": "https://www.cp24.com/news/world/2026/12/31/wild-california-weather-postpones-rose-parade-brings-blizzard-conditions-flooding/",
-    "rank": 4,
-    "live": "",
-    "weight": 31.5,
-    "score": 17,
-    "independent": 7,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 3,
-    "fronts_who": [
-     "NBC News",
-     "ABC News",
-     "BBC News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 9,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried beyond one city."
-   },
-   {
-    "title": "António Guterres reflects on decade leading UN and global challenges that remain",
-    "url": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
-    "rank": 5,
-    "live": "",
-    "weight": 12.5,
-    "score": 8,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 0,
-    "fronts_who": [],
-    "rule": "No Canadian tie",
-    "carriers": 3,
-    "judgment": "regional",
-    "why_judged": "Regional: affects some people; carried by a few newsrooms."
-   },
-   {
-    "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
-    "score": 18,
-    "why": "not built: only 2 independent report(s) (4 sites)"
-   },
-   {
-    "title": "Former Canadian diplomats challenge Trump’s justification for U.S. strikes on Cuba",
-    "score": 12,
-    "why": "not built: only 1 independent report(s) (2 sites)"
-   },
-   {
-    "title": "Borrowed Support: How Mark Carney Built a Coalition Across the Political Spectrum and Why Much of It Remains Loosely Held",
-    "score": 9,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
-    "score": 9,
-    "why": "not built: only 1 independent report(s) (9 sites)"
-   },
-   {
-    "title": "Suspicious Polymarket bets hit big just before the U.S. strike on Cuba",
-    "score": 9,
-    "why": "not built: only 1 independent report(s) (9 sites)"
-   },
-   {
-    "title": "'Where are the parents?': Doug Ford points fingers after Boxing Day fights at Toronto-area mall",
-    "score": 8,
-    "why": "not built: only 2 independent report(s) (4 sites)"
-   },
-   {
-    "title": "Trump signs legislation to ban Chinese cars from US market",
-    "score": 7,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "The Liberals’ secret weapon in the House of Commons is an MP who never stops talking",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   },
-   {
-    "title": "Nurses sound alarm over safety risks after nurse killed at Ottawa mental health centre",
-    "score": 6,
-    "why": "not built: only 2 independent report(s) (3 sites)"
-   },
-   {
-    "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-    "score": 6,
-    "why": "not built: only 2 independent report(s) (3 sites)"
-   },
-   {
-    "title": "No New Year's Eve fireworks in Downtown Vancouver for eighth straight year",
-    "score": 6,
-    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
-   }
-  ],
-  "moved": [],
-  "top_n": 2,
-  "more": [
    {
     "key": "auto-07eb5d3e",
     "place": "",
     "words": [
      "stellantis",
-     "partner",
+     "automaker",
      "battery",
      "samsung",
      "exits",
@@ -1703,7 +1714,7 @@
      "alt": "Stellantis CEO and Executive Director Antonio Filosa, second from right, talks with guests at the Detroit Auto Show, Wednesday, Jan. 14, 2026, in Detroit. (AP P",
      "outlet": "CP24",
      "url": "https://www.cp24.com/news/money/2026/12/30/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/",
-     "since": "2026-12-31T08:21:43.589871+00:00"
+     "since": "2026-12-31T08:31:48.310691+00:00"
     },
     "photo_seen": [
      "https://www.cp24.com/resizer/v2/OXT4KIY346FXOXXKT7FIVHBXBQ.jpg?smart=true&auth=32f047a1c920aad56dc5d06acaa1c50a29ea4c84d482941313f0bfc8a3cb64cf&width=1200&height=630"
@@ -1943,12 +1954,12 @@
    "id": "RtgiPDbKS6Y",
    "r": "ca",
    "o": "CTV News",
-   "t": "Day 4 of CTV Northern’s Good News Series",
+   "t": "Ian Campbell takes one last look at 'Good News' from 2026",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=RtgiPDbKS6Y",
    "img": "https://i.ytimg.com/vi/RtgiPDbKS6Y/hqdefault.jpg",
-   "up": "2026-12-31",
+   "up": "2026-12-30",
    "added": "2026-12-31T07:50:03.296406+00:00",
    "pic": "globe",
    "geo": "unknown"
@@ -1962,8 +1973,36 @@
    "d": "",
    "u": "https://www.youtube.com/watch?v=EGbr1uMLkYo",
    "img": "https://i.ytimg.com/vi/EGbr1uMLkYo/hqdefault.jpg",
-   "up": "2026-12-31",
+   "up": "2026-12-30",
    "added": "2026-12-31T07:50:03.296406+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "ymF683QF3YE",
+   "r": "ca",
+   "o": "APTN News",
+   "t": "Parliament Hill: A look back at important stories from 2026 | APTN News",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=ymF683QF3YE",
+   "img": "https://i.ytimg.com/vi/ymF683QF3YE/hqdefault.jpg",
+   "up": "2026-12-30",
+   "added": "2026-12-31T08:30:02.526885+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "HMelfHpSFoo",
+   "r": "ca",
+   "o": "APTN News",
+   "t": "APTN National News: December 30, 2026 – Drug crisis and the Manitoba First Nations Police Service",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=HMelfHpSFoo",
+   "img": "https://i.ytimg.com/vi/HMelfHpSFoo/hqdefault.jpg",
+   "up": "2026-12-30",
+   "added": "2026-12-31T08:30:02.526885+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2122,20 +2161,6 @@
    "geo": "unknown"
   },
   {
-   "id": "GzWvVss_Lbg",
-   "r": "us",
-   "o": "Fox News",
-   "t": "The American people are SICK AND TIRED of this: Rep Chip Roy",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=GzWvVss_Lbg",
-   "img": "https://i.ytimg.com/vi/GzWvVss_Lbg/hqdefault.jpg",
-   "up": "2026-12-31",
-   "added": "2026-12-31T07:01:09.064261+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "Zr-14eJQAcQ",
    "r": "us",
    "o": "Associated Press",
@@ -2216,6 +2241,48 @@
    "img": "https://i.ytimg.com/vi/OORTdqnOb7o/hqdefault.jpg",
    "up": "2026-12-31",
    "added": "2026-12-31T08:00:02.601105+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "-UC3BBOvilw",
+   "r": "us",
+   "o": "Fox News",
+   "t": "USS Cole commander on Cuba strikes: 'Why take a punch before we do something?'",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=-UC3BBOvilw",
+   "img": "https://i.ytimg.com/vi/-UC3BBOvilw/hqdefault.jpg",
+   "up": "2026-12-31",
+   "added": "2026-12-31T08:30:02.526885+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "VwNk86jiB8I",
+   "r": "us",
+   "o": "C-SPAN",
+   "t": "Washington Today (10-30-26): NYE Times Square Security Prep | $350M Snapchat teen privacy settlement",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=VwNk86jiB8I",
+   "img": "https://i.ytimg.com/vi/VwNk86jiB8I/hqdefault.jpg",
+   "up": "2026-12-30",
+   "added": "2026-12-31T08:30:02.526885+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "yAuzLmTbPl8",
+   "r": "us",
+   "o": "C-SPAN",
+   "t": "Epstein Accuser Virginia Giuffre's Family Speak After New Mexico Report Release",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=yAuzLmTbPl8",
+   "img": "https://i.ytimg.com/vi/yAuzLmTbPl8/hqdefault.jpg",
+   "up": "2026-12-30",
+   "added": "2026-12-31T08:30:02.526885+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2604,6 +2671,13 @@
  ],
  "eds": [
   [
+   "Toronto Star",
+   "Opinion",
+   "Theo Moudakis on the future of the Liberal and Conservative parties",
+   "https://www.thestar.com/opinion/editorial-cartoons/theo-moudakis-on-the-future-of-the-liberal-and-conservative-parties/article_48632287-cbf7-4898-aa3d-4dad457270f9.html",
+   "2026-12-30T11:00:00+00:00"
+  ],
+  [
    "The Globe and Mail (subscribers)",
    "Editorial",
    "The fun police crack down on cartwheels",
@@ -2952,6 +3026,16 @@
    "img": "https://yukon-news.com/wp-content/uploads/sites/7/2026/12/Taurus20Samuel20Rustenburg.jpg?w=400"
   },
   {
+   "o": "The Tyee",
+   "region": "British Columbia",
+   "arctic": false,
+   "h": "Last Day! Help Us Reach 650 New Tyee Builders by Midnight",
+   "u": "https://thetyee.ca/Tyeenews/2026/12/31/Last-Day-New-Tyee-Builders/",
+   "t": "Thu 3:40 a.m.",
+   "desc": "We’re so very close. It’s also your last chance to get a 2026 tax receipt for supporting the journalism you read here.",
+   "img": "https://thetyee.ca/Tyeenews/2026/09/22/TyeeTeamJuly2026.jpg"
+  },
+  {
    "o": "Lethbridge Herald",
    "region": "Alberta",
    "arctic": false,
@@ -2960,16 +3044,6 @@
    "t": "Thu 12:06 a.m.",
    "desc": "ALEJANDRA PULIDO-GUZMAN Lethbridge Herald apulido@lethbridgeherald.com When motorists make the decision to drive impaired, there are consequences that can",
    "img": ""
-  },
-  {
-   "o": "Thunder Bay Newswatch",
-   "region": "Thunder Bay",
-   "arctic": false,
-   "h": "Burgess, Hackner tied for top spot in Major League standings",
-   "u": "https://www.tbnewswatch.com/local-news/burgess-hackner-tied-for-top-spot-in-major-league-standings-13183558",
-   "t": "Wed 10:25 p.m.",
-   "desc": "Veteran skips powered their teams to Wednesday night wins, clinching spots in the championshp bracket in the process.",
-   "img": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local/curling/2026-tbaytel-major-league-of-curling/october-21/al-hackner.jpg;w=960"
   }
  ],
  "clocks": [
@@ -3097,19 +3171,6 @@
  "bigweek": [],
  "desks": [
   {
-   "desk": "world",
-   "pic": "globe",
-   "t": "Thu 2:45 a.m.",
-   "iso": "2026-12-31T07:45:47+00:00",
-   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "summary": "KYIV, Ukraine (AP) — Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange on Thursday.",
-   "outlet": "Toronto Star + CBC News + The Canadian Press (via Winnipeg Free Press), BBC News, Kyiv Independent, Toronto Star, The Japan Times (AFP), CBS News, CTV News + CP24 (CP)",
-   "n": 7,
-   "url": "https://www.thestar.com/news/world/europe/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/article_0d8c0478-72f2-59b9-a3a9-a99bddad8913.html",
-   "img": "live/img/ca-4e176a95275a.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/a1/0a182267-9e5d-5595-bd80-4488f7c635f7/6b356c213b4cd.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
-  },
-  {
    "desk": "us",
    "pic": "podium",
    "t": "Thu 2:16 a.m.",
@@ -3138,11 +3199,24 @@
   {
    "desk": "world",
    "pic": "globe",
+   "t": "Thu 2:45 a.m.",
+   "iso": "2026-12-31T07:45:47+00:00",
+   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "summary": "KYIV, Ukraine (AP) — Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange on Thursday.",
+   "outlet": "Toronto Star + CBC News + The Canadian Press (via Winnipeg Free Press), BBC News, Kyiv Independent, The Japan Times (AFP), CBS News, CTV News + CP24 (CP)",
+   "n": 6,
+   "url": "https://www.thestar.com/news/world/europe/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/article_0d8c0478-72f2-59b9-a3a9-a99bddad8913.html",
+   "img": "live/img/ca-4e176a95275a.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/0/a1/0a182267-9e5d-5595-bd80-4488f7c635f7/6b356c213b4cd.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+  },
+  {
+   "desk": "world",
+   "pic": "globe",
    "t": "Wed 9:26 p.m.",
    "iso": "2026-12-31T02:26:07+00:00",
    "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
    "summary": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny.",
-   "outlet": "Al Jazeera, Toronto Star + PBS NewsHour + Times Colonist + CTV News + 2 more, The Hill, CBS News, Fox News, The Japan Times",
+   "outlet": "Al Jazeera, Toronto Star + PBS NewsHour + Times Colonist + CTV News + 2 more (AP), The Hill, CBS News, Fox News, The Japan Times",
    "n": 6,
    "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
    "img": "live/img/ca-5f4ade67edd2.jpg"
@@ -3180,7 +3254,7 @@
    "iso": "2026-12-31T07:17:31+00:00",
    "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
    "summary": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
-   "outlet": "Al Jazeera, Toronto Star + Times Colonist, Euronews",
+   "outlet": "Al Jazeera, Toronto Star + Times Colonist (AP), Euronews",
    "n": 3,
    "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
    "img": "live/img/ca-bba9c881966f.jpg",
@@ -3231,11 +3305,12 @@
    "t": "Thu 12:03 a.m.",
    "iso": "2026-12-31T05:03:38+00:00",
    "title": "A defiant Netanyahu draws accusations of incitement with campaign against his rival",
-   "summary": "",
-   "outlet": "Toronto Star, CTV News + CP24 (CP)",
+   "summary": "JERUSALEM (AP) — When world leaders leave office, many fade into retirement, take up seats on corporate boards and charitable foundations, or head to the lucrative lecture circuit.",
+   "outlet": "Toronto Star (AP), CTV News + CP24 (CP)",
    "n": 2,
    "url": "https://www.thestar.com/news/world/middle-east/a-defiant-netanyahu-draws-accusations-of-incitement-with-campaign-against-his-rival/article_61a2313b-afaf-52e7-ad8f-f874539fde62.html",
-   "img": ""
+   "img": "live/img/ca-b9ed4b8ed05c.jpg",
+   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/d/61/d6139b7b-bad1-5031-926b-16e074b317be/6b30e1a120608.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
   },
   {
    "desk": "politics",
@@ -3333,12 +3408,11 @@
    "t": "Wed 9:11 p.m.",
    "iso": "2026-12-31T02:11:08+00:00",
    "title": "Tokyo and some other Asian markets are closed for a holiday, while those that are open trade mixed",
-   "summary": "TOKYO (AP) — Some Asian markets, including Tokyo, were closed for the New Year’s Eve holiday Thursday, while those that were open were mixed in quiet trading.",
-   "outlet": "Toronto Star (AP)",
+   "summary": "",
+   "outlet": "Toronto Star",
    "n": 1,
    "url": "https://www.thestar.com/news/world/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/article_cad119f0-1ea8-5d00-8cb1-87aea423727e.html",
-   "img": "live/img/ca-36d500acc979.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/d1/2d128500-f369-5d4e-b414-03702274eec6/6b35baa509b34.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+   "img": ""
   },
   {
    "desk": "business",
@@ -3472,6 +3546,18 @@
   {
    "pic": "city",
    "author": "",
+   "outlet": "The Tyee",
+   "date": "Thu 3:40 a.m.",
+   "iso": "2026-12-31T08:40:00+00:00",
+   "hed": "Last Day! Help Us Reach 650 New Tyee Builders by Midnight",
+   "href": "https://thetyee.ca/Tyeenews/2026/12/31/Last-Day-New-Tyee-Builders/",
+   "img": "",
+   "dek": "",
+   "auto": true
+  },
+  {
+   "pic": "city",
+   "author": "",
    "outlet": "IndigiNews",
    "date": "Wed 10:46 a.m.",
    "iso": "2026-12-30T15:46:12+00:00",
@@ -3501,18 +3587,6 @@
    "iso": "2026-12-30T12:10:41+00:00",
    "hed": "Crews work to restore power as outages drag on in parts of Atlantic Canada",
    "href": "https://www.nationalobserver.com/2026/12/30/news/crews-work-restore-power-outages-drag-parts-atlantic-canada",
-   "img": "",
-   "dek": "",
-   "auto": true
-  },
-  {
-   "pic": "city",
-   "author": "",
-   "outlet": "Canada's National Observer",
-   "date": "Wed 7:07 a.m.",
-   "iso": "2026-12-30T12:07:22+00:00",
-   "hed": "Power outages persist after snowstorm sweeps across Quebec",
-   "href": "https://www.nationalobserver.com/2026/12/30/news/power-outages-persist-after-snowstorm-sweeps-across-quebec",
    "img": "",
    "dek": "",
    "auto": true
@@ -3599,6 +3673,26 @@
     "",
     "",
     ""
+   ]
+  },
+  {
+   "o": "Toronto Star",
+   "ca": true,
+   "h": [
+    "Toronto Star News - Breaking News Stories",
+    "For decades, Toronto had a ‘magical’ New Year’s Eve party at Nathan Phillips Square. What happened?",
+    "Doug Ford repeats call for Carney to ‘toughen up’ laws on home invasions, youth criminals",
+    "Trump has formally notified Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
+    "Canadians stuck in Cuba after U.S. strikes ground some flights: ‘I just want to go home’",
+    "Three Canadians arrested in connection with tourist killed in Cancun hotel"
+   ],
+   "u": [
+    "",
+    "https://www.thestar.com/news/gta/for-decades-toronto-had-a-magical-new-year-s-eve-party-at-nathan-phillips-square-what-happened/article_b8707740-9d9d-4ac9-b5e9-29efc09521dd.html",
+    "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
+    "https://www.thestar.com/news/world/united-states/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article_041f228a-40ce-5565-b8e5-852b25624061.html",
+    "https://www.thestar.com/business/canadian-travel-to-latin-america-caribbean-disrupted-following-u-s-strikes-on-cuba/article_0a10c461-322b-4d5d-b250-6569057158f5.html",
+    "https://www.thestar.com/news/three-canadians-arrested-in-connection-with-tourist-killed-in-cancun-hotel/article_d0e119c4-f360-419e-abc4-39a82d2c5df7.html"
    ]
   },
   {
@@ -3781,7 +3875,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "27"
+    "watching": "21"
    },
    {
     "net": "Scripps News",
@@ -3799,7 +3893,7 @@
     "url": "https://www.youtube.com/watch?v=KspsDySctA0",
     "img": "https://i.ytimg.com/vi/KspsDySctA0/hqdefault.jpg",
     "story": "Mornings",
-    "watching": "878"
+    "watching": "866"
    }
   ],
   "upcoming": [],
