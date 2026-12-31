@@ -1931,7 +1931,7 @@ def on_the_record(page, now):
         name, role, cat, ini, url = f
         got = []
         for dt, title, link, desc in rss_desc(url):
-            if not dt or (now - dt).total_seconds() > 48 * 3600 or link in page or re.search(r"^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), \w+ \d|Fine for|Fined|Injury Results", title):
+            if not dt or (now - dt).total_seconds() > 48 * 3600 or link in page or re.search(r"^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), \w+ \d|Fine for|Fined|Injury Results|\bTribunal\b|Regulations and Statutes|baby names?|Consultations?\b", title):
                 continue
             day = dt - timedelta(hours=4 if _dst(dt) else 5)
             g = desc if len(desc) >= 30 else ""

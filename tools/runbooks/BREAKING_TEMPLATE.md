@@ -166,3 +166,6 @@ The Oct. 27 dog rescuer story came back to the top. "Jan. 1" had been read as th
 - The page never shows a hand-written top story over 24 hours old, whatever fails.
 - The Oct. 27 story was deleted from index.html (Dec 31, 2026, with Hannah's yes); section#breaking is an empty hidden shell (`data-empty`) that never shows.
 - U.S. tariffs on Canada are one story (`CA_TARIFFS`, `_tariff_group()`), always Canadian. A small regional story (`small_regional()`) ranks below national Canadian news.
+
+## On the record (Hannah, Thu Dec 31, 2026)
+What leaders actually said on the day's top stories, word for word, grouped by story: `tools/on_record.py` (its opening note holds the rules), `record` in live/auto.json, `showRecord()` in index.html. If it is not certain who spoke, or the quote may be old, there is no card. When a leader changes, update `KNOWN` there and `POL_LEADERS` in tools/autopilot.py.

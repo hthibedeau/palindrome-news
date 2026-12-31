@@ -306,5 +306,23 @@ check(ap.crime_place("Man, 36, charged in Scarborough homicide", "Ontario") == "
 check(ap.unfit_photo("12-year-old Ben Thomas") and not ap.unfit_photo("a 36-year-old man"), "a caption giving an age under 18 is a photo of a child")
 
 
+# ON THE RECORD (Hannah, Thu Dec 31, 2026): the right name on every quote, or no card
+import on_record as _or  # noqa: E402
+_q = lambda *ps_: [(n, q) for n, q, w_ in _or.quotes_in(list(ps_))]
+_ford = ["Ontario Premier Doug Ford, whose province dominates Canada's auto sector, said Ottawa should retaliate with its own tariff hike.",
+         "“Canada needs to fight back with a 35 per cent tariff on U.S. vehicles,” the premier said in a post on social media."]
+check(_q(*_ford) == [("Doug Ford", "Canada needs to fight back with a 35 per cent tariff on U.S. vehicles")], "'the premier said' right after Doug Ford is Doug Ford, word for word")
+check(_q("The move came after U.S. President Donald Trump raised tariffs on Thursday.", "“This will hurt workers on both sides of the border very badly,” she said.") == [], "'she said' after a paragraph about someone else: no card")
+check(_q("In August, Ontario Premier Doug Ford said of Trump: “We are going to go at him full steam and never back down.”") == [], "an old quote is never shown as today's")
+check(_q("“This tariff will shut the whole industry down within a week,” Ford said after Trump said he would act.") == [], "two people speaking in one paragraph: no card")
+check(_q("In a proclamation Thursday, Trump said that if the U.S. did not respond with its own duties, “Trillions of Dollars of Construction work on Factories and Plants would immediately stop.”") == [], "half of an 'if' sentence never runs as a statement")
+check(len(_q("Carney said, “Canada will respond with purpose and with force when the time is right.”")) == 1, "a full sentence after 'Carney said,' runs")
+check(_q("Flavio Volpe, president of the Automotive Parts Manufacturers’ Association, said the tariffs are “simply catastrophic for us.”") == [], "a fragment is not a quote")
+_vp = ["“A 50 per cent tariff on auto parts will shut the industry down within a week,” said Flavio Volpe, president of the Automotive Parts Manufacturers’ Association."]
+check(_q(*_vp)[0][0] == "Flavio Volpe" and _or._role("Flavio Volpe", _vp).startswith("president of the Automotive Parts"), "the job title comes from the article itself")
+check(_or._role("Eve Loignon", ["“Canada is working for workers,” said Eve Loignon, a spokesperson for Canada-U.S. Trade Minister Dominic LeBlanc."]) == "a spokesperson for Canada-U.S. Trade Minister Dominic LeBlanc", "a title is not cut off at 'U.S.'")
+check(_or._alone("Prime Minister Mark Carney speaks to reporters in Ottawa on Tuesday.", "Mark Carney") and not _or._alone("Prime Minister Mark Carney and Donald Trump in Washington.", "Mark Carney"), "a face goes beside a name only when the caption shows that person alone")
+
+
 print("\nall passed" if not fails else f"\n{fails} failed")
 sys.exit(1 if fails else 0)

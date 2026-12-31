@@ -468,7 +468,24 @@ main { padding-block: 32px 8px; display: flex; flex-direction: column; gap: 56px
 .story .top { display: flex; align-items: center; gap: 10px; }
 .story .badge { font-size: 12px; color: var(--body); background: var(--soft); padding: 2px 7px; border-radius: 4px; }
 
-/* On the record */
+/* On the record: the quote is the headline (Hannah, Thu Dec 31, 2026; data: tools/on_record.py) */
+#record.rec { display: block; }
+.rec-g + .rec-g { margin-top: 30px; }
+.rec-g > h3 { margin: 0 0 14px; font-family: var(--serif); font-size: 21px; line-height: 1.25; color: var(--title, var(--ink)); }
+.rec-g > h3 span { display: block; font-family: var(--sans, inherit); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--wine, #7A1F3D); margin-bottom: 5px; }
+.rec-g > h3 a { color: inherit; text-decoration: none; } .rec-g > h3 a:hover { text-decoration: underline; }
+.rec-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; }
+.rec-q { position: relative; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--wine, #7A1F3D); border-radius: 4px; padding: 18px 18px 14px; }
+.rec-q blockquote { margin: 0 0 16px; font-family: var(--serif); font-size: 20px; line-height: 1.36; color: var(--title, var(--ink)); text-wrap: pretty; }
+.rec-q.long blockquote { font-size: 17.5px; }
+.rec-q blockquote a { color: inherit; text-decoration: none; } .rec-q blockquote a::after { content: ""; position: absolute; inset: 0; }
+.rec-by { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+.rec-face { flex: 0 0 58px; width: 58px; height: 58px; border-radius: 50%; overflow: hidden; background: linear-gradient(135deg, #7A1F3D, #3A2168); color: #fff; display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-weight: 700; font-size: 19px; }
+.rec-face img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+.rec-who { min-width: 0; font-size: 13.5px; line-height: 1.38; color: var(--muted); }
+.rec-who b { display: block; font-size: 15.5px; color: var(--ink); }
+.rec-src { margin: 13px 0 0; padding-top: 10px; border-top: 1px solid var(--line); font-size: 12.5px; line-height: 1.45; color: var(--muted); }
+.rec-src b { color: var(--accent); font-weight: 700; } .rec-src em { display: block; font-style: normal; margin-bottom: 2px; color: var(--body); }
 .filters { display: flex; gap: 8px; overflow-x: auto; margin-bottom: 18px; padding-bottom: 2px; scrollbar-width: none; }
 .filters::-webkit-scrollbar { display: none; }
 .filters button { flex: 0 0 auto; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--chipline); background: var(--surface); color: var(--ink); font: inherit; font-size: 14px; cursor: pointer; }
@@ -2010,18 +2027,18 @@ header.site { border-bottom: 0; }
   </section>
 
   <section id="ontherecord" class="ruled" aria-labelledby="otr-h">
-    <div class="band-head"><h2 id="otr-h">On the record</h2><p>What leaders are posting, in brief. Tap through for the original.</p></div>
-    <div class="filters" role="group" aria-label="Filter accounts">
-      <button type="button" data-cat="all" aria-pressed="true">All</button>
+    <div class="band-head"><h2 id="otr-h">On the record</h2><p>What they actually said on the day’s biggest stories, word for word.</p></div>
+    <div class="filters" role="group" aria-label="Filter by who is speaking">
+      <button type="button" data-cat="all" aria-pressed="true">Everyone</button>
       <button type="button" data-cat="pm" aria-pressed="false">Prime Minister</button>
-      <button type="button" data-cat="mp" aria-pressed="false">MPs &amp; ministers</button>
+      <button type="button" data-cat="mp" aria-pressed="false">Party leaders &amp; ministers</button>
       <button type="button" data-cat="premier" aria-pressed="false">Premiers</button>
       <button type="button" data-cat="us" aria-pressed="false">Trump &amp; U.S.</button>
       <button type="button" data-cat="intl" aria-pressed="false">World leaders</button>
-      <button type="button" data-cat="biz" aria-pressed="false">Business leaders</button>
+      <button type="button" data-cat="biz" aria-pressed="false">Business &amp; unions</button>
     </div>
     <div class="reads" id="record" aria-live="polite"></div>
-    <p class="fine">Summaries are written by Palindrome. Verified accounts only, confirmed against official websites. Sources include X, Truth Social, Instagram and LinkedIn. On the live site each card shows the post itself through the platform’s official embed; in this preview it shows the post’s photo, an archive image of the post, or a newsroom’s photo of it.</p>
+    <p class="fine">Every quote is exact, copied from the newsroom or official statement named on its card, and one tap opens the source. The same card for everyone, whatever the party; if someone isn’t here, we haven’t found their words on it yet.</p>
     <div class="sponsor-strip"><span>Section sponsored by</span><b>[SPONSOR NAME]</b></div>
   </section>
 
@@ -5288,8 +5305,26 @@ header.site { border-bottom: 0; }
       '</div></article>';
   }
   let curCat = 'all';
+  // What they actually said, by story: AUTO.d.record from tools/on_record.py. The old post cards stay only as a fallback.
+  function recCard(q) {
+    const face = q.photo ? '<img src="' + esc(q.photo) + '" alt="' + esc(q.name) + '" title="Photo via ' + esc(q.credit || '') + '" loading="lazy" onerror="this.replaceWith(document.createTextNode(\'' + esc(q.initials) + '\'))">' : esc(q.initials);
+    return '<article class="rec-q' + (q.quote.split(' ').length > 30 ? ' long' : '') + '" data-cat="' + esc(q.cat) + '"><blockquote><a href="' + esc(q.url) + '" target="_blank" rel="noopener">“' + esc(q.quote) + '”</a></blockquote>'
+      + '<div class="rec-by"><span class="rec-face" aria-hidden="true">' + face + '</span><span class="rec-who"><b>' + esc(q.name) + '</b>' + esc(q.role.charAt(0).toUpperCase() + q.role.slice(1)) + '</span></div>'
+      + '<p class="rec-src">' + (q.about ? '<em>On: ' + esc(q.about) + '</em>' : '') + (q.where ? esc(q.where.charAt(0).toUpperCase() + q.where.slice(1)) + ' · ' : '') + '<b>' + esc(q.outlet) + '</b> ↗&#xFE0E; · ' + esc(q.t) + '</p></article>';
+  }
+  function showRecord(cat) {
+    const R = ((window.PAL_autoupdate && window.PAL_autoupdate.data) || {}).record, G = (R && R.groups) || []; if (!G.length) return false;
+    const has = new Set(G.flatMap((g) => g.quotes.map((q) => q.cat)));
+    document.querySelectorAll('#ontherecord .filters button').forEach((b) => { b.hidden = b.dataset.cat !== 'all' && !has.has(b.dataset.cat); });  // no button that leads nowhere
+    if (cat !== 'all' && !has.has(cat)) cat = 'all';
+    const el = $('record'); el.classList.add('rec');
+    el.innerHTML = G.map((g) => { const qs = g.quotes.filter((q) => cat === 'all' || q.cat === cat); if (!qs.length) return '';
+      return '<div class="rec-g"><h3>' + (g.title ? '<span>On the story</span><a href="' + esc(g.url) + '" target="_blank" rel="noopener">' + esc(g.title) + '</a>' : 'Also on the record') + '</h3><div class="rec-list">' + qs.map(recCard).join('') + '</div></div>'; }).join('');
+    return true;
+  }
   function showPosts(cat) {
     curCat = cat;
+    if (showRecord(cat)) return;
     const list = posts.filter((p) => cat === 'all' || p.cat === cat);
     const none = cat === 'biz'
       ? 'No business leader’s LinkedIn post has been confirmed today. We add one only when it is verified, usually because a newsroom has reported it. Posts from CEOs, business councils and labour leaders show here, on LinkedIn and Instagram as well as X.'

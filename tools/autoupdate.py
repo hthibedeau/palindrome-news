@@ -496,6 +496,14 @@ def main():
         kept_desk |= autopilot.crime_pictures(out, items, imgdir)
     except Exception as e:  # never block the run; with no record the page shows the card
         print("crime pictures failed:", e)
+    try:  # ON THE RECORD: what they actually said, by story (Hannah, Thu Dec 31, 2026; tools/on_record.py)
+        import on_record
+        kept_desk |= on_record.record(out, items, now, imgdir, prev)
+    except Exception as e:  # never block the run: the last good section stays
+        print("on the record failed:", e)
+        if (prev or {}).get("record"):
+            out["record"] = prev["record"]
+            kept_desk |= {os.path.basename(q_["photo"]) for g_ in prev["record"]["groups"] for q_ in g_["quotes"] if q_.get("photo")}
     def _localize(rows):
         def one(r):
             src = r.get("img") or ""
