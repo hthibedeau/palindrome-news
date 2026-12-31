@@ -257,6 +257,8 @@ _caps = {"https://x/0": "Police tape outside a Scarborough apartment building."}
 check([p["url"] for p in ap.pick_reel("t", _box, None, "/tmp")] == ["https://x/0"], "a murder headline shows only its own report's photo")
 _caps.clear()
 check(ap.pick_reel("t", _box, None, "/tmp") == [], "a murder report's photo with no caption (accused or victim?) is not shown")
+_old = {"src": "live/img/9.jpg", "orig": "https://img/9.jpg", "caption": _box[0][2] + ". — via Toronto Sun", "alt": _box[0][2], "outlet": "Toronto Sun", "url": "https://x/0"}
+check(ap.pick_reel("t", _box, _old, "/tmp") == [], "an earlier photo captioned only with the headline does not slip back in")
 del _pics["https://x/0"]
 check(ap.pick_reel("t", _box, None, "/tmp") == [], "no photo on the murder report: no photo, never another story's")
 ap.page_info, ap.save_photo, ap._graphic, ap._look = _saved_pi, _saved_sp, _saved_g, _saved_l

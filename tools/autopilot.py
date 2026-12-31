@@ -743,7 +743,7 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
                 continue
             site = pi.get("site") or re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*", r"\1", url))
             add(4, 99, pi["img"], pi, (None, site, pi.get("title") or pi.get("caption"), url))
-    if photo and photo.get("src") and matches(photo.get("caption"), photo.get("alt")) and not unfit_photo(photo.get("caption"), photo.get("alt"), photo.get("orig")) and not (photo.get("caption") or "").startswith("From: "):
+    if not crime and photo and photo.get("src") and matches(photo.get("caption"), photo.get("alt")) and not unfit_photo(photo.get("caption"), photo.get("alt"), photo.get("orig")) and not (photo.get("caption") or "").startswith("From: "):
         cands.append((2, -1, dict((k, photo.get(k)) for k in ("src", "orig", "caption", "alt", "outlet", "url")), pkey(photo.get("orig") or ""),
                       capkey(re.sub(r"^From: .*", "", photo.get("caption") or ""))))
     reel, ik, ck, outlets, looks = [], set(), set(), {}, []
