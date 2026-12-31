@@ -33,8 +33,20 @@ five six seven eight nine ten first last year years day days week today tonight 
 friday saturday sunday october november canada canadian canadians u.s. us ontario alberta quebec government""".split())
 
 
+# A HOLIDAY IS A DATE, NOT A STORY (Hannah, Wed Dec 30, 2026: a photo of a 12-year-old boy who died of cancer ran over
+# "Toronto man accused of second-degree murder after body found on Boxing Day". Three unrelated stories, the boy's
+# death, the killing and mall fights, were joined into one because each headline said "Boxing Day"). Holiday names are
+# taken out of a headline before any of its words are compared, everywhere stories are matched.
+HOLIDAY = re.compile(
+    r"\b(?:Boxing Day|Boxing Week|Christmas(?: (?:Eve|Day|Week|weekend|season|holidays?))?|New Year(?:['’]?s)?(?: (?:Eve|Day))?|"
+    r"Halloween|Thanksgiving(?: (?:Day|weekend))?|Easter(?: (?:Sunday|Monday|weekend))?|Good Friday|Hanukkah|Diwali|Ramadan|Eid|Passover|Kwanzaa|"
+    r"Canada Day|Victoria Day|Labou?r Day|Family Day|Remembrance Day|Civic Holiday|Groundhog Day|"
+    r"(?:Valentine|Mother|Father|St\.? Patrick)['’]?s Day|Black Friday|Cyber Monday|Independence Day|Memorial Day|Veterans Day|"
+    r"holiday (?:season|weekend)|long weekend)\b", re.I)
+
+
 def toks(t):
-    return [x for x in re.findall(r"[A-Za-zÀ-ÿ'’.-]+", t)]
+    return [x for x in re.findall(r"[A-Za-zÀ-ÿ'’.-]+", HOLIDAY.sub(" ", t or ""))]
 
 
 ALIAS = [(re.compile(r"\bEuropean (?:Union|Commission|Council)\b|\bEuropean Union's\b"), "eu"),

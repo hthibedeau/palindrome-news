@@ -224,5 +224,44 @@ check(_desk["house"].get("sitting") and _desk["house"].get("rises") == "2026-12-
 check([x["party"] for x in _desk["leaders"]] == ["Liberal", "Conservative", "Bloc Québécois", "NDP", "Green"], "every party leader gets a slot, by seats")
 
 
+# A HOLIDAY IS NOT A STORY, AND A CRIME HEADLINE CARRIES ONLY ITS OWN PHOTO (Hannah, Wed Dec 30, 2026: a photo of a
+# 12-year-old who died of cancer ran over a murder charge because every headline said "Boxing Day"). Real headlines.
+import gap_check as gc  # noqa: E402
+_t = _dt(2026, 12, 31, 2, 0, tzinfo=_tz.utc)
+_box = [(_t, o, h, "https://x/%d" % i) for i, (o, h) in enumerate([
+    ("Toronto Sun", "Toronto man accused of second-degree murder after body found on Boxing Day"),
+    ("CTV News", "Toronto man charged with murder after man, 64, found dead in Scarborough on Boxing Day"),
+    ("Global News", "Young cancer warrior Ben Thomas,12, dies surrounded by love on Boxing Day"),
+    ("CityNews Edmonton", "Alberta firefighters remember 12-year-old Ben Thomas, who lost battle to cancer on Boxing Day"),
+    ("CBC News", "'Where are the parents?': Doug Ford points fingers after Boxing Day fights at Toronto-area mall")])]
+check(all("boxing" not in gc.names(r[2]) | gc.keys(r[2]) for r in _box), "Boxing Day is a date, never a story's name")
+check("boxing" in gc.names("Canada wins Olympic Boxing medal"), "the sport of boxing is still a word")
+_k = [r[2] for r in ap.one_story(_box)]
+check(not (any("Ben Thomas" in x for x in _k) and any("murder" in x for x in _k)) and not (any("Ford" in x for x in _k) and len(_k) > 1),
+      "the murder, Ben Thomas and the mall fights are three stories")
+_nye = [(_t, o, h, "https://y/%d" % i) for i, (o, h) in enumerate([
+    ("CTV News", "Everything you need to know about New Year’s Eve in Toronto this year"),
+    ("APTN News", "Chief of remote N.W.T. First Nation calls for full-time nurse, police after Christmas Eve killing"),
+    ("Global News", "Canada set for Czechia clash on New Year’s Eve at world juniors")])]
+check(len(ap.one_story(_nye)) == 1, "New Year's Eve plans, a Christmas Eve killing and world juniors hockey never join")
+check(len(ap.one_story([(_t, "A", "Toronto man charged with murder", "https://z/1"), (_t, "B", "Toronto police identify man charged with murder in second case", "https://z/2")])) == 1,
+      "two killings in one city never join on 'charged with murder'")
+_saved_pi, _saved_sp, _saved_g, _saved_l = ap.page_info, ap.save_photo, ap._graphic, ap._look
+_pics = {}
+ap.page_info = lambda u: {"img": _pics[u], "caption": _caps.get(u, "")} if u in _pics else {}
+ap.save_photo = lambda u, d, k: "live/img/" + u.rsplit("/", 1)[-1]
+ap._graphic = lambda p: False
+ap._look = lambda p: None
+_pics = {r[3]: "https://img/%d.jpg" % i for i, r in enumerate(_box)}
+_caps = {"https://x/0": "Police tape outside a Scarborough apartment building."}
+check([p["url"] for p in ap.pick_reel("t", _box, None, "/tmp")] == ["https://x/0"], "a murder headline shows only its own report's photo")
+_caps.clear()
+check(ap.pick_reel("t", _box, None, "/tmp") == [], "a murder report's photo with no caption (accused or victim?) is not shown")
+del _pics["https://x/0"]
+check(ap.pick_reel("t", _box, None, "/tmp") == [], "no photo on the murder report: no photo, never another story's")
+ap.page_info, ap.save_photo, ap._graphic, ap._look = _saved_pi, _saved_sp, _saved_g, _saved_l
+check(ap.unfit_photo("12-year-old Ben Thomas") and not ap.unfit_photo("a 36-year-old man"), "a caption giving an age under 18 is a photo of a child")
+
+
 print("\nall passed" if not fails else f"\n{fails} failed")
 sys.exit(1 if fails else 0)

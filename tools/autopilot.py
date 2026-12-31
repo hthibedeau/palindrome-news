@@ -567,13 +567,27 @@ PARTY_WORDS = {"democrats", "democrat", "democratic", "republicans", "republican
 # (PAL_photoUnfit in index.html) as a second safety net.
 UNFIT_PHOTO = re.compile(
     r"\b(boys?|girls?|child(?:ren)?|kids?|toddlers?|bab(?:y|ies)|infants?|minors?|teen(?:ager)?s?|schoolchildren|pupils|"
-    r"students?|youths?|juveniles?|son|daughter|"
+    r"students?|youths?|juveniles?|son|daughter|(?:[1-9]|1[0-7])[- ]years?[- ]old|"
     r"camouflage|militia|militants?|fighters?|paramilitary|berets?|rifles?|guns?|gunmen|weapons?|armed|ammunition|grenades?|"
     r"military parade|parade of|troops march|"
     r"bod(?:y|ies)|corpses?|dead|killed|blood(?:y|ied)?|wounded|injured|casualt(?:y|ies)|coffins?|graves?|morgue|gore|"
     r"caricatures?|effig(?:y|ies)|burn(?:s|ed|ing)? (?:a |an |the )?(?:u\.?s\.?|american|israeli|canadian)? ?flags?|"
     r"death to|chant(?:s|ed|ing)? slogans|anti-(?:u\.?s\.?|american|israeli) rally|rally marking|hostages?|execution)\b",
     re.I)
+
+
+# A CRIME OR DEATH HEADLINE CARRIES ONLY ITS OWN PHOTO (Hannah, Wed Dec 30, 2026: a boy who died of cancer was pictured
+# over a murder charge). A face beside a headline like this reads as the accused or the victim, so the only photo ever
+# used is the one that newsroom ran on that very report, and only when its caption says who or what it shows: that day
+# the Toronto Sun's own photo was a man with no caption, and nobody could tell the accused from the victim. Otherwise
+# there is no photo. A headline about deaths with no crime
+# in it (a flood, a war) may still show other photos in the reel, but only ones whose newsroom's own caption says what
+# they show. The page checks it all again (PAL_photoFits in index.html).
+CRIME_HEAD = re.compile(
+    r"\b(murder\w*|homicides?|manslaughter|killers?|slain|slaying|stabb\w+|shoot(?:s|ing|ings)?|shot|gunman|"
+    r"accused|charged|charges|arrest\w*|suspects?|convicted|guilty|sentenced|trial|assault\w*|abus\w+|rap(?:e|ed|ist)|"
+    r"sex(?:ual)? (?:offen\w+|crimes?|exploitation)|kidnapp\w*|abduct\w*|traffick\w*|fraud\w*|terror\w*|hate crimes?|extremis\w+)\b", re.I)
+DEATH_HEAD = re.compile(r"\b(kill(?:s|ed|ing|ings)?|bod(?:y|ies)|dead|dies|died|deaths?|fatal(?:ly)?|overdos\w*)\b", re.I)
 
 
 # close kin for EVERY PHOTO MATCHES THE HEADLINE: a headline word in one group matches a photo with any word of it
@@ -624,6 +638,10 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
     if not rows:
         return []
     import autoupdate as au
+    crime = bool(CRIME_HEAD.search(clean(rows[0][2])))
+    death = bool(DEATH_HEAD.search(clean(rows[0][2])))
+    if crime:
+        rows = rows[:1]  # A CRIME OR DEATH HEADLINE CARRIES ONLY ITS OWN PHOTO
     pkey = lambda u: re.sub(r"\?.*$", "", ps.key(ps.best_src(u)) if u else "").lower()
     capkey = lambda c: re.sub(r"\W+", "", re.sub(r"\s*[—-]\s*via\s+.*$", "", c or "").lower())[:90]
     head = clean(rows[0][2])
@@ -685,6 +703,8 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
                 return
             rank = 5
         if rank > 0 and re.sub(r"\W+", "", cap.lower()) in ("", re.sub(r"\W+", "", clean(r[2]).lower())):
+            if death:
+                return  # a headline about deaths: no picture nobody has described
             # no description of the picture: it may join only when its report is plainly about the same thing as the
             # headline (two of the headline's distinctive words, or a person the headline names, in its headline) and
             # nothing in that headline or the photo's address says it is unsuitable (Nov 4, 2026: the scroll came back)
@@ -694,6 +714,8 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
             # Nations" is not about the First Nations Bank (Nov 4, 2026)
             if not (len({phrase.get(w, w) for w in distinct & tw}) >= 2 or any(re.search(r"\b" + re.escape(n) + r"\b", t.lower()) for n in people_named)) or unfit_photo(t):
                 return
+        if crime and re.sub(r"\W+", "", cap.lower()) in ("", re.sub(r"\W+", "", clean(r[2]).lower())):
+            return  # a crime headline: nobody says who is in the picture, so it is not shown
         src = save_photo(img, imgdir, key)
         if not src or _graphic(os.path.join(imgdir, os.path.basename(src))):
             return  # a logo or flat graphic is never a slide, not even the headline's own
@@ -712,7 +734,7 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
     # MORE PHOTOS FOR THE REEL (Hannah, Wed Nov 4, 2026: "what happened to the scroll you created?"): beyond the
     # story's own reports, any article read this run whose photo caption matches the headline (the same person, the
     # same subject) can join, credited to its own newsroom and linked to its article.
-    if len([c for c in cands if c[0] < 9]) < REEL_SIZE:
+    if not crime and len([c for c in cands if c[0] < 9]) < REEL_SIZE:
         mine = {r[3] for r in rows}
         for url, pi in list(INFO_CACHE.items()):
             if url in mine or not pi or not pi.get("img") or not pi.get("caption"):
@@ -827,6 +849,58 @@ def core_rows(g):
     return [r for r in rows if anchor in gc.names(r[2]) or len({x for x in gc.names(r[2]) if not is_place(x) and x not in OCCASION} & core) >= 2], core
 
 
+# EVERY REPORT IN A TOP STORY IS ABOUT THAT STORY (Hannah, Wed Dec 30, 2026: the photo of a 12-year-old boy who died of
+# cancer over a murder headline: "This does not jive and could cause massive problems"). Sharing one word is not enough.
+# Reports are linked only when their headlines share two real words, at least one of them specific to the story: not a
+# place, a holiday, or a word every crime or death story uses. The largest linked set is the story; the rest are dropped,
+# along with their photos. Two different killings in one city are never joined by "man charged with murder".
+STOCK_WORDS = set("""accused charged charges charge murder homicide manslaughter killed killing kills dies died dead death deaths
+found body arrested arrest suspect suspected police investigation investigate investigating shooting stabbing assault victim
+second-degree first-degree identified young teen boxing-day remember remembered family crash collision injured hospital
+everything know need heading prepare prepares coming busy calls""".split())
+
+
+def _link_words(t):
+    out = set()
+    for x in _subject(t):
+        x = re.sub(r"(?<=[a-z]{3})s$", "", re.sub(r"['’]s$", "", x.strip("'’.-")))
+        if len(x) > 2:
+            out.add(x)
+    return out
+
+
+def one_story(rows):
+    """The largest set of reports whose headlines are really about one story (see above), in the order given."""
+    stock = {re.sub(r"(?<=[a-z]{3})s$", "", x) for x in STOCK_WORDS}
+    words = [_link_words(clean(r[2])) for r in rows]
+    parent = list(range(len(rows)))
+
+    def root(i):
+        while parent[i] != i:
+            i = parent[i]
+        return i
+    for i in range(len(rows)):
+        for j in range(i):
+            both = words[i] & words[j]
+            if (len(both) >= 2 and any(x not in stock and not is_place(x) for x in both)) or same_report(rows[i][2], rows[j][2]):
+                parent[root(i)] = root(j)
+    sets = {}
+    for i in range(len(rows)):
+        sets.setdefault(root(i), []).append(rows[i])
+    if not sets:
+        return []
+    best = max(sets.values(), key=lambda s: (len({r[1] for r in s}), max(r[0] for r in s)))
+    # a big story told many ways (U.S. strikes on Cuba): a report that names what nearly every other report names belongs
+    if len({r[1] for r in best}) >= 5:
+        n = {}
+        for r in best:
+            for x in _link_words(clean(r[2])):
+                n[x] = n.get(x, 0) + 1
+        main = {x for x, c in n.items() if c >= 0.7 * len(best) and x not in stock and not is_place(x)}
+        best = [r for r in rows if r in best or main & _link_words(clean(r[2]))]
+    return best
+
+
 # a government page that is the event itself, not a story about it: speeches, statements, readouts, news releases
 OFFICIAL_DOC = re.compile(r"pm\.gc\.ca/.*/(speeches|statements|readouts|news-releases|news)/|canada\.ca/.*/news/|news\.ontario\.ca|"
                           r"gov\.bc\.ca/.*/news|alberta\.ca/release|quebec\.ca/.*/nouvelles|whitehouse\.gov/(briefings|remarks|presidential-actions)", re.I)
@@ -852,6 +926,10 @@ def build_story(g, now, imgdir, prev):
     if not rows:
         WHY = "no usable reports"
         return None
+    if not g.get("theme"):  # a named theme's reports already match both sides of it
+        rows = one_story(rows)  # EVERY REPORT IN A TOP STORY IS ABOUT THAT STORY
+        seen_w = {x for r in rows for x in gc.names(r[2])}
+        core = {x for x in core if x in seen_w} or core
     per = {}
     for r in rows:  # newest report from each newsroom
         per.setdefault(au.clean_outlet(r[1]), r)
@@ -891,8 +969,14 @@ def build_story(g, now, imgdir, prev):
             lead, info = r, pi
             break
     # A FRESH PICTURE ON A BREAKING STORY: a new photo from the story's reports every PHOTO_ROTATE_MINUTES
-    photo, photo_seen = pick_photo(key, [lead] + [x for x in news_reps if x is not lead], old, imgdir, datetime.now(timezone.utc), info)
+    # A CRIME OR DEATH HEADLINE CARRIES ONLY ITS OWN PHOTO (Dec 30, 2026): never one borrowed from another report
+    grave = bool(CRIME_HEAD.search(clean(lead[2])) or DEATH_HEAD.search(clean(lead[2])))
+    if grave and old and ((old.get("photo") or {}).get("url") != lead[3]):
+        old = dict(old, photo=None, photo_seen=[])
+    photo, photo_seen = pick_photo(key, [lead] + ([] if grave else [x for x in news_reps if x is not lead]), old, imgdir, datetime.now(timezone.utc), info)
     photos = pick_reel(key, [lead] + [x for x in news_reps if x is not lead], photo, imgdir, info)
+    if CRIME_HEAD.search(clean(lead[2])) and not photos:
+        photo = None  # a crime headline with no captioned photo of its own shows no photo
     # the main photo is the reel's first: the headline's own picture (EVERY PHOTO MATCHES THE HEADLINE, Nov 4, 2026)
     if photos:
         photo = dict(photos[0], since=(photo or {}).get("since") if (photo or {}).get("src") == photos[0]["src"] else datetime.now(timezone.utc).isoformat())
@@ -2036,7 +2120,7 @@ centre center hospital office board council market bank group company family man
 # (Hannah, Sun Nov 1, 2026: "whatever is in the code that did that needs to come out")
 OCCASION = set("""halloween christmas easter thanksgiving hanukkah diwali ramadan eid passover new-year year's canada-day
 remembrance labour labor victoria family-day valentine valentine's mother's father's holiday holidays weekend summer winter
-spring fall autumn season festive""".split())
+spring fall autumn season festive boxing eve year’s valentine’s mother’s father’s""".split())
 # words that say nothing about which story a video is about ("marks 30 years", "East")
 CLIP_GENERIC = ANGLE_COMMON | OCCASION | set("""years year marks mark anniversary decades decade months days hours watch video
 clip full latest""".split())
