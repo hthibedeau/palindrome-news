@@ -3204,8 +3204,22 @@ header.site { border-bottom: 0; }
     // NO UNSUITABLE PICTURES (Hannah, Wed Nov 4, 2026): the same check as UNFIT_PHOTO in tools/autopilot.py, as a
     // second safety net: a photo whose caption says it shows children, weapons or militia, bodies or blood, or
     // propaganda staging (caricatures, effigies, flag burning) never shows in a Breaking photo.
-    const UNFIT = /\b(boys?|girls?|child(?:ren)?|kids?|toddlers?|bab(?:y|ies)|infants?|minors?|teen(?:ager)?s?|schoolchildren|pupils|students?|youths?|juveniles?|son|daughter|camouflage|militia|militants?|fighters?|paramilitary|berets?|rifles?|guns?|gunmen|weapons?|armed|ammunition|grenades?|military parade|parade of|troops march|bod(?:y|ies)|corpses?|dead|killed|blood(?:y|ied)?|wounded|injured|casualt(?:y|ies)|coffins?|graves?|morgue|gore|caricatures?|effig(?:y|ies)|death to|chant(?:s|ed|ing)? slogans|rally marking|hostages?|execution)\b|\bburn(?:s|ed|ing)? (?:a |an |the )?(?:u\.?s\.?|american|israeli|canadian)? ?flags?\b|\banti-(?:u\.?s\.?|american|israeli) rally\b/i;
+    const UNFIT = /\b(boys?|girls?|child(?:ren)?|kids?|toddlers?|bab(?:y|ies)|infants?|minors?|teen(?:ager)?s?|schoolchildren|pupils|students?|youths?|juveniles?|son|daughter|(?:[1-9]|1[0-7])[- ]years?[- ]old|camouflage|militia|militants?|fighters?|paramilitary|berets?|rifles?|guns?|gunmen|weapons?|armed|ammunition|grenades?|military parade|parade of|troops march|bod(?:y|ies)|corpses?|dead|killed|blood(?:y|ied)?|wounded|injured|casualt(?:y|ies)|coffins?|graves?|morgue|gore|caricatures?|effig(?:y|ies)|death to|chant(?:s|ed|ing)? slogans|rally marking|hostages?|execution)\b|\bburn(?:s|ed|ing)? (?:a |an |the )?(?:u\.?s\.?|american|israeli|canadian)? ?flags?\b|\banti-(?:u\.?s\.?|american|israeli) rally\b/i;
     window.PAL_photoUnfit = (p) => !!p && UNFIT.test([p.caption, p.alt].filter(Boolean).join(' '));
+    // A CRIME OR DEATH HEADLINE CARRIES ONLY ITS OWN PHOTO (Hannah, Wed Dec 30, 2026: a boy who died of cancer was
+    // pictured over a murder charge). The same rule as CRIME_HEAD and DEATH_HEAD in tools/autopilot.py, checked again here: only the
+    // photo from the headline's own report may show, and only when its caption says who or what it is; else no photo. Its "From: ..." line repeats the headline, so
+    // it is not read as a description ("body found" had thrown out the right photo and let the wrong one in).
+    const CRIME = /\b(murder\w*|homicides?|manslaughter|killers?|slain|slaying|stabb\w+|shoot(?:s|ing|ings)?|shot|gunman|accused|charged|charges|arrest\w*|suspects?|convicted|guilty|sentenced|trial|assault\w*|abus\w+|rap(?:e|ed|ist)|sex(?:ual)? (?:offen\w+|crimes?|exploitation)|kidnapp\w*|abduct\w*|traffick\w*|fraud\w*|terror\w*|hate crimes?|extremis\w+)\b/i;
+    const DEATH = /\b(kill(?:s|ed|ing|ings)?|bod(?:y|ies)|dead|dies|died|deaths?|fatal(?:ly)?|overdos\w*)\b/i;
+    window.PAL_photoFits = (s, p) => { if (!p || !p.src) return false; const own = !!p.url && p.url === s.url;
+      const nm = (t) => (t || '').replace(/\W+/g, '').toLowerCase(), cap = (p.caption || '').replace(/\s*—\s*via [^—]*$/, '');
+      const told = cap && !/^From: /.test(cap) && nm(cap) !== nm(s.title);  // the newsroom says what the picture shows
+      if (CRIME.test(s.title || '')) return own && !!told && !window.PAL_photoUnfit(p);
+      if (DEATH.test(s.title || '') && !own && !told) return false;
+      return (own && /^From: /.test(p.caption || '')) || !window.PAL_photoUnfit(p); };
+    window.PAL_fitPhotos = (s) => { if (!s) return s; s.photos = (s.photos || []).filter((p) => window.PAL_photoFits(s, p));
+      if (s.photo && !window.PAL_photoFits(s, s.photo)) s.photo = s.photos[0] || null; return s; };
     window.PAL_reel = function (el, photos, id) {
       if (!el || !el.isConnected) return;
       const seen = {}, list = (photos || []).filter((p) => p && p.src && !window.PAL_photoUnfit(p) && !seen[p.src] && (seen[p.src] = 1));
@@ -7238,7 +7252,7 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
       return '<p class="ab-excl"><span class="ab-excl-b">Exclusive</span><span class="ab-excl-t"><b>' + esc(who) + '</b> broke this story' + (x.t ? ' · ' + esc(x.t) + ' ET' : '')
         + (conf.length ? ' · since confirmed by ' + esc(conf.join(', ')) : '') + '</span>' + a(x.url || s.url, 'Read ' + esc(who) + '’s exclusive &#8599;').replace('<a ', '<a class="ab-excl-go" ') + '</p>'; };
     sec.innerHTML = list.map((s, i) => {
-      if (s.photo && window.PAL_photoUnfit && window.PAL_photoUnfit(s.photo)) s.photo = (s.photos || []).find((p) => !window.PAL_photoUnfit(p)) || null;  // NO UNSUITABLE PICTURES
+      if (window.PAL_fitPhotos) window.PAL_fitPhotos(s);  // NO UNSUITABLE PICTURES; a crime or death headline carries only its own photo
       const ph = s.photo ? '<div class="bart"><span class="ph"><img src="' + esc(AUTO.base + s.photo.src) + '" alt="' + esc(s.photo.alt || '') + '" decoding="async" onerror="this.closest(\'.bart\').remove()"></span></div><p class="bart-cap">' + esc(s.photo.caption) + '</p>' : '';
       const recent = Date.now() - Date.parse(s.newest) < 3600000;
       const firstLine = s.first && s.first.url !== s.url ? '<br>First reported by ' + a(s.first.url, esc(s.first.outlet)) + ' · ' + esc(s.first.t) : '';
@@ -7320,6 +7334,7 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
     const stale = isNaN(upd) || Date.now() - upd > LEAD_STALE_HOURS * 3600e3 || !window.PAL_handFresh(orig, 36);
     const shown = new Set(((AUTO.d.auto && AUTO.d.auto.takeover && AUTO.d.auto.stories) || []).slice(0, (AUTO.d.auto && AUTO.d.auto.top_n) || 2).map((x) => x.key));
     const s = ((AUTO.d.auto && AUTO.d.auto.more) || []).find((x) => !shown.has(x.key));
+    if (s && window.PAL_fitPhotos) window.PAL_fitPhotos(s);  // the same photo rules as the top stories
     const ready = () => { const l = art.closest('section.lead'); if (l) l.classList.add('ld-ready'); };
     // a hand-written lead older than LEAD_STALE_HOURS with nothing to replace it is not shown: never last week's news
     art.hidden = stale && !s;
