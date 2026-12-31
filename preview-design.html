@@ -2835,7 +2835,7 @@ header.site { border-bottom: 0; }
   // having no photo?"). A crime headline shows 1. its own photo when its caption says who or what it shows, 2. a photo
   // of the scene, with no person in it, from another report on the same case, or 3. this card, with the place and the
   // newsroom. tools/autopilot.py (crime_pictures) decides and records it in crime_pics; with no record here: the card.
-  window.PAL_CRIME = /\b(murder\w*|homicides?|manslaughter|killers?|slain|slaying|stabb\w+|shoot(?:s|ing|ings)?|shot|gunman|accused|charged|charges|arrest\w*|suspects?|convicted|guilty|sentenced|trial|assault\w*|abus\w+|rap(?:e|ed|ist)|sex(?:ual)? (?:offen\w+|crimes?|exploitation)|kidnapp\w*|abduct\w*|traffick\w*|fraud\w*|terror\w*|hate crimes?|extremis\w+)\b/i;
+  window.PAL_CRIME = /['’]s killing\b|\b(murder\w*|homicides?|manslaughter|killers?|killing of|of killing|suspected (?:of|in)|slaying|slain|slaying|stabb\w+|shoot(?:s|ing|ings)?|shot|gunman|accused|charged|charges|arrest\w*|suspects?|convicted|guilty|sentenced|trial|assault\w*|abus\w+|rap(?:e|ed|ist)|sex(?:ual)? (?:offen\w+|crimes?|exploitation)|kidnapp\w*|abduct\w*|traffick\w*|fraud\w*|terror\w*|hate crimes?|extremis\w+)\b/i;
   window.PAL_crimeRec = (title) => { if (!window.PAL_CRIME.test(title || '')) return null;
     const d = (window.PAL_autoupdate && window.PAL_autoupdate.data) || {}, k = String(title).toLowerCase().replace(/[^a-z0-9]+/g, '');
     return (d.crime_pics || {})[k] || { how: 'card', img: '', place: '', outlet: '' }; };
@@ -3234,7 +3234,7 @@ header.site { border-bottom: 0; }
     window.PAL_photoFits = (s, p) => { if (!p || !p.src) return false; const own = !!p.url && p.url === s.url;
       const nm = (t) => (t || '').replace(/\W+/g, '').toLowerCase(), cap = (p.caption || '').replace(/\s*—\s*via [^—]*$/, '');
       const told = cap && !/^From: /.test(cap) && nm(cap) !== nm(s.title);  // the newsroom says what the picture shows
-      if (CRIME.test(s.title || '')) return (own || p.scene === true) && !!told && !window.PAL_photoUnfit(p);
+      if (CRIME.test(s.title || '')) return p.checked === true;  // chosen by crime_picture() in tools/autopilot.py
       if (DEATH.test(s.title || '') && !own && !told) return false;
       return (own && /^From: /.test(p.caption || '')) || !window.PAL_photoUnfit(p); };
     window.PAL_fitPhotos = (s) => { if (!s) return s; s.photos = (s.photos || []).filter((p) => window.PAL_photoFits(s, p));
@@ -4003,7 +4003,10 @@ header.site { border-bottom: 0; }
     // BIG NEWS DAY (Hannah, Tue Nov 3, 2026): a Canadian top story moved off the top (an exclusive, say) leads the desk
     const movedCa = new Set(((window.PAL_autoupdate && window.PAL_autoupdate.data && window.PAL_autoupdate.data.canada) || []).filter((r) => r.moved).map((r) => r.url));
     const mi = ca.findIndex((x) => movedCa.has(x[6]));
-    const li = mi > -1 ? mi : ca.reduce((b, x, i) => (nsrc(x) > nsrc(ca[b]) ? i : b), 0);
+    // a Palindrome card never takes the big lead spot while a story with a photo can (Hannah, Wed Dec 30, 2026: "I dont want a lot of palindrome cards")
+    const shows = (x) => { const c = window.PAL_crimeRec(x[3]); return c ? !!c.img : !!x[7]; };
+    const pool = ca.some(shows) ? shows : () => true;
+    const li = mi > -1 ? mi : ca.reduce((b, x, i) => (pool(x) && (b < 0 || nsrc(x) > nsrc(ca[b])) ? i : b), -1);
     if (ca.length) ca.unshift(ca.splice(li, 1)[0]);
     const sorted = ca.concat(all.filter((x) => x[1] !== 'Canada'));
     const placed = sorted.map(([pic, topic, badge, h, s, src, link, img, time, region]) => [pic, topic, h, s, src, link, img, time, region || '']).concat(extra);
@@ -9438,7 +9441,7 @@ body.secpage .sp-foot a { font-weight: 600; color: var(--accent, #6A3FC8); }
     const tiles = document.createElement('div'); tiles.className = 'ca-scroll ca-regions'; tiles.setAttribute('role', 'group'); tiles.setAttribute('aria-label', 'Choose a region');
     tiles.innerHTML = '<button type="button" class="ca-tile all" data-k="">' + leaf + '<span><span class="ca-rname">All of Canada</span><span class="ca-rcount" style="display:block">' + cards.length + ' stories</span><span class="ca-open">Show all stories</span></span></button>' +
       order.map(([k, name]) => {
-        const list = by.get(k), first = list[0], h = (first.querySelector('h4') || {}).textContent || '';
+        const list = by.get(k), first = list.find((a) => a.querySelector('.fimg img, .fthumb img')) || list[0], h = (first.querySelector('h4') || {}).textContent || '';
         return '<button type="button" class="ca-tile" data-k="' + esc(k) + '"><span class="ca-bg" aria-hidden="true">' + thumb(first) + '</span>' +
           (k === own ? '<span class="ca-yours">Your region</span>' : '') +
           '<span class="ca-rname' + (name.split(' ').some((x) => x.length > 10) ? ' long' : '') + '">' + esc(name) + '</span><span class="ca-rcount">' + list.length + (list.length === 1 ? ' story' : ' stories') + '</span>' +
