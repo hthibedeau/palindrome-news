@@ -1,12 +1,30 @@
 {
- "checked": "2027-01-01T04:11:05.909681+00:00",
- "checkedLabel": "Thu 11:11 p.m.",
+ "checked": "2027-01-01T04:21:06.195919+00:00",
+ "checkedLabel": "Thu 11:21 p.m.",
  "stories": [
   {
    "key": "top",
    "name": "",
    "since": "2026-10-28T00:15:00+00:00",
    "reports": [
+    {
+     "t": "Thu 11:00 p.m.",
+     "iso": "2027-01-01T04:00:14.056000+00:00",
+     "outlet": "CBC News",
+     "title": "Celebrate New Year's Eve with CBC | Cross-Canada Countdown Live!",
+     "url": "https://www.cbc.ca/player/play/video/9.7467988",
+     "primary": false,
+     "copies": [
+      {
+       "outlet": "CBC News",
+       "url": "https://www.cbc.ca/news/canada/manitoba/jets-flames-dec31-9.7478483?cmp=rss"
+      },
+      {
+       "outlet": "CBC News",
+       "url": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548"
+      }
+     ]
+    },
     {
      "t": "Thu 11:10 p.m.",
      "iso": "2027-01-01T04:10:27+00:00",
@@ -36,28 +54,6 @@
        "url": "https://www.winnipegfreepress.com/sports/basketball/2026/12/31/thunder-extend-winning-streak-to-five-games-with-a-114-109-win-over-the-heat"
       }
      ]
-    },
-    {
-     "t": "Thu 11:00 p.m.",
-     "iso": "2027-01-01T04:00:14.056000+00:00",
-     "outlet": "CBC News",
-     "title": "Celebrate New Year's Eve with CBC | Cross-Canada Countdown Live!",
-     "url": "https://www.cbc.ca/player/play/video/9.7467988",
-     "primary": false,
-     "copies": [
-      {
-       "outlet": "CBC News",
-       "url": "https://www.cbc.ca/news/canada/manitoba/jets-flames-dec31-9.7478483?cmp=rss"
-      }
-     ]
-    },
-    {
-     "t": "Thu 10:56 p.m.",
-     "iso": "2027-01-01T03:56:08+00:00",
-     "outlet": "Global News",
-     "title": "Flames beat the Jets 5-2 to open a home-and-home set",
-     "url": "https://globalnews.ca/news/12211730/flames-beat-the-jets-5-2-to-open-a-home-and-home-set/",
-     "primary": false
     }
    ],
    "photo": {
@@ -73,6 +69,12 @@
    },
    "coverage": [
     {
+     "outlet": "CBC News",
+     "url": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548",
+     "iso": "2027-01-01T04:16:45.439000+00:00",
+     "t": "Thu 11:16 p.m."
+    },
+    {
      "outlet": "BBC News",
      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
      "iso": "2027-01-01T04:10:27+00:00",
@@ -85,16 +87,10 @@
      "t": "Thu 11:08 p.m."
     },
     {
-     "outlet": "CBC News",
-     "url": "https://www.cbc.ca/news/canada/manitoba/jets-flames-dec31-9.7478483?cmp=rss",
-     "iso": "2027-01-01T04:06:56+00:00",
-     "t": "Thu 11:06 p.m."
-    },
-    {
      "outlet": "Medicine Hat News",
-     "url": "https://medicinehatnews.com/sports/national-sports/2026/12/31/luka-doncic-has-36-points-and-11-assists-as-the-lakers-hold-off-the-pelicans-116-111/",
-     "iso": "2027-01-01T03:56:50+00:00",
-     "t": "Thu 10:56 p.m."
+     "url": "https://medicinehatnews.com/sports/national-sports/2026/12/31/thunder-extend-winning-streak-to-five-games-with-a-114-109-win-over-the-heat/",
+     "iso": "2027-01-01T04:08:50+00:00",
+     "t": "Thu 11:08 p.m."
     },
     {
      "outlet": "Global News",
@@ -307,6 +303,12 @@
      "t": "Thu 3:17 p.m."
     },
     {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show",
+     "iso": "2026-12-31T19:59:20+00:00",
+     "t": "Thu 2:59 p.m."
+    },
+    {
      "outlet": "Cabin Radio",
      "url": "https://cabinradio.ca/328932/cabin-radio/take-the-cabin-radio-reader-and-listener-survey-2/",
      "iso": "2026-12-31T19:59:16+00:00",
@@ -376,6 +378,15 @@
   }
  ],
  "wire": [
+  [
+   "Thu 11:16 p.m.",
+   "World",
+   "World welcomes 2027 with fireworks and celebration",
+   "CBC News",
+   "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548",
+   "2027-01-01T04:16:45.439000+00:00",
+   1
+  ],
   [
    "Thu 10:55 p.m.",
    "Latest",
@@ -573,24 +584,6 @@
    "https://www.thestar.com/news/world/united-states/confessed-idaho-killer-bryan-kohberger-s-sister-tells-fbi-he-was-acting-weird-before-arrest/article_844c747a-0563-54a9-aac0-648e26338925.html",
    "2027-01-01T01:22:07+00:00",
    1
-  ],
-  [
-   "Thu 8:20 p.m.",
-   "U.S.",
-   "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
-   "ABC News",
-   "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414",
-   "2027-01-01T01:20:39+00:00",
-   1
-  ],
-  [
-   "Thu 8:15 p.m.",
-   "Canada",
-   "Man dies after being found unresponsive at Hydro One substation in Toronto",
-   "Toronto Star",
-   "https://www.thestar.com/news/gta/man-dies-after-being-found-unresponsive-at-hydro-one-substation-in-toronto/article_9e2cb4ac-d4a1-4503-a8cb-7ecf5c65fba1.html",
-   "2027-01-01T01:15:00+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -707,17 +700,19 @@
    "theme": ""
   },
   {
-   "score": 5,
-   "title": "Times Square Alliance president on the New Year's organization and festivities",
-   "url": "https://www.cbsnews.com/video/times-square-alliance-president-new-years-organization-festivities/",
-   "outlets": 3,
-   "why": [],
+   "score": 6,
+   "title": "World welcomes 2027 with fireworks and celebration",
+   "url": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548",
+   "outlets": 1,
+   "why": [
+    "CBC News front #6"
+   ],
    "theme": ""
   },
   {
    "score": 5,
-   "title": "2 rushed to hospital after shooting at Etobicoke commercial plaza",
-   "url": "https://toronto.citynews.ca/2026/12/31/2-rushed-to-hospital-after-shooting-at-etobicoke-commercial-plaza/",
+   "title": "Times Square Alliance president on the New Year's organization and festivities",
+   "url": "https://www.cbsnews.com/video/times-square-alliance-president-new-years-organization-festivities/",
    "outlets": 3,
    "why": [],
    "theme": ""
@@ -926,6 +921,18 @@
    "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/labrador-storm-thursday-9.7477881",
    "img": "live/img/ca-4f1feb64a023.jpg",
    "img_src": "https://i.cbc.ca/ais/5abd1239-163b-4220-b534-c120ee850017,1798715378404/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C2048%2C1152%29%3BResize%3D620"
+  },
+  {
+   "t": "Thu 5:17 p.m.",
+   "iso": "2026-12-31T22:17:33+00:00",
+   "region": "Nova Scotia",
+   "title": "Halifax Mayor Andy Fillmore’s ‘very big year’ of a bumpy budget process, an RCMP investigation, and city-building projects",
+   "summary": "\"The way the world looks at Halifax has changed,\" Fillmore said in an interview on Dec. 15, 2026.",
+   "outlet": "Halifax Examiner",
+   "n": 1,
+   "url": "https://www.halifaxexaminer.ca/government/mayors/halifax-mayor-andy-fillmores-very-big-year-of-a-bumpy-budget-process-an-rcmp-investigation-and-city-building-projects/",
+   "img": "live/img/ca-b1b34e3b42d7.jpg",
+   "img_src": "https://www.halifaxexaminer.ca/wp-content/uploads/2026/12/Andy-Fillmore-2.jpg"
   },
   {
    "t": "Thu 5:08 p.m.",
@@ -1305,8 +1312,8 @@
      "tariffs",
      "tariff",
      "raises",
-     "autos",
-     "parts"
+     "parts",
+     "autos"
     ],
     "score": 33,
     "outlets": 12,
@@ -1781,11 +1788,12 @@
      "alt": "Maddox Schultz scores twice, Canada tops Czechia on New Year's Eve at world juniors",
      "outlet": "Times Colonist",
      "url": "https://www.timescolonist.com/national-sports/maddox-schultz-scores-twice-canada-tops-czechia-on-new-years-eve-at-world-juniors-13186586",
-     "since": "2027-01-01T03:44:18.436048+00:00"
+     "since": "2027-01-01T04:22:59.407437+00:00"
     },
     "photo_seen": [
      "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/653/files/2026/12/world-juniors-canada-czechia.jpg",
-     "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/6eb61cba8a867f0e0b620509fc07a8e32763117d11dcfd58bc4f2abf0478822c.jpg;w=1200;h=800;mode=crop"
+     "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/6eb61cba8a867f0e0b620509fc07a8e32763117d11dcfd58bc4f2abf0478822c.jpg;w=1200;h=800;mode=crop",
+     "https://yukon-news.com/wp-content/uploads/sites/7/2026/12/981984271_1957742745607014_3382948288001387091_n.jpeg?w=742"
     ],
     "photos": [
      {
@@ -2061,28 +2069,6 @@
     "why_judged": "Regional: a single incident touching a few people; carried beyond one city."
    },
    {
-    "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-    "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-    "rank": 4,
-    "live": "",
-    "weight": 20.5,
-    "score": 5,
-    "independent": 3,
-    "most_read": 0,
-    "canada": "none",
-    "theme": "",
-    "top": false,
-    "fronts": 2,
-    "fronts_who": [
-     "CTV News",
-     "Global News"
-    ],
-    "rule": "No Canadian tie",
-    "carriers": 3,
-    "judgment": "national",
-    "why_judged": "National: affects many people; carried by a few newsrooms."
-   },
-   {
     "title": "Trump tariffs recap, highlights: Carney says increased levy on Canadian vehicles, auto parts are ‘entirely unjustified’; U.S. also adds new duty on refined copper",
     "score": 33,
     "why": "not built: only 1 independent report(s) (1 sites)"
@@ -2113,6 +2099,11 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
+    "title": "World welcomes 2027 with fireworks and celebration",
+    "score": 6,
+    "why": "not built: its headlines don't share a name often enough to be sure they are one story"
+   },
+   {
     "title": "Times Square Alliance president on the New Year's organization and festivities",
     "score": 5,
     "why": "not built: only 2 independent report(s) (2 sites)"
@@ -2138,7 +2129,7 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "World welcomes 2027 with fireworks and celebration",
+    "title": "No. 21 Ole Miss women beat No. 22 Oklahoma 85-77, its first home win against the Sooners since 1998",
     "score": 4,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    }
@@ -2150,10 +2141,6 @@
    {
     "title": "California Supreme Court blocks Newsom's death row clemency push",
     "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push"
-   },
-   {
-    "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-    "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
    }
   ]
  },
@@ -2313,20 +2300,6 @@
    "geo": "unknown"
   },
   {
-   "id": "a6mFf_NPYp8",
-   "r": "ca",
-   "o": "Global News",
-   "t": "CIA questions Trump's justification for Cuba strike",
-   "rec": false,
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=a6mFf_NPYp8",
-   "img": "https://i.ytimg.com/vi/a6mFf_NPYp8/hqdefault.jpg",
-   "up": "2026-12-31",
-   "added": "2027-01-01T03:35:51.166235+00:00",
-   "pic": "globe",
-   "geo": "unknown"
-  },
-  {
    "id": "tKePc5XnZ-o",
    "r": "ca",
    "o": "CTV News",
@@ -2351,6 +2324,20 @@
    "img": "https://i.ytimg.com/vi/S8uMrll3OqY/hqdefault.jpg",
    "up": "2026-12-31",
    "added": "2027-01-01T03:51:06.388857+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "5Rr2MRsE8ME",
+   "r": "ca",
+   "o": "Global News",
+   "t": "New Year’s 2027: Copacabana Beach in Rio de Janeiro blisters with dazzling fireworks show",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=5Rr2MRsE8ME",
+   "img": "https://i.ytimg.com/vi/5Rr2MRsE8ME/hqdefault.jpg",
+   "up": "2026-12-31",
+   "added": "2027-01-01T04:21:06.195919+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -2526,7 +2513,7 @@
    "id": "S_NntMd8Mzo",
    "r": "us",
    "o": "ABC News",
-   "t": "Monster storm system in California: ABC World News Tonight with David Muir - Dec. 31, 2026",
+   "t": "ABC World News Tonight with David Muir Full Broadcast - Dec. 31, 2026",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=S_NntMd8Mzo",
@@ -2603,6 +2590,34 @@
    "img": "https://i.ytimg.com/vi/ElbGb4djR58/hqdefault.jpg",
    "up": "2026-12-31",
    "added": "2027-01-01T04:01:05.673522+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "BPtWrD2-PxA",
+   "r": "us",
+   "o": "CNN",
+   "t": "Anderson & Andy NYE: Blind taste test gives Anderson the giggles",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=BPtWrD2-PxA",
+   "img": "https://i.ytimg.com/vi/BPtWrD2-PxA/hqdefault.jpg",
+   "up": "2026-12-31",
+   "added": "2027-01-01T04:21:06.195919+00:00",
+   "pic": "globe",
+   "geo": "unknown"
+  },
+  {
+   "id": "X7u4qMAOnO8",
+   "r": "us",
+   "o": "CNN",
+   "t": "Anderson & Andy NYE: First shots, Andy's engagement & more",
+   "rec": false,
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=X7u4qMAOnO8",
+   "img": "https://i.ytimg.com/vi/X7u4qMAOnO8/hqdefault.jpg",
+   "up": "2026-12-31",
+   "added": "2027-01-01T04:21:06.195919+00:00",
    "pic": "globe",
    "geo": "unknown"
   },
@@ -3130,6 +3145,13 @@
     "url": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768"
    },
    {
+    "t": "Thu 4:48 p.m.",
+    "iso": "2026-12-31T21:48:13+00:00",
+    "outlet": "NBC News",
+    "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+    "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286"
+   },
+   {
     "t": "Thu 7:00 a.m.",
     "iso": "2026-12-31T12:00:00+00:00",
     "outlet": "Politico",
@@ -3398,7 +3420,7 @@
     ]
    },
    {
-    "h": "Canada beats Czechia 5-1 on New Year’s Eve at World Juniors Sports 59 mins 3 min read",
+    "h": "Canada beats Czechia 5-1 on New Year’s Eve at World Juniors",
     "u": "https://globalnews.ca/news/12211703/canada-czechia-5-1-world-juniors-new-years-eve/",
     "o": [
      [
@@ -3593,7 +3615,7 @@
    "iso": "2027-01-01T03:54:38+00:00",
    "title": "California Supreme Court blocks Newsom's death row clemency push",
    "summary": "The California Supreme Court declined to recommend commutations for 382 death row inmates, blocking Gov. Gavin Newsom from clearing out the state's death row.",
-   "outlet": "Fox News, CBS News, Toronto Star + Times Colonist + CBC News (AP), NBC News, BBC News, Toronto Star",
+   "outlet": "Fox News, CBS News, CBC News (AP), NBC News, Toronto Star + Times Colonist, BBC News",
    "n": 6,
    "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
    "img": "live/img/ca-bd6724143b46.jpg",
@@ -3721,7 +3743,7 @@
    "iso": "2027-01-01T01:09:13+00:00",
    "title": "Cuban drones could reach Mar-a-Lago, Trump says",
    "summary": "",
-   "outlet": "The Hill, Toronto Star",
+   "outlet": "The Hill, Toronto Star (AP)",
    "n": 2,
    "url": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
    "img": ""
@@ -3954,19 +3976,6 @@
    "url": "https://globalnews.ca/news/12201176/top-news-stories-canada-ipsos-poll/",
    "img": "live/img/ca-6e0b0c85d9e5.jpg",
    "img_src": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-relations.jpg?quality=65&strip=all&crop=0px%2C766px%2C7768px%2C4104px&resize=720%2C379"
-  },
-  {
-   "desk": "politics",
-   "pic": "parliament",
-   "t": "Thu 5:00 a.m.",
-   "iso": "2026-12-31T10:00:00+00:00",
-   "title": "Pierre Poilievre's year went sideways, and his caucus is asking what comes next",
-   "summary": "After a year of caucus discontent, byelection losses and more, the Conservative Party of Canada leader can look to 2027.",
-   "outlet": "Toronto Star",
-   "n": 1,
-   "url": "https://www.thestar.com/politics/pierre-poilievre-s-year-went-sideways-and-his-caucus-is-asking-what-comes-next/article_c14ccea6-0d24-4072-a29b-46bd948f7c4a.html",
-   "img": "live/img/ca-483644831b51.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/1/c7/1c79da33-7c47-5756-94e5-c2330a941654/6b3576aedd32a.image.jpg?crop=1755%2C921%2C0%2C129&resize=1200%2C630&order=crop%2Cresize"
   }
  ],
  "reads": [
@@ -4126,16 +4135,16 @@
    "o": "National Post",
    "ca": true,
    "h": [
-    "U.S. Marine Corps removes photo of Canadian soldier from its website after ‘oversight’",
     "Two B.C. men who attacked fellow gym-goer refused discharge to avoid immigration consequences",
+    "U.S. Marine Corps removes photo of Canadian soldier from its website after ‘oversight’",
     "The year Carney fell in love with Filipino fried chicken: PM gives behind-the-scenes review of 2026",
     "Trump imposes 15% tariff on copper imports starting Jan. 1",
     "Trump reportedly mulling new attacks on Iran",
     "Jamie Sarkonak: TDSB's apology for Palestinian protest incident didn't violate human rights, obviously"
    ],
    "u": [
-    "https://nationalpost.com/news/defence/u-s-marine-corps-removes-photo-of-canadian-soldier-from-its-website-after-oversight/",
     "https://nationalpost.com/news/canada/bc-men-in-gym-attack-refused-conditional-discharge/",
+    "https://nationalpost.com/news/defence/u-s-marine-corps-removes-photo-of-canadian-soldier-from-its-website-after-oversight/",
     "https://nationalpost.com/news/canadian-politics/the-year-carney-fell-in-love-with-filipino-fried-chicken-pm-gives-behind-the-scenes-review-of-2026/",
     "https://nationalpost.com/news/canada/canadian-auto-sector-hopes-for-off-ramp-from-trumps-50-tariff/",
     "https://nationalpost.com/news/world/trump-reportedly-mulling-new-attacks-on-iran/",
@@ -4302,7 +4311,7 @@
     "url": "https://www.youtube.com/watch?v=NeRINCw5wb8",
     "img": "https://i.ytimg.com/vi/NeRINCw5wb8/hqdefault.jpg",
     "story": "Celebrate New Year's Eve with CBC",
-    "watching": "12K",
+    "watching": "13K",
     "also": [
      {
       "net": "Global News",
@@ -4341,7 +4350,7 @@
     "url": "https://www.youtube.com/watch?v=PZBnnMFtrXI",
     "img": "https://i.ytimg.com/vi/PZBnnMFtrXI/hqdefault.jpg",
     "story": "Federal planning commission votes on Trump’s embattled DC construction",
-    "watching": "206",
+    "watching": "195",
     "reports": [
      {
       "outlet": "CTV News",
@@ -4373,7 +4382,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "54"
+    "watching": "48"
    },
    {
     "net": "Scripps News",
@@ -4382,7 +4391,7 @@
     "url": "https://www.youtube.com/watch?v=eNyx8PbNepc",
     "img": "https://i.ytimg.com/vi/eNyx8PbNepc/hqdefault.jpg",
     "story": "Dec. 31— Breaking News & Top Headlines",
-    "watching": "4"
+    "watching": "5"
    }
   ],
   "upcoming": [],
@@ -4436,7 +4445,7 @@
    "story": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs opti",
    "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
    "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-   "updated": "2027-01-01T04:00:00+00:00",
+   "updated": "2027-01-01T04:20:00+00:00",
    "ended": false,
    "img": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-01T020235Z_541231257_RC2DJPAJS7S1_RTRMADP_3_USA-TRUMP-1798769581.jpg?resize=1920%2C1440"
   }
@@ -4886,14 +4895,6 @@
       "t": "Thu 11:38 a.m.",
       "iso": "2026-12-31T16:38:05+00:00",
       "sub": false
-     },
-     {
-      "title": "Doug Ford repeats call for Carney to ‘toughen up’ laws on home invasions, youth criminals",
-      "url": "https://www.thestar.com/politics/provincial/doug-ford-repeats-call-for-carney-to-toughen-up-laws-on-home-invasions-young-criminals/article_632199bc-f214-4266-adf6-f4db3c675c05.html",
-      "outlet": "Toronto Star",
-      "t": "Wed 12:15 p.m.",
-      "iso": "2026-12-30T17:15:00+00:00",
-      "sub": false
      }
     ]
    },
@@ -4901,16 +4902,7 @@
     "party": "Conservative",
     "leader": "Pierre Poilievre",
     "role": "Leader of the Opposition",
-    "reports": [
-     {
-      "title": "Pierre Poilievre's year went sideways, and his caucus is asking what comes next",
-      "url": "https://www.thestar.com/politics/pierre-poilievre-s-year-went-sideways-and-his-caucus-is-asking-what-comes-next/article_c14ccea6-0d24-4072-a29b-46bd948f7c4a.html",
-      "outlet": "Toronto Star",
-      "t": "Thu 5:00 a.m.",
-      "iso": "2026-12-31T10:00:00+00:00",
-      "sub": false
-     }
-    ]
+    "reports": []
    },
    {
     "party": "Bloc Québécois",
@@ -5775,7 +5767,7 @@
   }
  },
  "record": {
-  "at": "2027-01-01T04:11:05.909681+00:00",
+  "at": "2027-01-01T04:21:06.195919+00:00",
   "groups": [
    {
     "title": "White House plans tariff hike on Canadian automobiles, parts to 35%",
