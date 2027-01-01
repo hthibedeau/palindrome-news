@@ -15,7 +15,8 @@ THE RULES (a wrong name on a quote is the worst mistake this section could make,
     live blogs, opinion, and reports over MAX_HOURS old.
   - Leaders only: people in office, party leaders, heads of companies, unions and associations, or their spokespeople.
   - The same card for everyone, whatever the party. Nobody is filled in for: if a leader has not spoken, there is no card.
-  - A photo only when its newsroom's caption says it is that person, alone, and there is a face in it. Else initials.
+  - A photo only when its newsroom's caption says it is that person, alone, and there is a face in it. When no newsroom
+    has one, the official portrait from the person's own organization (see MORE PHOTOS). Else initials.
 """
 import json
 import os
@@ -257,6 +258,8 @@ PHOTOS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "live", 
 def _alone(cap, name):
     """The caption opens with this person and names nobody else."""
     c = re.sub(r"\([^)]*\)\.?\s*$", "", cap or "").strip()
+    if re.search(r"\.(?:jpe?g|png|webp|gif)\b", c, re.I):  # a file name ("Mark Carney Susan.JPG") is not a caption
+        return False
     if not re.search(r"(?<!\w)" + re.escape(name) + r"(?!\w)", c[:90]) or re.search(r"\b(with|and|left|right|alongside|beside|next to|protest\w*|cut-?out|effigy|poster|screen|supporters?|mural|depict\w*|meets?|greets?|shakes?|embraces?)\b", c, re.I):
         return False
     for m in re.finditer(NAME, c):
@@ -266,24 +269,159 @@ def _alone(cap, name):
     return True
 
 
-def photo_of(name, book, items, imgdir, now, seen_urls):
-    """A news photo of this person (see THE RULES), kept for 14 days, or None."""
+# MORE PHOTOS (Hannah, Fri Jan 1, 2027: "For On the Record, I love the photos you're putting in. Can you find more?").
+# The same few voices (industry and union leaders) showed initials in every edition, because photos came only from the
+# day's own reports. Now, in order: the day's news photos; an official portrait; a wider news search on the name. And
+# leaders who are quoted often keep up to POOL different news photos, which take turns (ROTATE_H hours each).
+POOL, ROTATE_H, LOOK_H = 4, 6, 6
+# Portraits saved with the site, each checked by eye against the organization's own page. The job must match too, so a
+# namesake never gets the wrong face. name: (file, credit, what the person's role must mention, the page it came from)
+PORTRAITS = {
+    "Beth Burke": ("img/portraits/beth-burke.jpg", "Canadian American Business Council", r"Canadian American Business Council|CABC", "https://cabc.co/our-leadership-team/"),
+    "Brian Kingston": ("img/portraits/brian-kingston.jpg", "Canadian Vehicle Manufacturers’ Association", r"Vehicle Manufacturers|CVMA", "https://www.cvma.ca/about/"),
+    "Flavio Volpe": ("img/portraits/flavio-volpe.jpg", "Automotive Parts Manufacturers’ Association", r"Parts Manufacturers|APMA", "https://www.apma.ca/about"),
+    "Lana Payne": ("img/portraits/lana-payne.jpg", "Unifor", r"Unifor|union", "https://www.unifor.org/about-us/meet-leadership"),
+    "Lucas Malinowski": ("img/portraits/lucas-malinowski.jpg", "Canadian Auto Dealer", r"Global Automakers", "https://canadianautodealer.ca/2026/06/gac-names-lucas-malinowski-as-new-president-and-ceo/"),
+}
+# A statement from the White House, or from a spokesperson nobody has a photo of, shows the building, never another person.
+HOUSE = ("img/portraits/white-house.jpg", "Wikimedia Commons")
+# Official pages that print each person's name with their picture: (page, credit, what the role must mention)
+OFFICIAL = [
+    ("https://www.pm.gc.ca/en/cabinet", "Prime Minister of Canada", r"(?i)\bminister\b|secretary of state"),
+    ("https://www.unifor.org/about-us/meet-leadership", "Unifor", r"Unifor"),
+]
+MPS = "https://www.ourcommons.ca/members/en/search/xml"
+_PAGES = {}
+
+
+def _page(u):
+    if u not in _PAGES:
+        _PAGES[u] = ap.curl(u) or ""
+    return _PAGES[u]
+
+
+def _plain(t):
+    import unicodedata
+    return re.sub(r"[^a-z]+", " ", unicodedata.normalize("NFD", t or "").encode("ascii", "ignore").decode().lower()).strip()
+
+
+def _named_img(x, page, name):
+    """The picture on an official page whose own alt text is this person's full name."""
+    from html import unescape
+    from urllib.parse import urljoin
+    for t in re.findall(r"(?is)<img\b[^>]*>", x):
+        alt, src = re.search(r'\balt="([^"]*)"', t), re.search(r'\bsrc="([^"]+)"', t)
+        if alt and src and re.fullmatch(re.escape(_plain(name)) + r"(?: s)?(?: (?:headshot|portrait|photo))?", _plain(unescape(alt.group(1)))):
+            return urljoin(page, unescape(src.group(1)))
+    return None
+
+
+def _mp_img(name):
+    """The House of Commons' own portrait of a sitting MP: one MP with exactly this name, or nothing."""
+    ids = [m.group(1) for m in re.finditer(r"<PersonId>(\d+)</PersonId>.*?<PersonOfficialFirstName>(.*?)</PersonOfficialFirstName><PersonOfficialLastName>(.*?)</PersonOfficialLastName>", _page(MPS), re.S)
+           if _plain(m.group(2) + " " + m.group(3)) == _plain(name)]
+    if len(ids) != 1:
+        return None
+    m = re.search(r'/Content/Parliamentarians/Images/OfficialMPPhotos/[^"\s]+\.jpg', ap.curl(f"https://www.ourcommons.ca/members/en/{ids[0]}") or "")
+    return "https://www.ourcommons.ca" + m.group(0) if m else None
+
+
+def official_photo(name, role, cat, imgdir):
+    """(picture, credit, page) from the person's own organization, or None."""
     import autoupdate as au
-    old = book.get(name)
-    if old and os.path.exists(os.path.join(imgdir, os.path.basename(old["src"]))) and (now - datetime.fromisoformat(old["at"])).days < 14:
-        return old
-    last = name.split()[-1]
-    urls = list(seen_urls) + [r[3] for r in sorted(items, key=lambda r: r[0], reverse=True) if re.search(r"\b" + re.escape(last) + r"\b", r[2] or "")][:40 if name in BY_NAME else 8]
-    for u in dict.fromkeys(urls):
-        pi = ap.page_info(u) or {}
-        cap = pi.get("caption") or ""
-        if not pi.get("img") or not _alone(cap, name) or ap.GENERIC_IMG.search(pi["img"]) or ap.unfit_photo(cap):
+    role = role or ""
+    if name in PORTRAITS:
+        f, credit, rx, page = PORTRAITS[name]
+        if re.search(rx, role) and os.path.exists(os.path.join(os.path.dirname(PHOTOS), "..", f)):
+            return f, credit, page
+    for page, credit, rx in OFFICIAL:
+        u = _named_img(_page(page), page, name) if re.search(rx, role) or (cat == "mp" and "pm.gc.ca" in page) else None
+        src = au.save_thumb(u, imgdir, least=130) if u else None
+        if src:
+            return src, credit, page
+    if cat in ("mp", "pm") and not re.search(r"\b(MPP|MLA|MNA|spokes\w+|mayor|premier)\b", role):
+        u = _mp_img(name)
+        src = au.save_thumb(u, imgdir, least=130) if u else None
+        if src:
+            return src, "House of Commons", "https://www.ourcommons.ca/members/en"
+    return None
+
+
+def _news_photo(u, name, imgdir, now):
+    """This report's main picture, when its caption shows this person alone and there is a face in it."""
+    import autoupdate as au
+    pi = ap.page_info(u) or {}
+    cap = pi.get("caption") or ""
+    if not pi.get("img") or not _alone(cap, name) or ap.GENERIC_IMG.search(pi["img"]) or ap.unfit_photo(cap):
+        return None
+    src = au.save_thumb(pi["img"], imgdir)
+    f = os.path.join(imgdir, os.path.basename(src)) if src else ""
+    if not src or ap._graphic(f) or ap.people_in(f) is not True:
+        return None
+    return {"src": src, "credit": pi.get("site") or "", "caption": cap[:240], "url": u, "at": now.isoformat()}
+
+
+def _org(role):
+    """The organization in a job title: 'president of the Canadian Federation of Independent Business' -> its name."""
+    runs = re.findall(r"[A-ZÀ-Þ][\w’'.\-]*(?: (?:(?:of|and|for|the|des?|du) )*[A-ZÀ-Þ][\w’'.\-]*)+|\b[A-Z]{3,}\b|Unifor", role or "")
+    runs = [x for x in runs if x not in {"CEO", "COO", "CFO", "MPP", "MLA", "MNA"}]
+    return max(runs, key=len) if runs else ""
+
+
+def _search_photo(name, role, imgdir, now):
+    """A wider news search. The report must name the person's organization too: a search for Dan Kelly of the small-business
+    federation first brought back a comedian with the same name (Jan 1, 2027)."""
+    org = _org(role)
+    if not org:
+        return None
+    for r in [r for r in ap._news_search(f"{name} {org}") if (now - r[0]).days < 730][:10]:
+        if _plain(org) not in _plain(re.sub(r"<[^>]+>", " ", ap.curl(r[3]) or "")):
             continue
-        src = au.save_thumb(pi["img"], imgdir)
-        if src and not ap._graphic(os.path.join(imgdir, os.path.basename(src))) and ap.people_in(os.path.join(imgdir, os.path.basename(src))) is True:
-            book[name] = {"src": src, "credit": pi.get("site") or "", "caption": cap[:240], "url": u, "at": now.isoformat()}
-            return book[name]
-    return old if old and os.path.exists(os.path.join(imgdir, os.path.basename(old["src"]))) else None
+        p = _news_photo(r[3], name, imgdir, now)
+        if p:
+            return p
+    return None
+
+
+def _same_look(a, b):
+    x, y = ap._look(a), ap._look(b)
+    return x is not None and y is not None and bin(x ^ y).count("1") <= 6
+
+
+def _turn(pool, now):
+    """Whose turn it is: a different photo every ROTATE_H hours, the same one for every card in between."""
+    return pool[int(now.timestamp() // (ROTATE_H * 3600)) % len(pool)]
+
+
+def photo_of(name, book, items, imgdir, now, seen_urls, role="", cat=""):
+    """A photo of this person (see THE RULES and MORE PHOTOS), or None. book[name] = {"photos": [...], "looked": time}"""
+    b = book.get(name) or {}
+    if "src" in b:  # the book as it was kept before Jan 1, 2027: one photo each
+        b = {"photos": [b], "looked": ""}
+    here = lambda p: os.path.join(imgdir, os.path.basename(p["src"]))
+    pool = [p for p in b.get("photos") or [] if os.path.exists(here(p)) and (now - datetime.fromisoformat(p["at"])).days < 14]
+    looked = b.get("looked") or ""
+    due = not looked or (now - datetime.fromisoformat(looked)).total_seconds() > LOOK_H * 3600
+    if due:
+        last = name.split()[-1]
+        urls = list(seen_urls) + [r[3] for r in sorted(items, key=lambda r: r[0], reverse=True) if re.search(r"\b" + re.escape(last) + r"\b", r[2] or "")][:40 if name in BY_NAME else 8]
+        have, new = {p["url"] for p in pool}, []
+        for u in dict.fromkeys(urls):
+            p = _news_photo(u, name, imgdir, now) if u not in have else None
+            if p and not any(_same_look(here(p), here(o)) for o in pool + new):
+                new.append(p)
+                if len(new) >= (2 if name in BY_NAME else 1):
+                    break
+        pool = (new + pool)[:POOL]
+        if not pool and name not in BY_NAME and not official_photo(name, role, cat, imgdir):
+            p = _search_photo(name, role, imgdir, now)
+            pool = [p] if p else []
+        looked = now.isoformat()
+    book[name] = {"photos": pool, "looked": looked}
+    if pool:
+        return _turn(pool, now)
+    got = official_photo(name, role, cat, imgdir)
+    return {"src": got[0], "credit": got[1], "url": got[2]} if got else None
 
 
 # ----- the section
@@ -369,14 +507,19 @@ def record(out, items, now, imgdir, prev):
             if not g["title"]:
                 q["about"] = q.get("about") or heads.get(q["url"], "")
             q["initials"] = "".join(x[0] for x in q["name"].replace("The ", "").split()[:2]).upper()
-            ph = photo_of(q["name"], book, [r for r in items if r[0]], imgdir, now, seen_urls) if q["name"] != "The White House" else None
+            ph = photo_of(q["name"], book, [r for r in items if r[0]], imgdir, now, seen_urls, q["role"], q["cat"]) if q["name"] != "The White House" else None
+            if not ph and "White House" in q["name"] + " " + q["role"]:
+                ph = {"src": HOUSE[0], "credit": HOUSE[1]}
             if ph:
                 q["photo"], q["credit"] = ph["src"], au.clean_outlet(ph["credit"].replace("CTVNews", "CTV News"))
                 files.add(os.path.basename(ph["src"]))
     for n in list(book):  # the photos on file stay for next time, for 14 days
-        if (now - datetime.fromisoformat(book[n]["at"])).days >= 14:
+        ps_ = [p for p in (book[n].get("photos") or ([book[n]] if "src" in book[n] else [])) if (now - datetime.fromisoformat(p["at"])).days < 14]
+        if ps_ or (book[n].get("looked") and (now - datetime.fromisoformat(book[n]["looked"])).days < 2):
+            book[n] = {"photos": ps_, "looked": book[n].get("looked") or ""}
+        else:
             del book[n]
-    files |= {os.path.basename(b["src"]) for b in book.values()}
+    files |= {os.path.basename(p["src"]) for b in book.values() for p in b["photos"]}
     json.dump(book, open(PHOTOS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if not any(g["title"] for g in groups):  # a quiet run: the last good one stays, for up to 18 hours
         old = prev.get("record") or {}

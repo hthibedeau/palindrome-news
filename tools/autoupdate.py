@@ -310,7 +310,7 @@ def todays_canada(page, now, links, per_region=5, total=50):
     return out
 
 
-def save_thumb(src, outdir, tag="ca"):
+def save_thumb(src, outdir, tag="ca", least=280):
     """Save an outlet photo to live/img for the Canada desk (see PHOTOS THAT ALWAYS LOAD in main())."""
     import hashlib as _hl
     import io as _io
@@ -331,7 +331,7 @@ def save_thumb(src, outdir, tag="ca"):
         im.load()
     except Exception:
         return None
-    if im.size[0] < 280 or im.convert("L").getextrema()[1] < 24:  # too small, or solid black
+    if im.size[0] < least or im.convert("L").getextrema()[1] < 24:  # too small, or solid black
         return None
     if im.size[0] > 960:
         im = im.resize((960, round(im.size[1] * 960 / im.size[0])))

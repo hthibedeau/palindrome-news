@@ -323,6 +323,14 @@ check(_q(*_vp)[0][0] == "Flavio Volpe" and _or._role("Flavio Volpe", _vp).starts
 check(_or._role("Eve Loignon", ["“Canada is working for workers,” said Eve Loignon, a spokesperson for Canada-U.S. Trade Minister Dominic LeBlanc."]) == "a spokesperson for Canada-U.S. Trade Minister Dominic LeBlanc", "a title is not cut off at 'U.S.'")
 check(_or._alone("Prime Minister Mark Carney speaks to reporters in Ottawa on Tuesday.", "Mark Carney") and not _or._alone("Prime Minister Mark Carney and Donald Trump in Washington.", "Mark Carney"), "a face goes beside a name only when the caption shows that person alone")
 
+# MORE PHOTOS (Hannah, Fri Jan 1, 2027): a portrait only for the right person in the right job
+check(_or.official_photo("Lana Payne", "union's national president", "biz", "/tmp")[1] == "Unifor", "an official portrait when no newsroom has a photo")
+check(_or.official_photo("Beth Burke", "mayor of Smithville", "intl", "/tmp") is None, "a namesake in another job never gets the portrait")
+check(not _or._alone("Mark Carney Susan.JPG", "Mark Carney"), "a file name is not a caption")
+check(_or._org("president of the Canadian Federation of Independent Business") == "Canadian Federation of Independent Business", "the wider photo search is tied to the person's organization")
+check(_or._named_img('<img src="/a.jpg" alt="Adam Smith"><img src="/b.jpg" alt="Ada Smith&#039;s Headshot">', "https://x.ca/p", "Ada Smith") == "https://x.ca/b.jpg", "an official page's picture is matched on the full name only")
+check(all(os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", f)) for f, *_ in _or.PORTRAITS.values()), "every saved portrait is there")
+
 
 print("\nall passed" if not fails else f"\n{fails} failed")
 sys.exit(1 if fails else 0)

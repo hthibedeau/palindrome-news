@@ -5310,7 +5310,7 @@ header.site { border-bottom: 0; }
     const face = q.photo ? '<img src="' + esc(q.photo) + '" alt="' + esc(q.name) + '" title="Photo via ' + esc(q.credit || '') + '" loading="lazy" onerror="this.replaceWith(document.createTextNode(\'' + esc(q.initials) + '\'))">' : esc(q.initials);
     return '<article class="rec-q' + (q.quote.split(' ').length > 30 ? ' long' : '') + '" data-cat="' + esc(q.cat) + '"><blockquote><a href="' + esc(q.url) + '" target="_blank" rel="noopener">“' + esc(q.quote) + '”</a></blockquote>'
       + '<div class="rec-by"><span class="rec-face" aria-hidden="true">' + face + '</span><span class="rec-who"><b>' + esc(q.name) + '</b>' + esc(q.role.charAt(0).toUpperCase() + q.role.slice(1)) + '</span></div>'
-      + '<p class="rec-src">' + (q.about ? '<em>On: ' + esc(q.about) + '</em>' : '') + (q.where ? esc(q.where.charAt(0).toUpperCase() + q.where.slice(1)) + ' · ' : '') + '<b>' + esc(q.outlet) + '</b> ↗&#xFE0E; · ' + esc(q.t) + '</p></article>';
+      + '<p class="rec-src">' + (q.about ? '<em>On: ' + esc(q.about) + '</em>' : '') + (q.where ? esc(q.where.charAt(0).toUpperCase() + q.where.slice(1)) + ' · ' : '') + '<b>' + esc(q.outlet) + '</b> ↗&#xFE0E; · ' + esc(q.t) + (q.photo && q.credit ? ' · Photo: ' + esc(q.credit) : '') + '</p></article>';
   }
   function showRecord(cat) {
     const R = ((window.PAL_autoupdate && window.PAL_autoupdate.data) || {}).record, G = (R && R.groups) || []; if (!G.length) return false;

@@ -169,3 +169,5 @@ The Oct. 27 dog rescuer story came back to the top. "Jan. 1" had been read as th
 
 ## On the record (Hannah, Thu Dec 31, 2026)
 What leaders actually said on the day's top stories, word for word, grouped by story: `tools/on_record.py` (its opening note holds the rules), `record` in live/auto.json, `showRecord()` in index.html. If it is not certain who spoke, or the quote may be old, there is no card. When a leader changes, update `KNOWN` there and `POL_LEADERS` in tools/autopilot.py.
+
+Photos (Hannah, Fri Jan 1, 2027: "Can you find more?"): the day's news photos first (often-quoted leaders keep up to four, which take turns every 6 hours), then the official portrait from the person's own organization (`PORTRAITS`, saved in img/portraits and checked by eye; the federal cabinet and Unifor pages; the House of Commons for MPs), then a wider news search tied to the organization, so a namesake never appears. The credit is printed on the card.
