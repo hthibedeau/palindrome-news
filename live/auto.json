@@ -1,12 +1,26 @@
 {
- "checked": "2027-01-02T04:17:01.319316+00:00",
- "checkedLabel": "Fri 11:17 p.m.",
+ "checked": "2027-01-02T04:27:00.848628+00:00",
+ "checkedLabel": "Fri 11:27 p.m.",
  "stories": [
   {
    "key": "top",
    "name": "",
    "since": "2026-10-28T00:15:00+00:00",
    "reports": [
+    {
+     "t": "Fri 11:01 p.m.",
+     "iso": "2027-01-02T04:01:35+00:00",
+     "outlet": "CBS News",
+     "title": "Massive storm ramps up in Southern California",
+     "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+     "primary": false,
+     "copies": [
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      }
+     ]
+    },
     {
      "t": "Fri 11:13 p.m.",
      "iso": "2027-01-02T04:13:21+00:00",
@@ -38,27 +52,11 @@
      ]
     },
     {
-     "t": "Fri 11:01 p.m.",
-     "iso": "2027-01-02T04:01:35+00:00",
-     "outlet": "CBS News",
-     "title": "Massive storm ramps up in Southern California",
-     "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
-     "primary": false
-    },
-    {
      "t": "Fri 11:00 p.m.",
      "iso": "2027-01-02T04:00:43+00:00",
      "outlet": "NBC News",
      "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
      "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428",
-     "primary": false
-    },
-    {
-     "t": "Fri 10:55 p.m.",
-     "iso": "2027-01-02T03:55:15+00:00",
-     "outlet": "The Hill",
-     "title": "Read: White House declassifies intelligence documents on Iran",
-     "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/",
      "primary": false
     }
    ],
@@ -74,6 +72,12 @@
     "t": "Fri 11:08 p.m."
    },
    "coverage": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "iso": "2027-01-02T04:24:59+00:00",
+     "t": "Fri 11:24 p.m."
+    },
     {
      "outlet": "Middle East Eye",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-israels-ministry-defence-us-bases-qatar-and-uae-targeted",
@@ -97,12 +101,6 @@
      "url": "https://www.thestar.com/news/world/united-states/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/article_1d1837bc-2543-5b98-b160-2b8664a158e7.html",
      "iso": "2027-01-02T04:05:37+00:00",
      "t": "Fri 11:05 p.m."
-    },
-    {
-     "outlet": "CBS News",
-     "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
-     "iso": "2027-01-02T04:01:35+00:00",
-     "t": "Fri 11:01 p.m."
     },
     {
      "outlet": "NBC News",
@@ -355,13 +353,22 @@
  ],
  "wire": [
   [
+   "Fri 11:24 p.m.",
+   "Latest",
+   "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+   "CBS News",
+   "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+   "2027-01-02T04:24:59+00:00",
+   8
+  ],
+  [
    "Fri 11:05 p.m.",
    "U.S.",
    "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
    "Toronto Star",
    "https://www.thestar.com/news/world/united-states/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/article_1d1837bc-2543-5b98-b160-2b8664a158e7.html",
    "2027-01-02T04:05:37+00:00",
-   4
+   3
   ],
   [
    "Fri 10:54 p.m.",
@@ -371,15 +378,6 @@
    "https://winnipeg.citynews.ca/2027/01/01/cybersecurity-incident-impacting-blood-donation-appointments-canadian-blood-services/",
    "2027-01-02T03:54:11+00:00",
    8
-  ],
-  [
-   "Fri 10:52 p.m.",
-   "World",
-   "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
-   "Al Jazeera",
-   "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-   "2027-01-02T03:52:07+00:00",
-   7
   ],
   [
    "Fri 10:29 p.m.",
@@ -424,7 +422,16 @@
    "The Canadian Press (via Winnipeg Free Press)",
    "https://www.winnipegfreepress.com/world/2027/01/01/irans-supreme-leader-ayatollah-mojtaba-khamenei-is-a-secretive-figure-not-seen-since-the-war-began",
    "2027-01-02T02:49:11+00:00",
-   6
+   1
+  ],
+  [
+   "Fri 9:49 p.m.",
+   "World",
+   "Iran's Supreme Leader Ayatollah Mojtaba Khamenei is a secretive figure, not seen since the war began",
+   "Toronto Star",
+   "https://www.thestar.com/news/world/middle-east/iran-s-supreme-leader-ayatollah-mojtaba-khamenei-is-a-secretive-figure-not-seen-since-the-war-began/article_b95552aa-53ae-5bda-9bb4-65dae132ddbe.html",
+   "2027-01-02T02:49:00+00:00",
+   2
   ],
   [
    "Fri 9:48 p.m.",
@@ -515,15 +522,6 @@
    "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080",
    "2027-01-02T01:31:07+00:00",
    1
-  ],
-  [
-   "Fri 8:18 p.m.",
-   "Latest",
-   "JetBlue plane makes emergency landing at FLL after hydraulic issue",
-   "CBS News",
-   "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/",
-   "2027-01-02T01:18:06+00:00",
-   1
   ]
  ],
  "blogs": [
@@ -612,14 +610,6 @@
    "theme": ""
   },
   {
-   "score": 8,
-   "title": "JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet",
-   "url": "https://www.ctvnews.ca/world/article/jetblue-plane-slides-down-florida-runway-on-its-nose-echoing-2005-landing-in-la-involving-same-jet/",
-   "outlets": 6,
-   "why": [],
-   "theme": ""
-  },
-  {
    "score": 7,
    "title": "“Share of curiousity” helps shed light on and explain our political state of play. Here’s what Canadians were curious about in 2026.",
    "url": "https://bruce728.substack.com/p/share-of-curiousity-helps-shed-light",
@@ -654,6 +644,14 @@
    "score": 6,
    "title": "Massive storm ramps up in Southern California",
    "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+   "outlets": 4,
+   "why": [],
+   "theme": ""
+  },
+  {
+   "score": 6,
+   "title": "Doug Ford says there was a deadly home invasion on New Year’s Eve",
+   "url": "https://toronto.citynews.ca/2027/01/01/doug-ford-says-there-was-a-deadly-home-invasion-on-new-years-eve/",
    "outlets": 4,
    "why": [],
    "theme": ""
@@ -1116,12 +1114,12 @@
     "key": "auto-c4a17742",
     "place": "",
     "words": [
-     "despite",
      "tariffs",
-     "accept",
+     "leblanc",
+     "despite",
      "tariff",
-     "trade",
-     "won’t"
+     "accept",
+     "trade"
     ],
     "score": 33,
     "outlets": 5,
@@ -1364,14 +1362,6 @@
     "weight": 60.5,
     "videos": [
      {
-      "net": "CTV News",
-      "url": "https://www.youtube.com/watch?v=tIAd_89iYC0",
-      "title": "LeBlanc ‘hopeful’ for a deal with the U.S. as Trump increases tariffs",
-      "img": "https://i.ytimg.com/vi/tIAd_89iYC0/hqdefault.jpg",
-      "rec": false,
-      "up": ""
-     },
-     {
       "net": "CBC News",
       "url": "https://www.youtube.com/watch?v=LH_p_mzG5Fg",
       "title": "Trade Minister Dominic LeBlanc talks Trump raising Canadian auto tariffs | Power & Politics",
@@ -1384,6 +1374,14 @@
       "url": "https://www.youtube.com/watch?v=L6xqeVbEp0M",
       "title": "Trump's looming Jan. 1 tariff threat on Canadian auto, steel",
       "img": "https://i.ytimg.com/vi/L6xqeVbEp0M/hqdefault.jpg",
+      "rec": false,
+      "up": ""
+     },
+     {
+      "net": "CTV News",
+      "url": "https://www.youtube.com/watch?v=tIAd_89iYC0",
+      "title": "LeBlanc ‘hopeful’ for a deal with the U.S. as Trump increases tariffs",
+      "img": "https://i.ytimg.com/vi/tIAd_89iYC0/hqdefault.jpg",
       "rec": false,
       "up": ""
      }
@@ -1636,11 +1634,6 @@
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
    },
    {
-    "title": "JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet",
-    "score": 8,
-    "why": "not built: only 1 independent report(s) (3 sites)"
-   },
-   {
     "title": "Vancouver rings in 2027 with a record-breaking Polar Bear Swim",
     "score": 7,
     "why": "not built: its headlines don't share a name often enough to be sure they are one story"
@@ -1654,6 +1647,11 @@
     "title": "Doug Ford says there was a deadly home invasion on New Year’s Eve",
     "score": 6,
     "why": "not built: only 1 independent report(s) (4 sites)"
+   },
+   {
+    "title": "JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet",
+    "score": 6,
+    "why": "not built: only 1 independent report(s) (3 sites)"
    },
    {
     "title": "New year, new tax measures: What to expect in 2027",
@@ -1850,7 +1848,7 @@
    "id": "9c0IiaRdmNc",
    "r": "ca",
    "o": "Global News",
-   "t": "What changes for you in 2027? New federal rules, Ontario updates explained",
+   "t": "Groceries benefit top-up, heat pump rebate and tax changes coming in 2027",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=9c0IiaRdmNc",
@@ -1878,7 +1876,7 @@
    "id": "xLWviUAplvw",
    "r": "ca",
    "o": "Global News",
-   "t": "UK launches generational tobacco ban; anyone turning 18 can never buy tobacco",
+   "t": "UK moves to end smoking forever with lifetime tobacco ban for 18-year-olds",
    "rec": false,
    "d": "",
    "u": "https://www.youtube.com/watch?v=xLWviUAplvw",
@@ -3029,15 +3027,15 @@
    "hot": true
   },
   {
-   "city": "Jerusalem",
-   "tz": "Asia/Jerusalem",
+   "city": "Tehran",
+   "tz": "Asia/Tehran",
    "world": true,
    "w": "Attacks",
-   "label": "US-Israel strikes target Iran’s supreme leader and other…",
-   "u": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-   "title": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
-   "outlet": "Al Jazeera",
-   "t": "Fri 10:52 p.m.",
+   "label": "U.S., Israel launch airstrikes on Iran targeting Iranian…",
+   "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+   "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+   "outlet": "CBS News",
+   "t": "Fri 11:24 p.m.",
    "hot": true
   }
  ],
@@ -3046,15 +3044,15 @@
   {
    "desk": "world",
    "pic": "globe",
-   "t": "Fri 11:05 p.m.",
-   "iso": "2027-01-02T04:05:37+00:00",
-   "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
-   "summary": "WASHINGTON (AP) — President Donald Trump partially justified a return to major military operations against Iran on Friday by accusing Tehran of undertaking “a rapid development of chemical weapons” and",
-   "outlet": "Toronto Star + The Canadian Press (via Winnipeg Free Press), NBC News, Middle East Eye, Al Jazeera, The Hill, Times Colonist, Fox News, ABC News",
-   "n": 8,
-   "url": "https://www.thestar.com/news/world/united-states/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/article_1d1837bc-2543-5b98-b160-2b8664a158e7.html",
-   "img": "live/img/ca-4632727c7119.jpg",
-   "img_src": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/4/3c/43cd7afa-cbed-5621-89b0-ecdc94dd3782/6b387898e6b05.image.jpg?crop=1620%2C851%2C0%2C114&resize=1200%2C630&order=crop%2Cresize"
+   "t": "Fri 11:24 p.m.",
+   "iso": "2027-01-02T04:24:59+00:00",
+   "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+   "summary": "",
+   "outlet": "CBS News, Toronto Star + The Canadian Press (via Winnipeg Free Press), NBC News, Middle East Eye, Al Jazeera, The Hill, Times Colonist, Fox News, ABC News",
+   "n": 9,
+   "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+   "img": "live/img/ca-13fa94c64b7e.jpg",
+   "img_src": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/02/00eb4acb-9071-47d3-aa67-0a67bf86f0d0/thumbnail/1200x630/26db54599578d28e1b74a60b8b006637/gettyimages-2311918934.jpg"
   },
   {
    "desk": "business",
@@ -3094,18 +3092,6 @@
    "url": "https://www.ctvnews.ca/world/article/jetblue-plane-slides-down-florida-runway-on-its-nose-echoing-2005-landing-in-la-involving-same-jet/",
    "img": "live/img/ca-d80abb443163.jpg",
    "img_src": "https://www.ctvnews.ca/resizer/v2/VFFBLLTZSVGWDCO6XLQML5NVEY.jpeg?smart=true&auth=ca9ddaf996bba05083a1c8a364ec77b2e2b93d8bef35f70fcf1ae87f164ec360&width=1200&height=630"
-  },
-  {
-   "desk": "business",
-   "pic": "chart",
-   "t": "Fri 8:20 p.m.",
-   "iso": "2027-01-02T01:20:35.888000+00:00",
-   "title": "Condition of 1 of 2 orcas trapped near Prince Rupert, B.C., dips below critical recovery threshold: non-profit",
-   "summary": "The condition of the younger of two northern resident orcas trapped near Prince Rupert, B.C., has deteriorated to a point from which few killer whales are known to recover, raising concerns about both animals' chances of survival.",
-   "outlet": "CBC News, Toronto Sun (AFP)",
-   "n": 2,
-   "url": "https://www.cbc.ca/news/canada/british-columbia/trapped-whale-prince-rupert-recovery-9.7479105",
-   "img": ""
   },
   {
    "desk": "us",
@@ -3220,6 +3206,18 @@
    "url": "https://torontosun.com/news/doug-ford-pleads-carney-liberals-deadly-home-invasion/",
    "img": "live/img/ca-4740c69f4250.jpg",
    "img_src": "https://torontosun.com/wp-content/uploads/sites/2/2026/12/1231fordpolice-e1798668644536.jpg"
+  },
+  {
+   "desk": "business",
+   "pic": "chart",
+   "t": "Fri 8:20 p.m.",
+   "iso": "2027-01-02T01:20:35.888000+00:00",
+   "title": "Condition of 1 of 2 orcas trapped near Prince Rupert, B.C., dips below critical recovery threshold: non-profit",
+   "summary": "The condition of the younger of two northern resident orcas trapped near Prince Rupert, B.C., has deteriorated to a point from which few killer whales are known to recover, raising concerns about both animals' chances of survival.",
+   "outlet": "CBC News",
+   "n": 1,
+   "url": "https://www.cbc.ca/news/canada/british-columbia/trapped-whale-prince-rupert-recovery-9.7479105",
+   "img": ""
   },
   {
    "desk": "politics",
@@ -3712,7 +3710,7 @@
     "url": "https://www.youtube.com/watch?v=-vovYS3zslU",
     "img": "https://i.ytimg.com/vi/-vovYS3zslU/hqdefault.jpg",
     "story": "Jerusalem skyline as US and Israel launch joint campaign against Iran",
-    "watching": "853",
+    "watching": "784",
     "also": [
      {
       "net": "BBC News",
@@ -3737,18 +3735,18 @@
     ],
     "reports": [
      {
+      "outlet": "CBS News",
+      "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+      "t": "Fri 11:24 p.m.",
+      "iso": "2027-01-02T04:24:59+00:00"
+     },
+     {
       "outlet": "Times Colonist",
       "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
       "url": "https://www.timescolonist.com/world-news/us-and-israel-launch-joint-campaign-against-iran-as-unpopular-war-intensifies-anew-13187566",
       "t": "Fri 10:32 p.m.",
       "iso": "2027-01-02T03:32:43+00:00"
-     },
-     {
-      "outlet": "CBS News",
-      "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
-      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-      "t": "Fri 10:07 p.m.",
-      "iso": "2027-01-02T03:07:01+00:00"
      },
      {
       "outlet": "The Japan Times",
@@ -3773,7 +3771,7 @@
      },
      {
       "outlet": "Euronews",
-      "title": "US and Israel launch new major combat operations against Iran with massive wave of airstrikes",
+      "title": "US, Israel launch new major combat operations against Iran as war spreads across region",
       "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
       "t": "Fri 6:43 p.m.",
       "iso": "2027-01-01T23:43:42+00:00"
@@ -3801,7 +3799,7 @@
     "url": "https://www.youtube.com/watch?v=wcY4K5CNVx4",
     "img": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg",
     "story": "Fox News' All-American Christmas tree",
-    "watching": "190"
+    "watching": "170"
    }
   ],
   "upcoming": [
@@ -3926,6 +3924,15 @@
  "pm": [],
  "blogs_auto": [
   {
+   "net": "CBS News",
+   "story": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leade",
+   "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+   "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+   "updated": "2027-01-02T04:24:59+00:00",
+   "ended": false,
+   "img": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/02/00eb4acb-9071-47d3-aa67-0a67bf86f0d0/thumbnail/1200x630/26db54599578d28e1b74a60b8b006637/gettyimages-2311918934.jpg"
+  },
+  {
    "net": "Middle East Eye",
    "story": "IRGC says Israel's ministry of defence, US bases in Qatar and UAE targ",
    "title": "IRGC says Israel's ministry of defence, US bases in Qatar and UAE targeted",
@@ -3978,15 +3985,6 @@
    "updated": "2027-01-02T03:19:05+00:00",
    "ended": false,
    "img": "https://www.middleeasteye.net/sites/default/files/2027-01/Smoke%20rises%20from%20the%20site%20of%20a%20shelling%20amid%20escalating%20hostilities%20between%20the%20Houthis%20and%20government%20forces%20in%20the%20southwestern%20city%20of%20Taiz%2C%20Yemen%20January%201%2C%202027.%20REUTERS.JPG"
-  },
-  {
-   "net": "CBS News",
-   "story": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leade",
-   "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
-   "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-   "updated": "2027-01-02T04:18:23+00:00",
-   "ended": false,
-   "img": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/02/00eb4acb-9071-47d3-aa67-0a67bf86f0d0/thumbnail/1200x630/26db54599578d28e1b74a60b8b006637/gettyimages-2311918934.jpg"
   },
   {
    "net": "Middle East Eye",
@@ -4065,6 +4063,24 @@
   }
  },
  "canangle_live": {
+  "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/": {
+   "story": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+   "us": false,
+   "specific": 1,
+   "stories": [
+    {
+     "t": "Fri 9:06 a.m.",
+     "iso": "2027-01-01T14:06:56+00:00",
+     "outlet": "National Post",
+     "title": "Some Canadian Jews don’t use Zionist label because Israel’s foes have stigmatized it. But it must be reclaimed, say advocates",
+     "url": "https://nationalpost.com/news/canada/zionist-label-demonized-but-must-be-reclaimed-say-advocates/",
+     "ca": true,
+     "tie": ""
+    }
+   ],
+   "official": [],
+   "views": []
+  },
   "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-israels-ministry-defence-us-bases-qatar-and-uae-targeted": {
    "story": "IRGC says Israel's ministry of defence, US bases in Qatar and UAE targeted",
    "us": true,
@@ -4092,70 +4108,9 @@
    "official": [],
    "views": []
   },
-  "https://www.middleeasteye.net/live-blog/live-blog-update/ali-bagheri-kani-deputy-secretary-irans-supreme-national-security": {
-   "story": "Ali Bagheri Kani, deputy secretary of Iran's Supreme National Security Council, killed",
-   "us": false,
-   "specific": 3,
-   "stories": [
-    {
-     "t": "Fri 12:37 p.m.",
-     "iso": "2027-01-01T17:37:53+00:00",
-     "outlet": "Global News",
-     "title": "Ottawa mental health hospital ups security measures following killing of nurse",
-     "url": "https://globalnews.ca/news/12212029/ottawa-hospital-nurse-death-security/",
-     "ca": true,
-     "tie": ""
-    },
-    {
-     "t": "Thu 6:11 p.m.",
-     "iso": "2026-12-31T23:11:11+00:00",
-     "outlet": "CP24",
-     "title": "Royal Ottawa implementing metal detectors, enhanced security screenings following fatal stabbing",
-     "url": "https://www.cp24.com/news/canada/2026/12/31/royal-ottawa-implementing-metal-detectors-enhanced-security-screenings-following-fatal-stabbing/",
-     "ca": true,
-     "tie": ""
-    },
-    {
-     "t": "Wed 9:02 a.m.",
-     "iso": "2026-12-30T14:02:12+00:00",
-     "outlet": "Canada's National Observer",
-     "title": "Canadian clean tech sells savings, energy security to US",
-     "url": "https://www.nationalobserver.com/2026/12/28/analysis/canadian-clean-tech-sells-savings-energy-security-us",
-     "ca": false,
-     "tie": ""
-    }
-   ],
-   "official": [
-    {
-     "outlet": "Government of Canada",
-     "title": "Assault of an inmate at Kent Institution",
-     "url": "https://www.canada.ca/en/correctional-service/news/2026/12/assault-of-an-inmate-at-kent-institution1.html",
-     "t": "Dec 31"
-    }
-   ],
-   "views": []
-  },
   "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-strikes-targeted-irans-fordow-nuclear-facility-report-says": {
    "story": "US-Israel strikes targeted Iran's Fordow nuclear facility, report says",
    "us": true,
-   "specific": 1,
-   "stories": [
-    {
-     "t": "Fri 9:06 a.m.",
-     "iso": "2027-01-01T14:06:56+00:00",
-     "outlet": "National Post",
-     "title": "Some Canadian Jews don’t use Zionist label because Israel’s foes have stigmatized it. But it must be reclaimed, say advocates",
-     "url": "https://nationalpost.com/news/canada/zionist-label-demonized-but-must-be-reclaimed-say-advocates/",
-     "ca": true,
-     "tie": ""
-    }
-   ],
-   "official": [],
-   "views": []
-  },
-  "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/": {
-   "story": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
-   "us": false,
    "specific": 1,
    "stories": [
     {
@@ -5310,7 +5265,7 @@
   }
  },
  "record": {
-  "at": "2027-01-02T04:17:01.319316+00:00",
+  "at": "2027-01-02T04:27:00.848628+00:00",
   "groups": [
    {
     "title": "LeBlanc says Canada won’t accept bad trade deal despite new U.S. tariff threat",
