@@ -201,6 +201,25 @@ def war_themes(rows):
     return [(n, n, WAR, dict(WAR_PLACES)[n]) for n, c in sorted(count.items(), key=lambda kv: -len(kv[1])) if len(c) >= WAR_SIDE_OUTLETS]
 
 
+WAR_LEAD_HOURS = 4
+
+
+def war_lead_order(rows, all_rows):
+    """The war's headline is the development most newsrooms are reporting right now: the candidates whose headlines share
+    the most real words with other newsrooms' headlines of the last WAR_LEAD_HOURS, then the newest."""
+    newest = max(r[0] for r in all_rows)
+    recent = [r for r in all_rows if (newest - r[0]).total_seconds() < WAR_LEAD_HOURS * 3600]
+    plain = set("iran iranian trump strike strikes israel israeli war attack attacks says us-israeli u.s.-israeli".split())
+    words = lambda t: {x.strip("’'\"“”,.:;()").lower().replace("’s", "").replace("'s", "") for x in t.split() if len(x) > 3} - plain
+    w_ = [(r[1], words(r[2])) for r in recent]
+
+    def backing(r):
+        mine = words(r[2])
+        return len({o for o, ws in w_ if o != r[1] and len(mine & ws) >= 2})
+    fresh = [r for r in rows if (newest - r[0]).total_seconds() < WAR_LEAD_HOURS * 3600] or rows
+    return sorted(fresh, key=lambda r: (-backing(r), -r[0].timestamp())) + [r for r in rows if r not in fresh]
+
+
 WAR_ACTORS = r"Trump|U\.?S\.?|United States|America\w*|Pentagon|White House|Israel\w*|Netanyahu|Russia\w*|Putin|Moscow"
 
 
@@ -212,7 +231,7 @@ def war_headline(theme, title):
     opens = " ".join(title.split()[:4])
     return bool(rx.search(main) and WAR.search(main) and not title.rstrip().endswith("?")
                 and (rx.search(opens) or re.search(r"\b(?:" + WAR_ACTORS + r")(?!\w)", opens))
-                and not re.search(r"(?i)\b(what|why|how|who|watch|live|video|photos?|explain\w*|analysis|timeline|inside|strategy|phase|opinion|could|may|might|summons|condemns)\b", title))
+                and not re.search(r"(?i)\b(what|why|how|who|watch|live|video|photos?|explain\w*|analysis|timeline|inside|strategy|phase|opinion|could|may|might|summons|condemns|threatens?|prices?|oil|stocks?|markets?|inflation|economy|impact|fears?)\b", title))
 
 
 GENERIC_NAMES = {"democrats", "democrat", "democratic", "republicans", "republican", "gop", "liberals", "liberal",

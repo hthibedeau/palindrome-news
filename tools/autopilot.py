@@ -558,8 +558,8 @@ def pick_photo(key, rows, old, imgdir, now, first_info=None):
         img = pi.get("img")
         if not img or GENERIC_IMG.search(img) or any(c[2] == img for c in cands):
             continue
-        if unfit_photo(pi.get("caption"), pi.get("alt"), img):
-            continue  # NO UNSUITABLE PICTURES (Nov 4, 2026)
+        if unfit_photo(pi.get("caption"), pi.get("alt"), img) or other_event(clean(rows[0][2]), pi.get("caption"), pi.get("alt")):
+            continue  # NO UNSUITABLE PICTURES (Nov 4, 2026), no other event (Jan 2, 2027)
         cands.append((r, pi, img))
     if not cands:
         return cur, seen
@@ -568,7 +568,8 @@ def pick_photo(key, rows, old, imgdir, now, first_info=None):
         since = datetime.fromisoformat(cur.get("since")) if cur and cur.get("since") else None
     except Exception:
         since = None
-    cur_ok = bool(cur and cur.get("src") and os.path.exists(os.path.join(imgdir, os.path.basename(cur["src"]))) and not GENERIC_IMG.search(cur.get("orig") or "") and not unfit_photo(cur.get("caption"), cur.get("alt"), cur.get("orig")))
+    cur_ok = bool(cur and cur.get("src") and os.path.exists(os.path.join(imgdir, os.path.basename(cur["src"]))) and not GENERIC_IMG.search(cur.get("orig") or "") and not unfit_photo(cur.get("caption"), cur.get("alt"), cur.get("orig"))
+                  and not (rows and other_event(clean(rows[0][2]), cur.get("caption"), cur.get("alt"))))
     due = not cur_ok or since is None or (now - since).total_seconds() >= PHOTO_ROTATE_MINUTES * 60
     if not due:
         if not cur.get("since"):
@@ -656,6 +657,27 @@ TOPIC_KIN = [{"tariff", "trade", "duti", "cusma", "usmca", "export", "import", "
 def unfit_photo(*texts):
     """True when a photo's caption or alt text says it shows something not suitable for the top photo."""
     return bool(UNFIT_PHOTO.search(" ".join(t or "" for t in texts)))
+
+
+# A PHOTO OF SOME OTHER EVENT NEVER GOES AT THE TOP (Hannah, Sat Jan 2, 2027: "Big mistake is showing a photo of the
+# world leaders at G20 as a lead photo"). Fox News illustrated its Iran story with an undated file photo, "World leaders at
+# G20"; it joined the reel because the headline said "Supreme Leader" and "leader" is a shared word. The same morning a
+# Brampton collision joined through "following". So: (1) a summit, a group photo or leaders shaking hands is used only
+# when the headline is about that meeting, even if it is the headline's own photo; (2) titles, war words and everyday
+# words (PHOTO_STOP) never tie a photo to a headline: it takes a name, a place or the real subject.
+GATHERING = re.compile(r"\b(G-?7|G-?8|G-?20|summits?|world leaders|family photo|group photo|APEC|Davos|World Economic Forum|General Assembly|"
+                       r"European Political Community|shak(?:es?|ing) hands|handshake|leaders (?:pose|gather|meet|attend|arrive))\b", re.I)
+PHOTO_STOP = set("""leader supreme world president prime minister secretary following follow after before during amid over under about
+says said tell told call calls killed kill dead death died strike struck attack round force military operation war news report
+update live latest major massive week month year today saturday sunday monday tuesday wednesday thursday friday first second
+third people official country nation state government conference speak speaks statement video photo image against between
+their they them with from that this will would could should have been were into than then more most best weapon""".split())
+
+
+def other_event(head, *texts):
+    """True when the picture shows a summit or a meeting of leaders and the headline is not about one."""
+    t = " ".join(x or "" for x in texts)
+    return bool(GATHERING.search(t)) and not GATHERING.search(head or "") and not re.search(r"\b(?:meets?|meeting|talks with|visit(?:s|ing)?)\b", head or "", re.I)
 
 
 FILE_PHOTO_DAYS = 3
@@ -982,7 +1004,7 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
     # ordinary story they are its subject, so they count (Nov 4, 2026: "Mississaugas" matched nothing otherwise)
     common = {w for w, n in Counter(w for t in titles for w in t).items() if len(titles) >= 4 and n >= 0.3 * len(titles)} if key in STORY_MATCH else set()
     stem = lambda w: re.sub(r"(?:ies|es|s)$", "", w.lower())
-    distinct = {stem(w) for w in hsub - common if len(w) > 3 and not COUNTRY.fullmatch(w)}
+    distinct = {stem(w) for w in hsub - common if len(w) > 3 and not COUNTRY.fullmatch(w)} - {stem(x) for x in PHOTO_STOP}
     for grp in TOPIC_KIN:
         if distinct & grp:
             distinct |= grp
@@ -991,8 +1013,12 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
     for m in re.finditer(r"[A-Z][\w'’.-]*(?:(?:\s+(?:of|the|de|du|la|and|&))*\s+[A-Z][\w'’.-]*)+", head):
         for w in re.findall(r"[A-Za-z\u00C0-\u00FF'’-]{3,}", m.group(0)):
             phrase[stem(w)] = m.group(0).lower()
+    war = war_region(head, [clean(r[2]) for r in rows])
+
     def matches(*texts):
         t = " ".join(x or "" for x in texts)
+        if war and war[1].search(t) and WAR_WORDS.search(t):
+            return True  # a war headline: a photo its newsroom says shows the fighting there, or what it did (Jan 2, 2027)
         words = {stem(w) for w in re.findall(r"[A-Za-zÀ-ÿ'’-]{3,}", t)}
         return bool(distinct & words) or any(re.search(r"\b" + re.escape(n) + r"\b", t.lower()) for n in people_named)
     # the people and names in the headline: capitalized words that are not places, countries or everyday words
@@ -1017,8 +1043,8 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
             return
         o = au.clean_outlet(r[1])
         cap, credit = pi.get("caption") or pi.get("alt") or "", pi.get("credit") or ""
-        if unfit_photo(cap, pi.get("alt"), img):
-            return  # NO UNSUITABLE PICTURES
+        if unfit_photo(cap, pi.get("alt"), img) or other_event(head, cap, pi.get("alt")):
+            return  # NO UNSUITABLE PICTURES, and no picture of some other event
         if file_photo(cap):
             # NO OLD FILE PHOTOS AT THE TOP (Hannah, Wed Nov 4, 2026: the midterm results led with a photo of Carney and
             # Trump "at the G7 summit ... on Tuesday, June 16, 2026"). A photo whose caption dates it days before today
@@ -1065,7 +1091,7 @@ def pick_reel(key, rows, photo, imgdir, first_info=None):
                 continue
             site = pi.get("site") or re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*", r"\1", url))
             add(4, 99, pi["img"], pi, (None, site, pi.get("title") or pi.get("caption"), url))
-    if photo and photo.get("src") and matches(photo.get("caption"), photo.get("alt")) and not unfit_photo(photo.get("caption"), photo.get("alt"), photo.get("orig")) and not (photo.get("caption") or "").startswith("From: "):
+    if photo and photo.get("src") and not other_event(head, photo.get("caption"), photo.get("alt")) and matches(photo.get("caption"), photo.get("alt")) and not unfit_photo(photo.get("caption"), photo.get("alt"), photo.get("orig")) and not (photo.get("caption") or "").startswith("From: "):
         cands.append((2, -1, dict((k, photo.get(k)) for k in ("src", "orig", "caption", "alt", "outlet", "url")), pkey(photo.get("orig") or ""),
                       capkey(re.sub(r"^From: .*", "", photo.get("caption") or ""))))
     reel, ik, ck, outlets, looks = [], set(), set(), {}, []
@@ -1295,7 +1321,15 @@ def build_story(g, now, imgdir, prev):
     # another country's reaction. Canada's own response is the Canadian angle on it (lead_check.war_headline())
     import lead_check as lc
     if g.get("theme") in lc.WAR_NAMES:
-        itself = sorted([x for x in looks if lc.war_headline(g["theme"], x[2]) and not CAN_TIE.search(x[2])], key=lambda x: x[0], reverse=True)
+        # every report on the war can give the headline, not only each newsroom's newest
+        itself = [x for x in rows if lc.war_headline(g["theme"], x[2]) and not CAN_TIE.search(x[2]) and not VIDEO.search(x[3] + " " + x[2]) and not OFFICIAL_DOC.search(x[3])]
+        itself = lc.war_lead_order(itself, rows) if itself else []
+
+        def has_picture(x):  # so the top of the page is not left without one
+            pi = page_info(x[3]) or {}
+            return bool(pi.get("img")) and len(pi.get("desc", "")) >= 40 and not other_event(clean(x[2]), pi.get("caption"), pi.get("alt")) and not unfit_photo(pi.get("caption"), pi.get("alt"))
+        withpic = next(([x] for x in itself[:8] if has_picture(x)), [])
+        itself = withpic + [x for x in itself if x not in withpic]
         looks = itself[:6] + [x for x in looks if x not in itself and not CAN_TIE.search(x[2])] or looks
     for r in looks[:8]:
         pi = page_info(r[3])
@@ -1787,6 +1821,106 @@ US_OUTLETS = re.compile(r"^(CBS News|ABC News|NBC News|PBS News\w*|Fox News|Fox 
                         r"The Daily Beast|Semafor|Breitbart|National Review|The Free Press)\b", re.I)
 
 
+def canus_all(items, now, prev):
+    c = canus(items, now)
+    every = c.pop("every", None) or c["talks"]
+    for name, f in (("changes", lambda: canus_changes(every, prev)), ("dates", lambda: canus_dates(every, now, prev))):
+        try:
+            c[name] = f()
+        except Exception as e:
+            print("canus", name, "failed:", e)
+            c[name] = (prev or {}).get(name) or []
+    return c
+
+
+# THE CANADA-U.S. SECTION KEEPS ITSELF CURRENT (Hannah, Sat Jan 2, 2027: "yes please" to current tariffs and coming dates,
+# kept up by the code; its figures had been sitting since Oct. 27). Three things run on every update:
+#   changes: a headline that gives a new tariff rate goes under the figure it is about ("Newer: ..."), newest first, and is
+#            kept for CHANGE_DAYS, so a figure is never left standing after the news has moved on;
+#   notices: the U.S. Federal Register, where a tariff legally starts, is read for new notices on Canada; one with a start
+#            date joins "What comes next" by itself;
+#   dates:   a coming date written in a Canada-U.S. trade headline joins "What comes next", credited and linked.
+# index.html (canusLive) places them. Nothing is written by the code: every line is the newsroom's or the notice's own.
+CHANGE_DAYS = 60
+RATE = re.compile(r"\b\d{1,3}(?:\.\d+)?(?:\s*[-–]?\s*(?:%|per ?cent|percent))", re.I)
+CANUS_TOPICS = [("lumber", re.compile(r"\b(lumber|softwood|cabinets?|vanit(?:y|ies)|furniture|copper)\b", re.I)),
+                ("autos", re.compile(r"\b(autos?|cars?|vehicles?|automotive|auto parts)\b", re.I)),
+                ("metals", re.compile(r"\b(steel|alumin(?:i)?um)\b", re.I)),
+                ("counter", re.compile(r"\b(counter-?tariffs?|retaliat\w+|Canada'?s? (?:imposes?|raises?|hits? back))\b", re.I)),
+                ("cusma", re.compile(r"\b(CUSMA|USMCA)\b")), ("goods", re.compile(r"\b(Canadian goods|dairy|alcohol|tariff list|section 338)\b", re.I))]
+MEASURE = re.compile(r"\b(raises?|rais(?:ed|ing)|hikes?|cuts?|lowers?|lifts?|impos\w+|announc\w+|signs?|signed|takes? effect|in effect|begins?|starts?|delays?|pauses?|"
+                     r"suspends?|scraps?|drops?|doubles?|to hit|hits|sets?|slaps?|new)\b", re.I)
+
+
+def canus_changes(talks, prev):
+    got = []
+    for x in talks:
+        t = x["title"]
+        topic = next((n for n, rx in CANUS_TOPICS if rx.search(t)), "")
+        if topic and MEASURE.search(t) and (RATE.search(t) or topic == "cusma") and not re.search(r"\b(threat\w*|could|may|might|if|would|calls? for|urges?|should|demands?)\b|\?", t, re.I):
+            got.append(dict(x, topic=topic))
+    have = {x["url"] for x in got}
+    got += [x for x in ((prev or {}).get("changes") or []) if x.get("url") not in have]
+    lim = (datetime.now(timezone.utc) - timedelta(days=CHANGE_DAYS)).isoformat()
+    got = sorted((x for x in got if x.get("iso", "") > lim), key=lambda x: x["iso"], reverse=True)
+    out, n = [], {}
+    for x in got:
+        if n.get(x["topic"], 0) < 3 and not any(same_report(x["title"], y["title"]) for y in out):
+            out.append(x)
+            n[x["topic"]] = n.get(x["topic"], 0) + 1
+    return out
+
+
+def title_date(title, pub):
+    """A coming date written in a headline ("... on Jan. 12", "... starting March 4, 2027"), within six months, or None."""
+    m = re.search(r"\b(?:on|by|from|until|starting|effective|begins?|set for|due)\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:,?\s*(20\d\d))?\b", title, re.I)
+    if not m:
+        return None
+    try:
+        y = int(m.group(3) or pub.year)
+        d = datetime(y, MONTHS[m.group(1).lower()], int(m.group(2)), tzinfo=timezone.utc)
+        if not m.group(3) and (pub - d).days > 180:
+            d = d.replace(year=y + 1)  # "Jan. 12" in a December headline
+    except ValueError:
+        return None
+    return d if 0 <= (d - pub).days <= 183 else None
+
+
+def canus_dates(talks, now, prev):
+    import urllib.parse
+    out = []
+    for x in talks:
+        d = title_date(x["title"], datetime.fromisoformat(x["iso"]))
+        if d:
+            out.append({"date": d.date().isoformat(), "title": x["title"], "outlet": x["outlet"], "url": x["url"]})
+    ok = False
+    for term in ('"Canada" tariff automobile', '"products of Canada" duty', '"Canada" "joint review" USMCA'):
+        q = urllib.parse.urlencode([("conditions[term]", term), ("conditions[publication_date][gte]", (now - timedelta(days=45)).date().isoformat()), ("order", "newest"),
+                                    ("per_page", "20")] + [("fields[]", f) for f in ("title", "publication_date", "effective_on", "html_url", "abstract")])
+        try:
+            j = json.loads(curl("https://www.federalregister.gov/api/v1/documents.json?" + q, 20) or "")
+            ok = True
+        except Exception:
+            continue
+        for r in j.get("results") or []:
+            t = (r.get("title") or "") + " " + (r.get("abstract") or "")
+            if not re.search(r"\bCanad", t) or not re.search(r"tariff|dut(?:y|ies)|imports?|USMCA", t, re.I) or re.search(r"antidumping|countervailing|administrative review", t, re.I):
+                continue
+            d = r.get("effective_on") or r.get("publication_date")
+            if d and d >= (now - timedelta(days=1)).date().isoformat():
+                out.append({"date": d, "title": clean(r["title"]), "outlet": "U.S. Federal Register", "url": r["html_url"], "official": True})
+    if not ok:
+        out += [x for x in ((prev or {}).get("dates") or []) if x.get("official")]
+    today = (now - timedelta(hours=5)).date().isoformat()
+    keep = {x["url"] for x in out}
+    out += [x for x in ((prev or {}).get("dates") or []) if x["url"] not in keep and x["date"] >= today]  # a date found earlier stays until it passes
+    done, res = set(), []
+    for x in sorted(out, key=lambda x: (x["date"], not x.get("official"))):
+        if x["date"] >= today and not any(x["date"] == y["date"] and len(_link_words(x["title"]) & _link_words(y["title"])) >= 3 for y in res):
+            res.append(x)
+    return res[:6]
+
+
 def canus(items, now):
     import autoupdate as au
     talks, usm, seen = [], [], set()
@@ -1802,7 +1936,7 @@ def canus(items, now):
         elif CANUS.search(title) and (CANADA_WORD.search(title) or "Hoekstra" in title or "CUSMA" in title) and not au.FRENCH.search(outlet):
             seen.add(t)
             talks.append({"t": w.eastern(dt), "iso": dt.isoformat(), "outlet": au.clean_outlet(outlet), "title": clean(title), "url": link})
-    return {"talks": talks[:8], "usmedia": usm[:8]}
+    return {"talks": talks[:8], "usmedia": usm[:8], "every": talks + usm}
 
 
 # ===== The 60-second brief, by itself: the biggest stories now, each attributed to the newsroom whose headline it reads.
@@ -6424,7 +6558,7 @@ def run(page, items, groups, breaking, now, imgdir, prev):
                     ("clips", lambda: clips(page, prev.get("clips", []), now)),
                     ("ledes", lambda: ledes(now, prev.get("ledes", []))),
                     ("papers", lambda: papers(page, now)), ("eds", lambda: editorials(page, now)),
-                    ("canus", lambda: canus(items, now)), ("brief", lambda: brief(groups, now)),
+                    ("canus", lambda: canus_all(items, now, prev.get("canus"))), ("brief", lambda: brief(groups, now)),
                     ("otr", lambda: on_the_record(page, now)), ("mostread", lambda: most_read(now)),
                     ("smaller", lambda: smaller(items, page, now, imgdir)),
                     ("clocks", lambda: clock_topics(items, groups, now)),

@@ -204,6 +204,26 @@ check(_lw.war_headline("Iran war", "U.S., Israel resume major attacks on Iran af
 check(not _lw.war_headline("Iran war", "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes"), "another front is not the headline")
 check(not _lw.war_headline("Iran war", "Takaichi urges diplomacy as U.S.-Israeli strikes on Iran threaten energy supplies"), "nor another country's reaction")
 
+# A PHOTO OF SOME OTHER EVENT (Hannah, Sat Jan 2, 2027: "World leaders at G20" over the Iran war)
+_ih = "Trump says Iran Supreme Leader Ayatollah Mojtaba Khamenei was killed in new round of strikes"
+check(ap.other_event(_ih, "World leaders at G20."), "a G20 photo never illustrates the Iran war")
+check(ap.other_event(_ih, "Prime Minister Mark Carney shakes hands with Mark Rutte"), "nor does a handshake")
+check(not ap.other_event("Carney meets Trump at G7 summit in Evian", "Carney and Trump at the G7 summit"), "a summit story may use its own summit photo")
+check(not ap.other_event(_ih, "Rescue workers search through the rubble of a building following U.S. and Israeli strikes in Mashhad, northeastern Iran."), "a photo of the strikes is fine")
+check({"leader", "following"} <= ap.PHOTO_STOP, "'leader' and 'following' never tie a photo to a headline")
+check(not _lw.war_headline("Iran war", "Iran war escalation threatens oil price surge and inflation shock"), "what the war does to oil prices is not the war's headline")
+_n = ap.datetime(2027, 1, 2, 18, 0, tzinfo=ap.timezone.utc)
+_wl = [(_n - ap.timedelta(minutes=m), o, t, o) for m, o, t in [(5, "A", "Iran launches drones at Haifa port"), (60, "B", "Trump says Iran Supreme Leader Khamenei killed in strikes"),
+       (50, "C", "Iran's supreme leader Khamenei killed, Trump says"), (70, "D", "Supreme leader Khamenei is dead, Israel and U.S. say")]]
+check(_lw.war_lead_order(_wl, _wl)[0][1] in "BCD", "the headline is the development most newsrooms report, not just the newest line")
+# THE CANADA-U.S. SECTION KEEPS ITSELF CURRENT (Jan 2, 2027)
+_pub = ap.datetime(2026, 12, 20, tzinfo=ap.timezone.utc)
+check(str(ap.title_date("USTR hearing on CUSMA set for Jan. 12", _pub))[:10] == "2027-01-12", "'Jan. 12' in a December headline is next January")
+check(ap.title_date("Canada marks tariffs that began on Nov. 5", _pub) is None, "a date that has passed is not coming up")
+_tk = lambda t: [{"title": t, "iso": ap.datetime.now(ap.timezone.utc).isoformat(), "url": "x" + t, "outlet": "CBC News", "t": ""}]
+check(ap.canus_changes(_tk("Trump raises tariffs on Canadian cars to 35 per cent"), {})[0]["topic"] == "autos", "a new rate goes under its own figure")
+check(not ap.canus_changes(_tk("Ford calls for 35 per cent tariff on U.S. vehicles"), {}), "a demand is not a new rate")
+
 # BIG DISRUPTIONS ARE ONE STORY (Hannah, Thu Nov 12, 2026: the Microsoft outage, 74 countries including Canada, was cut
 # into scraps and never reached the top)
 import lead_check as lc  # noqa: E402
