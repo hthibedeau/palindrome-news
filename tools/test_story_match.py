@@ -216,6 +216,15 @@ _n = ap.datetime(2027, 1, 2, 18, 0, tzinfo=ap.timezone.utc)
 _wl = [(_n - ap.timedelta(minutes=m), o, t, o) for m, o, t in [(5, "A", "Iran launches drones at Haifa port"), (60, "B", "Trump says Iran Supreme Leader Khamenei killed in strikes"),
        (50, "C", "Iran's supreme leader Khamenei killed, Trump says"), (70, "D", "Supreme leader Khamenei is dead, Israel and U.S. say")]]
 check(_lw.war_lead_order(_wl, _wl)[0][1] in "BCD", "the headline is the development most newsrooms report, not just the newest line")
+for _s in ["Texas and South Carolina clash in an early season matchup of SEC heavyweights", "Brighton beats Man United 4-2 and rises to second in the Premier League",
+           "IIHF World Junior Championship", "Canada moves Schultz to top power-play unit ahead of quarterfinal clash with Slovakia"]:
+    check(ap.SPORT.search(_s), "no sports: " + _s[:50])
+check(not ap.SPORT.search("SEC charges crypto exchange with fraud") and not ap.SPORT.search("Premier Doug Ford meets league of mayors"), "the securities regulator and a premier are not sports")
+_br = {"brief": {"lines": ["Good afternoon.", "LeBlanc says Canada will not sign a bad trade deal, CTV News reports.", "Photos: Aftermath of strikes on Iran, Al Jazeera reports.", "That’s your brief."]},
+       "auto": {"top_n": 1, "stories": [{"title": "Trump says Iran supreme leader killed", "outlet": "CP24", "summary": "U.S. President Donald Trump said Iran’s supreme leader was killed Saturday in a new round of strikes. More to come."}]}}
+ap.brief_top(_br)
+check(_br["brief"]["lines"][1].startswith("U.S. President Donald Trump said Iran") and not any("Photos:" in x for x in _br["brief"]["lines"]), "the brief opens with the top story and reads no photo galleries")
+check(ap.file_photo("Carney, shown at a news conference in Ottawa on Dec. 16, has called for a ceasefire", _n) and not ap.file_photo("Trump speaks in Florida on Jan. 2", _n), "a picture dated two weeks ago is a file photo, year or no year")
 # THE CANADA-U.S. SECTION KEEPS ITSELF CURRENT (Jan 2, 2027)
 _pub = ap.datetime(2026, 12, 20, tzinfo=ap.timezone.utc)
 check(str(ap.title_date("USTR hearing on CUSMA set for Jan. 12", _pub))[:10] == "2027-01-12", "'Jan. 12' in a December headline is next January")

@@ -130,6 +130,9 @@ SPORT = re.compile(r"football|basketball|baseball|soccer|hockey|\bNHL\b|\bNFL\b|
                    r"World Series|Stanley Cup|Grey Cup|Blue Jays|Maple Leafs|Raptors|quarterback|"
                    # Canadian teams by their full names, and coaching news (Hannah, Wed Nov 11, 2026: the Edmonton Elks' new head coach was a clock's story)
                    r"(?:Edmonton|Calgary|Saskatchewan|Winnipeg|Hamilton|Toronto|Montreal|Ottawa|B\.?C\.?|Vancouver) (?:Elks|Stampeders|Roughriders|Blue Bombers|Tiger-Cats|Argonauts|Argos|Alouettes|Redblacks|Lions|Oilers|Flames|Jets|Senators|Canadiens|Canucks|Whitecaps|Wolfpack|Rogue|Victoire|Fleet|Frost|Charge|Sceptres)\b|"
+                   # games and leagues that got through (Sat Jan 2, 2027: an SEC game, the World Juniors and the Premier League)
+                   r"\bWorld Juniors?\b|World Junior (?:Hockey )?Championship|\bIIHF\b|\bPremier League\b|\bMan(?:chester)? (?:United|City)\b|\bHeisman\b|\bNFL Draft\b|"
+                   r"\bSEC (?:heavyweights|matchup|game|rivals?|title)\b|early season matchup|\b(?:gold|bronze)[- ]medal game\b|\bpower-play\b|\bquarter-?finals?\b|\bsemi-?finals?\b|\bRose Bowl\b(?! Game cancel)|\bUFC\b|\bGrand Slam\b|"
                    r"\bhead coach\b|\bgeneral manager\b.*\b(?:team|club|franchise)\b|"
                    # game stories that name no sport (Hannah, Sat Oct 31, 2026: "Cabana's long TD run, Kelly's 3 FGs" reached the top)
                    r"\bTDs?\b|touchdowns?|\bFGs?\b|field goals?|rushing yards|\binnings?\b|home runs?|hat trick|power play|"
@@ -696,6 +699,16 @@ def file_photo(cap, now=None):
             d = datetime.strptime(f"{m.group(1)[:3]} {m.group(2)} {m.group(3)}", "%b %d %Y").replace(tzinfo=timezone.utc)
         except ValueError:
             continue
+        if (now - d).days > FILE_PHOTO_DAYS:
+            return True
+    # a day with no year ("at a news conference in Ottawa on Dec. 16"): the last time that day came around
+    for m in re.finditer(r"\b(?:on|taken) (?:[A-Z][a-z]+day,? )?(" + _MONTHS + r")\.? (\d{1,2})\b(?!,? ?20\d\d)", cap):
+        try:
+            d = datetime.strptime(f"{m.group(1)[:3]} {m.group(2)} {now.year}", "%b %d %Y").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if (d - now).days > 1:
+            d = d.replace(year=now.year - 1)
         if (now - d).days > FILE_PHOTO_DAYS:
             return True
     y = re.search(r"\b(?:in|on|from) (20\d\d)\b", cap)  # "Bella Coola, B.C., in 2023."
@@ -1700,7 +1713,10 @@ def ledes(now, prev):
     def one(f):
         outlet, url = f
         for dt, o, title, link in w.rss(outlet, url)[:6]:
-            if not dt or (now - dt).total_seconds() > 18 * 3600 or re.search(r"/opinion|/video/|/podcast|/sports?/|/entertainment", link):
+            if not dt or (now - dt).total_seconds() > 18 * 3600 or re.search(r"/opinion|/video/|/podcast|/sports?/|/entertainment|/outkick|-betting/", link):
+                continue
+            # no sports, and no promo for the newsroom's own show ("This week on 'Sunday Morning'" was CBS's "top story", Jan 2, 2027)
+            if SPORT.search(title) or re.search(r"^(?:this week on|tonight on|coming up on|how to watch|full (?:episode|transcript|broadcast)|transcript:)", clean(title), re.I):
                 continue
             if link in prevm:
                 return prevm[link]
@@ -2011,6 +2027,51 @@ def brief(groups, now):
     lines += stories
     lines.append("That’s your brief. We’ll keep watching, so you don’t have to.")
     return {"edition": edition, "lines": lines}
+
+
+def ledes_from_fronts(res, now):
+    """WHAT AMERICA'S NEWSROOMS ARE REALLY LEADING WITH (Sat Jan 2, 2027: it showed each newsroom's newest item, so CBS
+    "led" with a book excerpt and Fox with a football preview on the day of the Iran war). The first real story on the
+    newsroom's own front page takes the card. A newsroom whose front page can't be read shows its newest report."""
+    fr = {re.sub(r"\W|news(?:hour)?$", "", f["o"].lower()): f for f in FRONTS or []}
+    def good(t, u):
+        return bool(u) and not SPORT.search(t + " " + u) and not NOT_NEWS.search(t + " " + u) and not re.search(r"/(?:video|videos|opinion|opinions|podcasts?|sports?|entertainment|lifestyle|shopping|games)/|live-?updates-?page$", u)
+    for i, l in enumerate(res.get("ledes") or []):
+        f = fr.get(re.sub(r"\W|news(?:hour)?$", "", l["o"].lower()))
+        if not f:
+            continue
+        pick = next(((t, u) for t, u in zip(f["h"], f.get("u") or []) if good(t, u) and _same_site(u, l["u"])), None)
+        if not pick or pick[1].split("?")[0] == l["u"].split("?")[0]:
+            continue
+        info = page_info(pick[1]) or {}
+        res["ledes"][i] = {"o": l["o"], "h": clean(pick[0]), "u": pick[1], "img": info.get("img", "") or "", "w": "top of its front page", "iso": now.isoformat(), "front": True}
+
+
+def _same_site(a, b):
+    from urllib.parse import urlparse
+    k = lambda u: re.sub(r"^(?:www|abcnews|feeds)\.", "", urlparse(u).netloc).split(".")[0]
+    return k(a) == k(b) or "abcnews" in a and "abcnews" in b or "abcnews" in a and "abc" in b
+
+
+def brief_top(res):
+    """THE BRIEF LEADS WITH THE TOP STORY (Sat Jan 2, 2027: the brief opened on trade and never mentioned the war at the top of
+    the page). Once the page's top stories are chosen, the brief opens with them, each credited, then goes on to the
+    rest. A photo gallery or a video title is never read out as news."""
+    b, a = res.get("brief"), res.get("auto") or {}
+    if not b or len(b.get("lines") or []) < 3:
+        return
+    body = [x for x in b["lines"][1:-1] if not re.match(r"\W*(?:photos?|in pictures|video|watch|gallery|live)\b", x, re.I)]
+    tops = []
+    for s in (a.get("stories") or [])[:a.get("top_n") or 1]:
+        t = clean(s.get("summary") or "")
+        m = re.match(r"(.{40,260}?(?<!\bU\.S)(?<!\b[A-Z])[.!?])(?:\s|$)", t)
+        say = (m.group(1) if m else clean(s.get("title") or "")).rstrip(".!?… ")
+        if len(say) > 20:
+            tops.append((f"{say}, {s.get('outlet')} reports.", _link_words(s.get("title") or "") | _link_words(say)))
+    for line, words in reversed(tops):
+        body = [x for x in body if len(_link_words(x) & words) < 3]
+        body.insert(0, line)
+    b["lines"] = [b["lines"][0]] + body[:6] + [b["lines"][-1]]
 
 
 # ===== The breakdown, by itself: any story carried by 6 or more independent newsrooms (house rule 1) gets a breakdown
@@ -4316,7 +4377,7 @@ def most_read_list(name, url):
             t = re.sub(r"^(Dished|Lifestyle|News|Canada|World|Crime|Entertainment|Politics|Business|Local)\s+(?=[A-Z‘'“])", "", t)
             t = re.sub(r"\s+(Crime|World|Entertainment|Canada|Politics|Business|Health|Sports?|Money)\s+\d+\s*(h|hr|hours?|min|d)\b.*$", "", t)
             u = a.group(1) if a.group(1).startswith("http") else "https://" + host + a.group(1)
-            if len(t) < 30 or NOT_STORY.search(t + " " + u) or any(o[1] == t for o in out):
+            if len(t) < 30 or SPORT.search(t + " " + u) or NOT_STORY.search(t + " " + u) or any(o[1] == t for o in out):
                 continue
             out.append((u, t))
             if len(out) >= 5:
@@ -6642,6 +6703,8 @@ def run(page, items, groups, breaking, now, imgdir, prev):
         print("event day failed:", e)
     try:  # the two top stories: Canadian ties first
         res["auto"] = pick_by_canada(res.get("auto") or {}, items, now, res.get("eds"), res.get("papers"), res.get("otr"), res.get("canus"), res.get("mostread"))
+        brief_top(res)
+        ledes_from_fronts(res, now)
     except Exception as e:
         print("autopilot pick failed:", e)
         if res.get("auto"):
