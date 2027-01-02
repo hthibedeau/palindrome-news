@@ -354,6 +354,9 @@ check(_or.official_photo("Beth Burke", "mayor of Smithville", "intl", "/tmp") is
 check(not _or._alone("Mark Carney Susan.JPG", "Mark Carney"), "a file name is not a caption")
 check(_or._org("president of the Canadian Federation of Independent Business") == "Canadian Federation of Independent Business", "the wider photo search is tied to the person's organization")
 check(_or._named_img('<img src="/a.jpg" alt="Adam Smith"><img src="/b.jpg" alt="Ada Smith&#039;s Headshot">', "https://x.ca/p", "Ada Smith") == "https://x.ca/b.jpg", "an official page's picture is matched on the full name only")
+_wh = next(o for o in _or.OFFICIAL if "whitehouse" in o[0])
+check(re.search(_wh[2], "Secretary of State") and not re.search(_wh[2], "a spokesperson for the Secretary of State"), "a U.S. cabinet secretary gets the White House portrait, a spokesperson never does (Jan 2, 2027)")
+check('history.scrollRestoration = \'manual\'' in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "index.html"), encoding="utf-8").read(), "a tap on New update opens the newest edition at the top (Jan 2, 2027)")
 check(all(os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", f)) for f, *_ in _or.PORTRAITS.values()), "every saved portrait is there")
 
 

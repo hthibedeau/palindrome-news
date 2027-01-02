@@ -1811,9 +1811,27 @@ header.site { border-bottom: 0; }
         const b = document.createElement('button');
         b.type = 'button'; b.className = 'newbar';
         b.innerHTML = '<i aria-hidden="true"></i>New update' + (label ? ' ' + esc(label) : '') + ' · Tap';
-        b.addEventListener('click', () => { location.replace(location.pathname + '?u=' + Date.now() + location.hash); });
+        // THE TAP GOES TO THE TOP (Hannah, Sat Jan 2, 2027: "can you click it so it goes to the top of the page if you're
+        // down below?"). However far down the reader is, the new edition opens at its top: no old place on the page is
+        // kept. On a section's own page (#/canada) it opens at the top of that section.
+        b.addEventListener('click', () => {
+          try { history.scrollRestoration = 'manual'; sessionStorage.setItem('pal-to-top', '1'); } catch (e) {}
+          window.scrollTo(0, 0);
+          location.replace(location.pathname + '?u=' + Date.now() + (/^#\//.test(location.hash) ? location.hash : ''));
+        });
         document.body.appendChild(b);
       };
+      // the new edition, just opened by that tap: stay at the top while the page fills in, until the reader moves
+      try {
+        if (sessionStorage.getItem('pal-to-top')) {
+          sessionStorage.removeItem('pal-to-top'); history.scrollRestoration = 'manual';
+          let on = true; const stop = () => { on = false; };
+          ['touchstart', 'wheel', 'keydown', 'pointerdown'].forEach((t) => addEventListener(t, stop, { once: true, passive: true }));
+          const up = () => { if (on && window.scrollY) window.scrollTo({ top: 0, behavior: 'instant' }); };
+          up(); [100, 400, 1000, 2000, 3500].forEach((ms) => setTimeout(up, ms));
+          setTimeout(() => { stop(); try { history.scrollRestoration = 'auto'; } catch (e) {} }, 4000);
+        }
+      } catch (e) {}
       if (!realFetch) return;
       const when = (iso) => { try { return new Date(iso).toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Toronto' }).replace(/\s?([ap])\.?m\.?/i, ' $1.m.'); } catch (e) { return ''; } };
       window.fetch = function (u, opts) {

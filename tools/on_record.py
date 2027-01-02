@@ -289,6 +289,9 @@ HOUSE = ("img/portraits/white-house.jpg", "Wikimedia Commons")
 OFFICIAL = [
     ("https://www.pm.gc.ca/en/cabinet", "Prime Minister of Canada", r"(?i)\bminister\b|secretary of state"),
     ("https://www.unifor.org/about-us/meet-leadership", "Unifor", r"Unifor"),
+    # the U.S. cabinet (Hannah, Sat Jan 2, 2027: "there's no picture of Marco Rubio. That should be easy to get")
+    ("https://www.whitehouse.gov/administration/the-cabinet/", "The White House",
+     r"(?i)^(?!.*\b(?:spokes\w+|deputy|former|adviser)\b).*(?:\bsecretary\b|attorney general|trade representative|\bdirector of|administrator|\bambassador\b)"),
 ]
 MPS = "https://www.ourcommons.ca/members/en/search/xml"
 _PAGES = {}
