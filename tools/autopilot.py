@@ -2551,6 +2551,110 @@ PERSONAL_US = re.compile(r"\b(lawsuit|sues|sued|defamation|libel|Epstein|indicte
                          r"health|hospital|birthday|memoir|book|pardon(?:s|ed)?)\b", re.I)
 
 
+# A WAR ABROAD HAS ITS OWN CANADIAN ANGLE (Hannah, Sat Jan 2, 2027: "The Canadian's angle on the top story is not
+# correct"). The top story was the renewed U.S.-Israeli war with Iran; its Canadian angle was "LeBlanc says Canada won't
+# accept bad trade deal despite new U.S. tariff threat". Two causes: a Canada-U.S. story moved off the top on a big news
+# day went into the big story's box with no check that it was about it (see angle_fits()), and "Canada raises travel
+# risk for Middle Eastern countries" was missed because it names the region, not Iran or Israel. Now, for a war or
+# attack abroad, the Canadian angle is what Canada says and does about it and the Canadians caught up in it: Ottawa's
+# own travel advisories for that region first, then Canadian reports that name the region AND say one of those things.
+# Canada-U.S. trade stories never go in it.
+WAR_WORDS = re.compile(r"\b(wars?|(?:air ?)?strikes?|attack(?:s|ed)?|missiles?|drones?|bomb(?:s|ed|ing|ings)?|invasion|invades?|offensive|"
+                       r"ceasefire|hostilities|troops|retaliat\w+|shell(?:ing|ed)|combat|airstrikes?)\b", re.I)
+WAR_REGIONS = [
+    ("Middle East", re.compile(r"\b(Iran(?:ian|ians)?|Tehran|Israel(?:i|is)?|Gaza|Palestin\w+|West Bank|Leban(?:on|ese)|Hezbollah|Hamas|Houthis?|"
+                               r"Iraq(?:i|is)?|Karbala|Syria(?:n|ns)?|Yemen(?:i|is)?|Mid-?east|Middle East(?:ern)?|(?:Persian )?Gulf (?:states?|countries|region)|"
+                               r"across (?:the )?Gulf|Qatar|Kuwait|Bahrain|U\.?A\.?E\.?|Dubai|Emirates|Saudi|Strait of Hormuz|Hormuz|Khamenei)(?!\w)", re.I),
+     ["Iran", "Israel and Palestine", "Israel", "Lebanon", "Iraq", "Syria", "Yemen", "Jordan", "Saudi Arabia", "Qatar", "Kuwait", "Bahrain",
+      "United Arab Emirates", "Oman", "Cyprus"]),
+    ("Ukraine", re.compile(r"\b(Ukrain\w+|Kyiv|Russian?s?|Moscow|Kremlin|Putin|Zelensk\w+|Kharkiv|Odesa|Donetsk|Crimea)\b", re.I),
+     ["Ukraine", "Russia", "Belarus", "Moldova"]),
+    ("Cuba", re.compile(r"\b(Cubans?|Cuba|Havana)\b", re.I), ["Cuba"]),
+    ("Venezuela", re.compile(r"\b(Venezuela(?:n|ns)?|Caracas|Maduro)\b", re.I), ["Venezuela"]),
+    ("Taiwan", re.compile(r"\b(Taiwan(?:ese)?|Taipei)\b", re.I), ["Taiwan"]),
+]
+# what makes a Canadian headline about the war: what Ottawa says or does, and Canadians in it or hit by it
+WAR_CANADA = re.compile(r"\b(travel|advisor(?:y|ies)|avoid|warns?|warning|evacuat\w+|consular|embass(?:y|ies)|stranded|shelter|airspace|flights?|"
+                        r"Canadians (?:in|from|abroad|told|urged|stuck|trapped|killed|injured)|Global Affairs|Anand|Carney|Ottawa|Poilievre|McGuinty|"
+                        r"Armed Forces|troops|soldiers|warship|frigate|condemns?|statement|de-?escalat\w+|diplomacy|ceasefire|sanctions?|aid|"
+                        r"Iranian[- ]Canadians?|Ukrainian[- ]Canadians?|Lebanese[- ]Canadians?|diaspora|protest\w*|rall(?:y|ies)|oil|gas(?:oline)? prices?|"
+                        r"refugees?|killed|dead)\b", re.I)
+TRADE_ONLY = re.compile(r"\b(tariffs?|trade (?:deal|talks|war)|CUSMA|USMCA|softwood|dairy|LeBlanc)\b", re.I)
+WAR_ANGLE_HOURS = 36
+WAR_ADVISORIES = "https://travel.gc.ca/travelling/advisories"
+
+
+def war_region(name, titles):
+    """(region, its pattern, its countries) when the story is a war or attack abroad, else None: its own headline names
+    the region, most of its reports do, and the fighting is in the headline or in at least two reports."""
+    titles = [t for t in titles if t]
+    if not (WAR_WORDS.search(name) or sum(1 for t in titles if WAR_WORDS.search(t)) >= 2):
+        return None
+    for reg in WAR_REGIONS:
+        if reg[1].search(name) and (not titles or sum(1 for t in titles if reg[1].search(t)) * 2 >= len(titles)):
+            return reg
+    return None
+
+
+def war_angle_ok(title, reg):
+    """A Canadian headline about this war: it names Canada and the region, and says what Canada or Canadians are doing."""
+    return bool(CAN_TIE.search(title) and reg[1].search(title) and WAR_CANADA.search(title) and not TRADE_ONLY.search(title))
+
+
+def parse_advisories(page, reg, now):
+    """Ottawa's travel advisories for the region, from its own table, in one line; only when some of them changed in
+    the last three days, so an old standing warning is never shown as news. None otherwise."""
+    from zoneinfo import ZoneInfo
+    east, rows = ZoneInfo("America/Toronto"), []
+    for tr in re.findall(r"<tr\b.*?</tr>", page or "", re.S):
+        m = re.search(r'href="[^"]*/destinations/[^"]+"[^>]*>([^<]+)</a>', tr)
+        lv = re.search(r"Avoid (?:all|non-essential) travel", tr)
+        ts = re.search(r"(\d{4}-\d\d-\d\d \d\d:\d\d)", tr)
+        if m and lv and ts and _h.unescape(m.group(1)).strip() in reg[2]:
+            rows.append((_h.unescape(m.group(1)).strip(), lv.group(0), datetime.strptime(ts.group(1), "%Y-%m-%d %H:%M").replace(tzinfo=east)))
+    if not rows or (now - max(r[2] for r in rows)).total_seconds() > 72 * 3600:
+        return None
+    rows.sort(key=lambda r: reg[2].index(r[0]))
+    bits = []
+    for level in ("Avoid all travel", "Avoid non-essential travel"):
+        c = [r[0] for r in rows if r[1] == level]
+        if c:
+            bits.append(level + ": " + ", ".join(c))
+    return {"outlet": "Government of Canada", "title": "Travel advisories", "url": WAR_ADVISORIES, "t": "", "checked": True,
+            "what": "; ".join(bits) + f" (updated {w.eastern(max(r[2] for r in rows).astimezone(timezone.utc))})"}
+
+
+_ADV = {}
+
+
+def war_advisories(reg, now):
+    if reg[0] not in _ADV:
+        try:
+            _ADV[reg[0]] = parse_advisories(curl(WAR_ADVISORIES, 20), reg, now)
+        except Exception as e:
+            print("travel advisories failed:", e)
+            _ADV[reg[0]] = None
+    return _ADV[reg[0]]
+
+
+def angle_fits(story, big):
+    """May this Canada-U.S. story go in the big story's Canadian angle box? Only when the big story is that event (a
+    U.S. election), is itself about Canada-U.S. business (trade, tariffs, the border), or shares its actual subject.
+    Otherwise it goes to the Canada desk."""
+    t, bt = story.get("title") or "", big.get("title") or ""
+    reps = [r.get("title") or "" for r in big.get("reports") or []]
+    reg = war_region(bt, reps)
+    if reg:
+        return war_angle_ok(t, reg)
+    if big.get("event_us") or big.get("us_election"):
+        return True
+    if US_STORY.search(bt) and US_POLITICS.search(bt) and not PERSONAL_US.search(bt):
+        a, b = ({m.group(1).lower().rstrip("s") for m in TOPIC.finditer(x)} for x in (t, bt))
+        if a & b:
+            return True
+    return shares_subject(t, angle_subjects(bt, [(None, "", x, "") for x in reps]) - {"trump"})
+
+
 def _angle(name, words, mine, recent, eds, papers, otr, pool, anchor_words=None):
     """The Canadian angle for one story from another country, or None. `mine` = the story's own reports."""
     import autoupdate as au
@@ -2580,8 +2684,11 @@ def _angle(name, words, mine, recent, eds, papers, otr, pool, anchor_words=None)
     topics = {m.group(1).lower().rstrip("s") for m in TOPIC.finditer(name + " " + " ".join(x[2] for x in mine[:6]))}
 
     head = name.lower()
+    war = war_region(name, [x[2] for x in mine])
 
     def about(title):
+        if war:  # A WAR ABROAD HAS ITS OWN CANADIAN ANGLE
+            return war_angle_ok(title, war)
         # a Canadian party ("Alberta Republican Party") is not the American one, and a label is not a subject:
         # the headline must name something the story is actually about (one of its people, places or issues)
         if is_us and CAN_PARTY.search(title) and not US_TIE_STRICT.search(title):
@@ -2617,6 +2724,8 @@ def _angle(name, words, mine, recent, eds, papers, otr, pool, anchor_words=None)
             break
         if not CAN_TIE.search(title) or not about(title):
             continue
+        if war and (datetime.now(timezone.utc) - dt).total_seconds() > WAR_ANGLE_HOURS * 3600:
+            continue
         if au.OPINION.search(title + " " + link) or SPORT.search(title + " " + link) or VIDEO.search(link + " " + title):
             continue
         add(dt.isoformat(), w.eastern(dt), au.clean_outlet(outlet), title, link)
@@ -2624,7 +2733,7 @@ def _angle(name, words, mine, recent, eds, papers, otr, pool, anchor_words=None)
     # the Canada-U.S. relationship today, only for a U.S. story that touches it: trade, tariffs, the border, defence,
     # energy, immigration, the election (Hannah, Sat Oct 31, 2026: "there isn't really a Canadian angle to the Trump
     # lawsuit. Why would that be pulled in?" A story is not about Canada because Trump's name is in it)
-    if is_us and (US_ELECTION.search(name) or (US_POLITICS.search(name) and TOPIC.search(name))) and not PERSONAL_US.search(name):
+    if not war and is_us and (US_ELECTION.search(name) or (US_POLITICS.search(name) and TOPIC.search(name))) and not PERSONAL_US.search(name):
         for x in pool:  # the Canada-U.S. relationship today, newest first
             if len(picked) >= ANGLE_MAX:
                 break
@@ -2634,6 +2743,9 @@ def _angle(name, words, mine, recent, eds, papers, otr, pool, anchor_words=None)
                 if p_.get("cat") in ("pm", "mp") and about(p_["hed"] + " " + p_.get("summary", ""))][:2]
     views = [{"outlet": e[0], "kind": e[1], "title": e[2], "url": e[3]} for e in (eds or []) if about(e[2]) and CAN_TIE.search(e[2])][:2]
     views += [{"outlet": p_["inst"], "kind": "Think tank", "title": p_["t"], "url": p_["u"]} for p_ in (papers or []) if about(p_["t"]) and CAN_TIE.search(p_["t"])][:2]
+    if war:
+        adv = war_advisories(war, datetime.now(timezone.utc))
+        official = ([adv] if adv else []) + official
     # A STOP TO AIR TRAVEL (Hannah, Fri Nov 13, 2026: the FAA's nationwide ground stop "needs the Canadian angle").
     # When the story is flights grounded or halted, the Canadian angle is what it means for Canadians flying: Canadian
     # newsrooms' reports on Canadian airlines, airports and travellers, newest first, plus the official places to check
@@ -2653,7 +2765,7 @@ def _angle(name, words, mine, recent, eds, papers, otr, pool, anchor_words=None)
             official = (official + checked_sources(AIR_OFFICIAL, AIR_INTEL))[:6]
     if not (picked or official or views):
         return None
-    return {"story": name or (words[0] if words else ""), "us": is_us, "specific": specific, "stories": picked, "official": official, "views": views}
+    return {"story": name or (words[0] if words else ""), "us": is_us and not war, "specific": specific, "stories": picked, "official": official, "views": views}
 
 
 def _recent(items, now):
@@ -2972,7 +3084,8 @@ def _select(auto, cands, ranked, tier):
         for s in top2[1:]:
             if s is partner:
                 continue
-            to = "canangle" if s.get("canus") else "canada" if s.get("canada") == "canadian" else ""
+            # the Canadian angle only when it is about the big story; otherwise the Canada desk (angle_fits(), Jan 2, 2027)
+            to = "canangle" if s.get("canus") and angle_fits(s, top2[0]) else "canada" if s.get("canada") == "canadian" or s.get("canus") else ""
             if to:
                 auto["moved"].append({"to": to, "key": s.get("key"), "title": s.get("title"), "url": s.get("url"), "outlet": s.get("outlet"),
                                       "t": s.get("t"), "iso": s.get("iso") or s.get("newest"), "summary": s.get("summary") or "",
@@ -3610,6 +3723,42 @@ def _angle_pages(name, now):
         title = re.sub(r"\s*[|–-]\s*(CTV News|CBC News|Global News|BNN Bloomberg|CP24|Toronto Star|National Post)\s*$", "", title)
         out.append((dt, o, title, link))
     return out
+
+
+def war_angle_search(res, now):
+    """A WAR ABROAD AT THE TOP: search the news for Canada's side of it, every update, like the election's."""
+    import autoupdate as au
+    a = res.get("auto") or {}
+    for st in a.get("stories", [])[:a.get("top_n") or 1]:
+        reg = None if st.get("canada") == "canadian" else war_region(st.get("title") or "", [r.get("title") or "" for r in st.get("reports") or []])
+        if not reg:
+            continue
+        where = list(dict.fromkeys(m.group(1) for m in reg[1].finditer(st["title"] + " " + " ".join(r.get("title") or "" for r in st.get("reports") or []))))
+        land = next((c for c in reg[2] if any(c.lower() in x.lower() for x in where)), reg[0])
+        found = []
+        for q in dict.fromkeys([f"{reg[0]} Canada travel advisory", f"Canadians in {land}", f"Carney {land}", f"Anand {land}", f"{land} strikes Canada"]):
+            try:
+                found += _news_search(q)
+            except Exception as e:
+                print("war angle search failed:", q, e)
+        box = (res.get("canangle") or {}).get(st["key"]) or {"story": st["title"], "us": False, "specific": 0, "stories": [], "official": [], "views": []}
+        for dt, o, title, link in sorted(found, key=lambda x: x[0], reverse=True):
+            if not (0 <= (now - dt).total_seconds() + 600 <= WAR_ANGLE_HOURS * 3600) or not war_angle_ok(title, reg):
+                continue
+            if SPORT.search(title) or NOT_NEWS.search(title) or au.OPINION.search(title + " " + link) or len(box["stories"]) >= ANGLE_MAX:
+                continue
+            if any(link.split("?")[0] == x["url"].split("?")[0] or same_report(title, x["title"]) or len(_link_words(title) & _link_words(x["title"])) >= 4 for x in box["stories"]):
+                continue
+            box["stories"].append({"t": w.eastern(dt), "iso": dt.isoformat(), "outlet": o, "title": clean(title), "url": link,
+                                   "ca": bool(CAN_OUTLET.search(o)), "tie": "", "searched": True})
+        box["stories"].sort(key=lambda x: x.get("iso") or "", reverse=True)
+        if not box["official"]:
+            adv = war_advisories(reg, now)
+            box["official"] = [adv] if adv else []
+        box["checked"] = now.isoformat()
+        if box["stories"] or box["official"]:
+            res.setdefault("canangle", {})[st["key"]] = box
+        print(f"Canadian angle on the war ({reg[0]}): {len(box['stories'])} reports, {len(box['official'])} official")
 
 
 def angle_search(res, now):
@@ -6398,6 +6547,7 @@ def run(page, items, groups, breaking, now, imgdir, prev):
         res["canangle"] = canadian_angle(items, keyed, now, res.get("eds"), res.get("papers"), res.get("otr"), res.get("canus"))
         place_moved_angle(res)  # BIG NEWS DAY: a Canada-U.S. top story moves into the big story's Canadian angle
         angle_search(res, now)  # THE CANADIAN ANGLE, SEARCHED: what the feeds missed
+        war_angle_search(res, now)  # a war abroad at the top: Canada's side of it
         # last word: a story the page shows as Canadian never carries a Canadian angle box, whatever step added it
         canadian_keys = {s_["key"] for s_ in a.get("stories", []) + a.get("more", []) if s_.get("canada") == "canadian"}
         for k_ in list(res.get("canangle") or {}):

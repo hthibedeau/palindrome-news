@@ -166,6 +166,31 @@ _auto = {}
 ap._select(_auto, [nvda, scoop], [nvda, scoop], lambda x: 0)
 check(_auto["top_n"] == 1 and _auto["moved"] and _auto["moved"][0]["to"] == "canada", "a smaller Canadian story still moves to the Canada desk")
 
+# A WAR ABROAD HAS ITS OWN CANADIAN ANGLE (Hannah, Sat Jan 2, 2027: LeBlanc on tariffs was the Canadian angle on the Iran war)
+_iran = {"key": "ir", "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18", "canada": "none", "judgment": "national",
+         "independent": 7, "carriers": 10, "fronts": 9, "fronts_ca": 5, "weight": 43, "popular": 0, "url": "i1", "reports": [
+             {"title": "Iran launches retaliatory strikes across Gulf after U.S.-Israeli attacks"},
+             {"title": "New U.S. and Israeli strikes on Iran put regional allies on edge"},
+             {"title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers"}]}
+_lebl = {"key": "lb", "title": "LeBlanc says Canada won\u2019t accept bad trade deal despite new U.S. tariff threat", "canada": "canadian", "canus": True,
+         "judgment": "national", "independent": 6, "carriers": 8, "fronts": 1, "fronts_ca": 1, "weight": 56, "popular": 0, "url": "l1"}
+_reg = ap.war_region(_iran["title"], [r["title"] for r in _iran["reports"]])
+check(_reg and _reg[0] == "Middle East", "the Iran war is a war in the Middle East")
+check(not ap.angle_fits(_lebl, _iran), "LeBlanc on tariffs is not the Canadian angle on the Iran war")
+check(ap.angle_fits(_lebl, {"title": "Trump threatens higher auto tariffs on allies", "reports": []}), "LeBlanc on tariffs is the Canadian angle on a U.S. tariff story")
+check(ap.angle_fits(_lebl, {"title": "Democrats win the House", "event_us": True, "event_day": "U.S. midterm elections"}), "on U.S. election night a Canada-U.S. story still goes in the angle (Nov 3)")
+_auto = {}
+ap._select(_auto, [_iran, _lebl], [_iran, _lebl], lambda x: 0)
+check(_auto["moved"] and _auto["moved"][0]["to"] == "canada", "it moves to the Canada desk instead, not lost")
+check(ap.war_angle_ok("Canada raises travel risk for Middle Eastern countries as conflict escalates", _reg), "Ottawa's Middle East travel warning is the Canadian angle")
+check(not ap.war_angle_ok("Some Canadian Jews don\u2019t use Zionist label because Israel\u2019s foes have stigmatized it. But it must be reclaimed, say advocates", _reg), "a feature on a label is not")
+check(not ap.war_angle_ok("Ottawa invites NATO chief to Arctic as it seeks to head off threats to sovereignty", _reg), "nor is the Arctic")
+check(ap.war_region("Trump auto tariffs hit Canada", ["Trump auto tariffs hit Canada"]) is None, "a tariff story is not a war")
+_row = '<tr><td><a href="https://travel.gc.ca/destinations/iran">Iran</a></td><td>Avoid all travel</td><td>2027-01-02 02:52</td></tr>'
+_d = ap.parse_advisories(_row, _reg, ap.datetime(2027, 1, 2, 15, 0, tzinfo=ap.timezone.utc))
+check(_d and _d["what"].startswith("Avoid all travel: Iran"), "Ottawa's own advisory is read from its table")
+check(ap.parse_advisories(_row, _reg, ap.datetime(2027, 1, 9, 15, 0, tzinfo=ap.timezone.utc)) is None, "an old standing advisory is not news")
+
 # BIG DISRUPTIONS ARE ONE STORY (Hannah, Thu Nov 12, 2026: the Microsoft outage, 74 countries including Canada, was cut
 # into scraps and never reached the top)
 import lead_check as lc  # noqa: E402
