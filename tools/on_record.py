@@ -281,6 +281,7 @@ PORTRAITS = {
     "Brian Kingston": ("img/portraits/brian-kingston.jpg", "Canadian Vehicle Manufacturers’ Association", r"Vehicle Manufacturers|CVMA", "https://www.cvma.ca/about/"),
     "Flavio Volpe": ("img/portraits/flavio-volpe.jpg", "Automotive Parts Manufacturers’ Association", r"Parts Manufacturers|APMA", "https://www.apma.ca/about"),
     "Lana Payne": ("img/portraits/lana-payne.jpg", "Unifor", r"Unifor|union", "https://www.unifor.org/about-us/meet-leadership"),
+    "Mike Morrice": ("img/portraits/mike-morrice.jpg", "Green Party of Canada", r"Green", "https://www.greenparty.ca/en/mike-morrice"),
     "Lucas Malinowski": ("img/portraits/lucas-malinowski.jpg", "Canadian Auto Dealer", r"Global Automakers", "https://canadianautodealer.ca/2026/06/gac-names-lucas-malinowski-as-new-president-and-ceo/"),
 }
 # A statement from the White House, or from a spokesperson nobody has a photo of, shows the building, never another person.
@@ -289,6 +290,9 @@ HOUSE = ("img/portraits/white-house.jpg", "Wikimedia Commons")
 OFFICIAL = [
     ("https://www.pm.gc.ca/en/cabinet", "Prime Minister of Canada", r"(?i)\bminister\b|secretary of state"),
     ("https://www.unifor.org/about-us/meet-leadership", "Unifor", r"Unifor"),
+    # the NDP leader has no House of Commons portrait when he isn't a sitting MP (Hannah, Sat Jan 2, 2027: "there's no
+    # picture for Avi Lewis"): the party's own team page
+    ("https://www.ndp.ca/team/", "NDP", r"(?i)^(?!.*\b(?:spokes\w+|provincial|ontario|b\.c\.|alberta|manitoba)\b).*\b(?:NDP|New Democrat\w*)\b"),
     # the U.S. cabinet (Hannah, Sat Jan 2, 2027: "there's no picture of Marco Rubio. That should be easy to get")
     ("https://www.whitehouse.gov/administration/the-cabinet/", "The White House",
      r"(?i)^(?!.*\b(?:spokes\w+|deputy|former|adviser)\b).*(?:\bsecretary\b|attorney general|trade representative|\bdirector of|administrator|\bambassador\b)"),
@@ -326,7 +330,9 @@ def _mp_img(name):
     if len(ids) != 1:
         return None
     m = re.search(r'/Content/Parliamentarians/Images/OfficialMPPhotos/[^"\s]+\.jpg', ap.curl(f"https://www.ourcommons.ca/members/en/{ids[0]}") or "")
-    return "https://www.ourcommons.ca" + m.group(0) if m else None
+    from html import unescape
+    from urllib.parse import quote
+    return "https://www.ourcommons.ca" + quote(unescape(m.group(0))) if m else None  # accents in the file name (Yves-François Blanchet)
 
 
 def official_photo(name, role, cat, imgdir):

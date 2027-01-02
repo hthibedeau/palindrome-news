@@ -191,6 +191,19 @@ _d = ap.parse_advisories(_row, _reg, ap.datetime(2027, 1, 2, 15, 0, tzinfo=ap.ti
 check(_d and _d["what"].startswith("Avoid all travel: Iran"), "Ottawa's own advisory is read from its table")
 check(ap.parse_advisories(_row, _reg, ap.datetime(2027, 1, 9, 15, 0, tzinfo=ap.timezone.utc)) is None, "an old standing advisory is not news")
 
+# A WAR IS ONE STORY, AND EACH FRONT IS ITS OWN (Hannah, Sat Jan 2, 2027: Gaza's headline led the Iran war)
+import lead_check as _lw  # noqa: E402
+_wr = [(None, f"Newsroom {i}", t, "") for i, t in enumerate(["Iran launches retaliatory strikes across Gulf after U.S.-Israeli attacks", "New U.S. and Israeli strikes on Iran put regional allies on edge",
+       "Trump vows to strike Iran until military objectives \"completed\"", "Gen. Caine details U.S.-Israeli strikes on Iran", "U.S., Israel resume major attacks on Iran after 10 months of war",
+       "Tehran retaliates after new US-Israeli strikes on Iran", "Explosions reported across Iran", "Carney calls for immediate ceasefire after renewed U.S.-Israeli strikes on Iran"])]
+_gz = [(None, f"Newsroom {i}", "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18", "") for i in range(3)]
+check([t[0] for t in _lw.war_themes(_wr + _gz)] == ["Iran war", "Gaza war"], "the Iran war is one story, Gaza its own beside it")
+check(not _lw.war_themes(_gz), "routine war coverage is grouped as before")
+check(not any(dict(_lw.WAR_PLACES)["Iran war"].search(r[2]) for r in _gz), "Gaza's report never joins the Iran story")
+check(_lw.war_headline("Iran war", "U.S., Israel resume major attacks on Iran after 10 months of war"), "the war itself can be the headline")
+check(not _lw.war_headline("Iran war", "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes"), "another front is not the headline")
+check(not _lw.war_headline("Iran war", "Takaichi urges diplomacy as U.S.-Israeli strikes on Iran threaten energy supplies"), "nor another country's reaction")
+
 # BIG DISRUPTIONS ARE ONE STORY (Hannah, Thu Nov 12, 2026: the Microsoft outage, 74 countries including Canada, was cut
 # into scraps and never reached the top)
 import lead_check as lc  # noqa: E402
@@ -356,6 +369,11 @@ check(_or._org("president of the Canadian Federation of Independent Business") =
 check(_or._named_img('<img src="/a.jpg" alt="Adam Smith"><img src="/b.jpg" alt="Ada Smith&#039;s Headshot">', "https://x.ca/p", "Ada Smith") == "https://x.ca/b.jpg", "an official page's picture is matched on the full name only")
 _wh = next(o for o in _or.OFFICIAL if "whitehouse" in o[0])
 check(re.search(_wh[2], "Secretary of State") and not re.search(_wh[2], "a spokesperson for the Secretary of State"), "a U.S. cabinet secretary gets the White House portrait, a spokesperson never does (Jan 2, 2027)")
+_nd = next(o for o in _or.OFFICIAL if "ndp.ca" in o[0])
+check(re.search(_nd[2], "NDP leader") and not re.search(_nd[2], "Ontario NDP leader"), "Avi Lewis gets the NDP's own portrait; a provincial leader never does (Jan 2, 2027)")
+check(re.search(r'class="cu-list cu-next" data-asof="\d{4}-\d\d-\d\d"', open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "index.html"), encoding="utf-8").read()), "What comes next says what day it was written, so a passed date never comes back in a new year (Jan 2, 2027)")
+check(not _lw.war_headline("Iran war", "Trump\u2019s strategy for the third phase of the Iran war"), "an analysis is not the headline")
+check(_lw.war_headline("Iran war", "Trump says Iran Supreme leader dead after US-Israeli strikes"), "the biggest development is")
 check('history.scrollRestoration = \'manual\'' in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "index.html"), encoding="utf-8").read(), "a tap on New update opens the newest edition at the top (Jan 2, 2027)")
 check(all(os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", f)) for f, *_ in _or.PORTRAITS.values()), "every saved portrait is there")
 

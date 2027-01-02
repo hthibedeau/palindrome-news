@@ -1291,6 +1291,12 @@ def build_story(g, now, imgdir, prev):
     if independent(reps) >= SIX_SOURCES:
         nat = [x for x in looks if NATIONAL_DESK.search(x[3]) and not LOCAL_DESK.search(x[3])]
         looks = nat[:5] + [x for x in looks if x not in nat]
+    # A WAR IS ONE STORY (Hannah, Sat Jan 2, 2027): its headline is the war itself, newest first, not another front or
+    # another country's reaction. Canada's own response is the Canadian angle on it (lead_check.war_headline())
+    import lead_check as lc
+    if g.get("theme") in lc.WAR_NAMES:
+        itself = sorted([x for x in looks if lc.war_headline(g["theme"], x[2]) and not CAN_TIE.search(x[2])], key=lambda x: x[0], reverse=True)
+        looks = itself[:6] + [x for x in looks if x not in itself and not CAN_TIE.search(x[2])] or looks
     for r in looks[:8]:
         pi = page_info(r[3])
         if len(pi.get("desc", "")) >= 40:

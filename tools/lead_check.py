@@ -171,6 +171,50 @@ def disruption_themes(rows):
     return out
 
 
+# A WAR IS ONE STORY, AND EACH FRONT IS ITS OWN (Hannah, Sat Jan 2, 2027: the day the U.S. and Israel resumed the war on
+# Iran, the top headline was Friday's "A stark new year for Palestinians in Gaza". The war was told in dozens of
+# headlines sharing few words, so it was cut into scraps, and "Israeli" joined one scrap to Gaza's story. She agreed the
+# headline should follow the main story, "so Iran leads and Gaza stands on its own".) When WAR_OUTLETS newsrooms carry
+# headlines naming the same country AND fighting, that war is a running story for the run, like a big disruption. Once
+# one war is that big, any other front with WAR_SIDE_OUTLETS newsrooms is kept as its own story beside it. Routine war
+# coverage below that is grouped as before. It lets go by itself when the headlines stop.
+WAR_OUTLETS, WAR_SIDE_OUTLETS = 8, 3
+WAR = re.compile(r"\b(wars?|(?:air ?)?strikes?|struck|attack(?:s|ed|ing)?|missiles?|drones?|bomb(?:s|ed|ing|ings)?|invasion|invades?|offensive|"
+                 r"ceasefire|hostilities|combat|retaliat\w+|shell(?:ing|ed)|explosions?|military|supreme leader|troops)\b", re.I)
+WAR_PLACES = [
+    ("Iran war", re.compile(r"\b(Iran(?:ian|ians)?|Tehran|Khamenei|Mashhad|Isfahan|Strait of Hormuz)\b", re.I)),
+    ("Gaza war", re.compile(r"\b(Gaza(?:ns?)?|Palestinians?|Hamas|Rafah|Khan Younis)\b", re.I)),
+    ("Lebanon war", re.compile(r"\b(Leban(?:on|ese)|Hezbollah|Beirut)\b", re.I)),
+    ("Ukraine war", re.compile(r"\b(Ukrain\w+|Kyiv|Kharkiv|Odesa|Zelensk\w+)\b", re.I)),
+    ("Cuba war", re.compile(r"\b(Cubans?|Cuba|Havana)\b", re.I)),
+    ("Venezuela war", re.compile(r"\b(Venezuela(?:n|ns)?|Caracas)\b", re.I)),
+    ("Taiwan war", re.compile(r"\b(Taiwan(?:ese)?|Taipei)\b", re.I)),
+]
+WAR_NAMES = {n for n, _ in WAR_PLACES}
+
+
+def war_themes(rows):
+    """The day's wars as running themes, biggest first. rows: (when, outlet, headline, link)."""
+    count = {n: {(o or "").replace(" (subscribers)", "") for _, o, t, _ in rows if WAR.search(t) and rx.search(t)} - {""} for n, rx in WAR_PLACES}
+    if max(len(c) for c in count.values()) < WAR_OUTLETS:
+        return []
+    return [(n, n, WAR, dict(WAR_PLACES)[n]) for n, c in sorted(count.items(), key=lambda kv: -len(kv[1])) if len(c) >= WAR_SIDE_OUTLETS]
+
+
+WAR_ACTORS = r"Trump|U\.?S\.?|United States|America\w*|Pentagon|White House|Israel\w*|Netanyahu|Russia\w*|Putin|Moscow"
+
+
+def war_headline(theme, title):
+    """Is this headline the war itself? Its main clause (before "as", "amid", "after" ...) names the country and the
+    fighting, and it opens with one of the sides, not with another country's reaction or what it means for us."""
+    rx = dict(WAR_PLACES)[theme]
+    main = re.split(r"(?i),? (?:as|amid|after|while|despite|following) |[;:] ", title)[0]
+    opens = " ".join(title.split()[:4])
+    return bool(rx.search(main) and WAR.search(main) and not title.rstrip().endswith("?")
+                and (rx.search(opens) or re.search(r"\b(?:" + WAR_ACTORS + r")(?!\w)", opens))
+                and not re.search(r"(?i)\b(what|why|how|who|watch|live|video|photos?|explain\w*|analysis|timeline|inside|strategy|phase|opinion|could|may|might|summons|condemns)\b", title))
+
+
 GENERIC_NAMES = {"democrats", "democrat", "democratic", "republicans", "republican", "gop", "liberals", "liberal",
                  "conservatives", "conservative", "ndp", "canadians", "canadian", "americans", "american", "u.s", "us",
                  "senate", "house", "congress", "federal", "mps", "tories"}
@@ -278,7 +322,8 @@ def rank(items=None, now=None):
     def fits(t, ra, rb):
         return bool(ra.search(t) and rb.search(t))
     # the day's big disruptions join the hand-named themes for this run (THEMES is read again by autopilot.py)
-    THEMES[:] = disruption_themes([r for g in groups for r in g["rows"]]) + BASE_THEMES
+    every = [r for g in groups for r in g["rows"]]
+    THEMES[:] = war_themes(every) + disruption_themes(every) + BASE_THEMES
     for tname, _, ra, rb in THEMES:
         free = [g for g in groups if not g.get("theme")]  # a headline already in one theme's story stays there
         whole = [g for g in free if fits(g["lead"][0], ra, rb)]

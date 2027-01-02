@@ -1998,7 +1998,7 @@ header.site { border-bottom: 0; }
       </div>
       <div class="cu-col">
         <h3>What comes next</h3>
-        <ol class="cu-list cu-next">
+        <ol class="cu-list cu-next" data-asof="2026-10-27">
           <li><span class="cu-when">Thu Oct. 29–Fri Oct. 30</span><p><b>Canada–EU summit in Montreal.</b> Carney hosts European Council President António Costa and European Commission President Ursula von der Leyen, who has proposed making Canada the EU’s first associate member, AP reports.</p><small><a href="https://www.canada.ca/en/global-affairs/news/2026/10/media-accreditation-for-the-canada-eu-summit.html" target="_blank" rel="noopener">Global Affairs Canada</a> · <a href="https://abcnews.com/Business/wireStory/carney-trump-moving-closer-canadas-trade-demands-midterms-137585685" target="_blank" rel="noopener">The Associated Press</a></small></li>
           <li><span class="cu-when">Fri Oct. 30</span><p><b>Changes to the 50% U.S. tariff list take effect.</b> Plywood sheets, packing crates and some machinery come off; valves, carpets, waste products and others go on.</p><small><a href="https://www.whitehouse.gov/fact-sheets/2026/10/fact-sheet-president-donald-j-trump-further-modifies-canadian-products-subject-to-tariffs-under-section-338/" target="_blank" rel="noopener">White House (fact sheet)</a> · <a href="https://www.kiro7.com/news/business/trump-seeking-help/62FHGFJOCY54FIJNTZGJZ46BP4/" target="_blank" rel="noopener">The Associated Press</a> · <a href="https://bnnbloomberg.ca/tariffs/2026/10/23/trump-to-remove-50-tariffs-on-some-canadian-goods-heres-what-we-know" target="_blank" rel="noopener">BNN Bloomberg (CTV News)</a></small></li>
           <li><span class="cu-when">Tue Nov. 3</span><p><b>U.S. midterms.</b> Maine and Michigan, both tied closely to Canada, have competitive races. Sen. Susan Collins, in a toss-up race, won tariff exemptions for Maine producers on Oct. 23, and Michigan Republican Senate candidate Mike Rogers says “we need to end this tariff war now.” Canadian officials told industry groups last week they did not expect a deal before the vote, CBC News reported; Trump said Sunday a deal might come before the midterms, or take months, AP reports.</p><small><a href="https://abcnews.com/Business/wireStory/carney-trump-moving-closer-canadas-trade-demands-midterms-137585685" target="_blank" rel="noopener">The Associated Press</a> · <a href="https://www.cbc.ca/news/politics/carney-trump-trade-deal-midterms-9.7387484" target="_blank" rel="noopener">CBC News</a> · <a href="https://www.atlanticcouncil.org/blogs/econographics/how-the-trade-war-with-canada-is-hitting-us-states-and-could-sway-midterm-elections/" target="_blank" rel="noopener">Atlantic Council</a> · <a href="https://insidetrade.com/daily-news/collins-urges-lutnick-greer-restart-canada-talks-maine-faces-tariff-hit" target="_blank" rel="noopener">Inside U.S. Trade</a></small></li>
@@ -8606,12 +8606,16 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
   const MON = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
   function todayET() { const p = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toronto' }).split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
   // the last date written in a label like "Tue Oct. 27", "Thu Oct. 29–Fri Oct. 30" or "Fri Jan. 1, 2027"
-  function lastDate(txt, today, future) {
+  // asOf: the day the list was last written. A date with no year is the next one after that day, so "Nov. 5" in a list
+  // written in October 2026 stays 2026 when the new year starts (Hannah, Sat Jan 2, 2027: the Nov. 5 federal budget was
+  // back in What comes next: "That's old news". The code had been giving it the current year).
+  function lastDate(txt, today, future, asOf) {
     const m = [...String(txt).matchAll(/\b(Jan|Feb|Mar|Apr|May|June?|July?|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:,\s*(\d{4}))?/gi)];
     if (!m.length) return null;
     const x = m[m.length - 1], mo = MON[x[1].slice(0, 3).toLowerCase()];
     let y = x[3] ? +x[3] : today.getFullYear();
     let d = new Date(y, mo, +x[2]);
+    if (!x[3] && future && asOf) { d = new Date(asOf.getFullYear(), mo, +x[2]); if ((d - asOf) / 864e5 < -30) d = new Date(asOf.getFullYear() + 1, mo, +x[2]); return d; }
     if (!x[3]) { const diff = (d - today) / 864e5; if (future && diff < -180) d = new Date(y + 1, mo, +x[2]); if (!future && diff > 180) d = new Date(y - 1, mo, +x[2]); }
     return d;
   }
@@ -8656,7 +8660,8 @@ document.querySelectorAll('.tl').forEach((tl, n) => {
     const today = todayET();
     // What comes next: an item whose (last) date has passed comes off; "Watching" items stay
     cu.querySelectorAll('.cu-next > li').forEach((li) => {
-      const d = lastDate((li.querySelector('.cu-when') || {}).textContent || '', today, true);
+      const as = li.closest('[data-asof]'), asOf = as ? new Date(as.dataset.asof + 'T00:00:00') : null;
+      const d = lastDate((li.querySelector('.cu-when') || {}).textContent || '', today, true, asOf);
       if (d && d < today) li.remove();
     });
     // This week: the last 7 days only
